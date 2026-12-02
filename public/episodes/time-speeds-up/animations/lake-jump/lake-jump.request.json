@@ -1,0 +1,19 @@
+{
+  "nativeAnimation": true,
+  "endpoint": "/v1/images/edits",
+  "request": {
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Animate the exact supplied crisp pixel-art scene and preserve its original portrait composition and warm/cool lighting. Keep Norbert's identity, hair, costume and red scarf consistent. One safe feet-first jump from the low jetty into the lake to the right. Anticipate with a small knee bend, jump in a natural short arc, feet enter first, small splash rises, head and shoulders surface. At the end he is smiling in the water to the right of the dock. His scarf remains tucked short at neck. Do not cycle or jump back onto dock. Keep shoreline, jetty and all scenery perfectly locked in place. FIXED CAMERA, no zoom, pan, shake or spinning. No headfirst dive. One finite action.\n",
+    "output_format": "gif",
+    "frame_count": 12,
+    "frame_duration_ms": 200,
+    "size": "576x1024",
+    "quality": "medium",
+    "n": 1,
+    "background": "opaque"
+  },
+  "reference": "output/imagegen/time-speeds-up-v1/lake.png",
+  "referenceSHA256": "1a3cf0a83a05cd5f31e954bb0fad172e96940ca06df2170beb3a78dc4fb49e55",
+  "startedAt": "2026-11-12T13:01:07.097Z",
+  "automaticRetries": 0
+}

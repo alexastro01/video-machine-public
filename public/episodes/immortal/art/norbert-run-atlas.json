@@ -1,0 +1,96 @@
+{
+  "id": "norbert-run",
+  "width": 3072,
+  "height": 2304,
+  "cellWidth": 768,
+  "cellHeight": 768,
+  "columns": 4,
+  "rows": 3,
+  "frameCount": 12,
+  "frameDurationMs": 100,
+  "crop": {
+    "x": 158,
+    "y": 76,
+    "width": 482,
+    "height": 634
+  },
+  "cells": [
+    {
+      "left": 171,
+      "top": 82,
+      "right": 639,
+      "bottom": 709
+    },
+    {
+      "left": 185,
+      "top": 83,
+      "right": 638,
+      "bottom": 698
+    },
+    {
+      "left": 204,
+      "top": 83,
+      "right": 634,
+      "bottom": 698
+    },
+    {
+      "left": 204,
+      "top": 83,
+      "right": 621,
+      "bottom": 698
+    },
+    {
+      "left": 205,
+      "top": 81,
+      "right": 617,
+      "bottom": 700
+    },
+    {
+      "left": 206,
+      "top": 81,
+      "right": 624,
+      "bottom": 634
+    },
+    {
+      "left": 158,
+      "top": 80,
+      "right": 632,
+      "bottom": 674
+    },
+    {
+      "left": 180,
+      "top": 76,
+      "right": 634,
+      "bottom": 687
+    },
+    {
+      "left": 191,
+      "top": 78,
+      "right": 635,
+      "bottom": 697
+    },
+    {
+      "left": 207,
+      "top": 78,
+      "right": 634,
+      "bottom": 698
+    },
+    {
+      "left": 188,
+      "top": 78,
+      "right": 634,
+      "bottom": 686
+    },
+    {
+      "left": 173,
+      "top": 79,
+      "right": 635,
+      "bottom": 697
+    }
+  ],
+  "background": false,
+  "worldHeight": 2.6523849460903204,
+  "nativeAnimation": true,
+  "source": "output/imagegen/immortal-sample-v1/norbert-run-v2/norbert-run.gif",
+  "playback": "A short run cycle used only while travelling toward the door, then stop."
+}

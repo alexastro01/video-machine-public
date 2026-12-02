@@ -1,0 +1,187 @@
+{
+  "version": 1,
+  "renderer": "pixel3d",
+  "hook": "tudor-awakening",
+  "world": "tudor",
+  "pixelArt": "rpg",
+  "closingFade": false,
+  "id": "survive-1500",
+  "title": "Could You Survive England in 1500?",
+  "number": 3,
+  "shadowLeadSeconds": 0,
+  "premise": "Miko wakes in England in 1500 and faces fire-making, unfamiliar speech, food, vagrancy law and surgery. The time-travel premise is fictional; historical claims are sourced.",
+  "fiction": true,
+  "duration": 40,
+  "aspectRatio": "9:16",
+  "fps": 30,
+  "cast": [
+    "miko",
+    "nova"
+  ],
+  "audio": {
+    "narration": "episodes/survive-1500/narration.wav",
+    "music": "episodes/survive-1500/music.wav",
+    "effects": "episodes/survive-1500/effects.wav",
+    "narrationOffset": 0,
+    "narrationTail": 0.65,
+    "narrationTrimStart": 0.08
+  },
+  "scenes": [
+    {
+      "id": "arrival",
+      "set": "tudor-cottage",
+      "specimen": "none",
+      "action": "wake",
+      "start": 0,
+      "duration": 3.8333333333333335,
+      "anchor": "England",
+      "focus": [
+        {
+          "target": "straw",
+          "anchor": "England",
+          "at": 0,
+          "duration": 2.2,
+          "zoom": 0.25
+        }
+      ],
+      "label": "Arrival",
+      "timeOfDay": "day"
+    },
+    {
+      "id": "straw",
+      "set": "tudor-cottage",
+      "specimen": "none",
+      "action": "reveal",
+      "start": 3.8333333333333335,
+      "duration": 1.6999999999999997,
+      "anchor": "You wake on straw",
+      "focus": [],
+      "label": "Straw",
+      "timeOfDay": "day"
+    },
+    {
+      "id": "fire",
+      "set": "tudor-cottage",
+      "specimen": "none",
+      "action": "strike",
+      "start": 5.533333333333333,
+      "duration": 7.133333333333333,
+      "anchor": "First problem",
+      "actionAnchor": "flint steel",
+      "focus": [
+        {
+          "target": "tinder",
+          "anchor": "flint steel",
+          "at": 4.564630006788867,
+          "duration": 3.8,
+          "zoom": 0.85
+        }
+      ],
+      "label": "Fire",
+      "timeOfDay": "day",
+      "actionCue": 4.564630006788867
+    },
+    {
+      "id": "language",
+      "set": "tudor-village",
+      "specimen": "none",
+      "action": "puzzle",
+      "start": 12.666666666666666,
+      "duration": 6.166666666666666,
+      "anchor": "Need help",
+      "focus": [
+        {
+          "target": "villagers",
+          "anchor": "Your accent",
+          "at": 1.0377121520706059,
+          "duration": 3.5,
+          "zoom": 0.35
+        }
+      ],
+      "label": "Language",
+      "timeOfDay": "day"
+    },
+    {
+      "id": "food",
+      "set": "tudor-market",
+      "specimen": "none",
+      "action": "eat",
+      "start": 18.833333333333332,
+      "duration": 6.100000000000001,
+      "anchor": "Hungry",
+      "focus": [
+        {
+          "target": "food",
+          "anchor": "bread and pottage",
+          "at": 4.488153428377466,
+          "duration": 3,
+          "zoom": 0.8
+        }
+      ],
+      "label": "Food",
+      "timeOfDay": "day"
+    },
+    {
+      "id": "law",
+      "set": "tudor-square",
+      "specimen": "none",
+      "action": "warn",
+      "start": 24.933333333333334,
+      "duration": 4.133333333333333,
+      "anchor": "Caught as a vagrant",
+      "actionAnchor": "stocks",
+      "focus": [
+        {
+          "target": "stocks",
+          "anchor": "three days",
+          "at": 2.1548540393754294,
+          "duration": 2.8,
+          "zoom": 0.8
+        }
+      ],
+      "label": "Law",
+      "timeOfDay": "day",
+      "actionCue": 2.9562797012898905
+    },
+    {
+      "id": "medicine",
+      "set": "tudor-clinic",
+      "specimen": "none",
+      "action": "treat",
+      "start": 29.066666666666666,
+      "duration": 8.433333333333334,
+      "anchor": "Cut yourself",
+      "focus": [
+        {
+          "target": "tools",
+          "anchor": "Modern anaesthetics",
+          "at": 3.270858791581812,
+          "duration": 3.8,
+          "zoom": 0.75
+        }
+      ],
+      "label": "Medicine",
+      "timeOfDay": "day"
+    },
+    {
+      "id": "week",
+      "set": "tudor-clinic",
+      "specimen": "none",
+      "action": "survive",
+      "start": 37.5,
+      "duration": 2.5,
+      "anchor": "So would you",
+      "focus": [
+        {
+          "target": "traveler",
+          "anchor": "would you last",
+          "at": 0.7280040733197666,
+          "duration": 1.6,
+          "zoom": 0.5
+        }
+      ],
+      "label": "Week",
+      "timeOfDay": "day"
+    }
+  ]
+}

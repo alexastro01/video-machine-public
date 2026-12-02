@@ -1,0 +1,53 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 4.400000095367432,
+  "text": "I'm not lazy, I'm efficient. The Baka.",
+  "words": [
+    {
+      "word": "I'm",
+      "start": 0,
+      "end": 0.3400000035762787
+    },
+    {
+      "word": "not",
+      "start": 0.3400000035762787,
+      "end": 0.47999998927116394
+    },
+    {
+      "word": "lazy",
+      "start": 0.47999998927116394,
+      "end": 0.8799999952316284
+    },
+    {
+      "word": "I'm",
+      "start": 1.399999976158142,
+      "end": 1.6799999475479126
+    },
+    {
+      "word": "efficient",
+      "start": 1.6799999475479126,
+      "end": 2.180000066757202
+    },
+    {
+      "word": "The",
+      "start": 3.140000104904175,
+      "end": 3.359999895095825
+    },
+    {
+      "word": "Baka",
+      "start": 3.359999895095825,
+      "end": 3.640000104904175
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 5
+  },
+  "sourceFile": "public/episodes/astra-born-yesterday/voices/efficient.wav",
+  "sourceSha256": "7355d7d664f3b596da6f495400589e2960b8f55bc927584db2f1d44f52fa59ce",
+  "model": "whisper-1",
+  "requestId": "req_11c937556e054a9ca09020707cfef636",
+  "createdAt": "2026-11-18T15:16:18.578Z",
+  "automaticRetries": 0
+}

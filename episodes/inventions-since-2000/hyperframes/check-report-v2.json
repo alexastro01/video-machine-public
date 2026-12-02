@@ -1,0 +1,567 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 5,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 7 matching img entries with the same source/start/duration.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/robert/Documents/ChatGPT/video-machine/episodes/inventions-since-2000/hyperframes/compositions/crispr-10.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 3 matching img entries with the same source/start/duration.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/robert/Documents/ChatGPT/video-machine/episodes/inventions-since-2000/hyperframes/compositions/crispr-11.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 4 matching img entries with the same source/start/duration.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/robert/Documents/ChatGPT/video-machine/episodes/inventions-since-2000/hyperframes/compositions/crispr-11.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "Track 1 has 8 timed elements in this HTML file. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/robert/Documents/ChatGPT/video-machine/episodes/inventions-since-2000/hyperframes/compositions/navigation.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/robert/Documents/ChatGPT/video-machine/episodes/inventions-since-2000/hyperframes/compositions/youtube-02.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      }
+    ],
+    "filesScanned": 112
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 8,
+    "findings": [
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 67.733,
+        "selector": "#wikipedia-13-miko",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 745.34,
+          "top": 350,
+          "right": 1214.64,
+          "bottom": 1110,
+          "width": 469.3,
+          "height": 760
+        },
+        "containerSelector": "#wikipedia-13-stage",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 30
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/wikipedia-13.html",
+        "bbox": {
+          "x": 745.34,
+          "y": 350,
+          "width": 469.3,
+          "height": 760
+        },
+        "firstSeen": 67.733,
+        "lastSeen": 67.733,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          67.733
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 112.889,
+        "selector": "#maps-02-bg",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -38.78,
+          "top": -21.82,
+          "right": 1958.78,
+          "bottom": 1101.82,
+          "width": 1997.57,
+          "height": 1123.63
+        },
+        "containerSelector": "#maps-02-stage",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "left": 38.78,
+          "right": 38.78,
+          "top": 21.82,
+          "bottom": 21.82
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "maps-02-bg",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/maps-02.html",
+        "bbox": {
+          "x": -38.78,
+          "y": -21.82,
+          "width": 1997.57,
+          "height": 1123.63
+        },
+        "firstSeen": 112.889,
+        "lastSeen": 112.889,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          112.889
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 112.889,
+        "selector": "#maps-02-miko",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 736.33,
+          "top": 320.82,
+          "right": 1223.65,
+          "bottom": 1110,
+          "width": 487.32,
+          "height": 789.18
+        },
+        "containerSelector": "#maps-02-stage",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 30
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/maps-02.html",
+        "bbox": {
+          "x": 736.33,
+          "y": 320.82,
+          "width": 487.32,
+          "height": 789.18
+        },
+        "firstSeen": 112.889,
+        "lastSeen": 112.889,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          112.889
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 158.044,
+        "selector": "#youtube-02-bg",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -12,
+          "top": -6.75,
+          "right": 1932,
+          "bottom": 1086.75,
+          "width": 1944,
+          "height": 1093.5
+        },
+        "containerSelector": "#youtube-02-stage",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "left": 12,
+          "right": 12,
+          "top": 6.75,
+          "bottom": 6.75
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "youtube-02-bg",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/youtube-02.html",
+        "bbox": {
+          "x": -12,
+          "y": -6.75,
+          "width": 1944,
+          "height": 1093.5
+        },
+        "firstSeen": 158.044,
+        "lastSeen": 158.044,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          158.044
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 203.2,
+        "selector": "#tiktok-03-right",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -430,
+          "top": 0,
+          "right": 1490,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "containerSelector": "#tiktok-03-stage",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "left": 430
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/tiktok-03.html",
+        "bbox": {
+          "x": -430,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "firstSeen": 203.2,
+        "lastSeen": 203.2,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          203.2
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 293.511,
+        "selector": "#crispr-14-bg",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -15.26,
+          "top": -8.59,
+          "right": 1935.26,
+          "bottom": 1088.59,
+          "width": 1950.53,
+          "height": 1097.17
+        },
+        "containerSelector": "#crispr-14-stage",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "left": 15.26,
+          "right": 15.26,
+          "top": 8.59,
+          "bottom": 8.59
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "crispr-14-bg",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/crispr-14.html",
+        "bbox": {
+          "x": -15.26,
+          "y": -8.59,
+          "width": 1950.53,
+          "height": 1097.17
+        },
+        "firstSeen": 293.511,
+        "lastSeen": 293.511,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          293.511
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 338.667,
+        "selector": "#iphone-09-bg",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -7.78,
+          "top": -4.37,
+          "right": 1927.78,
+          "bottom": 1084.37,
+          "width": 1935.55,
+          "height": 1088.75
+        },
+        "containerSelector": "#iphone-09-stage",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "left": 7.78,
+          "right": 7.78,
+          "top": 4.37,
+          "bottom": 4.37
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "iphone-09-bg",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/iphone-09.html",
+        "bbox": {
+          "x": -7.78,
+          "y": -4.37,
+          "width": 1935.55,
+          "height": 1088.75
+        },
+        "firstSeen": 338.667,
+        "lastSeen": 338.667,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          338.667
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 383.822,
+        "selector": "#chatgpt-08-bg",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -4.99,
+          "top": -2.81,
+          "right": 1924.99,
+          "bottom": 1082.81,
+          "width": 1929.98,
+          "height": 1085.62
+        },
+        "containerSelector": "#chatgpt-08-stage",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "left": 4.99,
+          "right": 4.99,
+          "top": 2.81,
+          "bottom": 2.81
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "chatgpt-08-bg",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/chatgpt-08.html",
+        "bbox": {
+          "x": -4.99,
+          "y": -2.81,
+          "width": 1929.98,
+          "height": 1085.62
+        },
+        "firstSeen": 383.822,
+        "lastSeen": 383.822,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          383.822
+        ]
+      }
+    ],
+    "duration": 406.4,
+    "samples": [
+      22.578,
+      67.733,
+      112.889,
+      158.044,
+      203.2,
+      248.356,
+      293.511,
+      338.667,
+      383.822
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 8,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      22.578,
+      112.889,
+      203.2,
+      293.511,
+      383.822
+    ],
+    "checked": 15,
+    "passed": 15
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.6780000000000044,
+    "samples": 599
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "2229083d-282d-4b13-a845-d07df2e8c4c5",
+    "revision": null,
+    "report": "/Users/robert/Documents/ChatGPT/video-machine/episodes/inventions-since-2000/hyperframes/.hyperframes/artifacts/checks/2229083d-282d-4b13-a845-d07df2e8c4c5.json",
+    "attribution": "inputs-changed"
+  },
+  "_meta": {
+    "version": "0.9.23",
+    "latestVersion": "0.9.30",
+    "updateAvailable": true,
+    "checkedAt": "2026-11-10T17:31:22.899Z",
+    "skillsOutdated": 2,
+    "skillsMissing": 0
+  }
+}

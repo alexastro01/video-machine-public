@@ -1,0 +1,53 @@
+{
+  "source": ".cache/instagram-rpg/alex-1.mp3",
+  "sha256": "628ccd414fc076847dad55e2f413de9a80edfd1c870b237f738a2277c3d737f3",
+  "method": "wav2vec2 full CTC path, 20 ms stride",
+  "words": [
+    {
+      "text": "Twelve",
+      "start": 0.0825,
+      "end": 0.4425
+    },
+    {
+      "text": "views?!",
+      "start": 0.5625,
+      "end": 0.9425
+    },
+    {
+      "text": "The",
+      "start": 1.4825,
+      "end": 1.5625
+    },
+    {
+      "text": "algorithm’s",
+      "start": 1.6425,
+      "end": 2.1025
+    },
+    {
+      "text": "got",
+      "start": 2.1425,
+      "end": 2.2825
+    },
+    {
+      "text": "it",
+      "start": 2.3625,
+      "end": 2.4025
+    },
+    {
+      "text": "in",
+      "start": 2.4625,
+      "end": 2.5025
+    },
+    {
+      "text": "for",
+      "start": 2.6225,
+      "end": 2.7225
+    },
+    {
+      "text": "me!",
+      "start": 2.9425,
+      "end": 2.9825
+    }
+  ],
+  "independent": "TWELVE VIEWS THE ALGAROTM'S GOT IT IN FOR ME"
+}

@@ -1,0 +1,55 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 2.9600000381469727,
+  "text": "Opus, can you help me review asterisk code?",
+  "words": [
+    {
+      "word": "Opus",
+      "start": 0,
+      "end": 0.46000000834465027
+    },
+    {
+      "word": "can",
+      "start": 0.8199999928474426,
+      "end": 1
+    },
+    {
+      "word": "you",
+      "start": 1,
+      "end": 1.159999966621399
+    },
+    {
+      "word": "help",
+      "start": 1.159999966621399,
+      "end": 1.2599999904632568
+    },
+    {
+      "word": "me",
+      "start": 1.2599999904632568,
+      "end": 1.5199999809265137
+    },
+    {
+      "word": "review",
+      "start": 1.5199999809265137,
+      "end": 1.7400000095367432
+    },
+    {
+      "word": "asterisk",
+      "start": 1.7400000095367432,
+      "end": 2.240000009536743
+    },
+    {
+      "word": "code",
+      "start": 2.240000009536743,
+      "end": 2.5799999237060547
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 3
+  },
+  "sourceFile": "public/episodes/ai-review-loop/source-v5-alex-take-1.mp3",
+  "model": "whisper-1",
+  "transcriptPrompt": null
+}

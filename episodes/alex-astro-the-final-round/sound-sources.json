@@ -1,0 +1,22 @@
+[
+  {
+    "file": "slide.mp3",
+    "fasteditor": "mix/freesound_community-object-slide-on-table-65701.mp3",
+    "sha256": "3d7eb48f81683e0d113b48f12d85e5fbe83fd1d781ca1a1cb36291db374460d5"
+  },
+  {
+    "file": "click.wav",
+    "fasteditor": "Clicks/Click_02.wav",
+    "sha256": "74de383e54b0a830327b8870560efa288e4f0c1133f3c63417e9c4465552ea4f"
+  },
+  {
+    "file": "pop.mp3",
+    "fasteditor": "mix/floraphonic-ui-pop-up-5-197889.mp3",
+    "sha256": "eb83c3604f6501b4f16b9af9dfae04873e6c3ef38ba7e6bf963505f47ef190a3"
+  },
+  {
+    "file": "swish.wav",
+    "fasteditor": "Swishes/Sharp swoosh.wav",
+    "sha256": "865fd92fcc97762c6d34d41e4a249a188ce94d373d7f95838b04e55c536aab7f"
+  }
+]

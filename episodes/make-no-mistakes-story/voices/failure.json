@@ -1,0 +1,83 @@
+{
+  "source": "public/episodes/make-no-mistakes-story/voices/failure-take1.wav",
+  "sha256": "a6c098a3bda78991080833430f6992a6a2c2cc4a5e972143a8f18e04dbf8738f",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "AND IT'S STILL BROKEN BECAUSE TO ME MAKE NO MISTAKES WAS JUST THREE MORE TOKENS",
+  "words": [
+    {
+      "text": "And…",
+      "start": 1.4025,
+      "end": 1.4825
+    },
+    {
+      "text": "it's",
+      "start": 1.5625,
+      "end": 1.7025
+    },
+    {
+      "text": "still",
+      "start": 1.7625,
+      "end": 1.9825
+    },
+    {
+      "text": "broken.",
+      "start": 2.0625,
+      "end": 2.4225
+    },
+    {
+      "text": "Because",
+      "start": 2.7425,
+      "end": 2.9825
+    },
+    {
+      "text": "to",
+      "start": 3.0425,
+      "end": 3.1425
+    },
+    {
+      "text": "me,",
+      "start": 3.2225,
+      "end": 3.3625
+    },
+    {
+      "text": "'make",
+      "start": 3.8425,
+      "end": 4.0225
+    },
+    {
+      "text": "no",
+      "start": 4.1025,
+      "end": 4.1825
+    },
+    {
+      "text": "mistakes'",
+      "start": 4.2625,
+      "end": 4.6625
+    },
+    {
+      "text": "was",
+      "start": 4.8425,
+      "end": 5.1225
+    },
+    {
+      "text": "just",
+      "start": 5.2225,
+      "end": 5.4025
+    },
+    {
+      "text": "three",
+      "start": 5.4625,
+      "end": 5.6625
+    },
+    {
+      "text": "more",
+      "start": 5.7025,
+      "end": 5.8625
+    },
+    {
+      "text": "tokens.",
+      "start": 5.9225,
+      "end": 6.3825
+    }
+  ]
+}

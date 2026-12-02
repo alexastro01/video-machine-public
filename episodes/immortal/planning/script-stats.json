@@ -1,0 +1,77 @@
+{
+  "spokenWords": 880,
+  "countingNote": "Digits are counted as one token here; spoken dates can take more words. This is a duration estimate, not measured audio.",
+  "roles": {
+    "officer": 16,
+    "norbert": 145,
+    "narrator": 577,
+    "messenger": 6,
+    "marcus": 8,
+    "witch": 55,
+    "marcus-old": 5,
+    "priest": 10,
+    "clerk": 8,
+    "anna": 24,
+    "painter": 3,
+    "photographer": 6,
+    "guard": 4,
+    "kid": 13
+  },
+  "chapters": [
+    {
+      "id": "airport-open",
+      "words": 40,
+      "estimatedSpeechSecondsAt145Wpm": 16.55
+    },
+    {
+      "id": "the-deal",
+      "words": 139,
+      "estimatedSpeechSecondsAt145Wpm": 57.52
+    },
+    {
+      "id": "marcus",
+      "words": 112,
+      "estimatedSpeechSecondsAt145Wpm": 46.34
+    },
+    {
+      "id": "black-death",
+      "words": 97,
+      "estimatedSpeechSecondsAt145Wpm": 40.14
+    },
+    {
+      "id": "paperwork",
+      "words": 69,
+      "estimatedSpeechSecondsAt145Wpm": 28.55
+    },
+    {
+      "id": "painting",
+      "words": 121,
+      "estimatedSpeechSecondsAt145Wpm": 50.07
+    },
+    {
+      "id": "photography",
+      "words": 62,
+      "estimatedSpeechSecondsAt145Wpm": 25.66
+    },
+    {
+      "id": "passports",
+      "words": 62,
+      "estimatedSpeechSecondsAt145Wpm": 25.66
+    },
+    {
+      "id": "the-trap",
+      "words": 73,
+      "estimatedSpeechSecondsAt145Wpm": 30.21
+    },
+    {
+      "id": "the-choice",
+      "words": 105,
+      "estimatedSpeechSecondsAt145Wpm": 43.45
+    }
+  ],
+  "estimatedDurationSeconds": {
+    "150wpmPlus25sActions": 377.0,
+    "140wpmPlus35sActions": 412.1
+  },
+  "actualRecordedDurationSeconds": null
+}

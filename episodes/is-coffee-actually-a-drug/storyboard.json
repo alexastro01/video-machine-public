@@ -1,0 +1,204 @@
+{
+  "reference": "output/rea/how-does-ketamine-work/reverse-engineering.md",
+  "captionY": 1438,
+  "scenes": [
+    [
+      "question",
+      "Is coffee",
+      "serve",
+      "cafe",
+      "Miko sips in the morning cafe"
+    ],
+    [
+      "cup",
+      "That cup",
+      "reveal",
+      "cafe",
+      "Move through the rim of Miko's cup"
+    ],
+    [
+      "caffeine",
+      "Caffeine. It's",
+      "reveal",
+      "neuron-gallery",
+      "One amber shape rises from the coffee and the cherry opens around it"
+    ],
+    [
+      "awake",
+      "While you're awake",
+      "wake",
+      "cafe",
+      "A turning clock establishes Miko’s waking day"
+    ],
+    [
+      "brain",
+      "a chemical called",
+      "reveal",
+      "neuron-gallery",
+      "Adenosine collects inside the brain and one particle fills the frame"
+    ],
+    [
+      "receptor",
+      "Picture a receptor",
+      "reveal",
+      "neuron-gallery",
+      "A membrane binding pocket unfolds into the chair around the same particle"
+    ],
+    [
+      "sleepy",
+      "When adenosine",
+      "land",
+      "neuron-gallery",
+      "The seated adenosine sends a packet along the wire to the moon"
+    ],
+    [
+      "compete",
+      "Caffeine can",
+      "approach",
+      "neuron-gallery",
+      "Caffeine occupies the same seat while the moon goes dark"
+    ],
+    [
+      "blocked",
+      "Now adenosine",
+      "stop",
+      "neuron-gallery",
+      "Cut to the binding pocket as the returning particle meets occupied caffeine"
+    ],
+    [
+      "alert",
+      "You feel more",
+      "wake",
+      "cafe",
+      "Miko finds his place and turns a page in the café"
+    ],
+    [
+      "sleep",
+      "even though",
+      "recall",
+      "study-desk",
+      "The same book takes us to Miko awake in bed at 2:13 a.m."
+    ],
+    [
+      "clears",
+      "As your body",
+      "recover",
+      "neuron-gallery",
+      "Return to the pocket, see caffeine leave, and follow the restored signal"
+    ],
+    [
+      "yawn",
+      "And there's",
+      "recover",
+      "cafe",
+      "Carry the restored crescent into the café as Miko yawns"
+    ]
+  ],
+  "events": {
+    "coffee": "coffee actually",
+    "drug": "drug",
+    "contains": "contains one",
+    "one": "one. Caffeine",
+    "stimulant": "stimulant",
+    "plants": "coffee plants",
+    "naturally": "naturally",
+    "awakeWord": "awake",
+    "adenosine": "adenosine builds",
+    "builds": "builds up",
+    "brainWord": "brain",
+    "receptorWord": "receptor",
+    "seat": "seat. When",
+    "sits": "sits down",
+    "down": "down",
+    "sleepyWord": "sleepy",
+    "take": "take that",
+    "same": "same seat",
+    "occupied": "seat. Now",
+    "denied": "can't sit",
+    "signal": "signal",
+    "alertWord": "alert",
+    "need": "need the sleep",
+    "sleepWord": "sleep you missed",
+    "clearsWord": "clears",
+    "opens": "opens",
+    "again": "again",
+    "yawnWord": "yawn",
+    "cupWord": "cup contains",
+    "focusRead": "feel more alert",
+    "pageTurn": "more alert",
+    "lastNight": "even though",
+    "bodyWord": "body clears",
+    "send": "send its",
+    "secondAdenosine": "Now adenosine",
+    "beforeClear": "sleep you missed",
+    "seatSoon": "as a seat",
+    "thatYawn": "that yawn"
+  },
+  "captionPhrases": "Is coffee|actually a|drug?|That cup|contains one.|Caffeine.|It's a|stimulant|that coffee|plants make|naturally.|While you're|awake,|a chemical|called adenosine|builds up|in parts|of your|brain.|Picture a|receptor|as a|seat.|When adenosine|sits down,|it helps|you feel|sleepy.|Caffeine can|take that|same seat.|Now adenosine|can't sit|there to|send its|signal.|You feel|more alert,|even though|you still|need the|sleep you|missed.|As your|body clears|the caffeine,|the seat|opens up|again.|And there's|that yawn.",
+  "version": 2,
+  "silenceCuts": [
+    {
+      "after": "drug?",
+      "sourceFrames": [
+        134,
+        146
+      ]
+    },
+    {
+      "after": "one.",
+      "sourceFrames": [
+        239,
+        249
+      ]
+    },
+    {
+      "after": "naturally.",
+      "sourceFrames": [
+        504,
+        517
+      ]
+    },
+    {
+      "after": "brain.",
+      "sourceFrames": [
+        810,
+        822
+      ]
+    },
+    {
+      "after": "sleepy.",
+      "sourceFrames": [
+        1146,
+        1158
+      ]
+    },
+    {
+      "after": "same seat.",
+      "sourceFrames": [
+        1308,
+        1316
+      ]
+    },
+    {
+      "after": "signal.",
+      "sourceFrames": [
+        1520,
+        1532
+      ]
+    },
+    {
+      "after": "missed.",
+      "sourceFrames": [
+        1775,
+        1788
+      ]
+    },
+    {
+      "after": "again.",
+      "sourceFrames": [
+        1998,
+        2006
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "sourceFile": "public/episodes/immortal/reuse-v1/d07.wav",
+  "sourceTake": 1,
+  "words": [
+    {
+      "text": "I'm",
+      "start": -0.0,
+      "end": 0.302563,
+      "speaker": "norbert",
+      "line": "d07"
+    },
+    {
+      "text": "22.",
+      "start": 0.331563,
+      "end": 0.902563,
+      "speaker": "norbert",
+      "line": "d07"
+    },
+    {
+      "text": "Around",
+      "start": 0.993563,
+      "end": 1.542563,
+      "speaker": "norbert",
+      "line": "d07"
+    },
+    {
+      "text": "here",
+      "start": 1.622563,
+      "end": 1.942563,
+      "speaker": "norbert",
+      "line": "d07"
+    },
+    {
+      "text": "that's",
+      "start": 1.990563,
+      "end": 2.262563,
+      "speaker": "norbert",
+      "line": "d07"
+    },
+    {
+      "text": "basically",
+      "start": 2.310563,
+      "end": 2.742563,
+      "speaker": "norbert",
+      "line": "d07"
+    },
+    {
+      "text": "retired.",
+      "start": 2.812563,
+      "end": 3.782563,
+      "speaker": "norbert",
+      "line": "d07"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+[
+  {
+    "id": "phone-arrives",
+    "sound": "swoosh",
+    "start": 0,
+    "duration": 0.25,
+    "peakGain": 0.05,
+    "playbackSpeed": 1
+  },
+  {
+    "id": "face-unlocks",
+    "sound": "beep",
+    "start": 0.72,
+    "duration": 0.24,
+    "peakGain": 0.045,
+    "playbackSpeed": 1
+  },
+  {
+    "id": "money-preview",
+    "sound": "money",
+    "start": 0.75,
+    "duration": 0.35,
+    "peakGain": 0.042,
+    "playbackSpeed": 1
+  },
+  {
+    "id": "security-prompt",
+    "sound": "snap",
+    "start": 2.1629791666666667,
+    "duration": 0.15,
+    "peakGain": 0.055,
+    "playbackSpeed": 1
+  },
+  {
+    "id": "hook-caller-cut",
+    "sound": "swoosh",
+    "start": 1.1,
+    "duration": 0.14,
+    "peakGain": 0.022,
+    "playbackSpeed": 1
+  },
+  {
+    "id": "question-cut",
+    "sound": "swoosh",
+    "start": 2.8129791666666666,
+    "duration": 0.14,
+    "peakGain": 0.022,
+    "playbackSpeed": 1
+  },
+  {
+    "id": "assistant-cut",
+    "sound": "swoosh",
+    "start": 4.0369375000000005,
+    "duration": 0.14,
+    "peakGain": 0.022,
+    "playbackSpeed": 1
+  },
+  {
+    "id": "six-cut",
+    "sound": "swoosh",
+    "start": 7.014708333333334,
+    "duration": 0.14,
+    "peakGain": 0.022,
+    "playbackSpeed": 1
+  },
+  {
+    "id": "titan-entry-cut",
+    "sound": "swoosh",
+    "start": 9.300833333333333,
+    "duration": 0.14,
+    "peakGain": 0.022,
+    "playbackSpeed": 1
+  },
+  {
+    "id": "wrong-cut",
+    "sound": "swoosh",
+    "start": 12.14725,
+    "duration": 0.14,
+    "peakGain": 0.022,
+    "playbackSpeed": 1
+  },
+  {
+    "id": "caps-cut",
+    "sound": "swoosh",
+    "start": 13.060749999999999,
+    "duration": 0.14,
+    "peakGain": 0.022,
+    "playbackSpeed": 1
+  },
+  {
+    "id": "business-cut",
+    "sound": "swoosh",
+    "start": 14.725770833333332,
+    "duration": 0.14,
+    "peakGain": 0.022,
+    "playbackSpeed": 1
+  },
+  {
+    "id": "office-cut",
+    "sound": "swoosh",
+    "start": 17.235541666666666,
+    "duration": 0.14,
+    "peakGain": 0.022,
+    "playbackSpeed": 1
+  },
+  {
+    "id": "cage-cut",
+    "sound": "swoosh",
+    "start": 18.398791666666668,
+    "duration": 0.14,
+    "peakGain": 0.022,
+    "playbackSpeed": 1
+  },
+  {
+    "id": "shoebox-cut",
+    "sound": "swoosh",
+    "start": 19.4313125,
+    "duration": 0.14,
+    "peakGain": 0.022,
+    "playbackSpeed": 1
+  },
+  {
+    "id": "wheel-cut",
+    "sound": "swoosh",
+    "start": 20.705896,
+    "duration": 0.14,
+    "peakGain": 0.022,
+    "playbackSpeed": 1
+  },
+  {
+    "id": "hostage-cut",
+    "sound": "swoosh",
+    "start": 23.346541666666667,
+    "duration": 0.14,
+    "peakGain": 0.022,
+    "playbackSpeed": 1
+  },
+  {
+    "id": "nibbles-cut",
+    "sound": "swoosh",
+    "start": 26.754145833333332,
+    "duration": 0.14,
+    "peakGain": 0.022,
+    "playbackSpeed": 1
+  },
+  {
+    "id": "security-cut",
+    "sound": "swoosh",
+    "start": 29.543958333333332,
+    "duration": 0.14,
+    "peakGain": 0.022,
+    "playbackSpeed": 1
+  },
+  {
+    "id": "payoff-cut",
+    "sound": "swoosh",
+    "start": 31.2414375,
+    "duration": 0.14,
+    "peakGain": 0.022,
+    "playbackSpeed": 1
+  },
+  {
+    "id": "guard-cut",
+    "sound": "swoosh",
+    "start": 33.145271,
+    "duration": 0.14,
+    "peakGain": 0.022,
+    "playbackSpeed": 1
+  },
+  {
+    "id": "call-connects",
+    "sound": "tap",
+    "start": 2.2629791666666668,
+    "duration": 0.12,
+    "peakGain": 0.04,
+    "playbackSpeed": 1
+  },
+  {
+    "id": "first-typing",
+    "sound": "typing",
+    "start": 9.650833333333333,
+    "duration": 0.65,
+    "peakGain": 0.028,
+    "playbackSpeed": 1
+  },
+  {
+    "id": "first-wrong",
+    "sound": "beep",
+    "start": 12.14725,
+    "duration": 0.28,
+    "peakGain": 0.05,
+    "playbackSpeed": 0.72
+  },
+  {
+    "id": "caps-typing",
+    "sound": "typing",
+    "start": 13.160749999999998,
+    "duration": 0.48,
+    "peakGain": 0.025,
+    "playbackSpeed": 1
+  },
+  {
+    "id": "second-wrong",
+    "sound": "beep",
+    "start": 14.305770833333332,
+    "duration": 0.24,
+    "peakGain": 0.045,
+    "playbackSpeed": 0.72
+  },
+  {
+    "id": "shoebox-lid-opens",
+    "sound": "folder",
+    "start": 18.548791666666666,
+    "duration": 0.5,
+    "peakGain": 0.055,
+    "playbackSpeed": 1
+  },
+  {
+    "id": "wheel-start",
+    "sound": "plate",
+    "start": 20.825896,
+    "duration": 1.45,
+    "peakGain": 0.027,
+    "playbackSpeed": 1
+  },
+  {
+    "id": "remembered-name",
+    "sound": "tap",
+    "start": 27.3035,
+    "duration": 0.12,
+    "peakGain": 0.04,
+    "playbackSpeed": 1
+  },
+  {
+    "id": "correct-answer",
+    "sound": "beep",
+    "start": 28.509354166666665,
+    "duration": 0.28,
+    "peakGain": 0.05,
+    "playbackSpeed": 1.12
+  },
+  {
+    "id": "vault-handle",
+    "sound": "metal",
+    "start": 29.74395833333333,
+    "duration": 0.3,
+    "peakGain": 0.035,
+    "playbackSpeed": 1
+  },
+  {
+    "id": "vault-door",
+    "sound": "folder",
+    "start": 29.863958333333333,
+    "duration": 0.65,
+    "peakGain": 0.05,
+    "playbackSpeed": 1
+  },
+  {
+    "id": "small-salute",
+    "sound": "swoosh",
+    "start": 33.345271000000004,
+    "duration": 0.28,
+    "peakGain": 0.026,
+    "playbackSpeed": 1
+  }
+]

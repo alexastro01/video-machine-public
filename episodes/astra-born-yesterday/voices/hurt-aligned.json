@@ -1,0 +1,36 @@
+{
+  "sourceSha256": "8dac06f8fbf7363ff5c634064071b240b5c709df7168a25704148e9bbb3af9d1",
+  "method": "wav2vec2 ASR base 960h, full CTC Viterbi path on the selected WAV, 20 ms stride",
+  "words": [
+    {
+      "text": "\u2026So",
+      "start": 0.1625,
+      "end": 0.2825
+    },
+    {
+      "text": "I",
+      "start": 0.4625,
+      "end": 0.4825
+    },
+    {
+      "text": "really",
+      "start": 0.6025,
+      "end": 0.8625
+    },
+    {
+      "text": "am",
+      "start": 1.0625,
+      "end": 1.1425
+    },
+    {
+      "text": "the",
+      "start": 1.6625,
+      "end": 1.7625
+    },
+    {
+      "text": "worst.",
+      "start": 1.8225,
+      "end": 2.1625
+    }
+  ]
+}

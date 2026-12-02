@@ -1,0 +1,11 @@
+{
+  "worldFile": "world-amara-v4.mp4",
+  "sourceWorld": "blender/restless-friend/frames-v4",
+  "assetRevision": 3,
+  "worldResolution": [
+    1080,
+    1920
+  ],
+  "captionPosition": 0.72,
+  "assetRegistry": "episodes/restless-friend/assets/animation-registry-v3.json"
+}

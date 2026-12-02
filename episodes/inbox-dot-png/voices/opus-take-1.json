@@ -1,0 +1,63 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 3.0399999618530273,
+  "text": "Try it now! I made a dark one too!",
+  "words": [
+    {
+      "word": "Try",
+      "start": 0,
+      "end": 0.3199999928474426
+    },
+    {
+      "word": "it",
+      "start": 0.3199999928474426,
+      "end": 0.46000000834465027
+    },
+    {
+      "word": "now",
+      "start": 0.46000000834465027,
+      "end": 0.9800000190734863
+    },
+    {
+      "word": "I",
+      "start": 1.2599999904632568,
+      "end": 1.4600000381469727
+    },
+    {
+      "word": "made",
+      "start": 1.4600000381469727,
+      "end": 1.6200000047683716
+    },
+    {
+      "word": "a",
+      "start": 1.6200000047683716,
+      "end": 1.899999976158142
+    },
+    {
+      "word": "dark",
+      "start": 1.899999976158142,
+      "end": 2.0999999046325684
+    },
+    {
+      "word": "one",
+      "start": 2.0999999046325684,
+      "end": 2.3399999141693115
+    },
+    {
+      "word": "too",
+      "start": 2.3399999141693115,
+      "end": 2.700000047683716
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 4
+  },
+  "sourceFile": "public/episodes/inbox-dot-png/source-opus-take-1.mp3",
+  "sourceSha256": "29bdf44b753c2189981be164b8bf10b98d94ad971db6e6536da4b174ad352e8e",
+  "model": "whisper-1",
+  "requestId": "req_330f0e26f50440618c5228eb4e183367",
+  "createdAt": "2026-11-17T22:47:06.180Z",
+  "automaticRetries": 0
+}

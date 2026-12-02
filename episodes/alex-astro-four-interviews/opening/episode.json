@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "alex-astro-four-interviews",
+  "project": "alex-astro",
+  "title": "Four Interviews and a Cousin",
+  "premise": "An axolotl finally gets a callback after sending a thousand applications.",
+  "renderer": "remotion",
+  "world": "four-interviews",
+  "fiction": true,
+  "closingFade": false,
+  "fps": 60,
+  "duration": 10.25,
+  "aspectRatio": "16:9",
+  "cast": [
+    "axolotl",
+    "interviewer"
+  ],
+  "audio": {
+    "narration": "episodes/alex-astro-four-interviews/narration.wav",
+    "effects": "episodes/alex-astro-four-interviews/effects.wav",
+    "music": "episodes/alex-astro-four-interviews/music.wav",
+    "narrationOffset": 0,
+    "narrationTail": 0.65
+  },
+  "scenes": [
+    {
+      "id": "applications",
+      "label": "Applications",
+      "start": 0.0,
+      "duration": 3.816666666666667,
+      "anchor": "ONE",
+      "set": "developer-ui",
+      "action": "reveal"
+    },
+    {
+      "id": "invitation",
+      "label": "Interview invitation",
+      "start": 3.816666666666667,
+      "duration": 1.95,
+      "anchor": "Finally!",
+      "set": "developer-ui",
+      "action": "reveal"
+    },
+    {
+      "id": "interview",
+      "label": "AI interview",
+      "start": 5.766666666666667,
+      "duration": 3.3333333333333335,
+      "anchor": "Tell",
+      "set": "developer-ui",
+      "action": "reveal"
+    },
+    {
+      "id": "reaction",
+      "label": "Applicant reaction",
+      "start": 9.1,
+      "duration": 1.15,
+      "anchor": "F—",
+      "set": "developer-ui",
+      "action": "reveal"
+    }
+  ]
+}

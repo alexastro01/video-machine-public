@@ -1,0 +1,289 @@
+{
+  "version": 1,
+  "renderer": "pixel3d",
+  "hook": "tudor-awakening",
+  "world": "tudor",
+  "pixelArt": "rpg",
+  "closingFade": false,
+  "reviewEdit": {
+    "style": "nov-2026",
+    "quietStart": 34.766666666666666,
+    "quietDuration": 2.0333333333333314,
+    "commentStart": 39.86666666666667,
+    "shots": [
+      {
+        "start": 0,
+        "duration": 2.7,
+        "sceneId": "arrival",
+        "angle": "wake",
+        "activity": "wake",
+        "mood": "warm",
+        "cutStyle": "snap"
+      },
+      {
+        "start": 2.7,
+        "duration": 2.666666666666666,
+        "sceneId": "arrival",
+        "angle": "face",
+        "activity": "cold",
+        "mood": "warm",
+        "cutStyle": "whip"
+      },
+      {
+        "start": 5.366666666666666,
+        "duration": 3.4666666666666677,
+        "sceneId": "fire",
+        "angle": "top",
+        "activity": "cold",
+        "mood": "cold",
+        "cutStyle": "wipe"
+      },
+      {
+        "start": 8.833333333333334,
+        "duration": 3.4333333333333336,
+        "sceneId": "fire",
+        "angle": "detail",
+        "activity": "strike",
+        "mood": "cold",
+        "cutStyle": "snap"
+      },
+      {
+        "start": 12.266666666666667,
+        "duration": 3.166666666666666,
+        "sceneId": "language",
+        "angle": "face",
+        "activity": "speak",
+        "mood": "warm",
+        "cutStyle": "whip"
+      },
+      {
+        "start": 15.433333333333334,
+        "duration": 3.133333333333333,
+        "sceneId": "language",
+        "angle": "wide",
+        "activity": "years",
+        "mood": "warm",
+        "cutStyle": "snap"
+      },
+      {
+        "start": 18.566666666666666,
+        "duration": 3.033333333333335,
+        "sceneId": "food",
+        "angle": "low",
+        "activity": "search",
+        "mood": "warm",
+        "cutStyle": "wipe"
+      },
+      {
+        "start": 21.6,
+        "duration": 3,
+        "sceneId": "food",
+        "angle": "face",
+        "activity": "eat",
+        "mood": "warm",
+        "cutStyle": "whip"
+      },
+      {
+        "start": 24.6,
+        "duration": 2.0333333333333314,
+        "sceneId": "law",
+        "angle": "wide",
+        "activity": "stocks",
+        "mood": "cold",
+        "cutStyle": "snap"
+      },
+      {
+        "start": 26.633333333333333,
+        "duration": 2.033333333333335,
+        "sceneId": "law",
+        "angle": "face",
+        "activity": "stocks",
+        "mood": "cold",
+        "cutStyle": "snap"
+      },
+      {
+        "start": 28.666666666666668,
+        "duration": 3.0666666666666664,
+        "sceneId": "medicine",
+        "angle": "face",
+        "activity": "cut",
+        "mood": "cold",
+        "cutStyle": "wipe"
+      },
+      {
+        "start": 31.733333333333334,
+        "duration": 3.0333333333333314,
+        "sceneId": "medicine",
+        "angle": "detail",
+        "activity": "tools",
+        "mood": "cold",
+        "cutStyle": "snap"
+      },
+      {
+        "start": 34.766666666666666,
+        "duration": 2.0333333333333314,
+        "sceneId": "medicine",
+        "angle": "quiet",
+        "activity": "tools",
+        "mood": "cold",
+        "cutStyle": "snap"
+      },
+      {
+        "start": 36.8,
+        "duration": 3.06666666666667,
+        "sceneId": "medicine",
+        "angle": "face",
+        "activity": "brace",
+        "mood": "danger",
+        "cutStyle": "whip"
+      },
+      {
+        "start": 39.86666666666667,
+        "duration": 2.566666666666663,
+        "sceneId": "week",
+        "angle": "low",
+        "activity": "comment",
+        "mood": "warm",
+        "cutStyle": "wipe"
+      },
+      {
+        "start": 42.43333333333333,
+        "duration": 2.56666666666667,
+        "sceneId": "arrival",
+        "angle": "loop",
+        "activity": "loop",
+        "mood": "warm",
+        "cutStyle": "snap"
+      }
+    ]
+  },
+  "id": "survive-1500",
+  "title": "Could You Survive England in 1500?",
+  "number": 3,
+  "shadowLeadSeconds": 0,
+  "premise": "Miko wakes in England in 1500 and faces fire-making, unfamiliar speech, food, vagrancy law and surgery. The time-travel premise is fictional; historical claims are sourced.",
+  "fiction": true,
+  "duration": 45,
+  "aspectRatio": "9:16",
+  "fps": 30,
+  "cast": [
+    "miko",
+    "nova"
+  ],
+  "audio": {
+    "narration": "episodes/survive-1500/versions/v2/narration.wav",
+    "music": "episodes/survive-1500/versions/v2/music.wav",
+    "effects": "episodes/survive-1500/versions/v2/effects.wav",
+    "narrationOffset": 0,
+    "narrationTail": 0.04,
+    "narrationTrimStart": 0.08,
+    "pauses": [
+      {
+        "before": "A serious operation",
+        "seconds": 2
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "arrival",
+      "set": "tudor-cottage",
+      "specimen": "none",
+      "action": "wake",
+      "start": 0,
+      "duration": 3.7333333333333334,
+      "anchor": "England",
+      "focus": [],
+      "label": "Arrival",
+      "timeOfDay": "day"
+    },
+    {
+      "id": "straw",
+      "set": "tudor-cottage",
+      "specimen": "none",
+      "action": "reveal",
+      "start": 3.7333333333333334,
+      "duration": 1.6333333333333329,
+      "anchor": "You wake on straw",
+      "focus": [],
+      "label": "Straw",
+      "timeOfDay": "day"
+    },
+    {
+      "id": "fire",
+      "set": "tudor-cottage",
+      "specimen": "none",
+      "action": "strike",
+      "start": 5.366666666666666,
+      "duration": 6.900000000000001,
+      "anchor": "First problem",
+      "actionAnchor": "flint steel",
+      "actionCue": 4.308270042194093,
+      "focus": [],
+      "label": "Fire",
+      "timeOfDay": "day"
+    },
+    {
+      "id": "language",
+      "set": "tudor-village",
+      "specimen": "none",
+      "action": "puzzle",
+      "start": 12.266666666666667,
+      "duration": 6.299999999999999,
+      "anchor": "Need help",
+      "focus": [],
+      "label": "Language",
+      "timeOfDay": "day"
+    },
+    {
+      "id": "food",
+      "set": "tudor-market",
+      "specimen": "none",
+      "action": "eat",
+      "start": 18.566666666666666,
+      "duration": 6.033333333333335,
+      "anchor": "Hungry",
+      "focus": [],
+      "label": "Food",
+      "timeOfDay": "day"
+    },
+    {
+      "id": "law",
+      "set": "tudor-square",
+      "specimen": "none",
+      "action": "warn",
+      "start": 24.6,
+      "duration": 4.066666666666666,
+      "anchor": "Caught as a vagrant",
+      "actionAnchor": "stocks",
+      "actionCue": 2.8800723327305597,
+      "focus": [],
+      "label": "Law",
+      "timeOfDay": "day"
+    },
+    {
+      "id": "medicine",
+      "set": "tudor-clinic",
+      "specimen": "none",
+      "action": "treat",
+      "start": 28.666666666666668,
+      "duration": 11.2,
+      "anchor": "Cut yourself",
+      "focus": [],
+      "label": "Medicine",
+      "timeOfDay": "day"
+    },
+    {
+      "id": "week",
+      "set": "tudor-clinic",
+      "specimen": "none",
+      "action": "survive",
+      "start": 39.86666666666667,
+      "duration": 5.133333333333333,
+      "anchor": "Finish this",
+      "focus": [],
+      "label": "Week",
+      "timeOfDay": "day"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "id": "charlie-comic",
+    "generationId": "m6TEWPtOklvo2Hs0qTOM",
+    "price": {
+      "credits": 108.9891,
+      "price_cents": 1.98162,
+      "cost_fiat_currency": "usd"
+    },
+    "duration": 8.24,
+    "file": "public/episodes/immortal/auditions/charlie-comic.mp3"
+  },
+  {
+    "id": "charlie-emotional",
+    "generationId": "5SNkoy9pfYcWQ14hcz2t",
+    "price": {
+      "credits": 176.9823,
+      "price_cents": 3.21786,
+      "cost_fiat_currency": "usd"
+    },
+    "duration": 12.96,
+    "file": "public/episodes/immortal/auditions/charlie-emotional.mp3"
+  },
+  {
+    "id": "chris-comic",
+    "generationId": "DoeGNJnJQZ41RPP26csR",
+    "price": {
+      "credits": 108.9891,
+      "price_cents": 1.98162,
+      "cost_fiat_currency": "usd"
+    },
+    "duration": 7.44,
+    "file": "public/episodes/immortal/auditions/chris-comic.mp3"
+  },
+  {
+    "id": "chris-emotional",
+    "generationId": "6Ofa48VmPzWVeOyff2Sg",
+    "price": {
+      "credits": 176.9823,
+      "price_cents": 3.21786,
+      "cost_fiat_currency": "usd"
+    },
+    "duration": 11.6,
+    "file": "public/episodes/immortal/auditions/chris-emotional.mp3"
+  }
+]

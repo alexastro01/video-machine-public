@@ -1,0 +1,43 @@
+{
+  "dataset": "Angais/pixel-art-atlas-1.4m",
+  "sourceCard": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m",
+  "declaredLicense": "CC0-1.0, subject to provenance qualifications on source card",
+  "rows": [
+    {
+      "row_id": 6927,
+      "caption": "old guitar pick",
+      "subject": "guitar pick",
+      "file": "public/pixel/guitar-pickup/atlas/6927.png",
+      "source": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m/resolve/main/data/train-000.parquet",
+      "nativeSize": [
+        16,
+        16
+      ],
+      "usage": "Small guitar pick on studio prop board"
+    },
+    {
+      "row_id": 3404,
+      "caption": "antique orange electric guitar",
+      "subject": "electric guitar",
+      "file": "public/pixel/guitar-pickup/atlas/3404.png",
+      "source": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m/resolve/main/data/train-000.parquet",
+      "nativeSize": [
+        16,
+        16
+      ],
+      "usage": "Guitar hanging on studio wall"
+    },
+    {
+      "row_id": 5416,
+      "caption": "old headphones with a black trim",
+      "subject": "headphones",
+      "file": "public/pixel/guitar-pickup/atlas/5416.png",
+      "source": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m/resolve/main/data/train-000.parquet",
+      "nativeSize": [
+        16,
+        16
+      ],
+      "usage": "Headphones hanging on studio wall"
+    }
+  ]
+}

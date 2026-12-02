@@ -1,0 +1,14 @@
+{
+  "atlas": "pixel/tudor-npcs.png",
+  "metadata": "pixel/tudor-npcs.json",
+  "prompt": "channel/tudor-npc-prompt.txt",
+  "mode": "built-in image_gen",
+  "referenceRole": "Miko atlas used for style and proportions only",
+  "characters": {
+    "villager": {"idle": 0, "puzzled": 1, "outfit": "Brown wool tunic, hose and soft cap"},
+    "woman": {"idle": 2, "gesture": 3, "outfit": "Russet kirtle, linen apron and coif"},
+    "constable": {"idle": 4, "stop": 5, "outfit": "Green-brown gown, tunic, hose, flat cap and wooden staff"},
+    "barber": {"idle": 6, "concerned": 7, "outfit": "Burgundy tunic, linen apron and soft cap"}
+  },
+  "notes": "Original stylized civilian characters for early Tudor scenes; not portraits or exact costume reconstructions."
+}

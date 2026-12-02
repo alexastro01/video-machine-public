@@ -1,0 +1,79 @@
+{
+  "flowId": "f9rOnKjPi6GC2LUZ34V6",
+  "voiceId": "Lp5SU1ckjyd2NepgKkhH",
+  "voiceName": "Amara - Warm Storytelling Voice",
+  "model": "eleven_v4",
+  "scriptVersion": "supplied factual correction; 881 words; no expansion",
+  "chapters": [
+    {
+      "id": "opening",
+      "generation_id": "q58Tif9lBweMAHCdvVO6",
+      "sourceTake": 2,
+      "duration": 16.16,
+      "file": "public/episodes/inventions-since-2000/voice-supplied/opening-take-2.mp3"
+    },
+    {
+      "id": "wikipedia",
+      "generation_id": "MU5BC96kMnvF9KLg5F2e",
+      "sourceTake": 2,
+      "duration": 51.36,
+      "file": "public/episodes/inventions-since-2000/voice-supplied/wikipedia-take-2.mp3"
+    },
+    {
+      "id": "uber",
+      "generation_id": "xNtvRMRFqBAB6ifHvpFQ",
+      "sourceTake": 2,
+      "duration": 37.68,
+      "file": "public/episodes/inventions-since-2000/voice-supplied/uber-take-2.mp3"
+    },
+    {
+      "id": "maps",
+      "generation_id": "PgjqChVSSismzaOgKR8i",
+      "sourceTake": 2,
+      "duration": 40.72,
+      "file": "public/episodes/inventions-since-2000/voice-supplied/maps-take-2.mp3"
+    },
+    {
+      "id": "youtube",
+      "generation_id": "6VPEyP7fV83gW3WQTosB",
+      "sourceTake": 1,
+      "duration": 41.04,
+      "file": "public/episodes/inventions-since-2000/voice-supplied/youtube-take-1.mp3"
+    },
+    {
+      "id": "tiktok",
+      "generation_id": "vfEpDzS2d3rYgMkPcG0F",
+      "sourceTake": 2,
+      "duration": 56.16,
+      "file": "public/episodes/inventions-since-2000/voice-supplied/tiktok-take-2.mp3"
+    },
+    {
+      "id": "crispr",
+      "generation_id": "WxAOH8yROwEAspbeQgHw",
+      "sourceTake": 2,
+      "duration": 58.96,
+      "file": "public/episodes/inventions-since-2000/voice-supplied/crispr-take-2.mp3"
+    },
+    {
+      "id": "iphone",
+      "generation_id": "p3nn2yIJxDWTszA6xifb",
+      "sourceTake": 2,
+      "duration": 43.12,
+      "file": "public/episodes/inventions-since-2000/voice-supplied/iphone-take-2.mp3"
+    },
+    {
+      "id": "chatgpt",
+      "generation_id": "vCG5gpTAgkGJVaQZA3CK",
+      "sourceTake": 2,
+      "duration": 45.76,
+      "file": "public/episodes/inventions-since-2000/voice-supplied/chatgpt-take-2.mp3"
+    },
+    {
+      "id": "outro",
+      "generation_id": "f1oOsRaOfIO86WiKrDs5",
+      "sourceTake": 1,
+      "duration": 13.6,
+      "file": "public/episodes/inventions-since-2000/voice-supplied/outro-take-1.mp3"
+    }
+  ]
+}

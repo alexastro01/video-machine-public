@@ -1,0 +1,33 @@
+{
+  "source": "public/episodes/rip/build-failed/voices/blog.wav",
+  "sha256": "fda6b2452be73d8a25c82d0c2018ceac8e05fe3f81229ec4d421d68a244d9dce",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "I WROTE ONE LOG POST",
+  "words": [
+    {
+      "text": "I",
+      "start": 2.0025,
+      "end": 2.0225
+    },
+    {
+      "text": "wrote",
+      "start": 2.2425,
+      "end": 2.5025
+    },
+    {
+      "text": "one",
+      "start": 2.8025,
+      "end": 2.9225
+    },
+    {
+      "text": "blog",
+      "start": 3.1425,
+      "end": 3.3425
+    },
+    {
+      "text": "post.",
+      "start": 3.4425,
+      "end": 3.7225
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "source": "public/episodes/make-no-mistakes/voices/gpu-take1.wav",
+  "sha256": "268ee73aad47ef87d13a371053ff5f364395aaf1cb3a50a6a7564bc65bdafa50",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "THEN THE JEPEUS YOUR PROMPT ISBATCHED WITH OTHERS AND THE MODEL PREDICTS YOUR ANSWER ONE TOKEN AT A TIME",
+  "words": [
+    {
+      "text": "Then,",
+      "start": 1.5825,
+      "end": 1.7625
+    },
+    {
+      "text": "the",
+      "start": 1.9425,
+      "end": 2.0225
+    },
+    {
+      "text": "GPUs.",
+      "start": 2.1025,
+      "end": 2.6625
+    },
+    {
+      "text": "Your",
+      "start": 3.2025,
+      "end": 3.3425
+    },
+    {
+      "text": "prompt",
+      "start": 3.4225,
+      "end": 3.7225
+    },
+    {
+      "text": "is",
+      "start": 3.8425,
+      "end": 3.9025
+    },
+    {
+      "text": "batched",
+      "start": 3.9825,
+      "end": 4.3225
+    },
+    {
+      "text": "with",
+      "start": 4.3625,
+      "end": 4.4825
+    },
+    {
+      "text": "others,",
+      "start": 4.5825,
+      "end": 4.8825
+    },
+    {
+      "text": "and",
+      "start": 5.2425,
+      "end": 5.3225
+    },
+    {
+      "text": "the",
+      "start": 5.3625,
+      "end": 5.4225
+    },
+    {
+      "text": "model",
+      "start": 5.4625,
+      "end": 5.7425
+    },
+    {
+      "text": "predicts",
+      "start": 5.8425,
+      "end": 6.2225
+    },
+    {
+      "text": "your",
+      "start": 6.2825,
+      "end": 6.4025
+    },
+    {
+      "text": "answer",
+      "start": 6.5025,
+      "end": 6.8025
+    },
+    {
+      "text": "one",
+      "start": 7.1825,
+      "end": 7.3025
+    },
+    {
+      "text": "token",
+      "start": 7.4625,
+      "end": 7.8225
+    },
+    {
+      "text": "at",
+      "start": 8.1025,
+      "end": 8.1825
+    },
+    {
+      "text": "a",
+      "start": 8.3025,
+      "end": 8.3225
+    },
+    {
+      "text": "time.",
+      "start": 8.4425,
+      "end": 8.7825
+    }
+  ]
+}

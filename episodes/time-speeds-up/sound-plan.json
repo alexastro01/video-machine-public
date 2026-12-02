@@ -1,0 +1,14 @@
+{
+  "music": "Original ElevenLabs lo-fi instrumental take 1",
+  "musicSourceOffset": 2,
+  "musicNormalizationLufs": -24,
+  "speechDuck": [
+    0.56,
+    0.9
+  ],
+  "loopSeamSeconds": 0.85,
+  "foley": "Locally synthesized quiet event cues; deterministic seed 41",
+  "newMusicGenerated": 4,
+  "selectedMusicTake": 1,
+  "soundVerification": "Not listened to; delivery loudness measurement pending"
+}

@@ -1,0 +1,62 @@
+{
+  "norbert-talk": {
+    "file": "episodes/immortal/art/norbert-talk-atlas.png",
+    "metadata": "episodes/immortal/art/norbert-talk-atlas.json",
+    "worldHeight": 2.7689071839053634
+  },
+  "officer-talk": {
+    "file": "episodes/immortal/art/officer-talk-atlas.png",
+    "metadata": "episodes/immortal/art/officer-talk-atlas.json",
+    "worldHeight": 2.9151584479340404
+  },
+  "norbert-harvest": {
+    "file": "episodes/immortal/art/norbert-harvest-atlas.png",
+    "metadata": "episodes/immortal/art/norbert-harvest-atlas.json",
+    "worldHeight": 2.4647367460534717
+  },
+  "marcus-basket": {
+    "file": "episodes/immortal/art/marcus-basket-atlas.png",
+    "metadata": "episodes/immortal/art/marcus-basket-atlas.json",
+    "worldHeight": 2.8243501520386776
+  },
+  "norbert-run": {
+    "file": "episodes/immortal/art/norbert-run-atlas.png",
+    "metadata": "episodes/immortal/art/norbert-run-atlas.json",
+    "worldHeight": 2.6523849460903204
+  },
+  "witch-contract": {
+    "file": "episodes/immortal/art/witch-contract-atlas.png",
+    "metadata": "episodes/immortal/art/witch-contract-atlas.json",
+    "worldHeight": 3.090167597765363
+  },
+  "norbert-sign": {
+    "file": "episodes/immortal/art/norbert-sign-atlas.png",
+    "metadata": "episodes/immortal/art/norbert-sign-atlas.json",
+    "worldHeight": 2.747659755531487
+  },
+  "rock-handoff-pair": {
+    "file": "episodes/immortal/art/rock-handoff-pair-atlas.png",
+    "metadata": "episodes/immortal/art/rock-handoff-pair-atlas.json",
+    "worldHeight": 3.1558225508317927
+  },
+  "hut-camera-arc": {
+    "file": "episodes/immortal/art/hut-camera-arc-atlas.png",
+    "metadata": "episodes/immortal/art/hut-camera-arc-atlas.json",
+    "worldHeight": 6.8
+  },
+  "healing-closeup": {
+    "file": "episodes/immortal/art/healing-closeup-atlas.png",
+    "metadata": "episodes/immortal/art/healing-closeup-atlas.json",
+    "worldHeight": 6.8
+  },
+  "witch-empty-talk": {
+    "file": "episodes/immortal/art/witch-empty-talk-atlas.png",
+    "metadata": "episodes/immortal/art/witch-empty-talk-atlas.json",
+    "worldHeight": 3.0944181721776953
+  },
+  "signing-scene": {
+    "file": "episodes/immortal/art/signing-scene-atlas.png",
+    "metadata": "episodes/immortal/art/signing-scene-atlas.json",
+    "worldHeight": 6.8
+  }
+}

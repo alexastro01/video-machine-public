@@ -1,0 +1,20 @@
+{
+  "sourceFile": "public/episodes/immortal/reuse-v1/d12.wav",
+  "sourceTake": 1,
+  "words": [
+    {
+      "text": "For",
+      "start": 0.072541,
+      "end": 0.552542,
+      "speaker": "witch",
+      "line": "d12"
+    },
+    {
+      "text": "company.",
+      "start": 0.612541,
+      "end": 1.210416,
+      "speaker": "witch",
+      "line": "d12"
+    }
+  ]
+}

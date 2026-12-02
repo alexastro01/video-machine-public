@@ -1,0 +1,89 @@
+[
+  {
+    "id": "snap",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/mix/snaping-42970.mp3",
+    "localFile": "public/episodes/billionaire-body-swap-2/sfx/snap.mp3",
+    "sha256": "1ce3fea53795164b7fb7cef55c4d776fa129be8d413090f389323c008a208c24",
+    "provider": "Robert-provided local SFX library",
+    "licenseDocument": null,
+    "copiedFrom": "public/episodes/billionaire-body-swap/sfx/snap.mp3"
+  },
+  {
+    "id": "swoosh",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/mix/Fast whip.wav",
+    "localFile": "public/episodes/billionaire-body-swap-2/sfx/swoosh.wav",
+    "sha256": "0db450b4b4da9cfa51bb8042a3cc2a8be736baeb3225cff83cd0ed69a17977af",
+    "provider": "Robert-provided local SFX library",
+    "licenseDocument": null,
+    "copiedFrom": "public/episodes/billionaire-body-swap/sfx/swoosh.wav"
+  },
+  {
+    "id": "folder",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/mix/freesound_community-object-slide-on-table-65701.mp3",
+    "localFile": "public/episodes/billionaire-body-swap-2/sfx/folder.mp3",
+    "sha256": "3d7eb48f81683e0d113b48f12d85e5fbe83fd1d781ca1a1cb36291db374460d5",
+    "provider": "Robert-provided local SFX library",
+    "licenseDocument": null,
+    "copiedFrom": "public/episodes/billionaire-body-swap/sfx/folder.mp3"
+  },
+  {
+    "id": "tap",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/Clicks/Click_02.wav",
+    "localFile": "public/episodes/billionaire-body-swap-2/sfx/tap.wav",
+    "sha256": "74de383e54b0a830327b8870560efa288e4f0c1133f3c63417e9c4465552ea4f",
+    "provider": "Robert-provided local SFX library",
+    "licenseDocument": null,
+    "copiedFrom": "public/episodes/billionaire-body-swap/sfx/tap.wav"
+  },
+  {
+    "id": "plate",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/mix/giridharani-knife-drag-on-wood-soft-scrape-asmr-428875.mp3",
+    "localFile": "public/episodes/billionaire-body-swap-2/sfx/plate.mp3",
+    "sha256": "53e4c0e4b70c49ac844520efdea16581935f47bdadb40bb0507c40c0a200e94f",
+    "provider": "Robert-provided local SFX library",
+    "licenseDocument": null,
+    "copiedFrom": "public/episodes/billionaire-body-swap/sfx/plate.mp3"
+  },
+  {
+    "id": "door",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/230 mixed sound effcts/Minecraft Door (Open and Close) - Sound Effect (HD).mp3",
+    "localFile": "public/episodes/billionaire-body-swap-2/sfx/door.mp3",
+    "sha256": "6417376ae248ffb48ea3b9469a979f211a3f6f687132edfaa83f5a31ee781113",
+    "provider": "Robert-provided local SFX library",
+    "licenseDocument": null,
+    "copiedFrom": "public/episodes/billionaire-body-swap/sfx/door.mp3"
+  },
+  {
+    "id": "money",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/mix/freesound_community-cha-ching-7053.mp3",
+    "localFile": "public/episodes/billionaire-body-swap-2/sfx/money.mp3",
+    "sha256": "579b21511258914ad8525745f6a3f73a6fa2e32aa5f0db4117b4a0e21d3a506c",
+    "provider": "Robert-provided local SFX library",
+    "licenseDocument": null,
+    "copiedFrom": "public/episodes/billionaire-body-swap/sfx/money.mp3"
+  },
+  {
+    "id": "beep",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/336 SFX/MIX/UI Beep 4.wav",
+    "localFile": "public/episodes/billionaire-body-swap-5/sfx/beep.wav",
+    "sha256": "b8553163ab3cf82e4de2730c3e69a28dacff3eb6c3007b6f7574db961c43463e",
+    "provider": "Robert-provided local SFX library",
+    "licenseDocument": null
+  },
+  {
+    "id": "typing",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/336 SFX/MIX/typing_keyboard.mp3",
+    "localFile": "public/episodes/billionaire-body-swap-5/sfx/typing.mp3",
+    "sha256": "e4530ddd5f37de522a922a5d60ffce2964933063651cbd013875d939111ed80b",
+    "provider": "Robert-provided local SFX library",
+    "licenseDocument": null
+  },
+  {
+    "id": "metal",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/336 SFX/MIX/METAL HIT (1).wav",
+    "localFile": "public/episodes/billionaire-body-swap-5/sfx/metal.wav",
+    "sha256": "58ad11994279005c32e6c5d6a226b19a2f09e8592eee2b7649c59f0105df39fd",
+    "provider": "Robert-provided local SFX library",
+    "licenseDocument": null
+  }
+]

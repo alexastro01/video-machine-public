@@ -1,0 +1,35 @@
+{
+  "voiceEdits": [
+    {"sourceIn": 0.082, "sourceOut": 2.3, "start": 421, "words": [0, 7]},
+    {"sourceIn": 2.775, "sourceOut": 3.12, "start": 637, "words": [7, 8]},
+    {"sourceIn": 3.725, "sourceOut": 5.018, "start": 920, "words": [8, 13]},
+    {"sourceIn": 5.52, "sourceOut": 6.265, "start": 1088, "words": [13, 15]},
+    {"sourceIn": 6.49, "sourceOut": 8.195, "start": 1133, "words": [15, 22]}
+  ],
+  "captionSizes": [5, 2, 1, 5, 5, 2, 3, 4],
+  "accentWords": [14, 17, 18, 19, 23, 24, 29, 34, 38],
+  "blinks": [1023],
+  "cardTools": ["Edit file", "Edit files", "Edit files", "Bash command"],
+  "databaseCard": {
+    "title": "Delete production database?",
+    "tool": "Bash command",
+    "danger": true,
+    "start": 600,
+    "clicks": [{"frame": 607, "peak": 0.23}]
+  },
+  "tally": {"start": 420, "text": "Approved today: 847"},
+  "wake": 638,
+  "reply": {"start": 718, "speaker": "Opus", "text": "Done! ✅ Anything else?"},
+  "backup": {
+    "voiceEdit": {"sourceIn": 0.112, "sourceOut": 2.06, "start": 731, "words": [0, 5]},
+    "reply": {"start": 856, "text": "You had one. ✅"}
+  },
+  "replySound": {
+    "libraryFile": "mix/floraphonic-ui-pop-up-5-197889.mp3",
+    "sourceIn": 0.01,
+    "sourceOut": 0.088,
+    "sourceAccent": 0.025,
+    "peak": 0.12
+  },
+  "closeUp": 1087
+}

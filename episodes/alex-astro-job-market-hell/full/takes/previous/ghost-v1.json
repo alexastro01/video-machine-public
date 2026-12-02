@@ -1,0 +1,15 @@
+{
+  "id": "ghost",
+  "voiceId": "cgSgspJ2msm6clMCkdW9",
+  "model": "eleven_v4",
+  "flow": "7KcyC0nD3jsLKdptW2hx",
+  "generation": "AjMRGm1LFaMxzb49OIEw",
+  "session": "cofFRQ9dldpoWDTScoEZ",
+  "prompt": "[quietly incredulous] And one in five postings? Never even leads to an interview.",
+  "seconds": 4.48,
+  "price": {
+    "credits": 80.99190000000002,
+    "price_cents": 1.47258,
+    "cost_fiat_currency": "usd"
+  }
+}

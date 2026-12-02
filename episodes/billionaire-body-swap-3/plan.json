@@ -1,0 +1,105 @@
+{
+  "id": "billionaire-body-swap-3",
+  "title": "You Swapped Places with a Billionaire, Part 3",
+  "fiction": true,
+  "aspectRatio": "9:16",
+  "fps": 30,
+  "renderer": "remotion",
+  "style": "Blender + crisp pixel-art world, with supporting Apple-style phone graphics",
+  "sequelTo": "billionaire-body-swap-2",
+  "series": "channel/series/billionaire-swap.md",
+  "targetDurationSeconds": [
+    26,
+    34
+  ],
+  "lines": [
+    {
+      "id": "hook",
+      "speaker": "narrator",
+      "text": "You have his billions. He has your maths exam."
+    },
+    {
+      "id": "working",
+      "speaker": "teacher",
+      "text": "Show your working."
+    },
+    {
+      "id": "accountant",
+      "speaker": "young",
+      "text": "Can I call my accountant?"
+    },
+    {
+      "id": "pencil",
+      "speaker": "teacher",
+      "text": "You can use a pencil."
+    },
+    {
+      "id": "deal",
+      "speaker": "assistant",
+      "text": "The board needs you to sign a forty million pound deal."
+    },
+    {
+      "id": "pencil2",
+      "speaker": "viewer",
+      "text": "Can I use a pencil?"
+    },
+    {
+      "id": "lawyer",
+      "speaker": "assistant",
+      "text": "You can use a lawyer."
+    },
+    {
+      "id": "helpCompany",
+      "speaker": "viewer",
+      "text": "Help me run your company."
+    },
+    {
+      "id": "helpExam",
+      "speaker": "young",
+      "text": "Help me pass your exam."
+    },
+    {
+      "id": "answers",
+      "speaker": "teacher",
+      "text": "Who's giving you the answers?"
+    },
+    {
+      "id": "me",
+      "speaker": "young",
+      "text": "Technically\u2026 me."
+    }
+  ],
+  "narrationSpeed": 1,
+  "replyGap": 0.19,
+  "finalReactionHold": 1.0,
+  "music": {
+    "source": "public/episodes/billionaire-body-swap-2/source-mosquito-long.wav",
+    "gainDb": -11.85,
+    "constant": true
+  },
+  "approval": {
+    "productionRequestedByUser": true,
+    "finishedVideo": "pending"
+  },
+  "continuity": {
+    "viewer": "Adult body with red scarf, Chris voice",
+    "formerBillionaire": "Young body without scarf, Charlie voice",
+    "noSwapBackInThisPart": true
+  },
+  "ui": {
+    "examTitle": "MATHS",
+    "examQuestion": "x + 7 = 12",
+    "examInstruction": "Show your working",
+    "contractTitle": "CONTRACT",
+    "contractValue": "\u00a340,000,000",
+    "contractShortValue": "\u00a340 million",
+    "signatureLabel": "Signature"
+  },
+  "measuredDurationSeconds": 25.966666666666665,
+  "assets": {
+    "blenderSource": "blender/billionaire-body-swap-3/billionaire-swap-3.blend",
+    "localModel": "episodes/billionaire-body-swap-3/swap-stage-3.glb",
+    "poseManifest": "episodes/billionaire-body-swap-3/assets/poses.json",
+    "nativeActions": "episodes/billionaire-body-swap-3/assets/animations.json"
+  }
+}

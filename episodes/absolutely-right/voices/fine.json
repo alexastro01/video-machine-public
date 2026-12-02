@@ -1,0 +1,33 @@
+{
+  "source": "public/episodes/absolutely-right/voices/fine.wav",
+  "sha256": "abe29301ff1dd30200a0ad208840a539715abd9e34b344ccabe15f538f41f817",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "WEIGHT LINE TWELVE WAS FINE",
+  "words": [
+    {
+      "text": "Wait.",
+      "start": 0.0825,
+      "end": 0.3625
+    },
+    {
+      "text": "Line",
+      "start": 1.0625,
+      "end": 1.3625
+    },
+    {
+      "text": "12",
+      "start": 1.4825,
+      "end": 1.8625
+    },
+    {
+      "text": "was",
+      "start": 1.9425,
+      "end": 2.0625
+    },
+    {
+      "text": "fine.",
+      "start": 2.2025,
+      "end": 2.5425
+    }
+  ]
+}

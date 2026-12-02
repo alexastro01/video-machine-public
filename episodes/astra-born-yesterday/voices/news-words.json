@@ -1,0 +1,113 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 7.300000190734863,
+  "text": "GPT 6.2 Astra is the worst model ever released. At least that's what people are saying on Twitter.",
+  "words": [
+    {
+      "word": "GPT",
+      "start": 0,
+      "end": 0.9399999976158142
+    },
+    {
+      "word": "6",
+      "start": 0.9399999976158142,
+      "end": 1.2799999713897705
+    },
+    {
+      "word": "2",
+      "start": 1.2799999713897705,
+      "end": 1.899999976158142
+    },
+    {
+      "word": "Astra",
+      "start": 1.899999976158142,
+      "end": 2.299999952316284
+    },
+    {
+      "word": "is",
+      "start": 2.299999952316284,
+      "end": 2.859999895095825
+    },
+    {
+      "word": "the",
+      "start": 2.859999895095825,
+      "end": 3.140000104904175
+    },
+    {
+      "word": "worst",
+      "start": 3.140000104904175,
+      "end": 3.4600000381469727
+    },
+    {
+      "word": "model",
+      "start": 3.4600000381469727,
+      "end": 3.759999990463257
+    },
+    {
+      "word": "ever",
+      "start": 3.759999990463257,
+      "end": 4.21999979019165
+    },
+    {
+      "word": "released",
+      "start": 4.21999979019165,
+      "end": 4.619999885559082
+    },
+    {
+      "word": "At",
+      "start": 5.260000228881836,
+      "end": 5.320000171661377
+    },
+    {
+      "word": "least",
+      "start": 5.320000171661377,
+      "end": 5.5
+    },
+    {
+      "word": "that's",
+      "start": 5.5,
+      "end": 5.78000020980835
+    },
+    {
+      "word": "what",
+      "start": 5.78000020980835,
+      "end": 5.960000038146973
+    },
+    {
+      "word": "people",
+      "start": 5.960000038146973,
+      "end": 6.179999828338623
+    },
+    {
+      "word": "are",
+      "start": 6.179999828338623,
+      "end": 6.559999942779541
+    },
+    {
+      "word": "saying",
+      "start": 6.559999942779541,
+      "end": 6.599999904632568
+    },
+    {
+      "word": "on",
+      "start": 6.599999904632568,
+      "end": 6.840000152587891
+    },
+    {
+      "word": "Twitter",
+      "start": 6.840000152587891,
+      "end": 7.039999961853027
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 8
+  },
+  "sourceFile": "public/episodes/astra-born-yesterday/voices/news.wav",
+  "sourceSha256": "ae5ee82a55d53953920e22c919ff643ed0f995a39c8c55c88da405fdd059e82d",
+  "model": "whisper-1",
+  "requestId": "req_e52ebbbda37d45f59cc2addb7f944697",
+  "createdAt": "2026-11-18T15:16:19.335Z",
+  "automaticRetries": 0
+}

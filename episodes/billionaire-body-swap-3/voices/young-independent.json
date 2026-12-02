@@ -1,0 +1,78 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 5.360000133514404,
+  "text": "Can I call my accountant? Help me pass your exam! Technically... me.",
+  "words": [
+    {
+      "word": "Can",
+      "start": 0,
+      "end": 0.2199999988079071
+    },
+    {
+      "word": "I",
+      "start": 0.2199999988079071,
+      "end": 0.4399999976158142
+    },
+    {
+      "word": "call",
+      "start": 0.4399999976158142,
+      "end": 0.5400000214576721
+    },
+    {
+      "word": "my",
+      "start": 0.5400000214576721,
+      "end": 0.8600000143051147
+    },
+    {
+      "word": "accountant",
+      "start": 0.8600000143051147,
+      "end": 1.100000023841858
+    },
+    {
+      "word": "Help",
+      "start": 1.7599999904632568,
+      "end": 1.7999999523162842
+    },
+    {
+      "word": "me",
+      "start": 1.7999999523162842,
+      "end": 2.0199999809265137
+    },
+    {
+      "word": "pass",
+      "start": 2.0199999809265137,
+      "end": 2.240000009536743
+    },
+    {
+      "word": "your",
+      "start": 2.240000009536743,
+      "end": 2.440000057220459
+    },
+    {
+      "word": "exam",
+      "start": 2.440000057220459,
+      "end": 2.880000114440918
+    },
+    {
+      "word": "Technically",
+      "start": 4.28000020980835,
+      "end": 4.71999979019165
+    },
+    {
+      "word": "me",
+      "start": 4.71999979019165,
+      "end": 5.159999847412109
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 6
+  },
+  "sourceFile": "public/episodes/billionaire-body-swap-3/source-young-take-1.mp3",
+  "sourceSha256": "c0204c402641342e0da87f49b52cc6e2380f5c0294bd25c9c7f125a1ff836529",
+  "model": "whisper-1",
+  "requestId": "req_6ff5492d225a432c8f9dc7209f1026d5",
+  "createdAt": "2026-11-15T21:30:26.346Z",
+  "automaticRetries": 0
+}

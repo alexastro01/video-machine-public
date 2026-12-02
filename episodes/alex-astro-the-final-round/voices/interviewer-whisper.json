@@ -1,0 +1,192 @@
+{
+  "method": "OpenAI Whisper small.en independent transcription",
+  "text": " You brought your AI to a job interview? Who wrote the back end? And who fixed that checkout bug? We'd love to talk salary. Alex, could you give us the room?",
+  "words": [
+    {
+      "word": " You",
+      "start": 0.0,
+      "end": 0.28,
+      "probability": 0.9128620624542236
+    },
+    {
+      "word": " brought",
+      "start": 0.28,
+      "end": 0.5,
+      "probability": 0.9931975603103638
+    },
+    {
+      "word": " your",
+      "start": 0.5,
+      "end": 0.72,
+      "probability": 0.9963592886924744
+    },
+    {
+      "word": " AI",
+      "start": 0.72,
+      "end": 1.14,
+      "probability": 0.7699221968650818
+    },
+    {
+      "word": " to",
+      "start": 1.14,
+      "end": 1.48,
+      "probability": 0.9954959154129028
+    },
+    {
+      "word": " a",
+      "start": 1.48,
+      "end": 1.66,
+      "probability": 0.9972750544548035
+    },
+    {
+      "word": " job",
+      "start": 1.66,
+      "end": 1.9,
+      "probability": 0.9964215755462646
+    },
+    {
+      "word": " interview?",
+      "start": 1.9,
+      "end": 2.3,
+      "probability": 0.9991911053657532
+    },
+    {
+      "word": " Who",
+      "start": 2.86,
+      "end": 3.0,
+      "probability": 0.9927681684494019
+    },
+    {
+      "word": " wrote",
+      "start": 3.0,
+      "end": 3.18,
+      "probability": 0.9991738200187683
+    },
+    {
+      "word": " the",
+      "start": 3.18,
+      "end": 3.34,
+      "probability": 0.980926513671875
+    },
+    {
+      "word": " back",
+      "start": 3.34,
+      "end": 3.56,
+      "probability": 0.6819121837615967
+    },
+    {
+      "word": " end?",
+      "start": 3.56,
+      "end": 3.84,
+      "probability": 0.7515213489532471
+    },
+    {
+      "word": " And",
+      "start": 4.22,
+      "end": 4.36,
+      "probability": 0.9583480358123779
+    },
+    {
+      "word": " who",
+      "start": 4.36,
+      "end": 4.7,
+      "probability": 0.9615090489387512
+    },
+    {
+      "word": " fixed",
+      "start": 4.7,
+      "end": 4.98,
+      "probability": 0.9911106824874878
+    },
+    {
+      "word": " that",
+      "start": 4.98,
+      "end": 5.2,
+      "probability": 0.9899095296859741
+    },
+    {
+      "word": " checkout",
+      "start": 5.2,
+      "end": 5.54,
+      "probability": 0.8852760791778564
+    },
+    {
+      "word": " bug?",
+      "start": 5.54,
+      "end": 5.92,
+      "probability": 0.9985113739967346
+    },
+    {
+      "word": " We'd",
+      "start": 6.5,
+      "end": 6.72,
+      "probability": 0.9919661283493042
+    },
+    {
+      "word": " love",
+      "start": 6.72,
+      "end": 7.0,
+      "probability": 0.9904003739356995
+    },
+    {
+      "word": " to",
+      "start": 7.0,
+      "end": 7.26,
+      "probability": 0.9988293051719666
+    },
+    {
+      "word": " talk",
+      "start": 7.26,
+      "end": 7.5,
+      "probability": 0.9994834661483765
+    },
+    {
+      "word": " salary.",
+      "start": 7.5,
+      "end": 7.92,
+      "probability": 0.9775757789611816
+    },
+    {
+      "word": " Alex,",
+      "start": 8.64,
+      "end": 8.78,
+      "probability": 0.9623937606811523
+    },
+    {
+      "word": " could",
+      "start": 9.12,
+      "end": 9.22,
+      "probability": 0.9935232400894165
+    },
+    {
+      "word": " you",
+      "start": 9.22,
+      "end": 9.4,
+      "probability": 0.9990299940109253
+    },
+    {
+      "word": " give",
+      "start": 9.4,
+      "end": 9.54,
+      "probability": 0.9971573352813721
+    },
+    {
+      "word": " us",
+      "start": 9.54,
+      "end": 9.7,
+      "probability": 0.9990090131759644
+    },
+    {
+      "word": " the",
+      "start": 9.7,
+      "end": 9.82,
+      "probability": 0.9940405488014221
+    },
+    {
+      "word": " room?",
+      "start": 9.82,
+      "end": 10.02,
+      "probability": 0.9995748400688171
+    }
+  ]
+}

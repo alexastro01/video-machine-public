@@ -1,0 +1,90 @@
+{
+  "width": 2048,
+  "height": 1536,
+  "cellWidth": 512,
+  "cellHeight": 512,
+  "columns": 4,
+  "frameCount": 12,
+  "frameDurationMs": 100,
+  "crop": {
+    "x": 116,
+    "y": 19,
+    "width": 301,
+    "height": 477
+  },
+  "cells": [
+    {
+      "left": 121,
+      "top": 24,
+      "right": 412,
+      "bottom": 491
+    },
+    {
+      "left": 120,
+      "top": 24,
+      "right": 408,
+      "bottom": 491
+    },
+    {
+      "left": 120,
+      "top": 24,
+      "right": 402,
+      "bottom": 491
+    },
+    {
+      "left": 121,
+      "top": 24,
+      "right": 397,
+      "bottom": 491
+    },
+    {
+      "left": 121,
+      "top": 24,
+      "right": 399,
+      "bottom": 490
+    },
+    {
+      "left": 120,
+      "top": 24,
+      "right": 398,
+      "bottom": 490
+    },
+    {
+      "left": 120,
+      "top": 24,
+      "right": 398,
+      "bottom": 490
+    },
+    {
+      "left": 120,
+      "top": 24,
+      "right": 398,
+      "bottom": 490
+    },
+    {
+      "left": 121,
+      "top": 23,
+      "right": 398,
+      "bottom": 489
+    },
+    {
+      "left": 120,
+      "top": 23,
+      "right": 398,
+      "bottom": 489
+    },
+    {
+      "left": 120,
+      "top": 23,
+      "right": 398,
+      "bottom": 489
+    },
+    {
+      "left": 120,
+      "top": 23,
+      "right": 398,
+      "bottom": 489
+    }
+  ],
+  "nativeAnimation": true
+}

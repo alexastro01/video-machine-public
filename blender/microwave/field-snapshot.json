@@ -1,0 +1,49 @@
+{
+  "ok": true,
+  "outputDir": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/field-motion",
+  "frames": [
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/field-motion/frame-00-at-12.8s.png",
+      "time": 12.8
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/field-motion/frame-01-at-13.3s.png",
+      "time": 13.3
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/field-motion/frame-02-at-13.8s.png",
+      "time": 13.8
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/field-motion/frame-03-at-14.3s.png",
+      "time": 14.3
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/field-motion/frame-04-at-14.8s.png",
+      "time": 14.8
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/field-motion/frame-05-at-15.3s.png",
+      "time": 15.3
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/field-motion/frame-06-at-15.8s.png",
+      "time": 15.8
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/field-motion/frame-07-at-16.3s.png",
+      "time": 16.3
+    }
+  ],
+  "contactSheets": [
+    "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/field-motion/contact-sheet.jpg"
+  ],
+  "_meta": {
+    "version": "0.9.23",
+    "latestVersion": "0.9.30",
+    "updateAvailable": true,
+    "checkedAt": "2026-11-10T15:19:58.993Z",
+    "skillsOutdated": 2,
+    "skillsMissing": 0
+  }
+}

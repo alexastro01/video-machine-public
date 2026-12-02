@@ -1,0 +1,111 @@
+{
+  "words": [
+    {
+      "text": "You",
+      "start": 0.0,
+      "end": 0.16
+    },
+    {
+      "text": "write",
+      "start": 0.16,
+      "end": 0.34
+    },
+    {
+      "text": "the",
+      "start": 0.34,
+      "end": 0.5
+    },
+    {
+      "text": "reason",
+      "start": 0.5,
+      "end": 0.76
+    },
+    {
+      "text": "yourself.",
+      "start": 0.76,
+      "end": 1.24
+    },
+    {
+      "text": "After",
+      "start": 2.04,
+      "end": 2.26
+    },
+    {
+      "text": "all,",
+      "start": 2.26,
+      "end": 2.5
+    },
+    {
+      "text": "your",
+      "start": 2.84,
+      "end": 2.88
+    },
+    {
+      "text": "brain",
+      "start": 2.88,
+      "end": 3.12
+    },
+    {
+      "text": "sees",
+      "start": 3.12,
+      "end": 3.36
+    },
+    {
+      "text": "faces",
+      "start": 3.36,
+      "end": 3.7
+    },
+    {
+      "text": "in",
+      "start": 3.7,
+      "end": 3.96
+    },
+    {
+      "text": "clouds.",
+      "start": 3.96,
+      "end": 4.32
+    },
+    {
+      "text": "It",
+      "start": 4.92,
+      "end": 5.02
+    },
+    {
+      "text": "finds",
+      "start": 5.02,
+      "end": 5.32
+    },
+    {
+      "text": "patterns,",
+      "start": 5.32,
+      "end": 5.88
+    },
+    {
+      "text": "even",
+      "start": 6.12,
+      "end": 6.4
+    },
+    {
+      "text": "when",
+      "start": 6.4,
+      "end": 6.62
+    },
+    {
+      "text": "there",
+      "start": 6.62,
+      "end": 6.78
+    },
+    {
+      "text": "aren't",
+      "start": 6.78,
+      "end": 7.14
+    },
+    {
+      "text": "any.",
+      "start": 7.14,
+      "end": 7.28
+    }
+  ],
+  "source": "public/episodes/happens-for-a-reason/source-witch-explanation-take-5.mp3",
+  "model": "Whisper-small.en unprompted"
+}

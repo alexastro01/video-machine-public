@@ -1,0 +1,176 @@
+{
+  "generation_id": "Ks4SQj61qF7XOUOSg2jN",
+  "model_id": "eleven_scribe_v1",
+  "text": "[matter-of-fact] Opus, review Astra's code.\n\n[questioning] Gemini, check her fix.\n\n[questioning] Astra?\n\n[tired] Opus. One more review.\n\n[suspicious] Okay. What changed?\n\n[exasperated] We've been here for three hours.",
+  "words": [
+    {
+      "text": "[matter-of-fact]",
+      "type": "word",
+      "start": 0,
+      "end": 0.07
+    },
+    {
+      "text": "Opus,",
+      "type": "word",
+      "start": 0.08,
+      "end": 0.6
+    },
+    {
+      "text": "review",
+      "type": "word",
+      "start": 0.72,
+      "end": 1.04
+    },
+    {
+      "text": "Astra's",
+      "type": "word",
+      "start": 1.12,
+      "end": 1.44
+    },
+    {
+      "text": "code.",
+      "type": "word",
+      "start": 1.52,
+      "end": 2.04
+    },
+    {
+      "text": "[questioning]",
+      "type": "word",
+      "start": 2.24,
+      "end": 2.304
+    },
+    {
+      "text": "Gemini,",
+      "type": "word",
+      "start": 2.32,
+      "end": 2.84
+    },
+    {
+      "text": "check",
+      "type": "word",
+      "start": 2.96,
+      "end": 3.12
+    },
+    {
+      "text": "her",
+      "type": "word",
+      "start": 3.2,
+      "end": 3.28
+    },
+    {
+      "text": "fix.",
+      "type": "word",
+      "start": 3.36,
+      "end": 3.88
+    },
+    {
+      "text": "[questioning]",
+      "type": "word",
+      "start": 4.08,
+      "end": 4.144
+    },
+    {
+      "text": "Astra?",
+      "type": "word",
+      "start": 4.16,
+      "end": 4.88
+    },
+    {
+      "text": "[tired]",
+      "type": "word",
+      "start": 5.12,
+      "end": 5.18
+    },
+    {
+      "text": "Opus.",
+      "type": "word",
+      "start": 5.2,
+      "end": 6
+    },
+    {
+      "text": "One",
+      "type": "word",
+      "start": 6.24,
+      "end": 6.32
+    },
+    {
+      "text": "more",
+      "type": "word",
+      "start": 6.4,
+      "end": 6.56
+    },
+    {
+      "text": "review.",
+      "type": "word",
+      "start": 6.64,
+      "end": 7.36
+    },
+    {
+      "text": "[suspicious]",
+      "type": "word",
+      "start": 7.6,
+      "end": 7.664
+    },
+    {
+      "text": "Okay.",
+      "type": "word",
+      "start": 7.68,
+      "end": 8.4
+    },
+    {
+      "text": "What",
+      "type": "word",
+      "start": 8.64,
+      "end": 8.8
+    },
+    {
+      "text": "changed?",
+      "type": "word",
+      "start": 9.08,
+      "end": 9.52
+    },
+    {
+      "text": "[exasperated]",
+      "type": "word",
+      "start": 9.68,
+      "end": 9.737
+    },
+    {
+      "text": "We've",
+      "type": "word",
+      "start": 9.749,
+      "end": 9.92
+    },
+    {
+      "text": "been",
+      "type": "word",
+      "start": 10,
+      "end": 10.08
+    },
+    {
+      "text": "here",
+      "type": "word",
+      "start": 10.16,
+      "end": 10.24
+    },
+    {
+      "text": "for",
+      "type": "word",
+      "start": 10.32,
+      "end": 10.56
+    },
+    {
+      "text": "three",
+      "type": "word",
+      "start": 10.72,
+      "end": 10.88
+    },
+    {
+      "text": "hours.",
+      "type": "word",
+      "start": 11.04,
+      "end": 11.76
+    }
+  ],
+  "sourceTake": 1
+}

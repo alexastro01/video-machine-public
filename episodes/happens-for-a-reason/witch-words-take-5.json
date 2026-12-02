@@ -1,0 +1,177 @@
+{
+  "speaker": "witch",
+  "sourceFile": "public/episodes/happens-for-a-reason/source-witch-take-5.mp3",
+  "model": "Whisper-small.en unprompted on each selected source; exact concatenation map",
+  "words": [
+    {
+      "text": "Because",
+      "start": 0.0,
+      "end": 0.52
+    },
+    {
+      "text": "everything",
+      "start": 0.52,
+      "end": 1.32
+    },
+    {
+      "text": "happens",
+      "start": 1.32,
+      "end": 2.1
+    },
+    {
+      "text": "for",
+      "start": 2.1,
+      "end": 2.74
+    },
+    {
+      "text": "a",
+      "start": 2.74,
+      "end": 3.08
+    },
+    {
+      "text": "reason.",
+      "start": 3.08,
+      "end": 3.48
+    },
+    {
+      "text": "You",
+      "start": 4.12,
+      "end": 4.28
+    },
+    {
+      "text": "write",
+      "start": 4.28,
+      "end": 4.46
+    },
+    {
+      "text": "the",
+      "start": 4.46,
+      "end": 4.62
+    },
+    {
+      "text": "reason",
+      "start": 4.62,
+      "end": 4.88
+    },
+    {
+      "text": "yourself.",
+      "start": 4.88,
+      "end": 5.36
+    },
+    {
+      "text": "After",
+      "start": 6.16,
+      "end": 6.38
+    },
+    {
+      "text": "all,",
+      "start": 6.38,
+      "end": 6.62
+    },
+    {
+      "text": "your",
+      "start": 6.96,
+      "end": 7.0
+    },
+    {
+      "text": "brain",
+      "start": 7.0,
+      "end": 7.24
+    },
+    {
+      "text": "sees",
+      "start": 7.24,
+      "end": 7.48
+    },
+    {
+      "text": "faces",
+      "start": 7.48,
+      "end": 7.82
+    },
+    {
+      "text": "in",
+      "start": 7.82,
+      "end": 8.08
+    },
+    {
+      "text": "clouds.",
+      "start": 8.08,
+      "end": 8.440000000000001
+    },
+    {
+      "text": "It",
+      "start": 9.04,
+      "end": 9.14
+    },
+    {
+      "text": "finds",
+      "start": 9.14,
+      "end": 9.440000000000001
+    },
+    {
+      "text": "patterns,",
+      "start": 9.440000000000001,
+      "end": 10.0
+    },
+    {
+      "text": "even",
+      "start": 10.24,
+      "end": 10.52
+    },
+    {
+      "text": "when",
+      "start": 10.52,
+      "end": 10.74
+    },
+    {
+      "text": "there",
+      "start": 10.74,
+      "end": 10.9
+    },
+    {
+      "text": "aren't",
+      "start": 10.9,
+      "end": 11.26
+    },
+    {
+      "text": "any.",
+      "start": 11.26,
+      "end": 11.4
+    },
+    {
+      "text": "Even",
+      "start": 12.079999999999998,
+      "end": 12.34
+    },
+    {
+      "text": "people",
+      "start": 12.34,
+      "end": 12.66
+    },
+    {
+      "text": "who",
+      "start": 12.66,
+      "end": 12.84
+    },
+    {
+      "text": "don't",
+      "start": 12.84,
+      "end": 13.079999999999998
+    },
+    {
+      "text": "believe",
+      "start": 13.079999999999998,
+      "end": 13.280000000000001
+    },
+    {
+      "text": "in",
+      "start": 13.280000000000001,
+      "end": 13.5
+    },
+    {
+      "text": "fate.",
+      "start": 13.5,
+      "end": 13.739999999999998
+    }
+  ]
+}

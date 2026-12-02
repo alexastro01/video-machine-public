@@ -1,0 +1,10 @@
+{
+  "worldFile": "world-amara-v2.mp4",
+  "sourceWorld": "blender/restless-friend/frames-v3",
+  "assetRevision": 2,
+  "worldResolution": [
+    1080,
+    1920
+  ],
+  "captionPosition": 0.72
+}

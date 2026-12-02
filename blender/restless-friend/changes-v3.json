@@ -1,0 +1,15 @@
+{
+  "base": "frames-v2",
+  "assets": "episodes/restless-friend/assets/animation-registry-v2.json",
+  "changedIntervals": [
+    [
+      3.566666666666667,
+      9.866666666666667
+    ],
+    [
+      19.3,
+      23.069846781662537
+    ]
+  ],
+  "framesToRender": 303
+}

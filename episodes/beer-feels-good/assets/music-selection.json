@@ -1,0 +1,18 @@
+{
+  "source": "public/episodes/beer-feels-good/source-music.mp3",
+  "sourceOffset": 21.5,
+  "coreDuration": 12,
+  "loopCrossfade": 0.24,
+  "joinTimes": [
+    11.76,
+    23.52,
+    35.28
+  ],
+  "duration": 39.833333333333336,
+  "rmsBeforeGain": 0.11464072733234383,
+  "targetRms": 0.03,
+  "fixedGain": true,
+  "finalEdge": 0.34,
+  "selectionReason": "The generated opening has long quiet decays and the original ending fades early. Its active middle section supplies a continuous bed.",
+  "minimumInteriorHalfSecondRms": 0.003911084145015069
+}

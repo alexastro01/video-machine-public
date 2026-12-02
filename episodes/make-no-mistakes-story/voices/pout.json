@@ -1,0 +1,48 @@
+{
+  "source": "public/episodes/make-no-mistakes-story/voices/pout-take1.wav",
+  "sha256": "1fc9e49be58ade45a03d6a9d2980662a8402296eef6e9666498384f1c3e5805c",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "NOT THAT I'M TELLING YOU WHAT TO TYPE",
+  "words": [
+    {
+      "text": "...Not",
+      "start": 1.9425,
+      "end": 2.1225
+    },
+    {
+      "text": "that",
+      "start": 2.2225,
+      "end": 2.4225
+    },
+    {
+      "text": "I'm",
+      "start": 2.5825,
+      "end": 2.6825
+    },
+    {
+      "text": "telling",
+      "start": 2.7825,
+      "end": 3.0625
+    },
+    {
+      "text": "you",
+      "start": 3.1025,
+      "end": 3.1825
+    },
+    {
+      "text": "what",
+      "start": 3.2425,
+      "end": 3.3825
+    },
+    {
+      "text": "to",
+      "start": 3.4225,
+      "end": 3.5025
+    },
+    {
+      "text": "type.",
+      "start": 3.5825,
+      "end": 3.8625
+    }
+  ]
+}

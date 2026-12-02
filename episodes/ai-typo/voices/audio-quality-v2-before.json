@@ -1,0 +1,9 @@
+{
+  "sourceVoice": "public/episodes/ai-typo/source-ai-young-take-1.mp3",
+  "sourceSha256": "5f761771fcda3287f965135d6caf3a996ae0d22fcf7e32056c612d4b182c4d58",
+  "beforeRawNarrationSamplesAtHardClamp": 598,
+  "beforeRawNarrationPeak": 0.979949951171875,
+  "sourceAndExportFormats": "Both voice candidates are 128 kbps mono MP3 at 44.1 kHz. The v2 export is stereo AAC at approximately 317 kbps, 48 kHz.",
+  "diagnosis": "Per-line RMS gain can raise peaks above full scale; the int16 writer clipped them before loudness normalization.",
+  "scope": "This is a measured processing defect, which can contribute a rough edge. It does not establish that all perceived synthetic texture comes from clipping."
+}

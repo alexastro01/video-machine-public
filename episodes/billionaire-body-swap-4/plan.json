@@ -1,0 +1,173 @@
+{
+  "id": "billionaire-body-swap-4",
+  "title": "You Swapped Places with a Billionaire, Part 4",
+  "fiction": true,
+  "aspectRatio": "9:16",
+  "fps": 30,
+  "renderer": "remotion",
+  "style": "Blender + crisp pixel-art world, with supporting Apple-style document graphics",
+  "sequelTo": "billionaire-body-swap-3",
+  "series": "channel/series/billionaire-swap.md",
+  "targetDurationSeconds": [
+    42,
+    46
+  ],
+  "lines": [
+    {
+      "id": "hook",
+      "speaker": "narrator",
+      "text": "You swapped bodies with a billionaire. He's at your parents' evening.",
+      "afterPause": 0.1
+    },
+    {
+      "id": "lawyer",
+      "speaker": "young",
+      "text": "Can I send my lawyer?",
+      "afterPause": 0.18
+    },
+    {
+      "id": "stay",
+      "speaker": "mum",
+      "text": "You can stay right there.",
+      "afterPause": 0.25
+    },
+    {
+      "id": "internship",
+      "speaker": "teacher",
+      "text": "He called group work an unpaid internship.",
+      "afterPause": 0.2
+    },
+    {
+      "id": "talent",
+      "speaker": "young",
+      "text": "I was developing talent.",
+      "afterPause": 0.2
+    },
+    {
+      "id": "partner",
+      "speaker": "teacher",
+      "text": "He made his partner do all the work.",
+      "afterPause": 0.18
+    },
+    {
+      "id": "exposure",
+      "speaker": "young",
+      "text": "I offered him exposure.",
+      "afterPause": 0.22
+    },
+    {
+      "id": "familiar",
+      "speaker": "mum",
+      "text": "Sounds familiar. He calls pocket money a salary.",
+      "afterPause": 0.35
+    },
+    {
+      "id": "fire",
+      "speaker": "teacher",
+      "text": "Then he tried to fire the sports teacher.",
+      "afterPause": 0.18
+    },
+    {
+      "id": "why",
+      "speaker": "mum",
+      "text": "Why?",
+      "afterPause": 0.15
+    },
+    {
+      "id": "performance",
+      "speaker": "young",
+      "text": "Poor performance.",
+      "afterPause": 0.18
+    },
+    {
+      "id": "last",
+      "speaker": "mum",
+      "text": "You came last. In your own team.",
+      "afterPause": 0.18
+    },
+    {
+      "id": "exactly",
+      "speaker": "young",
+      "text": "Exactly.",
+      "afterPause": 0.36
+    },
+    {
+      "id": "manager",
+      "speaker": "teacher",
+      "text": "And after I took his phone, he asked to speak to my manager.",
+      "afterPause": 0.24
+    },
+    {
+      "id": "procedure",
+      "speaker": "young",
+      "text": "Standard procedure.",
+      "afterPause": 0.34
+    },
+    {
+      "id": "trip",
+      "speaker": "teacher",
+      "text": "Finally, he tried to expense the school trip.",
+      "afterPause": 0.48
+    },
+    {
+      "id": "worked",
+      "speaker": "mum",
+      "text": "Did it work?",
+      "afterPause": 2.15
+    },
+    {
+      "id": "cta",
+      "speaker": "narratorCta",
+      "text": "What part of your life would break this billionaire?",
+      "afterPause": 1.1
+    }
+  ],
+  "narrationSpeed": 1,
+  "music": {
+    "source": "public/episodes/billionaire-body-swap-2/source-mosquito-long.wav",
+    "gainDb": -11.85,
+    "constant": true
+  },
+  "approval": {
+    "productionRequestedByUser": true,
+    "finishedVideo": "pending"
+  },
+  "continuity": {
+    "viewer": "Adult body with red scarf, Chris voice",
+    "formerBillionaire": "Young body without scarf, Charlie voice",
+    "mumDoesNotKnowSwap": true,
+    "noSwapBackInThisPart": true
+  },
+  "ui": {
+    "reportTitle": "PARENTS’ EVENING",
+    "project": "GROUP PROJECT",
+    "partner": "PARTNER",
+    "young": "HIM",
+    "lastPlace": "LAST",
+    "performance": "PERFORMANCE REVIEW",
+    "expenseTitle": "SCHOOL TRIP",
+    "expenseValue": "£45",
+    "expenseStatus": "EXPENSE CLAIM",
+    "teamLabel": "YOUR TEAM",
+    "headteacher": "Headteacher",
+    "rankLabels": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "pocketMoney": "£4",
+    "viewerQuestionRows": [
+      "What part of YOUR life",
+      "would break",
+      "this billionaire?"
+    ]
+  },
+  "measuredDurationSeconds": 43.6,
+  "assets": {
+    "blenderSource": "blender/billionaire-body-swap-4/billionaire-swap-4.blend",
+    "localModel": "episodes/billionaire-body-swap-4/swap-stage-4.glb",
+    "poseManifest": "episodes/billionaire-body-swap-4/assets/poses.json",
+    "nativeActions": "episodes/billionaire-body-swap-4/assets/animations.json"
+  }
+}

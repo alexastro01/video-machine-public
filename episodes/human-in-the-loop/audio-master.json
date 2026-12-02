@@ -1,0 +1,11 @@
+{
+  "inputs": [
+    "narration.wav",
+    "effects.wav"
+  ],
+  "music": false,
+  "preGainLUFS": "-18.31",
+  "preGainTruePeak": "-4.78",
+  "gainDb": 2.3099999999999987,
+  "frames": 1121
+}

@@ -1,0 +1,203 @@
+{
+  "text": " So it's a front door that checks you, a tokenizer that chalks you up, GPUs that guess one token at a time, a stream that ships it live, and one very tired database.",
+  "words": [
+    {
+      "word": " So",
+      "start": 1.0999999999999992,
+      "end": 1.56,
+      "probability": 0.7290626168251038
+    },
+    {
+      "word": " it's",
+      "start": 1.56,
+      "end": 1.68,
+      "probability": 0.8597228527069092
+    },
+    {
+      "word": " a",
+      "start": 1.68,
+      "end": 1.78,
+      "probability": 0.9786385893821716
+    },
+    {
+      "word": " front",
+      "start": 1.78,
+      "end": 1.96,
+      "probability": 0.9837474226951599
+    },
+    {
+      "word": " door",
+      "start": 1.96,
+      "end": 2.18,
+      "probability": 0.9543218016624451
+    },
+    {
+      "word": " that",
+      "start": 2.18,
+      "end": 2.34,
+      "probability": 0.9877110123634338
+    },
+    {
+      "word": " checks",
+      "start": 2.34,
+      "end": 2.56,
+      "probability": 0.9955829977989197
+    },
+    {
+      "word": " you,",
+      "start": 2.56,
+      "end": 2.88,
+      "probability": 0.9956843852996826
+    },
+    {
+      "word": " a",
+      "start": 3.08,
+      "end": 3.16,
+      "probability": 0.9508332014083862
+    },
+    {
+      "word": " tokenizer",
+      "start": 3.16,
+      "end": 3.6,
+      "probability": 0.9848746061325073
+    },
+    {
+      "word": " that",
+      "start": 3.6,
+      "end": 3.82,
+      "probability": 0.9921817779541016
+    },
+    {
+      "word": " chalks",
+      "start": 3.82,
+      "end": 4.1,
+      "probability": 0.7617543637752533
+    },
+    {
+      "word": " you",
+      "start": 4.1,
+      "end": 4.3,
+      "probability": 0.9929591417312622
+    },
+    {
+      "word": " up,",
+      "start": 4.3,
+      "end": 4.56,
+      "probability": 0.9970095157623291
+    },
+    {
+      "word": " GPUs",
+      "start": 4.82,
+      "end": 5.12,
+      "probability": 0.9420111179351807
+    },
+    {
+      "word": " that",
+      "start": 5.12,
+      "end": 5.52,
+      "probability": 0.9587883353233337
+    },
+    {
+      "word": " guess",
+      "start": 5.52,
+      "end": 5.7,
+      "probability": 0.9193004965782166
+    },
+    {
+      "word": " one",
+      "start": 5.7,
+      "end": 5.98,
+      "probability": 0.9805770516395569
+    },
+    {
+      "word": " token",
+      "start": 5.98,
+      "end": 6.34,
+      "probability": 0.9951879978179932
+    },
+    {
+      "word": " at",
+      "start": 6.34,
+      "end": 6.5,
+      "probability": 0.9974617958068848
+    },
+    {
+      "word": " a",
+      "start": 6.5,
+      "end": 6.64,
+      "probability": 0.9882174134254456
+    },
+    {
+      "word": " time,",
+      "start": 6.64,
+      "end": 6.94,
+      "probability": 0.9995163679122925
+    },
+    {
+      "word": " a",
+      "start": 7.3,
+      "end": 7.34,
+      "probability": 0.9904839992523193
+    },
+    {
+      "word": " stream",
+      "start": 7.34,
+      "end": 7.58,
+      "probability": 0.9867069125175476
+    },
+    {
+      "word": " that",
+      "start": 7.58,
+      "end": 7.76,
+      "probability": 0.9960067868232727
+    },
+    {
+      "word": " ships",
+      "start": 7.76,
+      "end": 7.98,
+      "probability": 0.9930881857872009
+    },
+    {
+      "word": " it",
+      "start": 7.98,
+      "end": 8.16,
+      "probability": 0.9953077435493469
+    },
+    {
+      "word": " live,",
+      "start": 8.16,
+      "end": 8.42,
+      "probability": 0.9714666604995728
+    },
+    {
+      "word": " and",
+      "start": 8.74,
+      "end": 8.82,
+      "probability": 0.9964656829833984
+    },
+    {
+      "word": " one",
+      "start": 8.82,
+      "end": 9.02,
+      "probability": 0.9934638142585754
+    },
+    {
+      "word": " very",
+      "start": 9.02,
+      "end": 9.3,
+      "probability": 0.9824184775352478
+    },
+    {
+      "word": " tired",
+      "start": 9.3,
+      "end": 9.6,
+      "probability": 0.977773129940033
+    },
+    {
+      "word": " database.",
+      "start": 9.6,
+      "end": 10.06,
+      "probability": 0.993126392364502
+    }
+  ]
+}

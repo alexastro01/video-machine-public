@@ -1,0 +1,80 @@
+{
+  "generation_id": "Uij3IuHZy62LuZDLzqRq",
+  "text": "You swapped bodies with a billionaire. He's at your parents' evening",
+  "model_id": "eleven_scribe_v1",
+  "word_count": 11,
+  "words": [
+    {
+      "text": "You",
+      "type": "word",
+      "start": 0.16,
+      "end": 0.24
+    },
+    {
+      "text": "swapped",
+      "type": "word",
+      "start": 0.4,
+      "end": 0.7
+    },
+    {
+      "text": "bodies",
+      "type": "word",
+      "start": 0.84,
+      "end": 1.24
+    },
+    {
+      "text": "with",
+      "type": "word",
+      "start": 1.28,
+      "end": 1.38
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 1.42,
+      "end": 1.58
+    },
+    {
+      "text": "billionaire.",
+      "type": "word",
+      "start": 1.62,
+      "end": 2.26
+    },
+    {
+      "text": "He's",
+      "type": "word",
+      "start": 2.66,
+      "end": 2.82
+    },
+    {
+      "text": "at",
+      "type": "word",
+      "start": 2.86,
+      "end": 2.98
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 3.02,
+      "end": 3.08
+    },
+    {
+      "text": "parents'",
+      "type": "word",
+      "start": 3.22,
+      "end": 3.58
+    },
+    {
+      "text": "evening",
+      "type": "word",
+      "start": 3.68,
+      "end": 4.08
+    }
+  ],
+  "language_code": "eng",
+  "language_probability": 0.8558680415153503,
+  "spoken_duration_secs": 4.08,
+  "sourceFile": "public/episodes/billionaire-body-swap-4/source-narrator-v2-take-1.mp3",
+  "sourceTake": 1,
+  "sourceSha256": "2ba61c678e6e45a1d1c5b8e121e1f6f3c34846e839afceb141a433f42dcdd916"
+}

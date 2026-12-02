@@ -1,0 +1,62 @@
+{
+  "ok": true,
+  "outputDir": "/Users/robert/Documents/ChatGPT/video-machine/renders/inventions-since-2000/review-snapshots/v2-graphics",
+  "frames": [
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/inventions-since-2000/review-snapshots/v2-graphics/frame-00-at-3.5s.png",
+      "time": 3.5
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/inventions-since-2000/review-snapshots/v2-graphics/frame-01-at-28s.png",
+      "time": 28
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/inventions-since-2000/review-snapshots/v2-graphics/frame-02-at-44s.png",
+      "time": 44
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/inventions-since-2000/review-snapshots/v2-graphics/frame-03-at-165s.png",
+      "time": 165
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/inventions-since-2000/review-snapshots/v2-graphics/frame-04-at-197s.png",
+      "time": 197
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/inventions-since-2000/review-snapshots/v2-graphics/frame-05-at-204s.png",
+      "time": 204
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/inventions-since-2000/review-snapshots/v2-graphics/frame-06-at-228s.png",
+      "time": 228
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/inventions-since-2000/review-snapshots/v2-graphics/frame-07-at-333s.png",
+      "time": 333
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/inventions-since-2000/review-snapshots/v2-graphics/frame-08-at-353.8s.png",
+      "time": 353.8
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/inventions-since-2000/review-snapshots/v2-graphics/frame-09-at-362s.png",
+      "time": 362
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/inventions-since-2000/review-snapshots/v2-graphics/frame-10-at-376s.png",
+      "time": 376
+    }
+  ],
+  "contactSheets": [
+    "/Users/robert/Documents/ChatGPT/video-machine/renders/inventions-since-2000/review-snapshots/v2-graphics/contact-sheet-1.jpg",
+    "/Users/robert/Documents/ChatGPT/video-machine/renders/inventions-since-2000/review-snapshots/v2-graphics/contact-sheet-2.jpg"
+  ],
+  "_meta": {
+    "version": "0.9.23",
+    "latestVersion": "0.9.30",
+    "updateAvailable": true,
+    "checkedAt": "2026-11-10T17:31:22.899Z",
+    "skillsOutdated": 2,
+    "skillsMissing": 0
+  }
+}

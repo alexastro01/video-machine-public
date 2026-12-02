@@ -1,0 +1,31 @@
+{
+  "captions.json": true,
+  "captions.srt": true,
+  "transcript-source.json": true,
+  "dialogue.json": true,
+  "dialogue-timeline.json": true,
+  "edit.json": true,
+  "episode.json": true,
+  "audioMasterUnchanged": true,
+  "audioMasterSha256": "57c422233da59a0c9cec70621cf136547e1bc970dea9b54f38e12099ea2c28e1",
+  "endingHoldSeconds": 0.33308299999999846,
+  "encodedAudioComparison": {
+    "reference": "renders/ai-review-loop/ai-review-loop-v2.mp4",
+    "sampleRate": 12000,
+    "bestLagSamples": 0,
+    "bestLagSeconds": 0.0,
+    "zeroLagCorrelation": 0.9999540072470828,
+    "comparedSeconds": 27.413333333333334
+  },
+  "requestedChange": "Repair glitching around 0:20.",
+  "comparisonMorphStartSeconds": 20.401419540229885,
+  "comparisonMorphEndSeconds": 21.068833333333334,
+  "editorHiddenFromSeconds": 18.75883333333333,
+  "speechRegenerated": false,
+  "encodedFrameReview": "episodes/ai-review-loop/export-review-v3.json",
+  "motionEvidence": "renders/ai-review-loop/encoded-v3/handoff.jpg",
+  "v2AuthoringSnapshot": "episodes/ai-review-loop/versions/v2/snapshot.json",
+  "output": "renders/ai-review-loop/ai-review-loop-v3.mp4",
+  "sha256": "1d73b0a219ae3a2c3af70524b33933201ee764fce602959b40fac020d89a8549",
+  "reviewedAt": "2026-11-17T17:55:00.839634+00:00"
+}

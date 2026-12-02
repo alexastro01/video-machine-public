@@ -1,0 +1,859 @@
+{
+  "source": "public/episodes/alex-astro-four-interviews/narration-full-v2.wav",
+  "words": [
+    {
+      "text": "ONE",
+      "start": 0.05,
+      "end": 0.39,
+      "speaker": "axolotl",
+      "group": "applications"
+    },
+    {
+      "text": "THOUSAND",
+      "start": 0.39,
+      "end": 1.05,
+      "speaker": "axolotl",
+      "group": "applications"
+    },
+    {
+      "text": "DAAAAMN",
+      "start": 1.05,
+      "end": 1.65,
+      "speaker": "axolotl",
+      "group": "applications"
+    },
+    {
+      "text": "APPLICATIONS",
+      "start": 1.65,
+      "end": 2.29,
+      "speaker": "axolotl",
+      "group": "applications"
+    },
+    {
+      "text": "AND",
+      "start": 2.29,
+      "end": 2.61,
+      "speaker": "axolotl",
+      "group": "callbacks"
+    },
+    {
+      "text": "NO",
+      "start": 2.61,
+      "end": 2.89,
+      "speaker": "axolotl",
+      "group": "callbacks"
+    },
+    {
+      "text": "CALLBACKS?!",
+      "start": 2.89,
+      "end": 3.655,
+      "speaker": "axolotl",
+      "group": "callbacks"
+    },
+    {
+      "text": "Finally!",
+      "start": 4.1,
+      "end": 5.112,
+      "speaker": "axolotl",
+      "group": "invite"
+    },
+    {
+      "text": "Tell",
+      "start": 6.28333,
+      "end": 6.54033,
+      "speaker": "ai",
+      "group": "tell"
+    },
+    {
+      "text": "us.",
+      "start": 6.54033,
+      "end": 6.89533,
+      "speaker": "ai",
+      "group": "tell"
+    },
+    {
+      "text": "Why",
+      "start": 7.1,
+      "end": 7.392,
+      "speaker": "ai",
+      "group": "why"
+    },
+    {
+      "text": "would",
+      "start": 7.392,
+      "end": 7.592,
+      "speaker": "ai",
+      "group": "why"
+    },
+    {
+      "text": "you",
+      "start": 7.592,
+      "end": 7.732,
+      "speaker": "ai",
+      "group": "why"
+    },
+    {
+      "text": "want",
+      "start": 7.732,
+      "end": 7.952,
+      "speaker": "ai",
+      "group": "work-here"
+    },
+    {
+      "text": "to",
+      "start": 7.952,
+      "end": 8.232,
+      "speaker": "ai",
+      "group": "work-here"
+    },
+    {
+      "text": "work",
+      "start": 8.232,
+      "end": 8.352,
+      "speaker": "ai",
+      "group": "work-here"
+    },
+    {
+      "text": "here?",
+      "start": 8.352,
+      "end": 8.717,
+      "speaker": "ai",
+      "group": "work-here"
+    },
+    {
+      "text": "F—",
+      "start": 9.1,
+      "end": 9.6,
+      "speaker": "axolotl",
+      "group": "censored"
+    },
+    {
+      "text": "At",
+      "speaker": "axolotl",
+      "group": "next-1",
+      "start": 10.5,
+      "end": 10.727
+    },
+    {
+      "text": "least",
+      "speaker": "axolotl",
+      "group": "next-1",
+      "start": 10.727,
+      "end": 10.847
+    },
+    {
+      "text": "I",
+      "speaker": "axolotl",
+      "group": "next-1",
+      "start": 10.847,
+      "end": 11.047
+    },
+    {
+      "text": "got",
+      "speaker": "axolotl",
+      "group": "next-1",
+      "start": 11.047,
+      "end": 11.147
+    },
+    {
+      "text": "the",
+      "speaker": "axolotl",
+      "group": "next-2",
+      "start": 11.147,
+      "end": 11.267
+    },
+    {
+      "text": "next",
+      "speaker": "axolotl",
+      "group": "next-2",
+      "start": 11.267,
+      "end": 11.467
+    },
+    {
+      "text": "steps.",
+      "speaker": "axolotl",
+      "group": "next-2",
+      "start": 11.467,
+      "end": 12.042
+    },
+    {
+      "text": "Tell",
+      "start": 12.63889,
+      "end": 12.85306,
+      "speaker": "ai",
+      "group": "round2-tell"
+    },
+    {
+      "text": "us.",
+      "start": 12.85306,
+      "end": 13.14889,
+      "speaker": "ai",
+      "group": "round2-tell"
+    },
+    {
+      "text": "Why",
+      "start": 13.31945,
+      "end": 13.56278,
+      "speaker": "ai",
+      "group": "round2-why"
+    },
+    {
+      "text": "would",
+      "start": 13.56278,
+      "end": 13.72945,
+      "speaker": "ai",
+      "group": "round2-why"
+    },
+    {
+      "text": "you",
+      "start": 13.72945,
+      "end": 13.84611,
+      "speaker": "ai",
+      "group": "round2-why"
+    },
+    {
+      "text": "want",
+      "start": 13.84611,
+      "end": 14.02945,
+      "speaker": "ai",
+      "group": "round2-work-here"
+    },
+    {
+      "text": "to",
+      "start": 14.02945,
+      "end": 14.26278,
+      "speaker": "ai",
+      "group": "round2-work-here"
+    },
+    {
+      "text": "work",
+      "start": 14.26278,
+      "end": 14.36278,
+      "speaker": "ai",
+      "group": "round2-work-here"
+    },
+    {
+      "text": "here?",
+      "start": 14.36278,
+      "end": 14.66695,
+      "speaker": "ai",
+      "group": "round2-work-here"
+    },
+    {
+      "text": "Are",
+      "speaker": "axolotl",
+      "group": "real-1",
+      "start": 14.875,
+      "end": 14.98083
+    },
+    {
+      "text": "Not",
+      "speaker": "axolotl",
+      "group": "not-again",
+      "start": 15.25,
+      "end": 15.60167
+    },
+    {
+      "text": "again!",
+      "speaker": "axolotl",
+      "group": "not-again",
+      "start": 15.60167,
+      "end": 16.34008
+    },
+    {
+      "text": "Okay.",
+      "speaker": "axolotl",
+      "group": "third-1",
+      "start": 16.95,
+      "end": 17.367
+    },
+    {
+      "text": "Third",
+      "speaker": "axolotl",
+      "group": "third-1",
+      "start": 17.907,
+      "end": 18.027
+    },
+    {
+      "text": "stage.",
+      "speaker": "axolotl",
+      "group": "third-1",
+      "start": 18.027,
+      "end": 18.407
+    },
+    {
+      "text": "That’s",
+      "speaker": "axolotl",
+      "group": "third-2",
+      "start": 18.827,
+      "end": 19.087
+    },
+    {
+      "text": "gotta",
+      "speaker": "axolotl",
+      "group": "third-2",
+      "start": 19.087,
+      "end": 19.267
+    },
+    {
+      "text": "mean",
+      "speaker": "axolotl",
+      "group": "third-3",
+      "start": 19.267,
+      "end": 19.527
+    },
+    {
+      "text": "something.",
+      "speaker": "axolotl",
+      "group": "third-3",
+      "start": 19.527,
+      "end": 20.117
+    },
+    {
+      "text": "Yeah,",
+      "speaker": "human",
+      "group": "hello-1",
+      "start": 20.66667,
+      "end": 21.08867
+    },
+    {
+      "text": "sorry,",
+      "speaker": "human",
+      "group": "hello-1",
+      "start": 21.34867,
+      "end": 21.50867
+    },
+    {
+      "text": "man.",
+      "speaker": "human",
+      "group": "hello-1",
+      "start": 21.50867,
+      "end": 21.88867
+    },
+    {
+      "text": "We",
+      "speaker": "human",
+      "group": "hello-2",
+      "start": 22.22867,
+      "end": 22.26867
+    },
+    {
+      "text": "get",
+      "speaker": "human",
+      "group": "hello-2",
+      "start": 22.26867,
+      "end": 22.44867
+    },
+    {
+      "text": "thousands",
+      "speaker": "human",
+      "group": "hello-2",
+      "start": 22.44867,
+      "end": 22.88867
+    },
+    {
+      "text": "of",
+      "speaker": "human",
+      "group": "hello-3",
+      "start": 22.88867,
+      "end": 23.12867
+    },
+    {
+      "text": "applications.",
+      "speaker": "human",
+      "group": "hello-3",
+      "start": 23.12867,
+      "end": 23.68867
+    },
+    {
+      "text": "Gotta",
+      "speaker": "human",
+      "group": "hello-4",
+      "start": 24.26867,
+      "end": 24.38867
+    },
+    {
+      "text": "filter",
+      "speaker": "human",
+      "group": "hello-4",
+      "start": 24.38867,
+      "end": 24.62867
+    },
+    {
+      "text": "them",
+      "speaker": "human",
+      "group": "hello-4",
+      "start": 24.62867,
+      "end": 24.84867
+    },
+    {
+      "text": "somehow.",
+      "speaker": "human",
+      "group": "hello-5",
+      "start": 24.84867,
+      "end": 25.22867
+    },
+    {
+      "text": "Anyway,",
+      "speaker": "human",
+      "group": "hello-6",
+      "start": 25.86867,
+      "end": 26.08867
+    },
+    {
+      "text": "let’s",
+      "speaker": "human",
+      "group": "hello-6",
+      "start": 26.44867,
+      "end": 26.58867
+    },
+    {
+      "text": "get",
+      "speaker": "human",
+      "group": "hello-6",
+      "start": 26.58867,
+      "end": 26.68867
+    },
+    {
+      "text": "to",
+      "speaker": "human",
+      "group": "hello-7",
+      "start": 26.68867,
+      "end": 26.82867
+    },
+    {
+      "text": "know",
+      "speaker": "human",
+      "group": "hello-7",
+      "start": 26.82867,
+      "end": 26.94867
+    },
+    {
+      "text": "each",
+      "speaker": "human",
+      "group": "hello-7",
+      "start": 26.94867,
+      "end": 27.12867
+    },
+    {
+      "text": "other.",
+      "speaker": "human",
+      "group": "hello-7",
+      "start": 27.12867,
+      "end": 27.35867
+    },
+    {
+      "text": "Yeah.",
+      "speaker": "axolotl",
+      "group": "okay-1",
+      "start": 27.53333,
+      "end": 27.90033
+    },
+    {
+      "text": "It’s",
+      "speaker": "axolotl",
+      "group": "okay-1",
+      "start": 28.16033,
+      "end": 28.42033
+    },
+    {
+      "text": "okay.",
+      "speaker": "axolotl",
+      "group": "okay-1",
+      "start": 28.42033,
+      "end": 28.66033
+    },
+    {
+      "text": "I",
+      "speaker": "axolotl",
+      "group": "okay-2",
+      "start": 29.00033,
+      "end": 29.02033
+    },
+    {
+      "text": "get",
+      "speaker": "axolotl",
+      "group": "okay-2",
+      "start": 29.02033,
+      "end": 29.18033
+    },
+    {
+      "text": "it.",
+      "speaker": "axolotl",
+      "group": "okay-2",
+      "start": 29.18033,
+      "end": 29.32033
+    },
+    {
+      "text": "Okay.",
+      "speaker": "axolotl",
+      "group": "coding-1",
+      "start": 30.06667,
+      "end": 30.40367
+    },
+    {
+      "text": "Coding",
+      "speaker": "axolotl",
+      "group": "coding-1",
+      "start": 30.84367,
+      "end": 31.02367
+    },
+    {
+      "text": "interview.",
+      "speaker": "axolotl",
+      "group": "coding-1",
+      "start": 31.02367,
+      "end": 31.38367
+    },
+    {
+      "text": "I",
+      "speaker": "axolotl",
+      "group": "coding-2",
+      "start": 31.78367,
+      "end": 31.86367
+    },
+    {
+      "text": "can",
+      "speaker": "axolotl",
+      "group": "coding-2",
+      "start": 31.86367,
+      "end": 32.06367
+    },
+    {
+      "text": "do",
+      "speaker": "axolotl",
+      "group": "coding-2",
+      "start": 32.06367,
+      "end": 32.24367
+    },
+    {
+      "text": "this.",
+      "speaker": "axolotl",
+      "group": "coding-2",
+      "start": 32.24367,
+      "end": 32.65867
+    },
+    {
+      "text": "Please",
+      "speaker": "human",
+      "group": "project-1",
+      "start": 32.9,
+      "end": 33.142
+    },
+    {
+      "text": "implement",
+      "speaker": "human",
+      "group": "project-1",
+      "start": 33.142,
+      "end": 33.622
+    },
+    {
+      "text": "an",
+      "speaker": "human",
+      "group": "project-2",
+      "start": 33.622,
+      "end": 33.982
+    },
+    {
+      "text": "end-to-end",
+      "speaker": "human",
+      "group": "project-2",
+      "start": 33.982,
+      "end": 34.522
+    },
+    {
+      "text": "backend",
+      "speaker": "human",
+      "group": "project-3",
+      "start": 34.522,
+      "end": 34.942
+    },
+    {
+      "text": "system.",
+      "speaker": "human",
+      "group": "project-3",
+      "start": 34.942,
+      "end": 35.462
+    },
+    {
+      "text": "No",
+      "speaker": "human",
+      "group": "project-4",
+      "start": 35.942,
+      "end": 36.162
+    },
+    {
+      "text": "AI",
+      "speaker": "human",
+      "group": "project-4",
+      "start": 36.162,
+      "end": 36.562
+    },
+    {
+      "text": "allowed.",
+      "speaker": "human",
+      "group": "project-4",
+      "start": 36.562,
+      "end": 37.137
+    },
+    {
+      "text": "But",
+      "speaker": "axolotl",
+      "group": "asksAI-1",
+      "start": 37.43333,
+      "end": 37.64033
+    },
+    {
+      "text": "you",
+      "speaker": "axolotl",
+      "group": "asksAI-1",
+      "start": 37.64033,
+      "end": 37.96033
+    },
+    {
+      "text": "guys",
+      "speaker": "axolotl",
+      "group": "asksAI-1",
+      "start": 37.96033,
+      "end": 38.24033
+    },
+    {
+      "text": "use",
+      "speaker": "axolotl",
+      "group": "asksAI-1",
+      "start": 38.24033,
+      "end": 38.42033
+    },
+    {
+      "text": "AI",
+      "speaker": "axolotl",
+      "group": "asksAI-1",
+      "start": 38.42033,
+      "end": 38.76033
+    },
+    {
+      "text": "in",
+      "speaker": "axolotl",
+      "group": "asksAI-2",
+      "start": 38.76033,
+      "end": 38.94033
+    },
+    {
+      "text": "your",
+      "speaker": "axolotl",
+      "group": "asksAI-2",
+      "start": 38.94033,
+      "end": 39.08033
+    },
+    {
+      "text": "day",
+      "speaker": "axolotl",
+      "group": "asksAI-2",
+      "start": 39.08033,
+      "end": 39.30033
+    },
+    {
+      "text": "job,",
+      "speaker": "axolotl",
+      "group": "asksAI-2",
+      "start": 39.30033,
+      "end": 39.60033
+    },
+    {
+      "text": "right?",
+      "speaker": "axolotl",
+      "group": "asksAI-3",
+      "start": 39.68033,
+      "end": 39.92533
+    },
+    {
+      "text": "Oh,",
+      "speaker": "human",
+      "group": "twoYears-1",
+      "start": 40.13333,
+      "end": 40.41033
+    },
+    {
+      "text": "yeah.",
+      "speaker": "human",
+      "group": "twoYears-1",
+      "start": 40.41033,
+      "end": 40.67033
+    },
+    {
+      "text": "We",
+      "speaker": "human",
+      "group": "twoYears-2",
+      "start": 41.01033,
+      "end": 41.17033
+    },
+    {
+      "text": "haven’t",
+      "speaker": "human",
+      "group": "twoYears-2",
+      "start": 41.17033,
+      "end": 41.43033
+    },
+    {
+      "text": "written",
+      "speaker": "human",
+      "group": "twoYears-2",
+      "start": 41.43033,
+      "end": 41.65033
+    },
+    {
+      "text": "code",
+      "speaker": "human",
+      "group": "twoYears-3",
+      "start": 41.65033,
+      "end": 41.83033
+    },
+    {
+      "text": "by",
+      "speaker": "human",
+      "group": "twoYears-3",
+      "start": 41.83033,
+      "end": 42.03033
+    },
+    {
+      "text": "hand",
+      "speaker": "human",
+      "group": "twoYears-3",
+      "start": 42.03033,
+      "end": 42.35033
+    },
+    {
+      "text": "in",
+      "speaker": "human",
+      "group": "twoYears-4",
+      "start": 42.35033,
+      "end": 42.55033
+    },
+    {
+      "text": "two",
+      "speaker": "human",
+      "group": "twoYears-4",
+      "start": 42.55033,
+      "end": 42.81033
+    },
+    {
+      "text": "years.",
+      "speaker": "human",
+      "group": "twoYears-4",
+      "start": 42.81033,
+      "end": 43.37033
+    },
+    {
+      "text": "Oh",
+      "speaker": "axolotl",
+      "group": "job-v2-1",
+      "start": 43.75,
+      "end": 44.002
+    },
+    {
+      "text": "my",
+      "speaker": "axolotl",
+      "group": "job-v2-1",
+      "start": 44.002,
+      "end": 44.182
+    },
+    {
+      "text": "God.",
+      "speaker": "axolotl",
+      "group": "job-v2-1",
+      "start": 44.182,
+      "end": 44.462
+    },
+    {
+      "text": "I",
+      "speaker": "axolotl",
+      "group": "job-v2-2",
+      "start": 44.982,
+      "end": 45.102
+    },
+    {
+      "text": "made",
+      "speaker": "axolotl",
+      "group": "job-v2-2",
+      "start": 45.102,
+      "end": 45.282
+    },
+    {
+      "text": "it",
+      "speaker": "axolotl",
+      "group": "job-v2-2",
+      "start": 45.282,
+      "end": 45.402
+    },
+    {
+      "text": "through",
+      "speaker": "axolotl",
+      "group": "job-v2-2",
+      "start": 45.402,
+      "end": 45.602
+    },
+    {
+      "text": "all",
+      "speaker": "axolotl",
+      "group": "job-v2-3",
+      "start": 45.602,
+      "end": 45.842
+    },
+    {
+      "text": "three.",
+      "speaker": "axolotl",
+      "group": "job-v2-3",
+      "start": 45.842,
+      "end": 46.242
+    },
+    {
+      "text": "This",
+      "speaker": "axolotl",
+      "group": "job-v2-4",
+      "start": 46.782,
+      "end": 46.962
+    },
+    {
+      "text": "is",
+      "speaker": "axolotl",
+      "group": "job-v2-4",
+      "start": 46.962,
+      "end": 47.122
+    },
+    {
+      "text": "it.",
+      "speaker": "axolotl",
+      "group": "job-v2-4",
+      "start": 47.122,
+      "end": 47.302
+    },
+    {
+      "text": "I’m",
+      "speaker": "axolotl",
+      "group": "job-v2-5",
+      "start": 47.682,
+      "end": 47.882
+    },
+    {
+      "text": "getting",
+      "speaker": "axolotl",
+      "group": "job-v2-5",
+      "start": 47.882,
+      "end": 48.062
+    },
+    {
+      "text": "a",
+      "speaker": "axolotl",
+      "group": "job-v2-5",
+      "start": 48.062,
+      "end": 48.382
+    },
+    {
+      "text": "JOB!",
+      "speaker": "axolotl",
+      "group": "job-v2-5",
+      "start": 48.382,
+      "end": 48.907
+    }
+  ]
+}

@@ -1,0 +1,499 @@
+[
+  {
+    "text": "You",
+    "startMs": 0.0,
+    "endMs": 420.0,
+    "timestampMs": 0.0,
+    "confidence": null
+  },
+  {
+    "text": "swapped",
+    "startMs": 420.0,
+    "endMs": 720.0,
+    "timestampMs": 420.0,
+    "confidence": null
+  },
+  {
+    "text": "bodies",
+    "startMs": 720.0,
+    "endMs": 1200.0,
+    "timestampMs": 720.0,
+    "confidence": null
+  },
+  {
+    "text": "with",
+    "startMs": 1200.0,
+    "endMs": 1460.0,
+    "timestampMs": 1200.0,
+    "confidence": null
+  },
+  {
+    "text": "a",
+    "startMs": 1460.0,
+    "endMs": 1760.0,
+    "timestampMs": 1460.0,
+    "confidence": null
+  },
+  {
+    "text": "billionaire.",
+    "startMs": 1760.0,
+    "endMs": 2200.0,
+    "timestampMs": 1760.0,
+    "confidence": null
+  },
+  {
+    "text": "He",
+    "startMs": 3016.9049999999997,
+    "endMs": 3176.905,
+    "timestampMs": 3016.9049999999997,
+    "confidence": null
+  },
+  {
+    "text": "won't",
+    "startMs": 3176.905,
+    "endMs": 3436.9049999999997,
+    "timestampMs": 3176.905,
+    "confidence": null
+  },
+  {
+    "text": "swap",
+    "startMs": 3436.9049999999997,
+    "endMs": 3736.905,
+    "timestampMs": 3436.9049999999997,
+    "confidence": null
+  },
+  {
+    "text": "back.",
+    "startMs": 3736.905,
+    "endMs": 4176.905,
+    "timestampMs": 3736.905,
+    "confidence": null
+  },
+  {
+    "text": "Pancakes",
+    "startMs": 4646.6669999999995,
+    "endMs": 5086.667,
+    "timestampMs": 4646.6669999999995,
+    "confidence": null
+  },
+  {
+    "text": "finished?",
+    "startMs": 5146.6669999999995,
+    "endMs": 5566.6669999999995,
+    "timestampMs": 5146.6669999999995,
+    "confidence": null
+  },
+  {
+    "text": "Great.",
+    "startMs": 5886.667,
+    "endMs": 6266.667,
+    "timestampMs": 5886.667,
+    "confidence": null
+  },
+  {
+    "text": "Homework.",
+    "startMs": 6808.366999999999,
+    "endMs": 7228.367,
+    "timestampMs": 6808.366999999999,
+    "confidence": null
+  },
+  {
+    "text": "Dishes.",
+    "startMs": 7650.34,
+    "endMs": 8050.34,
+    "timestampMs": 7650.34,
+    "confidence": null
+  },
+  {
+    "text": "Bins.",
+    "startMs": 8588.027,
+    "endMs": 9028.027,
+    "timestampMs": 8588.027,
+    "confidence": null
+  },
+  {
+    "text": "I",
+    "startMs": 9333.333,
+    "endMs": 9673.332999999999,
+    "timestampMs": 9333.333,
+    "confidence": null
+  },
+  {
+    "text": "pay",
+    "startMs": 9673.332999999999,
+    "endMs": 9933.332999999999,
+    "timestampMs": 9673.332999999999,
+    "confidence": null
+  },
+  {
+    "text": "people",
+    "startMs": 9933.332999999999,
+    "endMs": 10273.332999999999,
+    "timestampMs": 9933.332999999999,
+    "confidence": null
+  },
+  {
+    "text": "for",
+    "startMs": 10273.332999999999,
+    "endMs": 10453.333,
+    "timestampMs": 10273.332999999999,
+    "confidence": null
+  },
+  {
+    "text": "that.",
+    "startMs": 10453.333,
+    "endMs": 10893.333,
+    "timestampMs": 10453.333,
+    "confidence": null
+  },
+  {
+    "text": "Not",
+    "startMs": 11322.449,
+    "endMs": 11542.448999999999,
+    "timestampMs": 11322.449,
+    "confidence": null
+  },
+  {
+    "text": "in",
+    "startMs": 11622.448999999999,
+    "endMs": 11722.448999999999,
+    "timestampMs": 11622.448999999999,
+    "confidence": null
+  },
+  {
+    "text": "this",
+    "startMs": 11842.449,
+    "endMs": 12002.449,
+    "timestampMs": 11842.449,
+    "confidence": null
+  },
+  {
+    "text": "house.",
+    "startMs": 12042.448999999999,
+    "endMs": 12422.449,
+    "timestampMs": 12042.448999999999,
+    "confidence": null
+  },
+  {
+    "text": "I",
+    "startMs": 13033.333,
+    "endMs": 13433.332999999999,
+    "timestampMs": 13033.333,
+    "confidence": null
+  },
+  {
+    "text": "employ",
+    "startMs": 13433.332999999999,
+    "endMs": 13793.333,
+    "timestampMs": 13433.332999999999,
+    "confidence": null
+  },
+  {
+    "text": "five",
+    "startMs": 13793.333,
+    "endMs": 14413.333,
+    "timestampMs": 13793.333,
+    "confidence": null
+  },
+  {
+    "text": "thousand",
+    "startMs": 14413.333,
+    "endMs": 14833.333,
+    "timestampMs": 14413.333,
+    "confidence": null
+  },
+  {
+    "text": "people.",
+    "startMs": 14833.333,
+    "endMs": 15353.332999999999,
+    "timestampMs": 14833.333,
+    "confidence": null
+  },
+  {
+    "text": "Then",
+    "startMs": 15900.0,
+    "endMs": 16300.0,
+    "timestampMs": 15900.0,
+    "confidence": null
+  },
+  {
+    "text": "five",
+    "startMs": 16300.0,
+    "endMs": 16800.0,
+    "timestampMs": 16300.0,
+    "confidence": null
+  },
+  {
+    "text": "plates",
+    "startMs": 16800.0,
+    "endMs": 17080.0,
+    "timestampMs": 16800.0,
+    "confidence": null
+  },
+  {
+    "text": "should",
+    "startMs": 17080.0,
+    "endMs": 17320.0,
+    "timestampMs": 17080.0,
+    "confidence": null
+  },
+  {
+    "text": "be",
+    "startMs": 17320.0,
+    "endMs": 17500.0,
+    "timestampMs": 17320.0,
+    "confidence": null
+  },
+  {
+    "text": "easy.",
+    "startMs": 17500.0,
+    "endMs": 17920.0,
+    "timestampMs": 17500.0,
+    "confidence": null
+  },
+  {
+    "text": "I'm",
+    "startMs": 18684.172,
+    "endMs": 18864.172,
+    "timestampMs": 18684.172,
+    "confidence": null
+  },
+  {
+    "text": "calling",
+    "startMs": 18864.172,
+    "endMs": 19104.172,
+    "timestampMs": 18864.172,
+    "confidence": null
+  },
+  {
+    "text": "my",
+    "startMs": 19104.172,
+    "endMs": 19524.172,
+    "timestampMs": 19104.172,
+    "confidence": null
+  },
+  {
+    "text": "lawyer.",
+    "startMs": 19524.172,
+    "endMs": 19744.172,
+    "timestampMs": 19524.172,
+    "confidence": null
+  },
+  {
+    "text": "With",
+    "startMs": 20552.653,
+    "endMs": 20652.653000000002,
+    "timestampMs": 20552.653,
+    "confidence": null
+  },
+  {
+    "text": "your",
+    "startMs": 20652.653000000002,
+    "endMs": 20952.653000000002,
+    "timestampMs": 20652.653000000002,
+    "confidence": null
+  },
+  {
+    "text": "four",
+    "startMs": 20952.653000000002,
+    "endMs": 21252.653,
+    "timestampMs": 20952.653000000002,
+    "confidence": null
+  },
+  {
+    "text": "pounds",
+    "startMs": 21252.653,
+    "endMs": 21492.653000000002,
+    "timestampMs": 21252.653,
+    "confidence": null
+  },
+  {
+    "text": "of",
+    "startMs": 21492.653000000002,
+    "endMs": 21752.653,
+    "timestampMs": 21492.653000000002,
+    "confidence": null
+  },
+  {
+    "text": "pocket",
+    "startMs": 21752.653,
+    "endMs": 22012.653,
+    "timestampMs": 21752.653,
+    "confidence": null
+  },
+  {
+    "text": "money?",
+    "startMs": 22012.653,
+    "endMs": 22292.654,
+    "timestampMs": 22012.653,
+    "confidence": null
+  },
+  {
+    "text": "Four",
+    "startMs": 23117.971,
+    "endMs": 23397.97,
+    "timestampMs": 23117.971,
+    "confidence": null
+  },
+  {
+    "text": "pounds?",
+    "startMs": 23397.97,
+    "endMs": 23897.97,
+    "timestampMs": 23397.97,
+    "confidence": null
+  },
+  {
+    "text": "My",
+    "startMs": 24317.969999999998,
+    "endMs": 24537.970999999998,
+    "timestampMs": 24317.969999999998,
+    "confidence": null
+  },
+  {
+    "text": "coffee",
+    "startMs": 24537.970999999998,
+    "endMs": 24857.97,
+    "timestampMs": 24537.970999999998,
+    "confidence": null
+  },
+  {
+    "text": "costs",
+    "startMs": 24857.97,
+    "endMs": 25217.97,
+    "timestampMs": 24857.97,
+    "confidence": null
+  },
+  {
+    "text": "more",
+    "startMs": 25217.97,
+    "endMs": 25457.971,
+    "timestampMs": 25217.97,
+    "confidence": null
+  },
+  {
+    "text": "than",
+    "startMs": 25457.971,
+    "endMs": 25637.971,
+    "timestampMs": 25457.971,
+    "confidence": null
+  },
+  {
+    "text": "that.",
+    "startMs": 25637.971,
+    "endMs": 25897.97,
+    "timestampMs": 25637.971,
+    "confidence": null
+  },
+  {
+    "text": "Then",
+    "startMs": 26530.850000000002,
+    "endMs": 26750.85,
+    "timestampMs": 26530.850000000002,
+    "confidence": null
+  },
+  {
+    "text": "you'd",
+    "startMs": 26750.85,
+    "endMs": 26950.85,
+    "timestampMs": 26750.85,
+    "confidence": null
+  },
+  {
+    "text": "better",
+    "startMs": 26950.85,
+    "endMs": 27150.85,
+    "timestampMs": 26950.85,
+    "confidence": null
+  },
+  {
+    "text": "get",
+    "startMs": 27150.85,
+    "endMs": 27390.85,
+    "timestampMs": 27150.85,
+    "confidence": null
+  },
+  {
+    "text": "washing.",
+    "startMs": 27390.85,
+    "endMs": 27630.85,
+    "timestampMs": 27390.85,
+    "confidence": null
+  },
+  {
+    "text": "Deal's",
+    "startMs": 28459.864,
+    "endMs": 28819.863999999998,
+    "timestampMs": 28459.864,
+    "confidence": null
+  },
+  {
+    "text": "off.",
+    "startMs": 28819.863999999998,
+    "endMs": 29159.863999999998,
+    "timestampMs": 28819.863999999998,
+    "confidence": null
+  },
+  {
+    "text": "Shake",
+    "startMs": 29539.864,
+    "endMs": 29699.864,
+    "timestampMs": 29539.864,
+    "confidence": null
+  },
+  {
+    "text": "my",
+    "startMs": 29699.864,
+    "endMs": 29919.864,
+    "timestampMs": 29699.864,
+    "confidence": null
+  },
+  {
+    "text": "hand.",
+    "startMs": 29919.864,
+    "endMs": 30199.864,
+    "timestampMs": 29919.864,
+    "confidence": null
+  },
+  {
+    "text": "Keep",
+    "startMs": 30666.667,
+    "endMs": 31026.667,
+    "timestampMs": 30666.667,
+    "confidence": null
+  },
+  {
+    "text": "it.",
+    "startMs": 31026.667,
+    "endMs": 31266.667,
+    "timestampMs": 31026.667,
+    "confidence": null
+  },
+  {
+    "text": "You've",
+    "startMs": 31546.666999999998,
+    "endMs": 31866.667,
+    "timestampMs": 31546.666999999998,
+    "confidence": null
+  },
+  {
+    "text": "got",
+    "startMs": 31866.667,
+    "endMs": 32066.667,
+    "timestampMs": 31866.667,
+    "confidence": null
+  },
+  {
+    "text": "maths",
+    "startMs": 32066.667,
+    "endMs": 32326.667,
+    "timestampMs": 32066.667,
+    "confidence": null
+  },
+  {
+    "text": "tomorrow.",
+    "startMs": 32326.667,
+    "endMs": 32706.667,
+    "timestampMs": 32326.667,
+    "confidence": null
+  }
+]

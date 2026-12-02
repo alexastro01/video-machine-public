@@ -1,0 +1,1807 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": false,
+    "errorCount": 18,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "missing_local_asset",
+        "severity": "error",
+        "message": "<video> element references local file(s) not found in the project: assets/world-v1.mp4. The renderer will silently skip these and produce a video with missing visuals.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/robert/Documents/ChatGPT/video-machine/episodes/microwave/hyperframes/compositions/closer.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add \"assets/world-v1.mp4\" to the project directory, or update the src attribute to point to an existing file. Common cause: captured asset filenames are unreliable (heygen-logo.svg often contains Google, nvidia-logo.svg may contain Autodesk, etc.). Open the contact sheets and verify the file actually exists at this path before referencing it."
+      },
+      {
+        "code": "missing_local_asset",
+        "severity": "error",
+        "message": "<video> element references local file(s) not found in the project: assets/world-v1.mp4. The renderer will silently skip these and produce a video with missing visuals.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/robert/Documents/ChatGPT/video-machine/episodes/microwave/hyperframes/compositions/defrost.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add \"assets/world-v1.mp4\" to the project directory, or update the src attribute to point to an existing file. Common cause: captured asset filenames are unreliable (heygen-logo.svg often contains Google, nvidia-logo.svg may contain Autodesk, etc.). Open the contact sheets and verify the file actually exists at this path before referencing it."
+      },
+      {
+        "code": "missing_local_asset",
+        "severity": "error",
+        "message": "<video> element references local file(s) not found in the project: assets/world-v1.mp4. The renderer will silently skip these and produce a video with missing visuals.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/robert/Documents/ChatGPT/video-machine/episodes/microwave/hyperframes/compositions/dive.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add \"assets/world-v1.mp4\" to the project directory, or update the src attribute to point to an existing file. Common cause: captured asset filenames are unreliable (heygen-logo.svg often contains Google, nvidia-logo.svg may contain Autodesk, etc.). Open the contact sheets and verify the file actually exists at this path before referencing it."
+      },
+      {
+        "code": "missing_local_asset",
+        "severity": "error",
+        "message": "<video> element references local file(s) not found in the project: assets/world-v1.mp4. The renderer will silently skip these and produce a video with missing visuals.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/robert/Documents/ChatGPT/video-machine/episodes/microwave/hyperframes/compositions/door.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add \"assets/world-v1.mp4\" to the project directory, or update the src attribute to point to an existing file. Common cause: captured asset filenames are unreliable (heygen-logo.svg often contains Google, nvidia-logo.svg may contain Autodesk, etc.). Open the contact sheets and verify the file actually exists at this path before referencing it."
+      },
+      {
+        "code": "missing_local_asset",
+        "severity": "error",
+        "message": "<video> element references local file(s) not found in the project: assets/world-v1.mp4. The renderer will silently skip these and produce a video with missing visuals.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/robert/Documents/ChatGPT/video-machine/episodes/microwave/hyperframes/compositions/feed.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add \"assets/world-v1.mp4\" to the project directory, or update the src attribute to point to an existing file. Common cause: captured asset filenames are unreliable (heygen-logo.svg often contains Google, nvidia-logo.svg may contain Autodesk, etc.). Open the contact sheets and verify the file actually exists at this path before referencing it."
+      },
+      {
+        "code": "missing_local_asset",
+        "severity": "error",
+        "message": "<video> element references local file(s) not found in the project: assets/world-v1.mp4. The renderer will silently skip these and produce a video with missing visuals.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/robert/Documents/ChatGPT/video-machine/episodes/microwave/hyperframes/compositions/field.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add \"assets/world-v1.mp4\" to the project directory, or update the src attribute to point to an existing file. Common cause: captured asset filenames are unreliable (heygen-logo.svg often contains Google, nvidia-logo.svg may contain Autodesk, etc.). Open the contact sheets and verify the file actually exists at this path before referencing it."
+      },
+      {
+        "code": "missing_local_asset",
+        "severity": "error",
+        "message": "<video> element references local file(s) not found in the project: assets/world-v1.mp4. The renderer will silently skip these and produce a video with missing visuals.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/robert/Documents/ChatGPT/video-machine/episodes/microwave/hyperframes/compositions/follow.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add \"assets/world-v1.mp4\" to the project directory, or update the src attribute to point to an existing file. Common cause: captured asset filenames are unreliable (heygen-logo.svg often contains Google, nvidia-logo.svg may contain Autodesk, etc.). Open the contact sheets and verify the file actually exists at this path before referencing it."
+      },
+      {
+        "code": "missing_local_asset",
+        "severity": "error",
+        "message": "<video> element references local file(s) not found in the project: assets/world-v1.mp4. The renderer will silently skip these and produce a video with missing visuals.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/robert/Documents/ChatGPT/video-machine/episodes/microwave/hyperframes/compositions/heat.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add \"assets/world-v1.mp4\" to the project directory, or update the src attribute to point to an existing file. Common cause: captured asset filenames are unreliable (heygen-logo.svg often contains Google, nvidia-logo.svg may contain Autodesk, etc.). Open the contact sheets and verify the file actually exists at this path before referencing it."
+      },
+      {
+        "code": "missing_local_asset",
+        "severity": "error",
+        "message": "<video> element references local file(s) not found in the project: assets/world-v1.mp4. The renderer will silently skip these and produce a video with missing visuals.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/robert/Documents/ChatGPT/video-machine/episodes/microwave/hyperframes/compositions/hook.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add \"assets/world-v1.mp4\" to the project directory, or update the src attribute to point to an existing file. Common cause: captured asset filenames are unreliable (heygen-logo.svg often contains Google, nvidia-logo.svg may contain Autodesk, etc.). Open the contact sheets and verify the file actually exists at this path before referencing it."
+      },
+      {
+        "code": "missing_local_asset",
+        "severity": "error",
+        "message": "<video> element references local file(s) not found in the project: assets/world-v1.mp4. The renderer will silently skip these and produce a video with missing visuals.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/robert/Documents/ChatGPT/video-machine/episodes/microwave/hyperframes/compositions/hotspots.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add \"assets/world-v1.mp4\" to the project directory, or update the src attribute to point to an existing file. Common cause: captured asset filenames are unreliable (heygen-logo.svg often contains Google, nvidia-logo.svg may contain Autodesk, etc.). Open the contact sheets and verify the file actually exists at this path before referencing it."
+      },
+      {
+        "code": "missing_local_asset",
+        "severity": "error",
+        "message": "<video> element references local file(s) not found in the project: assets/world-v1.mp4. The renderer will silently skip these and produce a video with missing visuals.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/robert/Documents/ChatGPT/video-machine/episodes/microwave/hyperframes/compositions/ice.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add \"assets/world-v1.mp4\" to the project directory, or update the src attribute to point to an existing file. Common cause: captured asset filenames are unreliable (heygen-logo.svg often contains Google, nvidia-logo.svg may contain Autodesk, etc.). Open the contact sheets and verify the file actually exists at this path before referencing it."
+      },
+      {
+        "code": "missing_local_asset",
+        "severity": "error",
+        "message": "<video> element references local file(s) not found in the project: assets/world-v1.mp4. The renderer will silently skip these and produce a video with missing visuals.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/robert/Documents/ChatGPT/video-machine/episodes/microwave/hyperframes/compositions/lattice.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add \"assets/world-v1.mp4\" to the project directory, or update the src attribute to point to an existing file. Common cause: captured asset filenames are unreliable (heygen-logo.svg often contains Google, nvidia-logo.svg may contain Autodesk, etc.). Open the contact sheets and verify the file actually exists at this path before referencing it."
+      },
+      {
+        "code": "missing_local_asset",
+        "severity": "error",
+        "message": "<video> element references local file(s) not found in the project: assets/world-v1.mp4. The renderer will silently skip these and produce a video with missing visuals.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/robert/Documents/ChatGPT/video-machine/episodes/microwave/hyperframes/compositions/light.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add \"assets/world-v1.mp4\" to the project directory, or update the src attribute to point to an existing file. Common cause: captured asset filenames are unreliable (heygen-logo.svg often contains Google, nvidia-logo.svg may contain Autodesk, etc.). Open the contact sheets and verify the file actually exists at this path before referencing it."
+      },
+      {
+        "code": "missing_local_asset",
+        "severity": "error",
+        "message": "<video> element references local file(s) not found in the project: assets/world-v1.mp4. The renderer will silently skip these and produce a video with missing visuals.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/robert/Documents/ChatGPT/video-machine/episodes/microwave/hyperframes/compositions/loop.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add \"assets/world-v1.mp4\" to the project directory, or update the src attribute to point to an existing file. Common cause: captured asset filenames are unreliable (heygen-logo.svg often contains Google, nvidia-logo.svg may contain Autodesk, etc.). Open the contact sheets and verify the file actually exists at this path before referencing it."
+      },
+      {
+        "code": "missing_local_asset",
+        "severity": "error",
+        "message": "<video> element references local file(s) not found in the project: assets/world-v1.mp4. The renderer will silently skip these and produce a video with missing visuals.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/robert/Documents/ChatGPT/video-machine/episodes/microwave/hyperframes/compositions/magnetron.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add \"assets/world-v1.mp4\" to the project directory, or update the src attribute to point to an existing file. Common cause: captured asset filenames are unreliable (heygen-logo.svg often contains Google, nvidia-logo.svg may contain Autodesk, etc.). Open the contact sheets and verify the file actually exists at this path before referencing it."
+      },
+      {
+        "code": "missing_local_asset",
+        "severity": "error",
+        "message": "<video> element references local file(s) not found in the project: assets/world-v1.mp4. The renderer will silently skip these and produce a video with missing visuals.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/robert/Documents/ChatGPT/video-machine/episodes/microwave/hyperframes/compositions/ride.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add \"assets/world-v1.mp4\" to the project directory, or update the src attribute to point to an existing file. Common cause: captured asset filenames are unreliable (heygen-logo.svg often contains Google, nvidia-logo.svg may contain Autodesk, etc.). Open the contact sheets and verify the file actually exists at this path before referencing it."
+      },
+      {
+        "code": "missing_local_asset",
+        "severity": "error",
+        "message": "<video> element references local file(s) not found in the project: assets/world-v1.mp4. The renderer will silently skip these and produce a video with missing visuals.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/robert/Documents/ChatGPT/video-machine/episodes/microwave/hyperframes/compositions/soup.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add \"assets/world-v1.mp4\" to the project directory, or update the src attribute to point to an existing file. Common cause: captured asset filenames are unreliable (heygen-logo.svg often contains Google, nvidia-logo.svg may contain Autodesk, etc.). Open the contact sheets and verify the file actually exists at this path before referencing it."
+      },
+      {
+        "code": "missing_local_asset",
+        "severity": "error",
+        "message": "<video> element references local file(s) not found in the project: assets/world-v1.mp4. The renderer will silently skip these and produce a video with missing visuals.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/robert/Documents/ChatGPT/video-machine/episodes/microwave/hyperframes/compositions/water.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add \"assets/world-v1.mp4\" to the project directory, or update the src attribute to point to an existing file. Common cause: captured asset filenames are unreliable (heygen-logo.svg often contains Google, nvidia-logo.svg may contain Autodesk, etc.). Open the contact sheets and verify the file actually exists at this path before referencing it."
+      }
+    ],
+    "filesScanned": 20
+  },
+  "runtime": {
+    "ok": false,
+    "errorCount": 58,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 2.5,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 2.5,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 7.5,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 7.5,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 12.5,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 12.5,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 17.5,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 17.5,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 17.5,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 22.5,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 22.5,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 22.5,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 27.5,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 27.5,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 32.5,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 32.5,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 37.5,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 37.5,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 37.5,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 42.5,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 42.5,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0.25,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 2,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 2.75,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 5.625,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 7.875,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 10.75,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 14.625,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 15.875,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 18.875,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 21.25,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 25.25,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 29.5,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 32.25,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 34,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 36.625,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 40.125,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 42,
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0,
+        "timeRange": [
+          0,
+          1.76
+        ],
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0,
+        "timeRange": [
+          0,
+          1.76
+        ],
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 2.011,
+        "timeRange": [
+          2.011,
+          3.771
+        ],
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 2.011,
+        "timeRange": [
+          2.011,
+          3.771
+        ],
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 4.022,
+        "timeRange": [
+          4.022,
+          5.782
+        ],
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 8.045,
+        "timeRange": [
+          8.045,
+          9.804
+        ],
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 10.056,
+        "timeRange": [
+          10.056,
+          11.816
+        ],
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 14.078,
+        "timeRange": [
+          14.078,
+          15.838
+        ],
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 14.078,
+        "timeRange": [
+          14.078,
+          15.838
+        ],
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 18.101,
+        "timeRange": [
+          18.101,
+          19.86
+        ],
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 20.112,
+        "timeRange": [
+          20.112,
+          21.872
+        ],
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 24.134,
+        "timeRange": [
+          24.134,
+          25.894
+        ],
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 28.156,
+        "timeRange": [
+          28.156,
+          29.916
+        ],
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 32.179,
+        "timeRange": [
+          32.179,
+          33.939
+        ],
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 32.179,
+        "timeRange": [
+          32.179,
+          33.939
+        ],
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 36.201,
+        "timeRange": [
+          36.201,
+          37.961
+        ],
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 40.223,
+        "timeRange": [
+          40.223,
+          41.983
+        ],
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/world-v1.mp4",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "45",
+          "data-fps": "30",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 40.223,
+        "timeRange": [
+          40.223,
+          41.983
+        ],
+        "url": "http://127.0.0.1:51266/assets/world-v1.mp4"
+      }
+    ]
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "duration": 45,
+    "samples": [
+      2.5,
+      7.5,
+      12.5,
+      17.5,
+      22.5,
+      27.5,
+      32.5,
+      37.5,
+      42.5
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 0,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      2.5,
+      12.5,
+      22.5,
+      32.5,
+      42.5
+    ],
+    "checked": 6,
+    "passed": 6
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 360
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "9e41b4b6-8aff-4696-839e-be5bc75c7ef2",
+    "revision": null,
+    "report": "/Users/robert/Documents/ChatGPT/video-machine/episodes/microwave/hyperframes/.hyperframes/artifacts/checks/9e41b4b6-8aff-4696-839e-be5bc75c7ef2.json",
+    "attribution": "unversioned"
+  },
+  "_meta": {
+    "version": "0.9.23",
+    "latestVersion": "0.9.30",
+    "updateAvailable": true,
+    "checkedAt": "2026-11-10T15:19:58.993Z",
+    "skillsOutdated": 2,
+    "skillsMissing": 0
+  }
+}

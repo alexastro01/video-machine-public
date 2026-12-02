@@ -1,0 +1,72 @@
+{
+  "id": "viewer-bench-game-motion",
+  "width": 5120,
+  "height": 1440,
+  "cellWidth": 1280,
+  "cellHeight": 720,
+  "columns": 4,
+  "rows": 2,
+  "frameCount": 8,
+  "frameDurationMs": 400,
+  "crop": {
+    "x": 0,
+    "y": 0,
+    "width": 1280,
+    "height": 720
+  },
+  "cells": [
+    {
+      "left": 0,
+      "top": 0,
+      "right": 1279,
+      "bottom": 719
+    },
+    {
+      "left": 0,
+      "top": 0,
+      "right": 1279,
+      "bottom": 719
+    },
+    {
+      "left": 0,
+      "top": 0,
+      "right": 1279,
+      "bottom": 719
+    },
+    {
+      "left": 0,
+      "top": 0,
+      "right": 1279,
+      "bottom": 719
+    },
+    {
+      "left": 0,
+      "top": 0,
+      "right": 1279,
+      "bottom": 719
+    },
+    {
+      "left": 0,
+      "top": 0,
+      "right": 1279,
+      "bottom": 719
+    },
+    {
+      "left": 0,
+      "top": 0,
+      "right": 1279,
+      "bottom": 719
+    },
+    {
+      "left": 0,
+      "top": 0,
+      "right": 1279,
+      "bottom": 719
+    }
+  ],
+  "background": true,
+  "worldHeight": 6.8,
+  "source": "output/imagegen/immortal-viewer-v2/viewer-bench-game-motion/viewer-bench-game-motion.gif",
+  "nativeAnimation": true,
+  "playback": "finite action then hold"
+}

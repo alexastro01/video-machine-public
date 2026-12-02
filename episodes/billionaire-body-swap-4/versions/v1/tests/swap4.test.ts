@@ -1,0 +1,86 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { existsSync } from "node:fs";
+import {
+  edit,
+  e,
+  shotAt,
+  nativeFrame,
+  drop,
+  cameraForShot,
+} from "../src/swap4/motion";
+import captions from "../episodes/billionaire-body-swap-4/captions.json";
+import transcript from "../episodes/billionaire-body-swap-4/transcript-source.json";
+import dialogue from "../episodes/billionaire-body-swap-4/dialogue-timeline.json";
+import animations from "../episodes/billionaire-body-swap-4/assets/animations.json";
+import audio from "../episodes/billionaire-body-swap-4/audio-events.json";
+import plan from "../episodes/billionaire-body-swap-4/plan.json";
+import { progressiveCaptionCues } from "../src/engine/progressive-captions";
+
+test("Part 4 retains the full longer dialogue and gives replies room to finish", () => {
+  assert.ok(edit.duration >= 38 && edit.duration <= 43);
+  assert.equal(transcript.words.length, 95);
+  const cues = progressiveCaptionCues(captions, transcript.words);
+  for (const word of transcript.words) {
+    const frameMs =
+      (Math.ceil((Math.round(word.start * 1000) / 1000) * edit.fps) /
+        edit.fps) *
+      1000;
+    const c = cues.find((x) => frameMs >= x.startMs && frameMs < x.endMs);
+    assert.ok(c?.text.includes(word.text), word.text);
+  }
+  for (let i = 0; i < dialogue.lines.length - 1; i++) {
+    const a = dialogue.lines[i],
+      b = dialogue.lines[i + 1];
+    assert.ok(b.words[0].start - a.words.at(-1)!.end >= 0.2, a.id);
+  }
+  assert.ok(e.stay < 5 && e.internship < 7);
+  assert.equal(dialogue.lines.at(-1)!.text, "Did it work?");
+  assert.ok(edit.duration - dialogue.lines.at(-1)!.words.at(-1)!.end > 2);
+  assert.ok(plan.continuity.mumDoesNotKnowSwap);
+  assert.ok(plan.continuity.noSwapBackInThisPart);
+});
+
+test("Part 4 actions finish without looping and all frames belong to one shot", () => {
+  for (const [start, end] of [
+    [e.talent, e.partner],
+    [e.worked, e.reaction],
+  ]) {
+    assert.ok(end - start >= 1.6);
+    assert.equal(nativeFrame(start, start), 0);
+    assert.equal(nativeFrame(start + 1.6, start), 15);
+    assert.equal(nativeFrame(start + 5, start), 15);
+  }
+  for (const a of Object.values(animations)) {
+    assert.deepEqual(a.metadata.clipping, []);
+    assert.ok(existsSync("public/" + a.file));
+  }
+  for (let f = 0; f < Math.round(edit.duration * edit.fps); f++) {
+    const t = f / edit.fps;
+    assert.equal(
+      edit.shots.filter(
+        (s) => t + 1e-7 >= s.start && t < s.start + s.duration - 1e-7,
+      ).length,
+      1,
+    );
+    const s = shotAt(t),
+      c = cameraForShot(s.id, t, s.start);
+    assert.ok(
+      c.position.every(Number.isFinite) && c.target.every(Number.isFinite),
+    );
+  }
+});
+
+test("the opening has visible motion and physical contacts share sound timing", () => {
+  assert.ok(drop(0, e.officeHit) > drop(1 / edit.fps, e.officeHit));
+  assert.equal(drop(e.officeHit, e.officeHit), 0);
+  for (const [name, t] of [
+    ["office-impact", e.officeHit],
+    ["report-impact", e.reportHit],
+    ["report-open", e.reportOpen],
+    ["expense-receipt-turn", e.expense],
+  ] as const)
+    assert.equal(audio.find((a) => a.id === name)!.start, t);
+  assert.equal(plan.music.constant, true);
+  assert.equal(plan.music.gainDb, -11.85);
+});

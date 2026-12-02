@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "renderer": "remotion",
+  "hook": "none",
+  "world": "start-task",
+  "pixelArt": "rpg",
+  "closingFade": false,
+  "id": "start-the-task",
+  "title": "How to Start the Thing You Keep Avoiding",
+  "number": 25,
+  "shadowLeadSeconds": 0,
+  "premise": "How to Start the Thing You Keep Avoiding",
+  "fiction": false,
+  "duration": 28.983333333333334,
+  "aspectRatio": "9:16",
+  "fps": 60,
+  "cast": [
+    "miko"
+  ],
+  "audio": {
+    "narration": "episodes/start-the-task/narration.wav",
+    "music": "episodes/start-the-task/music.wav",
+    "effects": "episodes/start-the-task/effects.wav",
+    "narrationOffset": 0,
+    "narrationTrimStart": 0,
+    "narrationTail": 1.163333333333334,
+    "pauses": []
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "duration": 4.16,
+      "set": "study-desk",
+      "action": "reveal",
+      "anchor": "You've cleaned your desk. Made coffee. Still haven't started.",
+      "label": "hook",
+      "timeOfDay": "evening"
+    },
+    {
+      "id": "goal",
+      "start": 4.16,
+      "duration": 4.260000000000002,
+      "set": "study-desk",
+      "action": "reveal",
+      "anchor": "The plan is, 'Finish the project.' Give it a starting point.",
+      "label": "goal",
+      "timeOfDay": "evening"
+    },
+    {
+      "id": "research",
+      "start": 8.420000000000002,
+      "duration": 4.8199999999999985,
+      "set": "study-graphics",
+      "action": "reveal",
+      "anchor": "In experiments, people delayed a task less when they thought about it concretely.",
+      "label": "research",
+      "timeOfDay": "evening"
+    },
+    {
+      "id": "change",
+      "start": 13.24,
+      "duration": 1.6800000000000015,
+      "set": "study-graphics",
+      "action": "reveal",
+      "anchor": "So change the instruction.",
+      "label": "change",
+      "timeOfDay": "evening"
+    },
+    {
+      "id": "open",
+      "start": 14.920000000000002,
+      "duration": 1.0,
+      "set": "study-graphics",
+      "action": "reveal",
+      "anchor": "Open the file.",
+      "label": "open",
+      "timeOfDay": "evening"
+    },
+    {
+      "id": "write",
+      "start": 15.920000000000002,
+      "duration": 1.9399999999999977,
+      "set": "study-graphics",
+      "action": "reveal",
+      "anchor": "Write one rough sentence.",
+      "label": "write",
+      "timeOfDay": "evening"
+    },
+    {
+      "id": "try",
+      "start": 17.86,
+      "duration": 1.860000000000003,
+      "set": "study-graphics",
+      "action": "reveal",
+      "anchor": "Try it with something you're avoiding.",
+      "label": "try",
+      "timeOfDay": "evening"
+    },
+    {
+      "id": "next",
+      "start": 19.720000000000002,
+      "duration": 2.84,
+      "set": "study-graphics",
+      "action": "reveal",
+      "anchor": "Name the next action you can actually take.",
+      "label": "next",
+      "timeOfDay": "evening"
+    },
+    {
+      "id": "mine",
+      "start": 22.560000000000002,
+      "duration": 2.3999999999999986,
+      "set": "study-desk",
+      "action": "reveal",
+      "anchor": "For me, that was writing the first line.",
+      "label": "mine",
+      "timeOfDay": "evening"
+    },
+    {
+      "id": "done",
+      "start": 24.96,
+      "duration": 1.9800000000000004,
+      "set": "study-desk",
+      "action": "reveal",
+      "anchor": "There. One sentence.",
+      "label": "done",
+      "timeOfDay": "evening"
+    },
+    {
+      "id": "coffee",
+      "start": 26.94,
+      "duration": 2.043333333333333,
+      "set": "study-desk",
+      "action": "reveal",
+      "anchor": "Three coffees.",
+      "label": "coffee",
+      "timeOfDay": "evening"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "line": "profile",
+    "speaker": "alex",
+    "source": "public/episodes/human-in-the-loop/source-alex-take-1.mp3",
+    "sourceStart": 0.065,
+    "sourceEnd": 2.045,
+    "outputStart": 0,
+    "outputEnd": 1.98,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "tasks",
+    "speaker": "opus",
+    "source": "public/episodes/human-in-the-loop/source-opus-take-1.mp3",
+    "sourceStart": 0.025,
+    "sourceEnd": 1.81,
+    "outputStart": 2.11,
+    "outputEnd": 3.8949999999999996,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "prompts",
+    "speaker": "alex",
+    "source": "public/episodes/human-in-the-loop/source-alex-take-1.mp3",
+    "sourceStart": 2.456,
+    "sourceEnd": 4.42,
+    "outputStart": 4.115,
+    "outputEnd": 6.079000000000001,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "own",
+    "speaker": "astra",
+    "source": "public/episodes/human-in-the-loop/source-astra-take-1.mp3",
+    "sourceStart": 0.061,
+    "sourceEnd": 1.376,
+    "outputStart": 6.239000000000001,
+    "outputEnd": 7.554,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "supervise",
+    "speaker": "alex",
+    "source": "public/episodes/human-in-the-loop/source-alex-take-1.mp3",
+    "sourceStart": 4.69,
+    "sourceEnd": 6.158,
+    "outputStart": 7.714,
+    "outputEnd": 9.182,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "review",
+    "speaker": "gemini",
+    "source": "public/episodes/human-in-the-loop/source-gemini-take-1.mp3",
+    "sourceStart": 0.025,
+    "sourceEnd": 1.42,
+    "outputStart": 9.322000000000001,
+    "outputEnd": 10.717,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "left",
+    "speaker": "alex",
+    "source": "public/episodes/human-in-the-loop/source-alex-take-1.mp3",
+    "sourceStart": 6.628,
+    "sourceEnd": 8.035,
+    "outputStart": 10.987000000000002,
+    "outputEnd": 12.394000000000002,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "approve",
+    "speaker": "opus",
+    "source": "public/episodes/human-in-the-loop/source-opus-take-1.mp3",
+    "sourceStart": 1.986,
+    "sourceEnd": 3.76,
+    "outputStart": 12.644000000000002,
+    "outputEnd": 14.418000000000003,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  }
+]

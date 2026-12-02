@@ -1,0 +1,102 @@
+.ap-permission-stack {
+  position: absolute;
+  top: 306px;
+  left: 79px;
+  width: 922px;
+  height: 396px;
+}
+
+.ap-permission {
+  inset: 0;
+  display: block;
+  padding: 0 44px;
+  transform-origin: 50% 0;
+}
+
+.ap-permission-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  height: 104px;
+  margin: 0 -44px;
+  padding: 0 44px;
+  border-bottom: 2px solid #e8e4ef;
+  background: #faf8fd;
+  color: #51465e;
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: -0.8px;
+}
+
+.ap-terminal-mark {
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  padding-bottom: 5px;
+  border-radius: 14px;
+  background: #e9e0f2;
+  color: #614683;
+  font: 700 30px / 1 monospace;
+}
+
+.ap-permission-title {
+  margin-top: 42px;
+  color: #252132;
+  font-size: 61px;
+  font-weight: 760;
+  letter-spacing: -2.8px;
+  line-height: 1.13;
+}
+
+.ap-approve {
+  position: absolute;
+  right: 42px;
+  bottom: 40px;
+  display: grid;
+  place-items: center;
+  width: 254px;
+  height: 82px;
+  border-radius: 21px;
+  background: #67478f;
+  box-shadow: inset 0 2px 0 #a989cf75, 0 5px 12px #3e2c562e;
+  color: white;
+  font-size: 37px;
+  font-weight: 740;
+  letter-spacing: -0.8px;
+}
+
+.ap-approved {
+  background: #eee8f5;
+  box-shadow: none;
+  color: #544164;
+}
+
+.ap-approval-pointer {
+  position: absolute;
+  top: 327px;
+  left: 806px;
+  transform-origin: 5px 4px;
+  pointer-events: none;
+}
+
+.ap-approval-pointer svg {
+  position: relative;
+  display: block;
+  fill: #21192b;
+  stroke: white;
+  stroke-width: 4px;
+  stroke-linejoin: round;
+  filter: drop-shadow(0 3px 3px #19112544);
+}
+
+.ap-approval-ring {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  width: 55px;
+  height: 55px;
+  border: 4px solid #c7a7e8;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px #5841743b;
+}

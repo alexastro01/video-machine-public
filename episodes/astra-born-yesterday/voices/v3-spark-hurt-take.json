@@ -1,0 +1,37 @@
+{
+  "provider": "OpenAI",
+  "model": "gpt-live-1",
+  "voiceId": "voice_6afdd1643fa881918f7de7ec65518be3",
+  "voice": "Astra Spark",
+  "sessionId": "live_u2_Elclmp3oMf4Vjn3IhMj7HLxQQ6EGOdB8",
+  "modelReturned": "gpt-live-1",
+  "returnedVoice": {
+    "id": "voice_6afdd1643fa881918f7de7ec65518be3"
+  },
+  "input": "…So I really am the worst.",
+  "direction": "The comment actually stings. Say the admission under your breath, as one intimate thought, with just a small emphasis on really. Keep the consonants clear. About two seconds.",
+  "instructions": "You perform one line of dialogue for a recorded short. You are Astra, a young adult anime heroine with a light soprano speaking register. Keep the high, animated placement of this designed voice on every phrase. A 21-year-old American woman performing the spirited heroine of an English-language anime dub. A distinctly high, light speaking soprano, clear and sweet. Her everyday dialogue sits around D4 to E4, with effortless little leaps above it when she gets worked up. Her sound is focused forward with a light bell-like ring, little chest weight, clear vowel shapes and feather-light consonants. She talks in fast, connected bursts. An objection tumbles out, then suddenly turns into an embarrassed little question. Even when she grows quiet her voice stays up in that airy head register. Expressive, funny, and close to the listener, like talking to a friend. A real actor's changing rhythm and breaths. Speak the supplied script word for word as a spontaneous remark. No introduction, acknowledgments, sound effects or commentary. End the take after this one line. The comment actually stings. Say the admission under your breath, as one intimate thought, with just a small emphasis on really. Keep the consonants clear. About two seconds.",
+  "transcript": "…So I really am the worst.",
+  "createdAt": "2026-11-18T16:26:01.618Z",
+  "secondsCaptured": 4.14,
+  "usage": {
+    "seconds": 3
+  },
+  "events": {
+    "session.started": 1,
+    "session.output_audio.delta": 42,
+    "session.output_transcript.delta": 6,
+    "session.instructions.appended": 1,
+    "session.closed": 1
+  },
+  "sourceFile": "public/episodes/astra-born-yesterday/voices/v3-spark-hurt-raw.wav",
+  "sourceSha256": "7f4e24dfc239ba3073f36e3113b57b8da79d5f4d6b2db3b5dd41e6c03a626029",
+  "selectedFile": "public/episodes/astra-born-yesterday/voices/v3-spark-hurt.wav",
+  "selectedSha256": "d06938d2ad1e443c325ac5eb2d8e9636ca8b4d24acf32fa7349c3abac43ff27b",
+  "sourceWindowSeconds": [
+    1.45,
+    3.13
+  ],
+  "processing": "Lossless PCM trim of leading and trailing silence.",
+  "disclosure": "Astra Spark is an AI-generated voice."
+}

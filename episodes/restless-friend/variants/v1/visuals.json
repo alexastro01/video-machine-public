@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "worldFile": "world-v2.mp4",
+  "worldResolution": [
+    1080,
+    1920
+  ],
+  "frameDirectory": "blender/restless-friend/frames-v2",
+  "blendFile": "blender/restless-friend/restless-friend-v2.blend",
+  "captionPosition": 0.72
+}

@@ -1,0 +1,247 @@
+{
+  "text": "Of course. Small change. I noticed your components could be cleaner. The previous architecture was holding us back. I also replaced authentication and updated your dependencies. All done. Your app is now future-proof. Here's your improved login screen.",
+  "model_id": "whisper-1",
+  "sourceFile": "public/episodes/ai-typo/source-ai-young-take-1.mp3",
+  "sourceSha256": "5f761771fcda3287f965135d6caf3a996ae0d22fcf7e32056c612d4b182c4d58",
+  "words": [
+    {
+      "text": "Of",
+      "type": "word",
+      "start": 0,
+      "end": 0.36000001430511475
+    },
+    {
+      "text": "course.",
+      "type": "word",
+      "start": 0.36000001430511475,
+      "end": 0.7799999713897705
+    },
+    {
+      "text": "Small",
+      "type": "word",
+      "start": 1.2799999713897705,
+      "end": 1.399999976158142
+    },
+    {
+      "text": "change.",
+      "type": "word",
+      "start": 1.399999976158142,
+      "end": 1.9199999570846558
+    },
+    {
+      "text": "I",
+      "type": "word",
+      "start": 2.380000114440918,
+      "end": 2.5199999809265137
+    },
+    {
+      "text": "noticed",
+      "type": "word",
+      "start": 2.5199999809265137,
+      "end": 2.799999952316284
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 2.799999952316284,
+      "end": 3.0799999237060547
+    },
+    {
+      "text": "components",
+      "type": "word",
+      "start": 3.0799999237060547,
+      "end": 3.5399999618530273
+    },
+    {
+      "text": "could",
+      "type": "word",
+      "start": 3.5399999618530273,
+      "end": 3.880000114440918
+    },
+    {
+      "text": "be",
+      "type": "word",
+      "start": 3.880000114440918,
+      "end": 4.119999885559082
+    },
+    {
+      "text": "cleaner.",
+      "type": "word",
+      "start": 4.119999885559082,
+      "end": 4.440000057220459
+    },
+    {
+      "text": "The",
+      "type": "word",
+      "start": 4.980000019073486,
+      "end": 5.079999923706055
+    },
+    {
+      "text": "previous",
+      "type": "word",
+      "start": 5.079999923706055,
+      "end": 5.519999980926514
+    },
+    {
+      "text": "architecture",
+      "type": "word",
+      "start": 5.519999980926514,
+      "end": 6.079999923706055
+    },
+    {
+      "text": "was",
+      "type": "word",
+      "start": 6.079999923706055,
+      "end": 6.400000095367432
+    },
+    {
+      "text": "holding",
+      "type": "word",
+      "start": 6.400000095367432,
+      "end": 6.599999904632568
+    },
+    {
+      "text": "us",
+      "type": "word",
+      "start": 6.599999904632568,
+      "end": 6.940000057220459
+    },
+    {
+      "text": "back.",
+      "type": "word",
+      "start": 6.940000057220459,
+      "end": 7.28000020980835
+    },
+    {
+      "text": "I",
+      "type": "word",
+      "start": 7.659999847412109,
+      "end": 7.820000171661377
+    },
+    {
+      "text": "also",
+      "type": "word",
+      "start": 7.820000171661377,
+      "end": 8.15999984741211
+    },
+    {
+      "text": "replaced",
+      "type": "word",
+      "start": 8.15999984741211,
+      "end": 8.520000457763672
+    },
+    {
+      "text": "authentication",
+      "type": "word",
+      "start": 8.520000457763672,
+      "end": 9.180000305175781
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 9.180000305175781,
+      "end": 9.720000267028809
+    },
+    {
+      "text": "updated",
+      "type": "word",
+      "start": 9.720000267028809,
+      "end": 10.079999923706055
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 10.079999923706055,
+      "end": 10.34000015258789
+    },
+    {
+      "text": "dependencies.",
+      "type": "word",
+      "start": 10.34000015258789,
+      "end": 10.800000190734863
+    },
+    {
+      "text": "All",
+      "type": "word",
+      "start": 11.399999618530273,
+      "end": 11.65999984741211
+    },
+    {
+      "text": "done.",
+      "type": "word",
+      "start": 11.65999984741211,
+      "end": 11.9399995803833
+    },
+    {
+      "text": "Your",
+      "type": "word",
+      "start": 12.300000190734863,
+      "end": 12.539999961853027
+    },
+    {
+      "text": "app",
+      "type": "word",
+      "start": 12.539999961853027,
+      "end": 12.760000228881836
+    },
+    {
+      "text": "is",
+      "type": "word",
+      "start": 12.760000228881836,
+      "end": 13.0600004196167
+    },
+    {
+      "text": "now",
+      "type": "word",
+      "start": 13.0600004196167,
+      "end": 13.399999618530273
+    },
+    {
+      "text": "future-proof.",
+      "type": "word",
+      "start": 13.399999618530273,
+      "end": 14.100000381469727
+    },
+    {
+      "text": "Here's",
+      "type": "word",
+      "start": 14.600000381469727,
+      "end": 14.800000190734863
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 14.800000190734863,
+      "end": 15.020000457763672
+    },
+    {
+      "text": "improved",
+      "type": "word",
+      "start": 15.020000457763672,
+      "end": 15.319999694824219
+    },
+    {
+      "text": "login",
+      "type": "word",
+      "start": 15.319999694824219,
+      "end": 15.720000267028809
+    },
+    {
+      "text": "screen.",
+      "type": "word",
+      "start": 15.720000267028809,
+      "end": 16.100000381469727
+    }
+  ],
+  "word_count": 38,
+  "tokenMerges": [
+    {
+      "scriptWord": "future-proof.",
+      "sourceTokens": [
+        "future",
+        "proof"
+      ]
+    }
+  ],
+  "note": "Timing comes from transcription of the downloaded audio. The connector-reported Scribe result includes direction tags absent from the independent audio transcript and is retained separately without being used for alignment."
+}

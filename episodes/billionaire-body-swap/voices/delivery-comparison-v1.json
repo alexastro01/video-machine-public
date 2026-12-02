@@ -1,0 +1,12 @@
+{
+  "expectedWords": 59,
+  "recognizedWords": 59,
+  "mismatches": [],
+  "medianWordStartDifferenceSeconds": 0.0233322370605471,
+  "maximumWordStartDifferenceSeconds": 0.5366672288818357,
+  "recognitionNormalizations": [
+    "Mom/Mum",
+    "fourteen/14"
+  ],
+  "audioAuditioned": false
+}

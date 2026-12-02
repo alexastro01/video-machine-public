@@ -1,0 +1,183 @@
+{
+  "width": 2048,
+  "height": 2048,
+  "columns": 2,
+  "rows": 2,
+  "cellWidth": 1024,
+  "cellHeight": 1024,
+  "crop": {
+    "x": 193,
+    "y": 51,
+    "width": 515,
+    "height": 908
+  },
+  "poses": {
+    "idle": 0,
+    "seated-curious": 1,
+    "seated-smile": 2,
+    "gesture": 3
+  },
+  "cells": [
+    {
+      "left": 361,
+      "top": 53,
+      "right": 705,
+      "bottom": 956,
+      "originX": 0,
+      "originY": 0,
+      "pixels": 207874
+    },
+    {
+      "left": 269,
+      "top": 198,
+      "right": 617,
+      "bottom": 956,
+      "originX": 1024,
+      "originY": 0,
+      "pixels": 176652
+    },
+    {
+      "left": 195,
+      "top": 206,
+      "right": 616,
+      "bottom": 956,
+      "originX": 0,
+      "originY": 1024,
+      "pixels": 182934
+    },
+    {
+      "left": 257,
+      "top": 72,
+      "right": 701,
+      "bottom": 956,
+      "originX": 1024,
+      "originY": 1024,
+      "pixels": 202965
+    }
+  ],
+  "horizontalPivotCellX": 512,
+  "footBaselineMethod": "Packed opaque foot baseline at cell y=957, fixed lower-body horizontal pivot at cell x=512. Preserve native pose scale.",
+  "individualPoses": [
+    {
+      "id": "idle",
+      "index": 0,
+      "file": "pixel/cast/bus-girl-idle-v1.png",
+      "size": [
+        385,
+        944
+      ],
+      "sourceCellCrop": [
+        341,
+        33,
+        726,
+        977
+      ],
+      "pivot": [
+        171,
+        924
+      ],
+      "cellFootBaseline": 957,
+      "opaqueBounds": {
+        "left": 361,
+        "top": 53,
+        "right": 705,
+        "bottom": 956,
+        "originX": 0,
+        "originY": 0,
+        "pixels": 207874
+      },
+      "completeSilhouette": true
+    },
+    {
+      "id": "seated-curious",
+      "index": 1,
+      "file": "pixel/cast/bus-girl-seated-curious-v1.png",
+      "size": [
+        389,
+        799
+      ],
+      "sourceCellCrop": [
+        249,
+        178,
+        638,
+        977
+      ],
+      "pivot": [
+        263,
+        779
+      ],
+      "cellFootBaseline": 957,
+      "opaqueBounds": {
+        "left": 269,
+        "top": 198,
+        "right": 617,
+        "bottom": 956,
+        "originX": 1024,
+        "originY": 0,
+        "pixels": 176652
+      },
+      "completeSilhouette": true
+    },
+    {
+      "id": "seated-smile",
+      "index": 2,
+      "file": "pixel/cast/bus-girl-seated-smile-v1.png",
+      "size": [
+        462,
+        791
+      ],
+      "sourceCellCrop": [
+        175,
+        186,
+        637,
+        977
+      ],
+      "pivot": [
+        337,
+        771
+      ],
+      "cellFootBaseline": 957,
+      "opaqueBounds": {
+        "left": 195,
+        "top": 206,
+        "right": 616,
+        "bottom": 956,
+        "originX": 0,
+        "originY": 1024,
+        "pixels": 182934
+      },
+      "completeSilhouette": true
+    },
+    {
+      "id": "gesture",
+      "index": 3,
+      "file": "pixel/cast/bus-girl-gesture-v1.png",
+      "size": [
+        485,
+        925
+      ],
+      "sourceCellCrop": [
+        237,
+        52,
+        722,
+        977
+      ],
+      "pivot": [
+        275,
+        905
+      ],
+      "cellFootBaseline": 957,
+      "opaqueBounds": {
+        "left": 257,
+        "top": 72,
+        "right": 701,
+        "bottom": 956,
+        "originX": 1024,
+        "originY": 1024,
+        "pixels": 202965
+      },
+      "completeSilhouette": true
+    }
+  ],
+  "matteNote": "Original source colors and opaque alpha restored inside an eroded silhouette mask; soft despill retained only near boundaries. This avoids purple fabric being desaturated or made translucent."
+}

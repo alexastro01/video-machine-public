@@ -1,0 +1,693 @@
+{
+  "id": "happens-for-a-reason",
+  "title": "Does Everything Really Happen for a Reason?",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 26.5,
+  "frames": 795,
+  "narrationSpeed": 1.1,
+  "revision": 3,
+  "openingQuestion": false,
+  "events": {
+    "witchAppear": 2.4792291666666664,
+    "wand": 7.475979166666667,
+    "bookAppear": 8.175979166666666,
+    "bookOpen": 8.405979166666667,
+    "empty": 8.705979166666667,
+    "brain": 12.524288,
+    "cloud": 13.704288,
+    "face": 14.229742000000002,
+    "connections": 15.506105999999999,
+    "noPattern": 16.863379,
+    "bus": 20.360020833333333,
+    "girlSmile": 20.410020833333334,
+    "eyeRoll": 24.139895833333334,
+    "loop": 26.32
+  },
+  "lines": [
+    {
+      "id": "missed-bus",
+      "speaker": "miko",
+      "text": "Why does this ALWAYS happen to ME?!",
+      "afterPause": 0.25,
+      "start": 0.0,
+      "end": 2.4092291666666665,
+      "duration": 2.4092291666666665,
+      "words": [
+        {
+          "text": "Why",
+          "start": 0.0,
+          "end": 0.188314,
+          "speaker": "miko",
+          "line": "missed-bus"
+        },
+        {
+          "text": "does",
+          "start": 0.188314,
+          "end": 0.406496,
+          "speaker": "miko",
+          "line": "missed-bus"
+        },
+        {
+          "text": "this",
+          "start": 0.406496,
+          "end": 0.679223,
+          "speaker": "miko",
+          "line": "missed-bus"
+        },
+        {
+          "text": "ALWAYS",
+          "start": 0.770133,
+          "end": 1.151951,
+          "speaker": "miko",
+          "line": "missed-bus"
+        },
+        {
+          "text": "happen",
+          "start": 1.151951,
+          "end": 1.533769,
+          "speaker": "miko",
+          "line": "missed-bus"
+        },
+        {
+          "text": "to",
+          "start": 1.551951,
+          "end": 1.788314,
+          "speaker": "miko",
+          "line": "missed-bus"
+        },
+        {
+          "text": "ME?!",
+          "start": 1.788314,
+          "end": 2.151951,
+          "speaker": "miko",
+          "line": "missed-bus"
+        }
+      ]
+    },
+    {
+      "id": "fate",
+      "speaker": "witch",
+      "text": "Because everything happens for a reason\u2026",
+      "afterPause": 0.15,
+      "start": 2.6592291666666665,
+      "end": 6.062374999999999,
+      "duration": 3.4031458333333333,
+      "words": [
+        {
+          "text": "Because",
+          "start": 2.659229,
+          "end": 3.131956,
+          "speaker": "witch",
+          "line": "fate"
+        },
+        {
+          "text": "everything",
+          "start": 3.131956,
+          "end": 3.859229,
+          "speaker": "witch",
+          "line": "fate"
+        },
+        {
+          "text": "happens",
+          "start": 3.859229,
+          "end": 4.56832,
+          "speaker": "witch",
+          "line": "fate"
+        },
+        {
+          "text": "for",
+          "start": 4.56832,
+          "end": 5.150138,
+          "speaker": "witch",
+          "line": "fate"
+        },
+        {
+          "text": "a",
+          "start": 5.150138,
+          "end": 5.459229,
+          "speaker": "witch",
+          "line": "fate"
+        },
+        {
+          "text": "reason\u2026",
+          "start": 5.459229,
+          "end": 5.822866,
+          "speaker": "witch",
+          "line": "fate"
+        }
+      ]
+    },
+    {
+      "id": "hope",
+      "speaker": "miko",
+      "text": "Really?! So what's the reason?",
+      "afterPause": 1.35,
+      "start": 6.212375,
+      "end": 8.325979166666666,
+      "duration": 2.1136041666666667,
+      "words": [
+        {
+          "text": "Really?!",
+          "start": 6.255803,
+          "end": 6.583076,
+          "speaker": "miko",
+          "line": "hope"
+        },
+        {
+          "text": "So",
+          "start": 7.183076,
+          "end": 7.32853,
+          "speaker": "miko",
+          "line": "hope"
+        },
+        {
+          "text": "what's",
+          "start": 7.32853,
+          "end": 7.601258,
+          "speaker": "miko",
+          "line": "hope"
+        },
+        {
+          "text": "the",
+          "start": 7.619439,
+          "end": 7.72853,
+          "speaker": "miko",
+          "line": "hope"
+        },
+        {
+          "text": "reason?",
+          "start": 7.72853,
+          "end": 8.001258,
+          "speaker": "miko",
+          "line": "hope"
+        }
+      ]
+    },
+    {
+      "id": "empty",
+      "speaker": "miko",
+      "text": "Excuse me?",
+      "afterPause": 0.3,
+      "start": 9.675979166666666,
+      "end": 10.406729166666667,
+      "duration": 0.73075,
+      "words": [
+        {
+          "text": "Excuse",
+          "start": 9.75918,
+          "end": 10.122816,
+          "speaker": "miko",
+          "line": "empty"
+        },
+        {
+          "text": "me?",
+          "start": 10.122816,
+          "end": 10.286453,
+          "speaker": "miko",
+          "line": "empty"
+        }
+      ]
+    },
+    {
+      "id": "afterwards",
+      "speaker": "witch",
+      "text": "You write the reason yourself.",
+      "afterPause": 0.06,
+      "start": 10.706729166666666,
+      "end": 12.18175,
+      "duration": 1.4750208333333332,
+      "words": [
+        {
+          "text": "You",
+          "start": 10.706729,
+          "end": 10.829778,
+          "speaker": "witch",
+          "line": "afterwards"
+        },
+        {
+          "text": "write",
+          "start": 10.829778,
+          "end": 10.993415,
+          "speaker": "witch",
+          "line": "afterwards"
+        },
+        {
+          "text": "the",
+          "start": 10.993415,
+          "end": 11.138869,
+          "speaker": "witch",
+          "line": "afterwards"
+        },
+        {
+          "text": "reason",
+          "start": 11.138869,
+          "end": 11.375233,
+          "speaker": "witch",
+          "line": "afterwards"
+        },
+        {
+          "text": "yourself.",
+          "start": 11.375233,
+          "end": 11.811597,
+          "speaker": "witch",
+          "line": "afterwards"
+        }
+      ]
+    },
+    {
+      "id": "patterns",
+      "speaker": "witch",
+      "text": "After all, your brain sees faces in clouds. It finds patterns even when there aren't any.",
+      "afterPause": 0.25,
+      "start": 12.24175,
+      "end": 17.620104166666668,
+      "duration": 5.378354166666667,
+      "words": [
+        {
+          "text": "After",
+          "start": 12.604288,
+          "end": 12.804288,
+          "speaker": "witch",
+          "line": "patterns"
+        },
+        {
+          "text": "all,",
+          "start": 12.804288,
+          "end": 13.02247,
+          "speaker": "witch",
+          "line": "patterns"
+        },
+        {
+          "text": "your",
+          "start": 13.331561,
+          "end": 13.367924,
+          "speaker": "witch",
+          "line": "patterns"
+        },
+        {
+          "text": "brain",
+          "start": 13.367924,
+          "end": 13.586106,
+          "speaker": "witch",
+          "line": "patterns"
+        },
+        {
+          "text": "sees",
+          "start": 13.586106,
+          "end": 13.804288,
+          "speaker": "witch",
+          "line": "patterns"
+        },
+        {
+          "text": "faces",
+          "start": 13.804288,
+          "end": 14.113379,
+          "speaker": "witch",
+          "line": "patterns"
+        },
+        {
+          "text": "in",
+          "start": 14.113379,
+          "end": 14.349742,
+          "speaker": "witch",
+          "line": "patterns"
+        },
+        {
+          "text": "clouds.",
+          "start": 14.349742,
+          "end": 14.677015,
+          "speaker": "witch",
+          "line": "patterns"
+        },
+        {
+          "text": "It",
+          "start": 15.22247,
+          "end": 15.313379,
+          "speaker": "witch",
+          "line": "patterns"
+        },
+        {
+          "text": "finds",
+          "start": 15.313379,
+          "end": 15.586106,
+          "speaker": "witch",
+          "line": "patterns"
+        },
+        {
+          "text": "patterns",
+          "start": 15.586106,
+          "end": 16.095197,
+          "speaker": "witch",
+          "line": "patterns"
+        },
+        {
+          "text": "even",
+          "start": 16.313379,
+          "end": 16.567924,
+          "speaker": "witch",
+          "line": "patterns"
+        },
+        {
+          "text": "when",
+          "start": 16.567924,
+          "end": 16.767924,
+          "speaker": "witch",
+          "line": "patterns"
+        },
+        {
+          "text": "there",
+          "start": 16.767924,
+          "end": 16.913379,
+          "speaker": "witch",
+          "line": "patterns"
+        },
+        {
+          "text": "aren't",
+          "start": 16.913379,
+          "end": 17.240652,
+          "speaker": "witch",
+          "line": "patterns"
+        },
+        {
+          "text": "any.",
+          "start": 17.240652,
+          "end": 17.367924,
+          "speaker": "witch",
+          "line": "patterns"
+        }
+      ]
+    },
+    {
+      "id": "even-me",
+      "speaker": "miko",
+      "text": "Even me?",
+      "afterPause": 0.15,
+      "start": 17.870104166666668,
+      "end": 18.600020833333335,
+      "duration": 0.7299166666666667,
+      "words": [
+        {
+          "text": "Even",
+          "start": 17.880369,
+          "end": 18.080369,
+          "speaker": "miko",
+          "line": "even-me"
+        },
+        {
+          "text": "me?",
+          "start": 18.080369,
+          "end": 18.425824,
+          "speaker": "miko",
+          "line": "even-me"
+        }
+      ]
+    },
+    {
+      "id": "everyone",
+      "speaker": "witch",
+      "text": "Even people who don't believe in fate.",
+      "afterPause": 0.95,
+      "start": 18.750020833333334,
+      "end": 20.320020833333334,
+      "duration": 1.57,
+      "words": [
+        {
+          "text": "Even",
+          "start": 18.750021,
+          "end": 18.959301,
+          "speaker": "witch",
+          "line": "everyone"
+        },
+        {
+          "text": "people",
+          "start": 18.959301,
+          "end": 19.25021,
+          "speaker": "witch",
+          "line": "everyone"
+        },
+        {
+          "text": "who",
+          "start": 19.25021,
+          "end": 19.413847,
+          "speaker": "witch",
+          "line": "everyone"
+        },
+        {
+          "text": "don't",
+          "start": 19.413847,
+          "end": 19.632028,
+          "speaker": "witch",
+          "line": "everyone"
+        },
+        {
+          "text": "believe",
+          "start": 19.632028,
+          "end": 19.813847,
+          "speaker": "witch",
+          "line": "everyone"
+        },
+        {
+          "text": "in",
+          "start": 19.813847,
+          "end": 20.013847,
+          "speaker": "witch",
+          "line": "everyone"
+        },
+        {
+          "text": "fate.",
+          "start": 20.013847,
+          "end": 20.232028,
+          "speaker": "witch",
+          "line": "everyone"
+        }
+      ]
+    },
+    {
+      "id": "girl",
+      "speaker": "miko",
+      "text": "Okay\u2026 so THAT was the reason.",
+      "afterPause": 0.24,
+      "start": 21.270020833333334,
+      "end": 23.759895833333335,
+      "duration": 2.489875,
+      "words": [
+        {
+          "text": "Okay\u2026",
+          "start": 21.53629,
+          "end": 21.681744,
+          "speaker": "miko",
+          "line": "girl"
+        },
+        {
+          "text": "so",
+          "start": 22.227199,
+          "end": 22.390835,
+          "speaker": "miko",
+          "line": "girl"
+        },
+        {
+          "text": "THAT",
+          "start": 22.390835,
+          "end": 22.772653,
+          "speaker": "miko",
+          "line": "girl"
+        },
+        {
+          "text": "was",
+          "start": 22.772653,
+          "end": 23.099926,
+          "speaker": "miko",
+          "line": "girl"
+        },
+        {
+          "text": "the",
+          "start": 23.099926,
+          "end": 23.299926,
+          "speaker": "miko",
+          "line": "girl"
+        },
+        {
+          "text": "reason.",
+          "start": 23.299926,
+          "end": 23.499926,
+          "speaker": "miko",
+          "line": "girl"
+        }
+      ]
+    },
+    {
+      "id": "tag",
+      "speaker": "miko",
+      "text": "Tag someone who always says this.",
+      "afterPause": 0.65,
+      "start": 23.999895833333333,
+      "end": 25.848916666666668,
+      "duration": 1.8490208333333333,
+      "words": [
+        {
+          "text": "Tag",
+          "start": 24.360786,
+          "end": 24.433513,
+          "speaker": "miko",
+          "line": "tag"
+        },
+        {
+          "text": "someone",
+          "start": 24.433513,
+          "end": 24.706241,
+          "speaker": "miko",
+          "line": "tag"
+        },
+        {
+          "text": "who",
+          "start": 24.706241,
+          "end": 24.888059,
+          "speaker": "miko",
+          "line": "tag"
+        },
+        {
+          "text": "always",
+          "start": 24.888059,
+          "end": 25.269877,
+          "speaker": "miko",
+          "line": "tag"
+        },
+        {
+          "text": "says",
+          "start": 25.269877,
+          "end": 25.524422,
+          "speaker": "miko",
+          "line": "tag"
+        },
+        {
+          "text": "this.",
+          "start": 25.524422,
+          "end": 25.615331,
+          "speaker": "miko",
+          "line": "tag"
+        }
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "missed-bus",
+      "start": 0,
+      "duration": 2.6333333333333333,
+      "set": "fate-street",
+      "action": "stop",
+      "anchor": "Why does this",
+      "description": "A bus sweeps away through rain; Miko reaches after it."
+    },
+    {
+      "id": "witch",
+      "start": 2.6333333333333333,
+      "duration": 3.5333333333333337,
+      "set": "fate-street",
+      "action": "reveal",
+      "anchor": "Because everything",
+      "description": "Smoke gathers beside Miko and reveals the witch."
+    },
+    {
+      "id": "hope",
+      "start": 6.166666666666667,
+      "duration": 2.0333333333333323,
+      "set": "fate-street",
+      "action": "puzzle",
+      "anchor": "Really",
+      "description": "Miko leans toward the witch with a hopeful expression."
+    },
+    {
+      "id": "empty-book",
+      "start": 8.2,
+      "duration": 1.4333333333333336,
+      "set": "fate-book",
+      "action": "archive",
+      "anchor": "reason",
+      "description": "The book enters, opens and reveals two completely blank pages."
+    },
+    {
+      "id": "excuse",
+      "start": 9.633333333333333,
+      "duration": 1.0333333333333332,
+      "set": "fate-street",
+      "action": "puzzle",
+      "anchor": "Excuse me",
+      "description": "Close reaction to the empty book, with the witch beside it."
+    },
+    {
+      "id": "answer",
+      "start": 10.666666666666666,
+      "duration": 1.8666666666666671,
+      "set": "fate-street",
+      "action": "reveal",
+      "anchor": "You write",
+      "description": "The witch presents the empty book to Miko."
+    },
+    {
+      "id": "brain",
+      "start": 12.533333333333333,
+      "duration": 1.166666666666666,
+      "set": "fate-mind",
+      "action": "scan",
+      "anchor": "After all",
+      "description": "The book folds inward and gives way to a glowing brain as the explanation continues."
+    },
+    {
+      "id": "clouds",
+      "start": 13.7,
+      "duration": 1.4666666666666668,
+      "set": "fate-clouds",
+      "action": "specimen",
+      "anchor": "faces",
+      "description": "A natural cloud drifts past; a brief profile trace suggests a face, then fades."
+    },
+    {
+      "id": "patterns",
+      "start": 15.166666666666666,
+      "duration": 2.666666666666666,
+      "set": "fate-clouds",
+      "action": "scan",
+      "anchor": "It finds",
+      "description": "Dots briefly connect like a constellation; the lines release back into unrelated points."
+    },
+    {
+      "id": "even-me",
+      "start": 17.833333333333332,
+      "duration": 0.9000000000000021,
+      "set": "fate-street",
+      "action": "puzzle",
+      "anchor": "Even me",
+      "description": "Miko questions the explanation, looking directly toward the witch."
+    },
+    {
+      "id": "everyone",
+      "start": 18.733333333333334,
+      "duration": 1.6333333333333329,
+      "set": "fate-street",
+      "action": "reveal",
+      "anchor": "Even people",
+      "description": "The witch gives a calm answer and a knowing glance."
+    },
+    {
+      "id": "bus",
+      "start": 20.366666666666667,
+      "duration": 3.599999999999998,
+      "set": "fate-bus",
+      "action": "meet",
+      "anchor": "Okay",
+      "description": "Warm bus interior; the girl turns and smiles before Miko draws his conclusion."
+    },
+    {
+      "id": "eye-roll",
+      "start": 23.966666666666665,
+      "duration": 2.533333333333335,
+      "set": "fate-bus",
+      "action": "turn",
+      "anchor": "Tag someone",
+      "description": "The witch rolls her eyes through the window; a passing bus wipe returns to the opening."
+    }
+  ]
+}

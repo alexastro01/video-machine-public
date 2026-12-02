@@ -1,0 +1,719 @@
+{
+  "opening": [
+    {
+      "anchor": "In the last",
+      "kind": "hero",
+      "hero": "bedroom",
+      "offset": 0,
+      "set": "bedroom",
+      "description": "Phone vibrates as Miko wakes; the camera reveals the warm room."
+    },
+    {
+      "anchor": "eight inventions",
+      "kind": "invention-montage",
+      "set": "bedroom",
+      "description": "A library, map, camera and chat cursor emerge from the lit phone."
+    },
+    {
+      "anchor": "You've probably",
+      "kind": "daily",
+      "bg": "bedroom",
+      "pose": "home-1",
+      "set": "bedroom",
+      "description": "Miko checks the phone; four familiar app functions respond."
+    },
+    {
+      "anchor": "And number one",
+      "kind": "chat-tease",
+      "bg": "ai-desk",
+      "pose": "home-2",
+      "description": "A cursor starts writing before the countdown reveals the final invention."
+    },
+    {
+      "anchor": "Let's count",
+      "kind": "book",
+      "bg": "library",
+      "native": "book",
+      "set": "library",
+      "description": "A heavy book drops into Miko’s hands and leads into the library."
+    }
+  ],
+  "wikipedia": [
+    {
+      "anchor": "Before 2001",
+      "kind": "book",
+      "bg": "library",
+      "native": "book",
+      "set": "library"
+    },
+    {
+      "anchor": "or a 32-volume",
+      "kind": "photo",
+      "photos": [
+        "encyclopedia"
+      ],
+      "number": "32",
+      "unit": "VOLUMES",
+      "set": "library"
+    },
+    {
+      "anchor": "Then on January",
+      "kind": "wiki-build",
+      "bg": "library",
+      "date": "15 JAN 2001",
+      "set": "library"
+    },
+    {
+      "anchor": "Jimmy Wales",
+      "kind": "photo-pair",
+      "photos": [
+        "jimmy-wales",
+        "larry-sanger"
+      ],
+      "names": [
+        "Jimmy Wales",
+        "Larry Sanger"
+      ],
+      "set": "library"
+    },
+    {
+      "anchor": "a website",
+      "kind": "wiki-build",
+      "bg": "library",
+      "set": "library"
+    },
+    {
+      "anchor": "Literally anyone",
+      "kind": "wiki-edit",
+      "bg": "library",
+      "pose": "learning-2",
+      "set": "library"
+    },
+    {
+      "anchor": "Everyone thought",
+      "kind": "volunteers",
+      "set": "library"
+    },
+    {
+      "anchor": "Instead volunteers",
+      "kind": "counter",
+      "number": 7,
+      "suffix": " MILLION",
+      "label": "ENGLISH ARTICLES",
+      "bg": "library",
+      "pose": "learning-2",
+      "set": "library"
+    },
+    {
+      "anchor": "for free",
+      "kind": "wiki-read",
+      "bg": "library",
+      "pose": "learning-2",
+      "set": "library"
+    },
+    {
+      "anchor": "In 2012",
+      "kind": "photo",
+      "photos": [
+        "encyclopedia"
+      ],
+      "number": "2012",
+      "unit": "PRINT ENDS",
+      "set": "library"
+    },
+    {
+      "anchor": "Every school project",
+      "kind": "school",
+      "bg": "creator-workshop",
+      "pose": "learning-2",
+      "set": "library"
+    },
+    {
+      "anchor": "every 3am",
+      "kind": "rabbit-hole",
+      "bg": "social-train",
+      "pose": "travel-1",
+      "set": "library"
+    },
+    {
+      "anchor": "But knowing",
+      "kind": "map-paper",
+      "bg": "car-interior",
+      "pose": "travel-2",
+      "set": "map"
+    }
+  ],
+  "uber": [
+    {
+      "anchor": "The story goes",
+      "kind": "hail",
+      "bg": "paris",
+      "pose": "travel-0",
+      "set": "street"
+    },
+    {
+      "anchor": "couldn't get a taxi",
+      "kind": "taxi-pass",
+      "bg": "paris",
+      "pose": "travel-0",
+      "set": "street"
+    },
+    {
+      "anchor": "So he thought",
+      "kind": "ride-phone",
+      "bg": "paris",
+      "pose": "travel-1",
+      "set": "street"
+    },
+    {
+      "anchor": "In 2010",
+      "kind": "street",
+      "bg": "san-francisco",
+      "pose": "travel-1",
+      "set": "street",
+      "year": "2010"
+    },
+    {
+      "anchor": "You tap",
+      "kind": "ride-map",
+      "set": "map"
+    },
+    {
+      "anchor": "Later came",
+      "kind": "fare",
+      "bg": "san-francisco",
+      "pose": "travel-1",
+      "set": "street"
+    },
+    {
+      "anchor": "One of the biggest",
+      "kind": "fleet",
+      "set": "street"
+    },
+    {
+      "anchor": "Drivers and fleet",
+      "kind": "fleet",
+      "set": "street",
+      "owners": true
+    },
+    {
+      "anchor": "And the same",
+      "kind": "delivery",
+      "bg": "san-francisco",
+      "pose": "travel-3",
+      "set": "street"
+    },
+    {
+      "anchor": "I'll just order",
+      "kind": "delivery",
+      "bg": "paris",
+      "pose": "travel-3",
+      "set": "street",
+      "close": true
+    },
+    {
+      "anchor": "But how did",
+      "kind": "location",
+      "set": "map"
+    }
+  ],
+  "maps": [
+    {
+      "anchor": "Before 2005",
+      "kind": "map-paper",
+      "bg": "car-interior",
+      "pose": "travel-2",
+      "set": "map"
+    },
+    {
+      "anchor": "Paper maps",
+      "kind": "map-paper",
+      "bg": "car-interior",
+      "pose": "travel-2",
+      "set": "map",
+      "close": true
+    },
+    {
+      "anchor": "In 2005",
+      "kind": "hero",
+      "hero": "map",
+      "offset": 0,
+      "set": "map"
+    },
+    {
+      "anchor": "Two years later",
+      "kind": "photo",
+      "photos": [
+        "streetview-car"
+      ],
+      "number": "2007",
+      "unit": "STREET VIEW",
+      "set": "map"
+    },
+    {
+      "anchor": "That red traffic",
+      "kind": "traffic",
+      "set": "map"
+    },
+    {
+      "anchor": "It uses information",
+      "kind": "traffic-data",
+      "set": "map"
+    },
+    {
+      "anchor": "possibly including yours",
+      "kind": "location",
+      "pose": "travel-1",
+      "set": "map"
+    },
+    {
+      "anchor": "to estimate how",
+      "kind": "traffic",
+      "set": "map",
+      "close": true
+    },
+    {
+      "anchor": "Over 2 billion",
+      "kind": "counter",
+      "number": 2,
+      "suffix": " BILLION",
+      "label": "MONTHLY MAPS USERS",
+      "set": "map"
+    },
+    {
+      "anchor": "Getting lost became",
+      "kind": "destination",
+      "bg": "san-francisco",
+      "pose": "create-3",
+      "set": "map"
+    },
+    {
+      "anchor": "And while",
+      "kind": "camera",
+      "bg": "zoo",
+      "pose": "create-0",
+      "set": "video"
+    }
+  ],
+  "youtube": [
+    {
+      "anchor": "April 23 2005",
+      "kind": "camera",
+      "bg": "zoo",
+      "pose": "create-0",
+      "set": "video",
+      "year": "2005"
+    },
+    {
+      "anchor": "It's called",
+      "kind": "zoo-player",
+      "bg": "zoo",
+      "set": "video"
+    },
+    {
+      "anchor": "That was the first",
+      "kind": "video-wall",
+      "set": "video"
+    },
+    {
+      "anchor": "A year and a half",
+      "kind": "acquisition",
+      "number": "$1.65",
+      "suffix": " BILLION",
+      "set": "video"
+    },
+    {
+      "anchor": "YouTube has reported",
+      "kind": "uploads",
+      "set": "video"
+    },
+    {
+      "anchor": "You learned to cook",
+      "kind": "cooking",
+      "bg": "creator-workshop",
+      "pose": "home-1",
+      "set": "video"
+    },
+    {
+      "anchor": "fix a bike",
+      "kind": "bike",
+      "bg": "creator-workshop",
+      "pose": "create-2",
+      "set": "video"
+    },
+    {
+      "anchor": "and pass exams",
+      "kind": "exam",
+      "bg": "creator-workshop",
+      "pose": "learning-2",
+      "set": "video"
+    },
+    {
+      "anchor": "You might be watching",
+      "kind": "watching",
+      "bg": "creator-workshop",
+      "pose": "create-3",
+      "set": "video"
+    },
+    {
+      "anchor": "And then someone",
+      "kind": "feed",
+      "bg": "social-train",
+      "pose": "create-1",
+      "set": "social"
+    }
+  ],
+  "tiktok": [
+    {
+      "anchor": "In 2016",
+      "kind": "feed",
+      "bg": "social-train",
+      "pose": "create-1",
+      "set": "social"
+    },
+    {
+      "anchor": "A year later",
+      "kind": "two-apps",
+      "set": "social"
+    },
+    {
+      "anchor": "In 2018",
+      "kind": "app-merge",
+      "set": "social"
+    },
+    {
+      "anchor": "By 2021",
+      "kind": "counter",
+      "number": 1,
+      "suffix": " BILLION",
+      "label": "MONTHLY TIKTOK USERS · 2021",
+      "bg": "social-train",
+      "set": "social"
+    },
+    {
+      "anchor": "TikTok says",
+      "kind": "audience",
+      "set": "social"
+    },
+    {
+      "anchor": "Watching skipping",
+      "kind": "feed-signals",
+      "set": "social"
+    },
+    {
+      "anchor": "That's why",
+      "kind": "reach",
+      "set": "social"
+    },
+    {
+      "anchor": "In 2020",
+      "kind": "shorts",
+      "set": "social"
+    },
+    {
+      "anchor": "Short videos already",
+      "kind": "feed",
+      "bg": "social-train",
+      "pose": "create-1",
+      "set": "social",
+      "close": true
+    },
+    {
+      "anchor": "But everything",
+      "kind": "phone-pocket",
+      "bg": "bedroom",
+      "pose": "home-3",
+      "set": "social"
+    },
+    {
+      "anchor": "Number three",
+      "kind": "cell-dive",
+      "bg": "cell",
+      "pose": "science-1",
+      "set": "lab"
+    }
+  ],
+  "crispr": [
+    {
+      "anchor": "Your DNA",
+      "kind": "genome",
+      "bg": "cell",
+      "pose": "science-0",
+      "set": "lab"
+    },
+    {
+      "anchor": "One wrong letter",
+      "kind": "dna-typo",
+      "set": "lab"
+    },
+    {
+      "anchor": "In 2012",
+      "kind": "photo-pair",
+      "photos": [
+        "doudna",
+        "charpentier"
+      ],
+      "names": [
+        "Jennifer Doudna",
+        "Emmanuelle Charpentier"
+      ],
+      "set": "lab"
+    },
+    {
+      "anchor": "turned a bacterial",
+      "kind": "bacteria",
+      "bg": "cell",
+      "set": "lab"
+    },
+    {
+      "anchor": "A guide finds",
+      "kind": "hero",
+      "hero": "dna",
+      "offset": 0,
+      "set": "lab",
+      "speed": 1
+    },
+    {
+      "anchor": "Cas9 cuts",
+      "kind": "hero",
+      "hero": "dna",
+      "offset": 5,
+      "set": "lab",
+      "speed": 1
+    },
+    {
+      "anchor": "The cell repairs",
+      "kind": "repair",
+      "set": "lab"
+    },
+    {
+      "anchor": "They won",
+      "kind": "nobel",
+      "photos": [
+        "doudna",
+        "charpentier"
+      ],
+      "set": "lab"
+    },
+    {
+      "anchor": "In 2023",
+      "kind": "medicine",
+      "set": "lab"
+    },
+    {
+      "anchor": "It edits blood",
+      "kind": "stem-cells",
+      "set": "lab"
+    },
+    {
+      "anchor": "helping prevent",
+      "kind": "blood-flow",
+      "set": "lab"
+    },
+    {
+      "anchor": "It's a demanding",
+      "kind": "science-care",
+      "bg": "cell",
+      "pose": "science-3",
+      "set": "lab"
+    },
+    {
+      "anchor": "and these edits",
+      "kind": "not-inherited",
+      "set": "lab"
+    },
+    {
+      "anchor": "It hasn't touched",
+      "kind": "science-care",
+      "bg": "cell",
+      "pose": "science-0",
+      "set": "lab"
+    },
+    {
+      "anchor": "And one invention",
+      "kind": "phone-pocket",
+      "bg": "keynote-stage",
+      "pose": "home-3",
+      "set": "stage"
+    }
+  ],
+  "iphone": [
+    {
+      "anchor": "January 9 2007",
+      "kind": "photo",
+      "photos": [
+        "steve-jobs-iphone"
+      ],
+      "number": "9 JAN 2007",
+      "unit": "THE REVEAL",
+      "set": "stage"
+    },
+    {
+      "anchor": "an iPod",
+      "kind": "three-devices",
+      "bg": "keynote-stage",
+      "set": "stage"
+    },
+    {
+      "anchor": "Then he reveals",
+      "kind": "hero",
+      "hero": "phone",
+      "offset": 0,
+      "set": "stage"
+    },
+    {
+      "anchor": "A camera music",
+      "kind": "hero",
+      "hero": "phone",
+      "offset": 3,
+      "set": "stage"
+    },
+    {
+      "anchor": "The first iPhone",
+      "kind": "photo",
+      "photos": [
+        "iphone-original"
+      ],
+      "number": "2007",
+      "unit": "THE ORIGINAL",
+      "set": "stage"
+    },
+    {
+      "anchor": "And it had",
+      "kind": "app-store",
+      "bg": "keynote-stage",
+      "set": "stage",
+      "year": "2007"
+    },
+    {
+      "anchor": "That came",
+      "kind": "app-store",
+      "bg": "keynote-stage",
+      "set": "stage",
+      "year": "2008"
+    },
+    {
+      "anchor": "Alongside Android",
+      "kind": "phones",
+      "set": "stage"
+    },
+    {
+      "anchor": "You probably checked",
+      "kind": "daily",
+      "bg": "bedroom",
+      "pose": "home-1",
+      "set": "bedroom"
+    },
+    {
+      "anchor": "So what could",
+      "kind": "chat-tease",
+      "bg": "ai-desk",
+      "pose": "home-2",
+      "set": "desk"
+    },
+    {
+      "anchor": "Something that can",
+      "kind": "chat",
+      "bg": "ai-desk",
+      "pose": "home-2",
+      "set": "desk"
+    }
+  ],
+  "chatgpt": [
+    {
+      "anchor": "November 30 2022",
+      "kind": "chat",
+      "bg": "ai-desk",
+      "pose": "home-2",
+      "set": "desk",
+      "date": "30 NOV 2022"
+    },
+    {
+      "anchor": "a chatbot you",
+      "kind": "chat-response",
+      "set": "desk"
+    },
+    {
+      "anchor": "A million users",
+      "kind": "counter",
+      "number": 1,
+      "suffix": " MILLION",
+      "label": "5 DAYS",
+      "set": "desk"
+    },
+    {
+      "anchor": "Analysts estimated",
+      "kind": "counter",
+      "number": 100,
+      "suffix": " MILLION",
+      "label": "ESTIMATED MONTHLY USERS · ABOUT 2 MONTHS",
+      "set": "desk"
+    },
+    {
+      "anchor": "The T in GPT",
+      "kind": "transformer",
+      "set": "desk"
+    },
+    {
+      "anchor": "an architecture introduced",
+      "kind": "paper",
+      "set": "desk"
+    },
+    {
+      "anchor": "Google came up",
+      "kind": "research-to-chat",
+      "set": "desk"
+    },
+    {
+      "anchor": "Hundreds of millions",
+      "kind": "ai-uses",
+      "bg": "ai-desk",
+      "pose": "home-2",
+      "set": "desk"
+    },
+    {
+      "anchor": "Its answers can",
+      "kind": "fact-check",
+      "set": "desk"
+    },
+    {
+      "anchor": "so checking still",
+      "kind": "wiki-check",
+      "set": "desk"
+    },
+    {
+      "anchor": "And it's still",
+      "kind": "chat-tease",
+      "bg": "ai-desk",
+      "pose": "home-3",
+      "set": "desk"
+    }
+  ],
+  "outro": [
+    {
+      "anchor": "Eight inventions",
+      "kind": "hero",
+      "hero": "bedroom",
+      "offset": 2,
+      "set": "bedroom"
+    },
+    {
+      "anchor": "So which invention",
+      "kind": "invention-montage",
+      "set": "bedroom"
+    },
+    {
+      "anchor": "And which one",
+      "kind": "future",
+      "bg": "bedroom",
+      "pose": "home-3",
+      "set": "bedroom"
+    },
+    {
+      "anchor": "Tell me",
+      "kind": "bedroom-loop",
+      "hero": "bedroom",
+      "set": "bedroom"
+    }
+  ]
+}

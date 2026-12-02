@@ -1,0 +1,28 @@
+{
+  "entries": [
+    {
+      "id": "a0729dd9-c94b-4b4d-8d7b-a85d08dd93c9",
+      "who": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1794325144700,
+      "endedAt": 1794325144713,
+      "files": [
+        "assets/world-v1.mp4",
+        "STORYBOARD.md"
+      ],
+      "undone": false,
+      "pinned": false
+    }
+  ],
+  "_meta": {
+    "version": "0.9.23",
+    "latestVersion": "0.9.30",
+    "updateAvailable": true,
+    "checkedAt": "2026-11-10T15:19:58.993Z",
+    "skillsOutdated": 2,
+    "skillsMissing": 0
+  }
+}

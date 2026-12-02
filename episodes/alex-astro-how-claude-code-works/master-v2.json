@@ -1,0 +1,20 @@
+{
+  "mono": true,
+  "music": false,
+  "voiceChain": "highpass=f=80:p=2,equalizer=f=200:t=q:w=1:g=2,deesser=i=0.34:m=0.36:f=0.62,acompressor=threshold=0.12:ratio=3:attack=8:release=72:knee=2.5:detection=rms",
+  "limiter": "192 kHz oversampled, -1 dBTP delivery ceiling with AAC headroom",
+  "measuredPcm": {
+    "input_i": "-14.02",
+    "input_tp": "-1.11",
+    "input_lra": "1.80",
+    "input_thresh": "-24.12",
+    "output_i": "-14.14",
+    "output_tp": "-1.16",
+    "output_lra": "1.50",
+    "output_thresh": "-24.22",
+    "normalization_type": "dynamic",
+    "target_offset": "0.14"
+  },
+  "gainDb": 6.789999999999999,
+  "soundEvents": 92
+}

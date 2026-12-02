@@ -1,0 +1,70 @@
+{
+  "title": "Three design mistakes that make your product look like AI slop",
+  "fps": 60, "duration": 48, "narrationSpeed": 0.93,
+  "clips": {
+    "dashboard-opening": {"source":"damir-dashboard.mp4","in":0,"out":4.82,"rate":60,"width":1040},
+    "dashboard-chart": {"source":"damir-dashboard.mp4","in":7.10,"out":9.70,"rate":60,"width":1040},
+    "serif": {"source":"bogdan-qclay.mp4","in":0.10,"out":2.28,"rate":60,"width":1216},
+    "flags": {"source":"urvish-flags.mp4","in":0.25,"out":3.05,"rate":60,"width":1056},
+    "rows": {"source":"nowak-app.mp4","in":4.0,"out":5.55,"rate":30,"width":1200}
+  },
+  "images": {
+    "taste-before": {"source":"taste-before.png"},
+    "taste-after": {"source":"taste-after.png"},
+    "command": {"source":"impeccable-command.png","crop":[0,0,824,462],"padding":[26,24,26,24]},
+    "metrics": {"source":"impeccable-metrics-detail.png"},
+    "revenue": {"source":"impeccable-revenue-detail.png"},
+    "sina": {"source":"sina-portal.jpeg"},
+    "apple": {"source":"apple-store.jpg"},
+    "spool-before": {"source":"spool-before-after.jpeg","crop":[192,283,615,1220]},
+    "spool-after": {"source":"spool-before-after.jpeg","crop":[656,283,1087,1220]}
+  },
+  "shots": [
+    {"asset":"dashboard-opening","word":0,"size":[822,792],"transition":"cut","camera":[[0,0.53,0.53,1.03],[10,0.55,0.58,1.12]]},
+    {"asset":"dashboard-chart","word":15,"size":[822,792],"transition":"cut","camera":[[15,0.55,0.58,1.12],[19,0.57,0.60,1.16]]},
+    {"asset":"serif","word":20,"size":[954,615],"transition":"slide","speed":0.5,"camera":[[20,0.5,0.5,1.01],[29,0.5,0.5,1.01],[34,0.5,0.46,1.30]],"mark":{"kind":"underline","word":34,"x":0.373,"y":0.478,"width":0.255}},
+    {"asset":"flags","word":35,"size":[934,670],"transition":"slide","camera":[[35,0.5,0.5,1]]},
+    {"asset":"rows","word":43,"size":[950,540],"transition":"slide","camera":[[43,0.50,0.50,1],[50,0.60,0.51,1.10]]},
+    {"asset":"taste-before","word":54,"size":[938,648],"address":"tasteskill.dev","transition":"slide","camera":[[54,0.5,0.53,1],[61,0.5,0.53,1],[65,0.5,0.73,1.14]]},
+    {"asset":"taste-after","word":68,"size":[938,648],"address":"tasteskill.dev","transition":"wipe","camera":[[68,0.5,0.5,1],[70,0.5,0.5,1],[73,0.755,0.578,2.04]]},
+    {"asset":"command","word":75,"size":[896,580],"address":"impeccable.style","transition":"slide","camera":[[75,0.50,0.50,1]]},
+    {"asset":"metrics","word":78,"size":[882,732],"address":"impeccable.style","transition":"cut","camera":[[78,0.5,0.5,1]]},
+    {"asset":"revenue","word":83,"size":[882,732],"address":"impeccable.style","transition":"wipe","camera":[[83,0.5,0.5,1]]},
+    {"asset":"sina","word":86,"size":[864,692],"transition":"slide","camera":[[86,0.5,0.5,1],[90,0.5,0.5,1],[96,0.52,0.40,1.09]]},
+    {"asset":"apple","word":97,"size":[936,560],"transition":"slide","camera":[[97,0.5,0.5,1],[99,0.5,0.5,1],[103,0.468,0.674,1.67]]},
+    {"asset":"spool-before","word":104,"size":[912,672],"transition":"slide","camera":[[104,0.5,0.44,1],[110,0.5,0.48,1],[112,0.5,0.48,1],[116,0.5,0.825,1],[116,0.5,0.825,1,0.36],[117,0.5,0.49,1]]},
+    {"asset":"spool-after","word":117,"size":[912,672],"transition":"wipe","camera":[[117,0.5,0.49,1],[120,0.5,0.49,1],[123,0.5,0.835,1]],"mark":{"kind":"tap","word":129,"x":0.75,"y":0.90,"width":0.09}}
+  ],
+  "scenes": [
+    ["dashboard",0,"reveal"],["references",20,"choose"],["motion",35,"reveal"],["dates",43,"reveal"],["taste-skill",54,"choose"],["impeccable",75,"reveal"],["density",86,"reveal"],["apple",97,"reveal"],["paywall",104,"choose"],["button",117,"tap"]
+  ],
+  "captionBreaks": [2,5,7,11,14,17,19,22,23,25,28,31,34,37,40,42,45,47,50,53,56,60,63,67,69,74,77,81,85,86,89,92,96,98,100,103,106,109,111,114,116,119,123,126,129],
+  "accentWords":[2,7,10,14,19,20,23,28,32,37,45,50,54,57,65,71,76,79,84,86,89,96,99,103,110,116,119,121,129],
+  "blinks":[3.94,7.02,10.58,15.15,18.02,21.12,26.05,29.48,31.34,34.00,38.99,41.52,45.42,47.38],
+  "warmWord":117,
+  "sounds": {
+    "swish":{"file":"Swishes/Sharp swoosh.wav","in":0.035,"out":0.48,"accent":0.18},
+    "whip":{"file":"mix/Fast whip.wav","in":0.08,"out":0.80,"accent":0.315},
+    "pop":{"file":"mix/floraphonic-ui-pop-up-5-197889.mp3","in":0.010,"out":0.088,"accent":0.025},
+    "select":{"file":"Clicks/Click_07.wav"},
+    "click":{"file":"Clicks/Click_02.wav"}
+  },
+  "soundCues":[
+    {"word":15,"sound":"pop","peak":0.052,"action":"Finished dashboard cut"},
+    {"word":20,"sound":"swish","peak":0.098,"offset":0.08,"action":"Coin reference slides on"},
+    {"word":34,"sound":"pop","peak":0.065,"offset":0.04,"action":"Serif underline settles"},
+    {"word":35,"sound":"swish","peak":0.061,"offset":0.08,"action":"Flags enter"},
+    {"word":37,"sound":"whip","peak":0.10,"offset":0.065,"action":"Front flag swings through"},
+    {"word":43,"sound":"swish","peak":0.062,"offset":0.08,"action":"Project list enters"},
+    {"word":54,"sound":"whip","peak":0.085,"offset":0.07,"action":"Taste example enters"},
+    {"word":68,"sound":"select","peak":0.079,"offset":0.06,"action":"NoteFlow reveals the note"},
+    {"word":75,"sound":"swish","peak":0.070,"offset":0.08,"action":"Command enters"},
+    {"word":78,"sound":"select","peak":0.059,"action":"Four metrics appear"},
+    {"word":83,"sound":"pop","peak":0.084,"offset":0.07,"action":"Revenue chart takes focus"},
+    {"word":86,"sound":"swish","peak":0.075,"offset":0.08,"action":"News page enters"},
+    {"word":97,"sound":"swish","peak":0.058,"offset":0.08,"action":"Apple row enters"},
+    {"word":104,"sound":"whip","peak":0.067,"offset":0.08,"action":"Paywall enters"},
+    {"word":117,"sound":"pop","peak":0.065,"offset":0.07,"action":"Paywall switches versions"},
+    {"word":129,"sound":"click","peak":0.117,"action":"Finger lands on dark button"}
+  ]
+}

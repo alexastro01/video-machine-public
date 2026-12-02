@@ -1,0 +1,68 @@
+{
+  "fps": 60,
+  "leadSeconds": 0.05,
+  "pauseAfterParagraph": [0.16, 0.28, 0.25, 0.2, 0.24],
+  "submitAfterLastWord": 0.13,
+  "endAfterSubmit": 0.17,
+  "captionSizes": [2, 3, 2, 3, 5, 5, 3, 3, 3, 2, 3, 3, 4, 4, 2, 2, 2, 3, 3, 2, 3, 3, 4, 3, 4, 2, 5],
+  "dashboard": {
+    "request": "Can we get a dashboard?",
+    "title": "Dashboard",
+    "series": "Weekly activity",
+    "filters": ["Last 7 days", "All teams", "All regions"],
+    "bars": [0.34, 0.56, 0.41, 0.67, 0.89, 0.64, 0.76],
+    "critique": "The chart feels a bit busy.",
+    "approval": "Looks good.",
+    "assistant": "Claude Code"
+  },
+  "eventWords": {
+    "open": 14,
+    "build": 21,
+    "preview": 24,
+    "feedback": 31,
+    "revise": 38,
+    "copy": 44,
+    "refresh": 48,
+    "approve": 49,
+    "closeUp": 59,
+    "terminal": 74,
+    "type": 78
+  },
+  "poses": [
+    {"pose": "point"},
+    {"pose": "present", "word": 10},
+    {"pose": "think", "word": 24},
+    {"pose": "present", "word": 37},
+    {"pose": "shrug", "word": 57},
+    {"pose": "sheepish", "word": 69}
+  ],
+  "sounds": {
+    "click": {
+      "libraryFile": "Clicks/Click_07.wav",
+      "sourceIn": 0,
+      "sourceOut": 0.061354,
+      "sourceAccent": 0.005021
+    },
+    "pop": {
+      "libraryFile": "mix/floraphonic-ui-pop-up-5-197889.mp3",
+      "sourceIn": 0.01,
+      "sourceOut": 0.088,
+      "sourceAccent": 0.025
+    }
+  },
+  "contacts": [
+    {"action": "Ticket arrives", "frame": 1, "sound": "pop", "peak": 0.15},
+    {"action": "Open dashboard ticket", "cue": "open", "sound": "click", "peak": 0.18},
+    {"action": "Build dashboard", "cue": "build", "sound": "click", "peak": 0.16},
+    {"action": "Open preview", "cue": "preview", "sound": "click", "peak": 0.15},
+    {"action": "PM comment appears", "cue": "feedback", "sound": "pop", "peak": 0.115},
+    {"action": "Move filters to dropdown", "cue": "revise", "sound": "click", "peak": 0.15},
+    {"action": "Copy preview link", "cue": "copy", "sound": "click", "peak": 0.135},
+    {"action": "Refresh preview", "cue": "refresh", "sound": "click", "peak": 0.15},
+    {"action": "Approval check appears", "cue": "approve", "sound": "pop", "peak": 0.15},
+    {"action": "First typed words", "word": 78, "offset": 3, "sound": "click", "peak": 0.075},
+    {"action": "Type get", "word": 80, "offset": 1, "sound": "click", "peak": 0.068},
+    {"action": "Type dashboard", "word": 82, "offset": 2, "sound": "click", "peak": 0.075},
+    {"action": "Send dashboard prompt", "cue": "submit", "sound": "click", "peak": 0.22}
+  ]
+}

@@ -1,0 +1,723 @@
+{
+  "text": "[curious] What if your shadow moved one second ahead of you?\n\nAt first, Miko thought the sun was broken. His shadow waved. Then his hand went up.\n\n[playfully] It stepped around a puddle. Miko followed, dry for once.\n\nBy lunch, one second felt like a superpower. He caught his coffee before it fell. He ducked before a ball flew past.\n\n[cautiously] Then, at the crossing, his shadow stopped. Miko didn't.\n\nA bicycle flashed through the space in front of him. He stepped back, shaking.\n\n[curious] That evening, Miko tried a little experiment. He stood completely still.\n\nHis shadow turned. And waved at someone behind him.\n\n[warmly] Miko turned, one second too late. His shadow had already made a friend.",
+  "words": [
+    {
+      "text": "[curious]",
+      "type": "word",
+      "start": 0,
+      "end": 0.128
+    },
+    {
+      "text": "What",
+      "type": "word",
+      "start": 0.16,
+      "end": 0.32
+    },
+    {
+      "text": "if",
+      "type": "word",
+      "start": 0.4,
+      "end": 0.48
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 0.6,
+      "end": 0.72
+    },
+    {
+      "text": "shadow",
+      "type": "word",
+      "start": 0.8,
+      "end": 1.2
+    },
+    {
+      "text": "moved",
+      "type": "word",
+      "start": 1.36,
+      "end": 1.68
+    },
+    {
+      "text": "one",
+      "type": "word",
+      "start": 1.92,
+      "end": 2.08
+    },
+    {
+      "text": "second",
+      "type": "word",
+      "start": 2.32,
+      "end": 2.64
+    },
+    {
+      "text": "ahead",
+      "type": "word",
+      "start": 2.72,
+      "end": 2.96
+    },
+    {
+      "text": "of",
+      "type": "word",
+      "start": 3.04,
+      "end": 3.12
+    },
+    {
+      "text": "you?",
+      "type": "word",
+      "start": 3.24,
+      "end": 3.68
+    },
+    {
+      "text": "At",
+      "type": "word",
+      "start": 4,
+      "end": 4.16
+    },
+    {
+      "text": "first,",
+      "type": "word",
+      "start": 4.24,
+      "end": 5.04
+    },
+    {
+      "text": "Miko",
+      "type": "word",
+      "start": 5.12,
+      "end": 5.44
+    },
+    {
+      "text": "thought",
+      "type": "word",
+      "start": 5.52,
+      "end": 5.76
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 5.88,
+      "end": 6
+    },
+    {
+      "text": "sun",
+      "type": "word",
+      "start": 6.08,
+      "end": 6.32
+    },
+    {
+      "text": "was",
+      "type": "word",
+      "start": 6.44,
+      "end": 6.56
+    },
+    {
+      "text": "broken.",
+      "type": "word",
+      "start": 6.84,
+      "end": 7.4
+    },
+    {
+      "text": "His",
+      "type": "word",
+      "start": 7.68,
+      "end": 7.92
+    },
+    {
+      "text": "shadow",
+      "type": "word",
+      "start": 8,
+      "end": 8.4
+    },
+    {
+      "text": "waved.",
+      "type": "word",
+      "start": 8.44,
+      "end": 9.52
+    },
+    {
+      "text": "Then",
+      "type": "word",
+      "start": 9.68,
+      "end": 9.84
+    },
+    {
+      "text": "his",
+      "type": "word",
+      "start": 9.92,
+      "end": 10.16
+    },
+    {
+      "text": "hand",
+      "type": "word",
+      "start": 10.32,
+      "end": 10.48
+    },
+    {
+      "text": "went",
+      "type": "word",
+      "start": 10.6,
+      "end": 10.72
+    },
+    {
+      "text": "up.",
+      "type": "word",
+      "start": 10.8,
+      "end": 11.2
+    },
+    {
+      "text": "[playfully]",
+      "type": "word",
+      "start": 11.36,
+      "end": 11.467
+    },
+    {
+      "text": "It",
+      "type": "word",
+      "start": 11.493,
+      "end": 11.52
+    },
+    {
+      "text": "stepped",
+      "type": "word",
+      "start": 11.68,
+      "end": 12
+    },
+    {
+      "text": "around",
+      "type": "word",
+      "start": 12.08,
+      "end": 12.4
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 12.48,
+      "end": 12.56
+    },
+    {
+      "text": "puddle.",
+      "type": "word",
+      "start": 12.64,
+      "end": 13.52
+    },
+    {
+      "text": "Miko",
+      "type": "word",
+      "start": 13.56,
+      "end": 13.92
+    },
+    {
+      "text": "followed,",
+      "type": "word",
+      "start": 14,
+      "end": 14.88
+    },
+    {
+      "text": "dry",
+      "type": "word",
+      "start": 15.08,
+      "end": 15.28
+    },
+    {
+      "text": "for",
+      "type": "word",
+      "start": 15.36,
+      "end": 15.52
+    },
+    {
+      "text": "once.",
+      "type": "word",
+      "start": 15.76,
+      "end": 16.4
+    },
+    {
+      "text": "By",
+      "type": "word",
+      "start": 16.48,
+      "end": 16.64
+    },
+    {
+      "text": "lunch,",
+      "type": "word",
+      "start": 16.72,
+      "end": 17.44
+    },
+    {
+      "text": "one",
+      "type": "word",
+      "start": 17.52,
+      "end": 17.68
+    },
+    {
+      "text": "second",
+      "type": "word",
+      "start": 17.84,
+      "end": 18.32
+    },
+    {
+      "text": "felt",
+      "type": "word",
+      "start": 18.48,
+      "end": 18.64
+    },
+    {
+      "text": "like",
+      "type": "word",
+      "start": 18.76,
+      "end": 18.88
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 19.04,
+      "end": 19.2
+    },
+    {
+      "text": "superpower.",
+      "type": "word",
+      "start": 19.4,
+      "end": 20.48
+    },
+    {
+      "text": "He",
+      "type": "word",
+      "start": 20.6,
+      "end": 20.72
+    },
+    {
+      "text": "caught",
+      "type": "word",
+      "start": 20.84,
+      "end": 20.96
+    },
+    {
+      "text": "his",
+      "type": "word",
+      "start": 21.08,
+      "end": 21.2
+    },
+    {
+      "text": "coffee",
+      "type": "word",
+      "start": 21.36,
+      "end": 21.52
+    },
+    {
+      "text": "before",
+      "type": "word",
+      "start": 21.6,
+      "end": 21.92
+    },
+    {
+      "text": "it",
+      "type": "word",
+      "start": 22,
+      "end": 22.08
+    },
+    {
+      "text": "fell.",
+      "type": "word",
+      "start": 22.16,
+      "end": 22.88
+    },
+    {
+      "text": "He",
+      "type": "word",
+      "start": 23.04,
+      "end": 23.2
+    },
+    {
+      "text": "ducked",
+      "type": "word",
+      "start": 23.32,
+      "end": 23.6
+    },
+    {
+      "text": "before",
+      "type": "word",
+      "start": 23.76,
+      "end": 23.92
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 24,
+      "end": 24.08
+    },
+    {
+      "text": "ball",
+      "type": "word",
+      "start": 24.16,
+      "end": 24.48
+    },
+    {
+      "text": "flew",
+      "type": "word",
+      "start": 24.52,
+      "end": 24.72
+    },
+    {
+      "text": "past.",
+      "type": "word",
+      "start": 24.8,
+      "end": 25.68
+    },
+    {
+      "text": "[cautiously]",
+      "type": "word",
+      "start": 25.691,
+      "end": 25.749
+    },
+    {
+      "text": "Then,",
+      "type": "word",
+      "start": 25.76,
+      "end": 26.4
+    },
+    {
+      "text": "at",
+      "type": "word",
+      "start": 26.48,
+      "end": 26.56
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 26.64,
+      "end": 26.72
+    },
+    {
+      "text": "crossing,",
+      "type": "word",
+      "start": 26.88,
+      "end": 27.68
+    },
+    {
+      "text": "his",
+      "type": "word",
+      "start": 27.76,
+      "end": 27.92
+    },
+    {
+      "text": "shadow",
+      "type": "word",
+      "start": 28,
+      "end": 28.32
+    },
+    {
+      "text": "stopped.",
+      "type": "word",
+      "start": 28.4,
+      "end": 29.36
+    },
+    {
+      "text": "Miko",
+      "type": "word",
+      "start": 29.44,
+      "end": 29.76
+    },
+    {
+      "text": "didn't.",
+      "type": "word",
+      "start": 29.84,
+      "end": 30.72
+    },
+    {
+      "text": "A",
+      "type": "word",
+      "start": 30.84,
+      "end": 30.96
+    },
+    {
+      "text": "bicycle",
+      "type": "word",
+      "start": 31,
+      "end": 31.52
+    },
+    {
+      "text": "flashed",
+      "type": "word",
+      "start": 31.68,
+      "end": 32.08
+    },
+    {
+      "text": "through",
+      "type": "word",
+      "start": 32.16,
+      "end": 32.24
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 32.32,
+      "end": 32.4
+    },
+    {
+      "text": "space",
+      "type": "word",
+      "start": 32.56,
+      "end": 32.72
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 32.8,
+      "end": 32.88
+    },
+    {
+      "text": "front",
+      "type": "word",
+      "start": 33,
+      "end": 33.12
+    },
+    {
+      "text": "of",
+      "type": "word",
+      "start": 33.2,
+      "end": 33.28
+    },
+    {
+      "text": "him.",
+      "type": "word",
+      "start": 33.4,
+      "end": 33.92
+    },
+    {
+      "text": "He",
+      "type": "word",
+      "start": 34,
+      "end": 34.08
+    },
+    {
+      "text": "stepped",
+      "type": "word",
+      "start": 34.16,
+      "end": 34.48
+    },
+    {
+      "text": "back,",
+      "type": "word",
+      "start": 34.56,
+      "end": 35.04
+    },
+    {
+      "text": "shaking.",
+      "type": "word",
+      "start": 35.12,
+      "end": 35.84
+    },
+    {
+      "text": "[curious]",
+      "type": "word",
+      "start": 36.08,
+      "end": 36.224
+    },
+    {
+      "text": "That",
+      "type": "word",
+      "start": 36.272,
+      "end": 36.32
+    },
+    {
+      "text": "evening,",
+      "type": "word",
+      "start": 36.4,
+      "end": 37.2
+    },
+    {
+      "text": "Miko",
+      "type": "word",
+      "start": 37.28,
+      "end": 37.6
+    },
+    {
+      "text": "tried",
+      "type": "word",
+      "start": 37.68,
+      "end": 38.08
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 38.16,
+      "end": 38.24
+    },
+    {
+      "text": "little",
+      "type": "word",
+      "start": 38.4,
+      "end": 38.64
+    },
+    {
+      "text": "experiment.",
+      "type": "word",
+      "start": 38.72,
+      "end": 39.92
+    },
+    {
+      "text": "He",
+      "type": "word",
+      "start": 40.04,
+      "end": 40.16
+    },
+    {
+      "text": "stood",
+      "type": "word",
+      "start": 40.32,
+      "end": 40.48
+    },
+    {
+      "text": "completely",
+      "type": "word",
+      "start": 40.56,
+      "end": 41.36
+    },
+    {
+      "text": "still.",
+      "type": "word",
+      "start": 41.52,
+      "end": 42.48
+    },
+    {
+      "text": "His",
+      "type": "word",
+      "start": 42.6,
+      "end": 42.72
+    },
+    {
+      "text": "shadow",
+      "type": "word",
+      "start": 42.96,
+      "end": 43.2
+    },
+    {
+      "text": "turned.",
+      "type": "word",
+      "start": 43.44,
+      "end": 43.92
+    },
+    {
+      "text": "And",
+      "type": "word",
+      "start": 44,
+      "end": 44.08
+    },
+    {
+      "text": "waved",
+      "type": "word",
+      "start": 44.24,
+      "end": 44.56
+    },
+    {
+      "text": "at",
+      "type": "word",
+      "start": 44.64,
+      "end": 44.72
+    },
+    {
+      "text": "someone",
+      "type": "word",
+      "start": 44.8,
+      "end": 45.04
+    },
+    {
+      "text": "behind",
+      "type": "word",
+      "start": 45.12,
+      "end": 45.52
+    },
+    {
+      "text": "him.",
+      "type": "word",
+      "start": 45.6,
+      "end": 46.16
+    },
+    {
+      "text": "[warmly]",
+      "type": "word",
+      "start": 46.173,
+      "end": 46.227
+    },
+    {
+      "text": "Miko",
+      "type": "word",
+      "start": 46.24,
+      "end": 46.56
+    },
+    {
+      "text": "turned,",
+      "type": "word",
+      "start": 46.64,
+      "end": 47.52
+    },
+    {
+      "text": "one",
+      "type": "word",
+      "start": 47.6,
+      "end": 47.84
+    },
+    {
+      "text": "second",
+      "type": "word",
+      "start": 48,
+      "end": 48.4
+    },
+    {
+      "text": "too",
+      "type": "word",
+      "start": 48.56,
+      "end": 48.72
+    },
+    {
+      "text": "late.",
+      "type": "word",
+      "start": 48.8,
+      "end": 49.68
+    },
+    {
+      "text": "His",
+      "type": "word",
+      "start": 49.8,
+      "end": 49.92
+    },
+    {
+      "text": "shadow",
+      "type": "word",
+      "start": 50,
+      "end": 50.32
+    },
+    {
+      "text": "had",
+      "type": "word",
+      "start": 50.4,
+      "end": 50.64
+    },
+    {
+      "text": "already",
+      "type": "word",
+      "start": 50.72,
+      "end": 51.12
+    },
+    {
+      "text": "made",
+      "type": "word",
+      "start": 51.2,
+      "end": 51.36
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 51.4,
+      "end": 51.44
+    },
+    {
+      "text": "friend.",
+      "type": "word",
+      "start": 51.52,
+      "end": 52.24
+    }
+  ],
+  "spokenDuration": 52.24,
+  "model": "eleven_scribe_v1",
+  "generationId": "8eAPq4RWT2SDtOmrPv0Z",
+  "sourceTake": 2
+}

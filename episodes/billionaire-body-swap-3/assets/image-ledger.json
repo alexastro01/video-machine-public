@@ -1,0 +1,70 @@
+[
+  {
+    "id": "adult",
+    "reference": "public/episodes/billionaire-body-swap-2/art/rich-talk.png",
+    "promptFile": "episodes/billionaire-body-swap-3/asset-prompts/adult-four.txt",
+    "output": "output/imagegen/billionaire-swap-3/adult-four.png",
+    "provider": "OpenAI API using the imagegen skill CLI",
+    "model": "gpt-image-2",
+    "quality": "high",
+    "size": [
+      2048,
+      2048
+    ],
+    "images": 1,
+    "poses": 4,
+    "sha256": "c35501fe086c5c551c167919cb1f4d9015106329b745181b51055a735538c1d6",
+    "reportedCost": null
+  },
+  {
+    "id": "young",
+    "reference": "public/episodes/billionaire-body-swap-2/art/young-worried.png",
+    "promptFile": "episodes/billionaire-body-swap-3/asset-prompts/young-four.txt",
+    "output": "output/imagegen/billionaire-swap-3/young-four.png",
+    "provider": "OpenAI API using the imagegen skill CLI",
+    "model": "gpt-image-2",
+    "quality": "high",
+    "size": [
+      2048,
+      2048
+    ],
+    "images": 1,
+    "poses": 4,
+    "sha256": "95cb9a3c1bdc15fec983b9fa7cab65a7ccd6f197cd7db15c5f7af10d100c76d3",
+    "reportedCost": null
+  },
+  {
+    "id": "teacher",
+    "reference": "public/episodes/billionaire-body-swap-2/art/mum-question.png",
+    "promptFile": "episodes/billionaire-body-swap-3/asset-prompts/teacher-four.txt",
+    "output": "output/imagegen/billionaire-swap-3/teacher-four.png",
+    "provider": "OpenAI API using the imagegen skill CLI",
+    "model": "gpt-image-2",
+    "quality": "high",
+    "size": [
+      2048,
+      2048
+    ],
+    "images": 1,
+    "poses": 4,
+    "sha256": "64b19c700b8efe4fbe29838d0c389ef4a4bb45116b3b1d1730a515e89f6ed058",
+    "reportedCost": null
+  },
+  {
+    "id": "assistant",
+    "reference": "public/episodes/billionaire-body-swap-2/art/mum-question.png",
+    "promptFile": "episodes/billionaire-body-swap-3/asset-prompts/assistant-four.txt",
+    "output": "output/imagegen/billionaire-swap-3/assistant-four.png",
+    "provider": "OpenAI API using the imagegen skill CLI",
+    "model": "gpt-image-2",
+    "quality": "high",
+    "size": [
+      2048,
+      2048
+    ],
+    "images": 1,
+    "poses": 4,
+    "sha256": "517aeb52ab24c76efcd0b8949c339f6678850d20337684261aa4c2aca85d4a63",
+    "reportedCost": null
+  }
+]

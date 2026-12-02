@@ -1,0 +1,242 @@
+{
+  "generation_id": "gXh9zKF2pIzjrUhybavI",
+  "text": "Of course, small change. I noticed your components could be cleaner. The previous architecture was holding us back. I also replaced authentication and updated your dependencies. All done. Your app is now future-proof. Here's your improved login screen",
+  "model_id": "eleven_scribe_v1",
+  "word_count": 38,
+  "words": [
+    {
+      "text": "Of",
+      "type": "word",
+      "start": 0.22,
+      "end": 0.32
+    },
+    {
+      "text": "course,",
+      "type": "word",
+      "start": 0.44,
+      "end": 0.88
+    },
+    {
+      "text": "small",
+      "type": "word",
+      "start": 1.26,
+      "end": 1.46
+    },
+    {
+      "text": "change.",
+      "type": "word",
+      "start": 1.56,
+      "end": 1.98
+    },
+    {
+      "text": "I",
+      "type": "word",
+      "start": 2.64,
+      "end": 2.7
+    },
+    {
+      "text": "noticed",
+      "type": "word",
+      "start": 2.74,
+      "end": 3.08
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 3.12,
+      "end": 3.22
+    },
+    {
+      "text": "components",
+      "type": "word",
+      "start": 3.26,
+      "end": 3.88
+    },
+    {
+      "text": "could",
+      "type": "word",
+      "start": 4,
+      "end": 4.16
+    },
+    {
+      "text": "be",
+      "type": "word",
+      "start": 4.2,
+      "end": 4.32
+    },
+    {
+      "text": "cleaner.",
+      "type": "word",
+      "start": 4.36,
+      "end": 4.78
+    },
+    {
+      "text": "The",
+      "type": "word",
+      "start": 5.3,
+      "end": 5.4
+    },
+    {
+      "text": "previous",
+      "type": "word",
+      "start": 5.44,
+      "end": 5.84
+    },
+    {
+      "text": "architecture",
+      "type": "word",
+      "start": 5.92,
+      "end": 6.52
+    },
+    {
+      "text": "was",
+      "type": "word",
+      "start": 6.56,
+      "end": 6.7
+    },
+    {
+      "text": "holding",
+      "type": "word",
+      "start": 6.74,
+      "end": 7.02
+    },
+    {
+      "text": "us",
+      "type": "word",
+      "start": 7.06,
+      "end": 7.22
+    },
+    {
+      "text": "back.",
+      "type": "word",
+      "start": 7.26,
+      "end": 7.62
+    },
+    {
+      "text": "I",
+      "type": "word",
+      "start": 8.24,
+      "end": 8.28
+    },
+    {
+      "text": "also",
+      "type": "word",
+      "start": 8.34,
+      "end": 8.58
+    },
+    {
+      "text": "replaced",
+      "type": "word",
+      "start": 8.62,
+      "end": 9
+    },
+    {
+      "text": "authentication",
+      "type": "word",
+      "start": 9.04,
+      "end": 9.94
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 10.02,
+      "end": 10.18
+    },
+    {
+      "text": "updated",
+      "type": "word",
+      "start": 10.24,
+      "end": 10.68
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 10.72,
+      "end": 10.8
+    },
+    {
+      "text": "dependencies.",
+      "type": "word",
+      "start": 10.84,
+      "end": 11.62
+    },
+    {
+      "text": "All",
+      "type": "word",
+      "start": 12.18,
+      "end": 12.32
+    },
+    {
+      "text": "done.",
+      "type": "word",
+      "start": 12.34,
+      "end": 12.64
+    },
+    {
+      "text": "Your",
+      "type": "word",
+      "start": 13,
+      "end": 13.16
+    },
+    {
+      "text": "app",
+      "type": "word",
+      "start": 13.24,
+      "end": 13.44
+    },
+    {
+      "text": "is",
+      "type": "word",
+      "start": 13.5,
+      "end": 13.66
+    },
+    {
+      "text": "now",
+      "type": "word",
+      "start": 13.74,
+      "end": 13.92
+    },
+    {
+      "text": "future-proof.",
+      "type": "word",
+      "start": 14.1,
+      "end": 14.84
+    },
+    {
+      "text": "Here's",
+      "type": "word",
+      "start": 15.38,
+      "end": 15.62
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 15.66,
+      "end": 15.76
+    },
+    {
+      "text": "improved",
+      "type": "word",
+      "start": 15.8,
+      "end": 16.28
+    },
+    {
+      "text": "login",
+      "type": "word",
+      "start": 16.36,
+      "end": 16.66
+    },
+    {
+      "text": "screen",
+      "type": "word",
+      "start": 16.76,
+      "end": 17.1
+    }
+  ],
+  "language_code": "eng",
+  "language_probability": 0.9595499634742737,
+  "spoken_duration_secs": 17.1,
+  "sourceFile": "public/episodes/ai-typo/source-ai-take-1.mp3",
+  "sourceTake": 1,
+  "sourceSha256": "680c74df661925364707813f104e287a4c9701c82654551ebab947d28bb54db3"
+}

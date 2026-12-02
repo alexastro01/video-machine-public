@@ -1,0 +1,159 @@
+.ap-terminal-stack.ap-permission-stack {
+  top: 257px;
+  height: 509px;
+  font-family: Menlo, "SFMono-Regular", Consolas, monospace;
+}
+
+.ap-terminal-card.ap-permission {
+  padding: 0;
+  border-color: #393340;
+  border-radius: 29px;
+  background: #1c1a21;
+  color: #f6eee9;
+  box-shadow: 0 31px 58px -26px #271c4585, 0 8px 14px -9px #2416316e;
+}
+
+.ap-terminal-header {
+  display: flex;
+  height: 79px;
+  align-items: center;
+  gap: 15px;
+  padding-inline: 43px;
+  border-bottom: 1px solid #3d3542;
+  background: #26222c;
+  color: #e8dedd;
+  font-size: 32px;
+  letter-spacing: -0.6px;
+}
+
+.ap-terminal-sigil {
+  color: #e8a07c;
+  font-family: Arial, sans-serif;
+  font-size: 36px;
+}
+
+.ap-terminal-body {
+  padding: 28px 42px 23px;
+}
+
+.ap-terminal-tool {
+  color: #c6b4ff;
+  font-size: 33px;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.ap-terminal-danger .ap-terminal-tool {
+  color: #ecaa86;
+}
+
+.ap-terminal-question {
+  margin-top: 16px;
+  font-size: 47px;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -1.55px;
+  white-space: nowrap;
+}
+
+.ap-terminal-rule {
+  margin-block: 23px 16px;
+  border-top: 2px dashed #665d70;
+}
+
+.ap-terminal-selection,
+.ap-terminal-no {
+  display: flex;
+  align-items: center;
+  height: 65px;
+  gap: 14px;
+  padding-inline: 16px;
+  font-size: 40px;
+  line-height: 1;
+}
+
+.ap-terminal-selection {
+  border-radius: 9px;
+  color: #f1ebff;
+}
+
+.ap-terminal-no {
+  padding-left: 59px;
+  color: #d9cfdc;
+}
+
+.ap-terminal-chevron {
+  width: 29px;
+  color: #d4c6ff;
+}
+
+.ap-terminal-digit {
+  color: #cbbbd8;
+}
+
+.ap-terminal-enter {
+  margin-left: auto;
+  color: #e0d2ff;
+  font-family: Arial, sans-serif;
+}
+
+.ap-terminal-status {
+  margin-top: 13px;
+  color: #ae9db8;
+  font-size: 30px;
+}
+
+.ap-terminal-approved {
+  color: #a2d8ae;
+}
+
+.ap-terminal-tally {
+  position: absolute;
+  top: -111px;
+  right: 0;
+  padding: 15px 23px;
+  border: 1px solid #696175;
+  border-radius: 12px;
+  background: #27222f;
+  color: #eee6ff;
+  font-size: 33px;
+  font-weight: 700;
+  box-shadow: 0 7px 19px #3424472a;
+}
+
+.ap-terminal-reply.ap-permission {
+  top: 60px;
+  bottom: 62px;
+}
+
+.ap-terminal-reply-body {
+  padding: 44px 43px;
+}
+
+.ap-terminal-bubble {
+  width: fit-content;
+  margin-top: 26px;
+  padding: 25px 28px;
+  border-left: 4px solid #db916d;
+  border-radius: 4px 14px 14px 4px;
+  background: #332b3a;
+  font-size: 44px;
+  font-weight: 700;
+  letter-spacing: -1.3px;
+  white-space: nowrap;
+}
+
+.ap-terminal-reply-thread {
+  padding-block: 31px;
+}
+
+.ap-terminal-reply-history {
+  margin-top: 13px;
+  color: #baafc1;
+  font-size: 30px;
+  line-height: 1.2;
+}
+
+.ap-terminal-reply-thread .ap-terminal-bubble {
+  margin-top: 16px;
+}

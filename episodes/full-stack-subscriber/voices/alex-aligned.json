@@ -1,0 +1,289 @@
+{
+  "text": "Opus, fix my login. Astra? Gemini? Fine. I'll change the clock. New email. Free trial. Fine. Upgrade all three. Compare the plans. Find the best one. I've managed three subscriptions, six reset timers, and five billing dashboards. That's my entire morning. Still broken. Full-stack developer.",
+  "model_id": "eleven_scribe_v1",
+  "words": [
+    {
+      "text": "Opus,",
+      "type": "word",
+      "start": 0.08,
+      "end": 0.56
+    },
+    {
+      "text": "fix",
+      "type": "word",
+      "start": 0.64,
+      "end": 0.8
+    },
+    {
+      "text": "my",
+      "type": "word",
+      "start": 0.88,
+      "end": 0.96
+    },
+    {
+      "text": "login.",
+      "type": "word",
+      "start": 1.16,
+      "end": 1.42
+    },
+    {
+      "text": "Astra?",
+      "type": "word",
+      "start": 1.76,
+      "end": 2.24
+    },
+    {
+      "text": "Gemini?",
+      "type": "word",
+      "start": 2.64,
+      "end": 3.24
+    },
+    {
+      "text": "Fine.",
+      "type": "word",
+      "start": 3.52,
+      "end": 4.08
+    },
+    {
+      "text": "I'll",
+      "type": "word",
+      "start": 4.12,
+      "end": 4.32
+    },
+    {
+      "text": "change",
+      "type": "word",
+      "start": 4.44,
+      "end": 4.56
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 4.64,
+      "end": 4.72
+    },
+    {
+      "text": "clock.",
+      "type": "word",
+      "start": 4.88,
+      "end": 5.24
+    },
+    {
+      "text": "New",
+      "type": "word",
+      "start": 5.584,
+      "end": 5.6
+    },
+    {
+      "text": "email.",
+      "type": "word",
+      "start": 5.68,
+      "end": 6.16
+    },
+    {
+      "text": "Free",
+      "type": "word",
+      "start": 6.32,
+      "end": 6.48
+    },
+    {
+      "text": "trial.",
+      "type": "word",
+      "start": 6.56,
+      "end": 6.96
+    },
+    {
+      "text": "Fine.",
+      "type": "word",
+      "start": 7.66,
+      "end": 7.84
+    },
+    {
+      "text": "Upgrade",
+      "type": "word",
+      "start": 8.16,
+      "end": 8.48
+    },
+    {
+      "text": "all",
+      "type": "word",
+      "start": 8.56,
+      "end": 8.72
+    },
+    {
+      "text": "three.",
+      "type": "word",
+      "start": 8.88,
+      "end": 9.24
+    },
+    {
+      "text": "Compare",
+      "type": "word",
+      "start": 9.696,
+      "end": 9.76
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 9.8,
+      "end": 9.84
+    },
+    {
+      "text": "plans.",
+      "type": "word",
+      "start": 9.92,
+      "end": 10.44
+    },
+    {
+      "text": "Find",
+      "type": "word",
+      "start": 10.56,
+      "end": 10.8
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 10.84,
+      "end": 10.88
+    },
+    {
+      "text": "best",
+      "type": "word",
+      "start": 10.96,
+      "end": 11.2
+    },
+    {
+      "text": "one.",
+      "type": "word",
+      "start": 11.28,
+      "end": 11.52
+    },
+    {
+      "text": "I've",
+      "type": "word",
+      "start": 12.027,
+      "end": 12.08
+    },
+    {
+      "text": "managed",
+      "type": "word",
+      "start": 12.28,
+      "end": 12.48
+    },
+    {
+      "text": "three",
+      "type": "word",
+      "start": 12.56,
+      "end": 12.72
+    },
+    {
+      "text": "subscriptions,",
+      "type": "word",
+      "start": 12.8,
+      "end": 13.68
+    },
+    {
+      "text": "six",
+      "type": "word",
+      "start": 13.8,
+      "end": 13.92
+    },
+    {
+      "text": "reset",
+      "type": "word",
+      "start": 14,
+      "end": 14.32
+    },
+    {
+      "text": "timers,",
+      "type": "word",
+      "start": 14.44,
+      "end": 14.8
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 14.84,
+      "end": 14.88
+    },
+    {
+      "text": "five",
+      "type": "word",
+      "start": 15.12,
+      "end": 15.36
+    },
+    {
+      "text": "billing",
+      "type": "word",
+      "start": 15.44,
+      "end": 15.68
+    },
+    {
+      "text": "dashboards.",
+      "type": "word",
+      "start": 15.76,
+      "end": 16.64
+    },
+    {
+      "text": "That's",
+      "type": "word",
+      "start": 16.68,
+      "end": 16.8
+    },
+    {
+      "text": "my",
+      "type": "word",
+      "start": 16.84,
+      "end": 16.88
+    },
+    {
+      "text": "entire",
+      "type": "word",
+      "start": 16.96,
+      "end": 17.36
+    },
+    {
+      "text": "morning.",
+      "type": "word",
+      "start": 17.44,
+      "end": 18.04
+    },
+    {
+      "text": "Still",
+      "type": "word",
+      "start": 18.32,
+      "end": 18.56
+    },
+    {
+      "text": "broken.",
+      "type": "word",
+      "start": 18.64,
+      "end": 19.12
+    },
+    {
+      "text": "Full-stack",
+      "type": "word",
+      "start": 19.952,
+      "end": 20.32
+    },
+    {
+      "text": "developer.",
+      "type": "word",
+      "start": 20.4,
+      "end": 21.28
+    }
+  ],
+  "removedNonSpokenDirectionTags": [
+    "[hurried]",
+    "[questioning]",
+    "[questioning]",
+    "[determined]",
+    "[hopeful]",
+    "[resigned]",
+    "[focused]",
+    "[incredulous]",
+    "[deadpan]",
+    "[hesitant]"
+  ],
+  "independentTextVerification": "voices/alex-independent.json"
+}

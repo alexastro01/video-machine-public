@@ -1,0 +1,42 @@
+{
+  "file": "renders/start-the-task/start-the-task-v2-new-music.mp4",
+  "sourceVideo": "renders/start-the-task/start-the-task-v1.mp4",
+  "sha256": "42dce50e6b8ad94d5be6be03a6d0a84000fb189c33a03f9030cdbf8a4a80ed6a",
+  "videoStreamSha256": "01e82a3ffad6aa51e95719ea647e30006ab96312a319ccb9f168fa8e9763bb8b",
+  "videoStreamMatchesV1": true,
+  "pictureReencoded": false,
+  "preservedMedia": {
+    "public/episodes/start-the-task/narration.wav": "cbe19f7fddd1105c0add9c47c0ad91d032d1e72e019c6de0b2d37a251c429353",
+    "public/episodes/start-the-task/effects.wav": "07654dd500a12082ac76bb85c86eb4f2fe7ba234402a09bcb5dad0a73e4d6129",
+    "episodes/start-the-task/captions.json": "1345fb97fc6cf1d108524496b4cc68e2ea9d66924bcd70a11ee47238c78c9bcc",
+    "episodes/start-the-task/captions.srt": "b9d6ca4f6a060351371d591833e1cafc7bd178e19f69f62dab77f7d2492ab602",
+    "episodes/start-the-task/edit.json": "e1c71416ddff1614390bb8cc182698e3e8abf3d5aaf870f7dc53699540b8e8ab",
+    "episodes/start-the-task/episode.json": "8c7251afde93a8d9b71601496d476ffa46b956a34184c068a866b7cb5bbaa6b3",
+    "episodes/start-the-task/transcript-source.json": "d200f64eb0aa2dac4879c1fe322b75e7d76fa879764414f62de396a0156b90f6"
+  },
+  "musicSelection": {
+    "sourceFile": "public/episodes/start-the-task/music-v2-takes/take-1.mp3",
+    "provenance": "episodes/start-the-task/assets/music-v2.json",
+    "workingTitle": "One More Coffee",
+    "revision": 2,
+    "selectedTake": 1,
+    "selectedGenerationId": "omJjW28nUWaWzMRbHqLP",
+    "targetRms": 0.024,
+    "preserveStereo": true,
+    "selectionBasis": "A fresh breakbeat/pizzicato prompt after Robert requested another song. Take 1 has immediate music, no measured near-silent half-second windows and the lowest measured 600\u20134000Hz energy fraction among these takes."
+  },
+  "musicReview": {
+    "source": "public/episodes/start-the-task/music-v2-takes/take-1.mp3",
+    "continuous": true,
+    "channels": 2,
+    "targetRms": 0.024,
+    "fixedGainDb": -17.71228803785059,
+    "gainAutomation": "Fixed gain, 4ms leading declick and 240ms final tail only",
+    "minimumHalfSecondRms": 0.013207108713686466
+  },
+  "duration": 28.983333333333334,
+  "userApproval": "pending",
+  "encodedSpeechLexicalMatch": true,
+  "encodedSpeechWords": 71,
+  "transcript": "episodes/start-the-task/transcript-encoded-v2.json"
+}

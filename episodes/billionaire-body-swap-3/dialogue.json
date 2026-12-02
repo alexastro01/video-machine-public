@@ -1,0 +1,102 @@
+{
+  "fps": 30,
+  "narrationSpeed": 1,
+  "voices": {
+    "narrator": {
+      "take": 1,
+      "sourceFile": "public/episodes/billionaire-body-swap-3/source-narrator-take-1.mp3",
+      "words": "voices/narrator-scribe.json"
+    },
+    "young": {
+      "take": 1,
+      "sourceFile": "public/episodes/billionaire-body-swap-3/source-young-take-1.mp3",
+      "words": "voices/young-scribe.json"
+    },
+    "viewer": {
+      "take": 1,
+      "sourceFile": "public/episodes/billionaire-body-swap-3/source-viewer-take-1.mp3",
+      "words": "voices/viewer-scribe.json"
+    },
+    "assistant": {
+      "take": 1,
+      "sourceFile": "public/episodes/billionaire-body-swap-3/source-assistant-take-1.mp3",
+      "words": "voices/assistant-scribe.json"
+    },
+    "teacher": {
+      "take": 1,
+      "sourceFile": "public/episodes/billionaire-body-swap-3/source-teacher-take-1.mp3",
+      "words": "voices/teacher-scribe.json"
+    }
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "speaker": "narrator",
+      "text": "You have his billions. He has your maths exam.",
+      "afterPause": 0.1
+    },
+    {
+      "id": "working",
+      "speaker": "teacher",
+      "text": "Show your working.",
+      "afterPause": 0.14
+    },
+    {
+      "id": "accountant",
+      "speaker": "young",
+      "text": "Can I call my accountant?",
+      "afterPause": 0.18
+    },
+    {
+      "id": "pencil",
+      "speaker": "teacher",
+      "text": "You can use a pencil.",
+      "afterPause": 0.28
+    },
+    {
+      "id": "deal",
+      "speaker": "assistant",
+      "text": "The board needs you to sign a forty million pound deal.",
+      "afterPause": 0.2
+    },
+    {
+      "id": "pencil2",
+      "speaker": "viewer",
+      "text": "Can I use a pencil?",
+      "afterPause": 0.18
+    },
+    {
+      "id": "lawyer",
+      "speaker": "assistant",
+      "text": "You can use a lawyer.",
+      "afterPause": 0.45
+    },
+    {
+      "id": "helpCompany",
+      "speaker": "viewer",
+      "text": "Help me run your company.",
+      "afterPause": 0.4
+    },
+    {
+      "id": "helpExam",
+      "speaker": "young",
+      "text": "Help me pass your exam.",
+      "afterPause": 0.65
+    },
+    {
+      "id": "answers",
+      "speaker": "teacher",
+      "text": "Who's giving you the answers?",
+      "afterPause": 0.25
+    },
+    {
+      "id": "me",
+      "speaker": "young",
+      "text": "Technically\u2026 me.",
+      "afterPause": 2.7
+    }
+  ],
+  "captionReplacements": {
+    "forty": "40"
+  }
+}

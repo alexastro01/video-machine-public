@@ -1,0 +1,91 @@
+{
+  "sourceSha256": "4a29d2f513a9e6dab0d81c64076275a6b25eb9fa426f59fcfd7bd9876d255063",
+  "method": "wav2vec2 ASR base 960h, full CTC Viterbi path on the selected WAV, 20 ms stride",
+  "words": [
+    {
+      "text": "GPT-6.2",
+      "start": 0.1225,
+      "end": 1.6025
+    },
+    {
+      "text": "Astra",
+      "start": 1.8425,
+      "end": 2.1425
+    },
+    {
+      "text": "is",
+      "start": 2.6425,
+      "end": 2.7025
+    },
+    {
+      "text": "the",
+      "start": 2.7825,
+      "end": 2.8425
+    },
+    {
+      "text": "worst",
+      "start": 2.9425,
+      "end": 3.2025
+    },
+    {
+      "text": "model",
+      "start": 3.3025,
+      "end": 3.5625
+    },
+    {
+      "text": "ever",
+      "start": 3.7825,
+      "end": 3.9225
+    },
+    {
+      "text": "released.",
+      "start": 4.0025,
+      "end": 4.3625
+    },
+    {
+      "text": "At",
+      "start": 4.9425,
+      "end": 5.0025
+    },
+    {
+      "text": "least,",
+      "start": 5.0625,
+      "end": 5.2825
+    },
+    {
+      "text": "that's",
+      "start": 5.5825,
+      "end": 5.7825
+    },
+    {
+      "text": "what",
+      "start": 5.8225,
+      "end": 5.9225
+    },
+    {
+      "text": "people",
+      "start": 5.9825,
+      "end": 6.2425
+    },
+    {
+      "text": "are",
+      "start": 6.3025,
+      "end": 6.3825
+    },
+    {
+      "text": "saying",
+      "start": 6.4225,
+      "end": 6.6425
+    },
+    {
+      "text": "on",
+      "start": 6.7025,
+      "end": 6.7625
+    },
+    {
+      "text": "Twitter.",
+      "start": 6.8225,
+      "end": 7.0825
+    }
+  ]
+}

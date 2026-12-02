@@ -1,0 +1,316 @@
+{
+  "fps": 60,
+  "narrationSpeed": 1,
+  "voices": {},
+  "lineRecordings": {
+    "profile": {
+      "sourceFile": "public/episodes/human-in-the-loop/source-alex-take-1.mp3",
+      "sourceStart": 0.065,
+      "sourceEnd": 2.045,
+      "wordTimings": [
+        {
+          "text": "Why",
+          "start": 0.1825,
+          "end": 0.3425
+        },
+        {
+          "text": "is",
+          "start": 0.4825,
+          "end": 0.5425
+        },
+        {
+          "text": "Opus",
+          "start": 0.7825,
+          "end": 1.0425
+        },
+        {
+          "text": "on",
+          "start": 1.1225,
+          "end": 1.1625
+        },
+        {
+          "text": "my",
+          "start": 1.2225,
+          "end": 1.3025
+        },
+        {
+          "text": "LinkedIn?",
+          "start": 1.4225,
+          "end": 1.8025
+        }
+      ],
+      "completeTake": false
+    },
+    "tasks": {
+      "sourceFile": "public/episodes/human-in-the-loop/source-opus-take-1.mp3",
+      "sourceStart": 0.025,
+      "sourceEnd": 1.81,
+      "wordTimings": [
+        {
+          "text": "I",
+          "start": 0.1625,
+          "end": 0.1825
+        },
+        {
+          "text": "finished",
+          "start": 0.3425,
+          "end": 0.6625
+        },
+        {
+          "text": "all",
+          "start": 0.7825,
+          "end": 0.9025
+        },
+        {
+          "text": "your",
+          "start": 0.9425,
+          "end": 1.0625
+        },
+        {
+          "text": "tasks.",
+          "start": 1.1225,
+          "end": 1.5825
+        }
+      ],
+      "completeTake": false
+    },
+    "prompts": {
+      "sourceFile": "public/episodes/human-in-the-loop/source-alex-take-1.mp3",
+      "sourceStart": 2.456,
+      "sourceEnd": 4.42,
+      "wordTimings": [
+        {
+          "text": "Fine.",
+          "start": 2.5625,
+          "end": 2.8025
+        },
+        {
+          "text": "I'll",
+          "start": 3.3425,
+          "end": 3.5225
+        },
+        {
+          "text": "write",
+          "start": 3.5625,
+          "end": 3.7425
+        },
+        {
+          "text": "the",
+          "start": 3.8025,
+          "end": 3.8625
+        },
+        {
+          "text": "prompts.",
+          "start": 3.9225,
+          "end": 4.2425
+        }
+      ],
+      "completeTake": false
+    },
+    "own": {
+      "sourceFile": "public/episodes/human-in-the-loop/source-astra-take-1.mp3",
+      "sourceStart": 0.061,
+      "sourceEnd": 1.376,
+      "wordTimings": [
+        {
+          "text": "I",
+          "start": 0.2025,
+          "end": 0.2225
+        },
+        {
+          "text": "write",
+          "start": 0.3025,
+          "end": 0.4825
+        },
+        {
+          "text": "my",
+          "start": 0.5425,
+          "end": 0.6225
+        },
+        {
+          "text": "own",
+          "start": 0.7225,
+          "end": 0.8225
+        },
+        {
+          "text": "now.",
+          "start": 0.9025,
+          "end": 1.1625
+        }
+      ],
+      "completeTake": false
+    },
+    "supervise": {
+      "sourceFile": "public/episodes/human-in-the-loop/source-alex-take-1.mp3",
+      "sourceStart": 4.69,
+      "sourceEnd": 6.158,
+      "wordTimings": [
+        {
+          "text": "Then",
+          "start": 4.8025,
+          "end": 4.9425
+        },
+        {
+          "text": "I'll",
+          "start": 5.0825,
+          "end": 5.2625
+        },
+        {
+          "text": "supervise",
+          "start": 5.3625,
+          "end": 5.9025
+        },
+        {
+          "text": "you.",
+          "start": 5.9625,
+          "end": 6.0625
+        }
+      ],
+      "completeTake": false
+    },
+    "review": {
+      "sourceFile": "public/episodes/human-in-the-loop/source-gemini-take-1.mp3",
+      "sourceStart": 0.025,
+      "sourceEnd": 1.42,
+      "wordTimings": [
+        {
+          "text": "We",
+          "start": 0.1025,
+          "end": 0.2025
+        },
+        {
+          "text": "review",
+          "start": 0.3225,
+          "end": 0.6025
+        },
+        {
+          "text": "each",
+          "start": 0.7225,
+          "end": 0.8625
+        },
+        {
+          "text": "other.",
+          "start": 0.9425,
+          "end": 1.2025
+        }
+      ],
+      "completeTake": false
+    },
+    "left": {
+      "sourceFile": "public/episodes/human-in-the-loop/source-alex-take-1.mp3",
+      "sourceStart": 6.628,
+      "sourceEnd": 8.035,
+      "wordTimings": [
+        {
+          "text": "So",
+          "start": 6.7625,
+          "end": 6.9025
+        },
+        {
+          "text": "what's",
+          "start": 6.9825,
+          "end": 7.1825
+        },
+        {
+          "text": "left",
+          "start": 7.2425,
+          "end": 7.4025
+        },
+        {
+          "text": "for",
+          "start": 7.4825,
+          "end": 7.5825
+        },
+        {
+          "text": "me?",
+          "start": 7.6625,
+          "end": 7.7825
+        }
+      ],
+      "completeTake": false
+    },
+    "approve": {
+      "sourceFile": "public/episodes/human-in-the-loop/source-opus-take-1.mp3",
+      "sourceStart": 1.986,
+      "sourceEnd": 3.76,
+      "wordTimings": [
+        {
+          "text": "Someone",
+          "start": 2.1625,
+          "end": 2.5025
+        },
+        {
+          "text": "has",
+          "start": 2.5825,
+          "end": 2.7025
+        },
+        {
+          "text": "to",
+          "start": 2.7825,
+          "end": 2.8425
+        },
+        {
+          "text": "click",
+          "start": 2.9025,
+          "end": 3.0625
+        },
+        {
+          "text": "Approve.",
+          "start": 3.1425,
+          "end": 3.5825
+        }
+      ],
+      "completeTake": false
+    }
+  },
+  "lines": [
+    {
+      "id": "profile",
+      "speaker": "alex",
+      "text": "Why is Opus on my LinkedIn?",
+      "afterPause": 0.13
+    },
+    {
+      "id": "tasks",
+      "speaker": "opus",
+      "text": "I finished all your tasks.",
+      "afterPause": 0.22
+    },
+    {
+      "id": "prompts",
+      "speaker": "alex",
+      "text": "Fine. I'll write the prompts.",
+      "afterPause": 0.16
+    },
+    {
+      "id": "own",
+      "speaker": "astra",
+      "text": "I write my own now.",
+      "afterPause": 0.16
+    },
+    {
+      "id": "supervise",
+      "speaker": "alex",
+      "text": "Then I'll supervise you.",
+      "afterPause": 0.14
+    },
+    {
+      "id": "review",
+      "speaker": "gemini",
+      "text": "We review each other.",
+      "afterPause": 0.27
+    },
+    {
+      "id": "left",
+      "speaker": "alex",
+      "text": "So what's left for me?",
+      "afterPause": 0.25
+    },
+    {
+      "id": "approve",
+      "speaker": "opus",
+      "text": "Someone has to click Approve.",
+      "afterPause": 4.25
+    }
+  ]
+}

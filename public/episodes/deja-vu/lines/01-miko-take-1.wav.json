@@ -1,0 +1,16 @@
+{
+  "provider": "OpenAI API",
+  "endpoint": "/v1/audio/speech",
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "ash",
+  "input": "Wait… I've been here before.",
+  "instructions": "Young man, curious and impulsive. Stopping mid-step in a cafe, suddenly unsettled. Start immediately with no breath. A short drawn-out 'Wait…' then a quick, puzzled 'I've been here before.' Natural, not theatrical.",
+  "response_format": "wav",
+  "speed": 1,
+  "createdAt": "2026-11-11T11:12:26.702Z",
+  "requestId": "req_130b15232c40422981fb338a7cd4f987",
+  "sourceFile": "public/episodes/deja-vu/lines/01-miko-take-1.wav",
+  "automaticRetries": 0,
+  "disclosure": "Narration generated with OpenAI's ash AI voice.",
+  "documentation": "https://developers.openai.com/api/docs/guides/text-to-speech"
+}

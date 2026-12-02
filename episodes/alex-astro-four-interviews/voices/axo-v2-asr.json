@@ -1,0 +1,96 @@
+{
+  "text": " Not again! Oh my god. I made it through all three! This is it! I'm getting a job!",
+  "words": [
+    {
+      "word": "Not",
+      "start": 0.0,
+      "end": 0.46
+    },
+    {
+      "word": "again!",
+      "start": 0.46,
+      "end": 1.04
+    },
+    {
+      "word": "Oh",
+      "start": 2.84,
+      "end": 3.16
+    },
+    {
+      "word": "my",
+      "start": 3.16,
+      "end": 3.34
+    },
+    {
+      "word": "god.",
+      "start": 3.34,
+      "end": 3.62
+    },
+    {
+      "word": "I",
+      "start": 4.14,
+      "end": 4.26
+    },
+    {
+      "word": "made",
+      "start": 4.26,
+      "end": 4.44
+    },
+    {
+      "word": "it",
+      "start": 4.44,
+      "end": 4.56
+    },
+    {
+      "word": "through",
+      "start": 4.56,
+      "end": 4.76
+    },
+    {
+      "word": "all",
+      "start": 4.76,
+      "end": 5.0
+    },
+    {
+      "word": "three!",
+      "start": 5.0,
+      "end": 5.4
+    },
+    {
+      "word": "This",
+      "start": 5.94,
+      "end": 6.12
+    },
+    {
+      "word": "is",
+      "start": 6.12,
+      "end": 6.28
+    },
+    {
+      "word": "it!",
+      "start": 6.28,
+      "end": 6.46
+    },
+    {
+      "word": "I'm",
+      "start": 6.84,
+      "end": 7.04
+    },
+    {
+      "word": "getting",
+      "start": 7.04,
+      "end": 7.22
+    },
+    {
+      "word": "a",
+      "start": 7.22,
+      "end": 7.54
+    },
+    {
+      "word": "job!",
+      "start": 7.54,
+      "end": 7.8
+    }
+  ],
+  "model": "local small.en"
+}

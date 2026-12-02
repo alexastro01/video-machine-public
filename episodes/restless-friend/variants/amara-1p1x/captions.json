@@ -1,0 +1,499 @@
+[
+  {
+    "text": "Your",
+    "startMs": 0,
+    "endMs": 255,
+    "timestampMs": 0,
+    "confidence": null
+  },
+  {
+    "text": " friend",
+    "startMs": 255,
+    "endMs": 618,
+    "timestampMs": 255,
+    "confidence": null
+  },
+  {
+    "text": " eats",
+    "startMs": 618,
+    "endMs": 927,
+    "timestampMs": 618,
+    "confidence": null
+  },
+  {
+    "text": " everything…",
+    "startMs": 1109,
+    "endMs": 2127,
+    "timestampMs": 1109,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 2127,
+    "endMs": 2163,
+    "timestampMs": 2127,
+    "confidence": null
+  },
+  {
+    "text": " stays",
+    "startMs": 2163,
+    "endMs": 2454,
+    "timestampMs": 2163,
+    "confidence": null
+  },
+  {
+    "text": " lean.",
+    "startMs": 2454,
+    "endMs": 3127,
+    "timestampMs": 2454,
+    "confidence": null
+  },
+  {
+    "text": " How?",
+    "startMs": 3262,
+    "endMs": 3734,
+    "timestampMs": 3262,
+    "confidence": null
+  },
+  {
+    "text": " In",
+    "startMs": 3903,
+    "endMs": 4012,
+    "timestampMs": 3903,
+    "confidence": null
+  },
+  {
+    "text": " 1999,",
+    "startMs": 4012,
+    "endMs": 5248,
+    "timestampMs": 4012,
+    "confidence": null
+  },
+  {
+    "text": " scientists",
+    "startMs": 5485,
+    "endMs": 5921,
+    "timestampMs": 5485,
+    "confidence": null
+  },
+  {
+    "text": " gave",
+    "startMs": 5921,
+    "endMs": 6267,
+    "timestampMs": 5921,
+    "confidence": null
+  },
+  {
+    "text": " 16",
+    "startMs": 6267,
+    "endMs": 6776,
+    "timestampMs": 6267,
+    "confidence": null
+  },
+  {
+    "text": " people",
+    "startMs": 6776,
+    "endMs": 7267,
+    "timestampMs": 6776,
+    "confidence": null
+  },
+  {
+    "text": " 1,000",
+    "startMs": 7267,
+    "endMs": 7958,
+    "timestampMs": 7267,
+    "confidence": null
+  },
+  {
+    "text": " extra",
+    "startMs": 7958,
+    "endMs": 8449,
+    "timestampMs": 7958,
+    "confidence": null
+  },
+  {
+    "text": " calories",
+    "startMs": 8449,
+    "endMs": 8758,
+    "timestampMs": 8449,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 8758,
+    "endMs": 9049,
+    "timestampMs": 8758,
+    "confidence": null
+  },
+  {
+    "text": " day",
+    "startMs": 9049,
+    "endMs": 9267,
+    "timestampMs": 9049,
+    "confidence": null
+  },
+  {
+    "text": " for",
+    "startMs": 9267,
+    "endMs": 9540,
+    "timestampMs": 9267,
+    "confidence": null
+  },
+  {
+    "text": " 8",
+    "startMs": 9540,
+    "endMs": 9849,
+    "timestampMs": 9540,
+    "confidence": null
+  },
+  {
+    "text": " weeks.",
+    "startMs": 9849,
+    "endMs": 10763,
+    "timestampMs": 9849,
+    "confidence": null
+  },
+  {
+    "text": " Fat",
+    "startMs": 10763,
+    "endMs": 10781,
+    "timestampMs": 10763,
+    "confidence": null
+  },
+  {
+    "text": " gain?",
+    "startMs": 10781,
+    "endMs": 11163,
+    "timestampMs": 10781,
+    "confidence": null
+  },
+  {
+    "text": " From",
+    "startMs": 11376,
+    "endMs": 11485,
+    "timestampMs": 11376,
+    "confidence": null
+  },
+  {
+    "text": " 0.36",
+    "startMs": 11485,
+    "endMs": 12376,
+    "timestampMs": 11485,
+    "confidence": null
+  },
+  {
+    "text": " kilos…",
+    "startMs": 12503,
+    "endMs": 13265,
+    "timestampMs": 12503,
+    "confidence": null
+  },
+  {
+    "text": " to",
+    "startMs": 13265,
+    "endMs": 13283,
+    "timestampMs": 13265,
+    "confidence": null
+  },
+  {
+    "text": " 4.23.",
+    "startMs": 13283,
+    "endMs": 14647,
+    "timestampMs": 13283,
+    "confidence": null
+  },
+  {
+    "text": " One",
+    "startMs": 14834,
+    "endMs": 15144,
+    "timestampMs": 14834,
+    "confidence": null
+  },
+  {
+    "text": " big",
+    "startMs": 15144,
+    "endMs": 15507,
+    "timestampMs": 15144,
+    "confidence": null
+  },
+  {
+    "text": " difference",
+    "startMs": 15507,
+    "endMs": 15944,
+    "timestampMs": 15507,
+    "confidence": null
+  },
+  {
+    "text": " was",
+    "startMs": 15944,
+    "endMs": 16162,
+    "timestampMs": 15944,
+    "confidence": null
+  },
+  {
+    "text": " NEAT:",
+    "startMs": 16162,
+    "endMs": 16471,
+    "timestampMs": 16162,
+    "confidence": null
+  },
+  {
+    "text": " movement",
+    "startMs": 16788,
+    "endMs": 17224,
+    "timestampMs": 16788,
+    "confidence": null
+  },
+  {
+    "text": " outside",
+    "startMs": 17224,
+    "endMs": 17860,
+    "timestampMs": 17224,
+    "confidence": null
+  },
+  {
+    "text": " exercise.",
+    "startMs": 17860,
+    "endMs": 18897,
+    "timestampMs": 17860,
+    "confidence": null
+  },
+  {
+    "text": " Fidgeting.",
+    "startMs": 18897,
+    "endMs": 19613,
+    "timestampMs": 18897,
+    "confidence": null
+  },
+  {
+    "text": " Pacing.",
+    "startMs": 19613,
+    "endMs": 20050,
+    "timestampMs": 19613,
+    "confidence": null
+  },
+  {
+    "text": " Standing.",
+    "startMs": 20402,
+    "endMs": 20857,
+    "timestampMs": 20402,
+    "confidence": null
+  },
+  {
+    "text": " One",
+    "startMs": 21044,
+    "endMs": 21299,
+    "timestampMs": 21044,
+    "confidence": null
+  },
+  {
+    "text": " person's",
+    "startMs": 21299,
+    "endMs": 21772,
+    "timestampMs": 21299,
+    "confidence": null
+  },
+  {
+    "text": " increase",
+    "startMs": 21772,
+    "endMs": 22153,
+    "timestampMs": 21772,
+    "confidence": null
+  },
+  {
+    "text": " reached",
+    "startMs": 22153,
+    "endMs": 22608,
+    "timestampMs": 22153,
+    "confidence": null
+  },
+  {
+    "text": " 692",
+    "startMs": 22808,
+    "endMs": 24081,
+    "timestampMs": 22808,
+    "confidence": null
+  },
+  {
+    "text": " calories",
+    "startMs": 24081,
+    "endMs": 24426,
+    "timestampMs": 24081,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 24426,
+    "endMs": 24699,
+    "timestampMs": 24426,
+    "confidence": null
+  },
+  {
+    "text": " day.",
+    "startMs": 24699,
+    "endMs": 24953,
+    "timestampMs": 24699,
+    "confidence": null
+  },
+  {
+    "text": " That's",
+    "startMs": 25167,
+    "endMs": 25458,
+    "timestampMs": 25167,
+    "confidence": null
+  },
+  {
+    "text": " all",
+    "startMs": 25567,
+    "endMs": 25767,
+    "timestampMs": 25567,
+    "confidence": null
+  },
+  {
+    "text": " their",
+    "startMs": 25767,
+    "endMs": 26003,
+    "timestampMs": 25767,
+    "confidence": null
+  },
+  {
+    "text": " extra",
+    "startMs": 26003,
+    "endMs": 26349,
+    "timestampMs": 26003,
+    "confidence": null
+  },
+  {
+    "text": " everyday",
+    "startMs": 26349,
+    "endMs": 26785,
+    "timestampMs": 26349,
+    "confidence": null
+  },
+  {
+    "text": " movement,",
+    "startMs": 26785,
+    "endMs": 27785,
+    "timestampMs": 26785,
+    "confidence": null
+  },
+  {
+    "text": " not",
+    "startMs": 27785,
+    "endMs": 27839,
+    "timestampMs": 27785,
+    "confidence": null
+  },
+  {
+    "text": " leg",
+    "startMs": 27839,
+    "endMs": 28057,
+    "timestampMs": 27839,
+    "confidence": null
+  },
+  {
+    "text": " tapping",
+    "startMs": 28166,
+    "endMs": 28348,
+    "timestampMs": 28166,
+    "confidence": null
+  },
+  {
+    "text": " alone.",
+    "startMs": 28348,
+    "endMs": 28821,
+    "timestampMs": 28348,
+    "confidence": null
+  },
+  {
+    "text": " So",
+    "startMs": 29047,
+    "endMs": 29301,
+    "timestampMs": 29047,
+    "confidence": null
+  },
+  {
+    "text": " while",
+    "startMs": 29301,
+    "endMs": 29610,
+    "timestampMs": 29301,
+    "confidence": null
+  },
+  {
+    "text": " you're",
+    "startMs": 29610,
+    "endMs": 29829,
+    "timestampMs": 29610,
+    "confidence": null
+  },
+  {
+    "text": " watching",
+    "startMs": 29829,
+    "endMs": 30101,
+    "timestampMs": 29829,
+    "confidence": null
+  },
+  {
+    "text": " his",
+    "startMs": 30101,
+    "endMs": 30283,
+    "timestampMs": 30101,
+    "confidence": null
+  },
+  {
+    "text": " pizza…",
+    "startMs": 30283,
+    "endMs": 31195,
+    "timestampMs": 30283,
+    "confidence": null
+  },
+  {
+    "text": " watch",
+    "startMs": 31195,
+    "endMs": 31304,
+    "timestampMs": 31195,
+    "confidence": null
+  },
+  {
+    "text": " his",
+    "startMs": 31322,
+    "endMs": 31522,
+    "timestampMs": 31322,
+    "confidence": null
+  },
+  {
+    "text": " feet.",
+    "startMs": 31522,
+    "endMs": 31886,
+    "timestampMs": 31522,
+    "confidence": null
+  },
+  {
+    "text": " Tag",
+    "startMs": 32273,
+    "endMs": 32400,
+    "timestampMs": 32273,
+    "confidence": null
+  },
+  {
+    "text": " that",
+    "startMs": 32400,
+    "endMs": 32655,
+    "timestampMs": 32400,
+    "confidence": null
+  },
+  {
+    "text": " restless",
+    "startMs": 32655,
+    "endMs": 32964,
+    "timestampMs": 32655,
+    "confidence": null
+  },
+  {
+    "text": " friend.",
+    "startMs": 32964,
+    "endMs": 33509,
+    "timestampMs": 32964,
+    "confidence": null
+  }
+]

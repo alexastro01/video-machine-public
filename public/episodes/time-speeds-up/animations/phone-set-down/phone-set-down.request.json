@@ -1,0 +1,19 @@
+{
+  "nativeAnimation": true,
+  "endpoint": "/v1/images/edits",
+  "request": {
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Animate the supplied exact Norbert pixel-art bedroom scene as one complete physical action. Camera and room must stay absolutely still and registered. In 12 frames, Norbert lowers the phone from his hands, places it flat on the bed to his right, clearly releases the phone, then looks up toward the window with a small hopeful smile. Keep only two hands; no duplicate phone. The phone stays on the bed at the end, with both hands relaxed away from it. Preserve the head, hair, red scarf, teal jacket, exact room, warm lamp and cool night. His body remains seated, no bouncing. Not a scrolling action. No pan, zoom, scrolling background, motion blur, border, split frame, letters or new objects. One finite action, no repeating or resetting.\n",
+    "output_format": "gif",
+    "frame_count": 12,
+    "frame_duration_ms": 140,
+    "size": "576x1024",
+    "quality": "medium",
+    "n": 1,
+    "background": "opaque"
+  },
+  "reference": "output/imagegen/time-speeds-up-v1/bedroom.png",
+  "referenceSHA256": "ecbe30634740fc5f0713993a14c8f92a553e95a9593866a4338067411e307c55",
+  "startedAt": "2026-11-12T13:22:28.483Z",
+  "automaticRetries": 0
+}

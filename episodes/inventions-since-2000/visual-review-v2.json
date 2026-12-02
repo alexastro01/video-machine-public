@@ -1,0 +1,29 @@
+{
+  "scope": "102 scenes reviewed at phone width; 705 frame-and-seam snapshots generated, plus targeted corrections.",
+  "userApproved": false,
+  "findings": [
+    {
+      "at": "169.70-175.70",
+      "issue": "Uploads unit was too small over the thumbnail wall.",
+      "fix": "Dark field, 170px quantity and 64px unit."
+    },
+    {
+      "at": "385.73-389.70",
+      "issue": "The answer turned correct during the warning about wrong answers.",
+      "fix": "Hold 43 with a red cross through wrong; show 42 in the checking scene."
+    },
+    {
+      "at": "73.93-87.33",
+      "issue": "Landscape map was letterboxed in a portrait phone.",
+      "fix": "Dedicated portrait map with a readable route and local Uber logo."
+    },
+    {
+      "at": "182.50-237.40",
+      "issue": "Portrait feed crops showed empty scenery.",
+      "fix": "Recompose each post with a visible Miko action and use the full phone viewport height."
+    }
+  ],
+  "status": "completed; final export verified",
+  "finalFile": "renders/inventions-since-2000/inventions-since-2000-v2.mp4",
+  "finalQaReport": "renders/inventions-since-2000/checks/inventions-since-2000-v2-export-qa.json"
+}

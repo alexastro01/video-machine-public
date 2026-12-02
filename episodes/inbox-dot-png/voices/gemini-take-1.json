@@ -1,0 +1,48 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 2.7200000286102295,
+  "text": "I've clicked the trash three times!",
+  "words": [
+    {
+      "word": "I've",
+      "start": 0,
+      "end": 0.5199999809265137
+    },
+    {
+      "word": "clicked",
+      "start": 0.5199999809265137,
+      "end": 0.6800000071525574
+    },
+    {
+      "word": "the",
+      "start": 0.6800000071525574,
+      "end": 0.9200000166893005
+    },
+    {
+      "word": "trash",
+      "start": 0.9200000166893005,
+      "end": 1.2200000286102295
+    },
+    {
+      "word": "three",
+      "start": 1.2200000286102295,
+      "end": 1.7200000286102295
+    },
+    {
+      "word": "times",
+      "start": 1.7200000286102295,
+      "end": 2.2799999713897705
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 3
+  },
+  "sourceFile": "public/episodes/inbox-dot-png/source-gemini-take-1.mp3",
+  "sourceSha256": "d34556c6a6249ded750d19ea09267a99cfe63c4ba4e93ae7c62807647eeabb9c",
+  "model": "whisper-1",
+  "requestId": "req_d423eea5dbbb45b3a4dc3d906d64cddc",
+  "createdAt": "2026-11-17T22:47:04.733Z",
+  "automaticRetries": 0
+}

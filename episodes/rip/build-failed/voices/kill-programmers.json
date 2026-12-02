@@ -1,0 +1,23 @@
+{
+  "source": "public/episodes/rip/build-failed/voices/kill-programmers.wav",
+  "sha256": "99a9a307b68f9385019b770458abe7119e1c68ae0e82e5621192cd249f7e1b30",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "GOD KILL THE PROGRAMMERS",
+  "words": [
+    {
+      "text": "Claude",
+      "start": 1.7625,
+      "end": 2.0025
+    },
+    {
+      "text": "killed",
+      "start": 2.0625,
+      "end": 2.2425
+    },
+    {
+      "text": "programmers.",
+      "start": 2.3425,
+      "end": 2.8425
+    }
+  ]
+}

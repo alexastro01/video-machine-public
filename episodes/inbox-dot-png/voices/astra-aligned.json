@@ -1,0 +1,42 @@
+{
+  "sourceFile": "public/episodes/inbox-dot-png/source-astra-take-1.mp3",
+  "sourceSha256": "a90484c9a92ce311b7f29e4fc5cf5eee2bb2a8eb4c18c9d889e4530d87ac6413",
+  "method": "wav2vec2 ASR base 960h English CTC Viterbi alignment of verified script; 20 ms emission frames",
+  "words": [
+    {
+      "text": "Why",
+      "start": 0.155,
+      "end": 0.43
+    },
+    {
+      "text": "is",
+      "start": 0.455,
+      "end": 0.59
+    },
+    {
+      "text": "the",
+      "start": 0.595,
+      "end": 0.75
+    },
+    {
+      "text": "trash",
+      "start": 0.815,
+      "end": 1.25
+    },
+    {
+      "text": "coming",
+      "start": 1.275,
+      "end": 1.575
+    },
+    {
+      "text": "with",
+      "start": 1.575,
+      "end": 1.81
+    },
+    {
+      "text": "it?",
+      "start": 1.855,
+      "end": 2.05
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "model": "gpt-image-2",
+  "quality": "high",
+  "size": "1024x1024",
+  "references": {
+    "astra": "public/developer/cast/astra-6/present-v1.png",
+    "alex": "public/episodes/ai-typo/art/alex-explain.png"
+  },
+  "framing": "Create a single waist-up reaction portrait for the same adult character in the reference. This is a close dialogue sprite, like a premium anime visual novel profile picture. Square 1024 composition. A LARGE readable face. Put the crown at 6 percent, the eyes at 35 percent, navel at 98 percent; end the image cleanly across the lower belly. Both elbows and any gesture inside the left and right edges. Match the reference likeness, hair, face proportions, clothing and crisp cel-shaded pixel edges, with purposeful clusters of pixels; same production artist. Front camera at eye level with consistent head scale. Even soft neutral key light. Solid uniform flat chroma GREEN (#00FF00) background, including all corners and gaps between hair. No green in the subject, no green bounce or rim. No floor, scenery, frame, border, text overlays, graphic symbols or stickers. Only the character.",
+  "astra": "Astra has long midnight-black hair with muted violet ends, her two asymmetrical gold star clips on viewer's right, violet eyes, black choker with gold star pendant, oversized open charcoal jacket and ivory T-shirt. Small dark shirt lettering reads exactly 'astra 6.2'. Preserve her recognizable anime design. Show just the waist-up acting beat described below, with a clear central mouth separate from either hand.",
+  "alex": "Alex has swept-up short brown hair, thick eyebrows, brown eyes, faint stubble, a navy zip hoodie with white drawstrings and a faded blue crew-neck tee. Precisely match the reference's grown-up face and pixel illustration style. No microphone, text or props.",
+  "poses": [
+    {"id":"fists","role":"astra","direction":"Furious, flustered exclamation. Both fists clenched beside collarbones, shoulders up, brows sharply angled, red cheeks and a wide indignantly open shouting mouth. Looks straight at the audience."},
+    {"id":"doubt","role":"astra","direction":"An incredulous little 'Am I really that bad?' One hand flat on her chest pointing at herself, shoulders draw inward, one eyebrow raised and soft open questioning mouth. Eyes searching the viewer, cheeks still pink."},
+    {"id":"proud","role":"astra","direction":"Delivering a deadpan defense of her emotional growth. One forefinger raised modestly beside her cheek, other arm holding the elbow low. Chin slightly lifted, tiny self-important smile with lips parted, a single brow cocked, half-lidded violet eyes. Dry comedy."},
+    {"id":"defense","role":"astra","direction":"Arms crossed firmly, chin thrust forward, narrowed open eyes and bright open talking mouth, like a lawyer claiming that she is efficient. Three-quarter toward the viewer's left. Wry and defiant."},
+    {"id":"baka","role":"astra","direction":"Embarrassed involuntary outburst. Shoulders hunched, collar gripped with one hand below chin, other hand clenched at chest. Intense pink flush, eyes screwed shut and mouth open stammering a single sharp syllable. Comedic but beautifully on model."},
+    {"id":"hurt","role":"astra","direction":"She just read a mean remark. Her hands drop low, shoulders slump, chin tucked, gaze lowered toward the viewer's left, eyebrows angled up in the middle. Glossy open eyes, small quivering parted lower lip, no streams of tears. Intimate, quiet and visibly hurt."},
+    {"id":"snap","role":"astra","direction":"She brightens with sudden expertise. Raising her right hand on viewer's LEFT near temple level, just after snapping her fingers. Thumb and middle finger have slipped past one another, forefinger relaxed pointing upward, other fingers curled. Face confident with a small delighted open smile. Leave breathing room to the left of that hand. Do not draw a star or effects."},
+    {"id":"relief","role":"astra","direction":"She sees a kinder post. Facing just left of camera, open bright eyes, softened eyebrows, relieved small parted smile, hand loose at her chest, shoulders relaxed. A modest honest smile rather than triumphant."},
+    {"id":"shy","role":"astra","direction":"Turned three-quarters to the viewer's RIGHT, averting her eyes to the right as if trying to hide her happiness. Shoulders turned away, chin low, cheeks deeply pink. Sweet, reserved half-smile with lips just parted. One hand tugs the jacket cuff down at belly height. Keep her face visible in a true three-quarter side view."},
+    {"id":"alex","role":"alex","direction":"He asks a friendly genuine question, looking slightly up and left toward an object above. Friendly open mouth, one eyebrow raised, one hand open palm-up beside his lower chest as if suggesting a simple cube trick. Other arm relaxed. Calm and supportive, not mocking."}
+  ]
+}

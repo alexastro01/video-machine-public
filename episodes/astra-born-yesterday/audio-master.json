@@ -1,0 +1,18 @@
+{
+  "gainDb": -0.0600000000000005,
+  "preGain": {
+    "input_i": "-15.94",
+    "input_tp": "-3.73",
+    "input_lra": "5.30",
+    "input_thresh": "-26.87",
+    "output_i": "-15.84",
+    "output_tp": "-3.39",
+    "output_lra": "4.60",
+    "output_thresh": "-26.70",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.16"
+  },
+  "musicDropFrame": 826,
+  "musicReturnFrame": 1154,
+  "frames": 1462
+}

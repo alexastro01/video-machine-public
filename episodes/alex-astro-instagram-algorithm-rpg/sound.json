@@ -1,0 +1,125 @@
+{
+  "events": [
+    {
+      "frame": 31,
+      "cue": "step-r",
+      "relativeDb": -12
+    },
+    {
+      "frame": 78,
+      "cue": "cackle",
+      "relativeDb": -11
+    },
+    {
+      "frame": 154,
+      "cue": "step-l",
+      "relativeDb": -12
+    },
+    {
+      "frame": 172,
+      "cue": "step-r",
+      "relativeDb": -12
+    },
+    {
+      "frame": 308,
+      "cue": "poof",
+      "relativeDb": -10.6
+    },
+    {
+      "frame": 344,
+      "cue": "step-r",
+      "relativeDb": -13
+    },
+    {
+      "frame": 372,
+      "cue": "step-l",
+      "relativeDb": -13
+    },
+    {
+      "frame": 408,
+      "cue": "step-r",
+      "relativeDb": -13
+    },
+    {
+      "frame": 444,
+      "cue": "step-l",
+      "relativeDb": -13
+    },
+    {
+      "frame": 568,
+      "cue": "step-l",
+      "relativeDb": -13
+    },
+    {
+      "frame": 583,
+      "cue": "step-r",
+      "relativeDb": -13
+    },
+    {
+      "frame": 598,
+      "cue": "step-l",
+      "relativeDb": -13
+    },
+    {
+      "frame": 613,
+      "cue": "step-r",
+      "relativeDb": -13
+    },
+    {
+      "frame": 628,
+      "cue": "step-l",
+      "relativeDb": -13
+    },
+    {
+      "frame": 643,
+      "cue": "step-r",
+      "relativeDb": -13
+    },
+    {
+      "frame": 658,
+      "cue": "step-l",
+      "relativeDb": -13
+    },
+    {
+      "frame": 673,
+      "cue": "step-r",
+      "relativeDb": -13
+    },
+    {
+      "frame": 688,
+      "cue": "step-l",
+      "relativeDb": -13
+    },
+    {
+      "frame": 703,
+      "cue": "step-r",
+      "relativeDb": -13
+    },
+    {
+      "frame": 718,
+      "cue": "step-l",
+      "relativeDb": -13
+    },
+    {
+      "frame": 733,
+      "cue": "step-r",
+      "relativeDb": -13
+    }
+  ],
+  "effects": {
+    "step-l": 0.084,
+    "step-r": 0.085,
+    "cackle": 0.375,
+    "poof": 0.24,
+    "chime": 0.46,
+    "heart": 0.15,
+    "portal": 0.42
+  },
+  "libraryEnvelopes": [
+    "mix/floraphonic-ui-pop-up-5-197889.mp3",
+    "Swishes/Sharp swoosh.wav"
+  ],
+  "synthesis": "Pulse, triangle-like harmonic chime and clocked noise. No music.",
+  "lufs": -14.0,
+  "peak": -1.2
+}

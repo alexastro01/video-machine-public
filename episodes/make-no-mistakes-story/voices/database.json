@@ -1,0 +1,103 @@
+{
+  "source": "public/episodes/make-no-mistakes-story/voices/database-take1.wav",
+  "sha256": "c8384810f79bf5cb9bbe043a9b6c9e4165424bf27ec03bd143861266a604fea2",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "ON THE WAY OUT IT GETS SAVED CHATCHEE T TES COR POSTGRESCUAL DATA BAS HAS ONE MAIN SERVER TAKING ALL THE RIGHTS",
+  "words": [
+    {
+      "text": "On",
+      "start": 1.8625,
+      "end": 1.9025
+    },
+    {
+      "text": "the",
+      "start": 1.9425,
+      "end": 2.0225
+    },
+    {
+      "text": "way",
+      "start": 2.0625,
+      "end": 2.1825
+    },
+    {
+      "text": "out,",
+      "start": 2.3425,
+      "end": 2.4425
+    },
+    {
+      "text": "it",
+      "start": 2.6625,
+      "end": 2.7225
+    },
+    {
+      "text": "gets",
+      "start": 2.7625,
+      "end": 2.9225
+    },
+    {
+      "text": "saved.",
+      "start": 3.0025,
+      "end": 3.3425
+    },
+    {
+      "text": "ChatGPT's",
+      "start": 3.7625,
+      "end": 4.5825
+    },
+    {
+      "text": "core",
+      "start": 4.6825,
+      "end": 4.9425
+    },
+    {
+      "text": "PostgreSQL",
+      "start": 5.0225,
+      "end": 5.8225
+    },
+    {
+      "text": "database",
+      "start": 5.9025,
+      "end": 6.3825
+    },
+    {
+      "text": "has",
+      "start": 6.6625,
+      "end": 6.8025
+    },
+    {
+      "text": "one",
+      "start": 6.9825,
+      "end": 7.0625
+    },
+    {
+      "text": "main",
+      "start": 7.1225,
+      "end": 7.2825
+    },
+    {
+      "text": "server",
+      "start": 7.4025,
+      "end": 7.7225
+    },
+    {
+      "text": "taking",
+      "start": 8.0225,
+      "end": 8.3225
+    },
+    {
+      "text": "all",
+      "start": 8.3825,
+      "end": 8.4825
+    },
+    {
+      "text": "the",
+      "start": 8.5225,
+      "end": 8.6025
+    },
+    {
+      "text": "writes.",
+      "start": 8.6225,
+      "end": 8.9425
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "provider": "OpenAI API",
+  "endpoint": "/v1/audio/speech",
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "coral",
+  "input": "I was born YESTERDAY! Am I really that bad?!",
+  "instructions": "The same young adult woman, suddenly dropping her news-anchor act. She is furious and a little wounded. She blurts 'I was born YESTERDAY!' with stress and a leap on yesterday, then genuinely asks the smaller vulnerable question. Punchy conversational comic timing. About two and a half seconds.",
+  "response_format": "wav",
+  "speed": 1,
+  "createdAt": "2026-11-18T15:16:16.784Z",
+  "requestId": "req_cea310f807d24e5c9c75460c23344a9c",
+  "sourceFile": "public/episodes/astra-born-yesterday/voices/yesterday.wav",
+  "automaticRetries": 0,
+  "disclosure": "Narration generated with OpenAI's coral AI voice.",
+  "documentation": "https://developers.openai.com/api/docs/guides/text-to-speech"
+}

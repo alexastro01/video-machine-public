@@ -1,0 +1,23 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 1,
+  "text": "Delete",
+  "words": [
+    {
+      "word": "Delete",
+      "start": 0,
+      "end": 0.5600000023841858
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 1
+  },
+  "sourceFile": "public/episodes/profile-checks/delete2-check.wav",
+  "sourceSha256": "93c6eaa6a63b21efe2f45388354f9418bbea0b218f919d7a6be0cc18bc9f643f",
+  "model": "whisper-1",
+  "requestId": "req_bf351875a02a43f68bfaa205434548ca",
+  "createdAt": "2026-11-15T12:54:23.521Z",
+  "automaticRetries": 0
+}

@@ -1,0 +1,7 @@
+Use case: illustration-story
+Asset type: single transparent pixel-art story item for a vertical animated short.
+Primary request: one instantly recognizable partly open cardboard matchbox with three unlit wooden matches visible inside and two loose unlit matches beside it. Plain muted ochre box with a dark brown striker strip; terracotta match heads. No brand or writing.
+Input image: style reference only. Match its crisp stepped pixel silhouette, thick dark navy outline, restrained two-to-three-tone material shading and warm highlights. Do not include the mask or tubing.
+Composition: one compact matchbox-and-matches arrangement at a gentle three-quarter view, centred and filling about 80% of a square canvas with breathing room on every side. True transparent background.
+Lighting and palette: warm cream wood, muted ochre cardboard, terracotta heads, dark navy outlines. Clear silhouette at phone-screen size.
+Constraints: sharp pixel-art grid, clean outline, simple readable shapes, no soft blur, no tiny texture noise, no text, no logos, no labels, no flame, no hands, no extra objects, no ground shadow. This object will appear as an unavailable modern item; do not draw a prohibition sign.

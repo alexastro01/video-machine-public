@@ -1,0 +1,106 @@
+{
+  "sourceSha256": "bc5ef9c9a7ae7cafa2861f55b20a32961c30eb5bb776e83a19d68a3fc2623088",
+  "method": "wav2vec2 ASR base 960h, full CTC Viterbi path on the selected MP3, 20 ms stride",
+  "words": [
+    {
+      "text": "Why",
+      "start": 0.1825,
+      "end": 0.3425
+    },
+    {
+      "text": "is",
+      "start": 0.4825,
+      "end": 0.5425
+    },
+    {
+      "text": "Opus",
+      "start": 0.7825,
+      "end": 1.0425
+    },
+    {
+      "text": "on",
+      "start": 1.1225,
+      "end": 1.1625
+    },
+    {
+      "text": "my",
+      "start": 1.2225,
+      "end": 1.3025
+    },
+    {
+      "text": "LinkedIn?",
+      "start": 1.4225,
+      "end": 1.8025
+    },
+    {
+      "text": "Fine.",
+      "start": 2.5625,
+      "end": 2.8025
+    },
+    {
+      "text": "I'll",
+      "start": 3.3425,
+      "end": 3.5225
+    },
+    {
+      "text": "write",
+      "start": 3.5625,
+      "end": 3.7425
+    },
+    {
+      "text": "the",
+      "start": 3.8025,
+      "end": 3.8625
+    },
+    {
+      "text": "prompts.",
+      "start": 3.9225,
+      "end": 4.2425
+    },
+    {
+      "text": "Then",
+      "start": 4.8025,
+      "end": 4.9425
+    },
+    {
+      "text": "I'll",
+      "start": 5.0825,
+      "end": 5.2625
+    },
+    {
+      "text": "supervise",
+      "start": 5.3625,
+      "end": 5.9025
+    },
+    {
+      "text": "you.",
+      "start": 5.9625,
+      "end": 6.0625
+    },
+    {
+      "text": "So",
+      "start": 6.7625,
+      "end": 6.9025
+    },
+    {
+      "text": "what's",
+      "start": 6.9825,
+      "end": 7.1825
+    },
+    {
+      "text": "left",
+      "start": 7.2425,
+      "end": 7.4025
+    },
+    {
+      "text": "for",
+      "start": 7.4825,
+      "end": 7.5825
+    },
+    {
+      "text": "me?",
+      "start": 7.6625,
+      "end": 7.7825
+    }
+  ]
+}

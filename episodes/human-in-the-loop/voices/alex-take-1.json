@@ -1,0 +1,118 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 8.079999923706055,
+  "text": "Why is Opus on my LinkedIn? Fine, I'll write the prompts, then I'll supervise you. So what's left for me?",
+  "words": [
+    {
+      "word": "Why",
+      "start": 0,
+      "end": 0.4000000059604645
+    },
+    {
+      "word": "is",
+      "start": 0.4000000059604645,
+      "end": 0.7200000286102295
+    },
+    {
+      "word": "Opus",
+      "start": 0.7200000286102295,
+      "end": 1
+    },
+    {
+      "word": "on",
+      "start": 1,
+      "end": 1.2200000286102295
+    },
+    {
+      "word": "my",
+      "start": 1.2200000286102295,
+      "end": 1.5
+    },
+    {
+      "word": "LinkedIn",
+      "start": 1.5,
+      "end": 1.7599999904632568
+    },
+    {
+      "word": "Fine",
+      "start": 2.5399999618530273,
+      "end": 2.880000114440918
+    },
+    {
+      "word": "I'll",
+      "start": 2.9600000381469727,
+      "end": 3.5799999237060547
+    },
+    {
+      "word": "write",
+      "start": 3.5799999237060547,
+      "end": 3.7799999713897705
+    },
+    {
+      "word": "the",
+      "start": 3.7799999713897705,
+      "end": 4.300000190734863
+    },
+    {
+      "word": "prompts",
+      "start": 4.300000190734863,
+      "end": 4.300000190734863
+    },
+    {
+      "word": "then",
+      "start": 4.840000152587891,
+      "end": 5.019999980926514
+    },
+    {
+      "word": "I'll",
+      "start": 5.019999980926514,
+      "end": 5.5
+    },
+    {
+      "word": "supervise",
+      "start": 5.5,
+      "end": 5.920000076293945
+    },
+    {
+      "word": "you",
+      "start": 5.920000076293945,
+      "end": 6.239999771118164
+    },
+    {
+      "word": "So",
+      "start": 6.639999866485596,
+      "end": 6.980000019073486
+    },
+    {
+      "word": "what's",
+      "start": 6.980000019073486,
+      "end": 7.320000171661377
+    },
+    {
+      "word": "left",
+      "start": 7.320000171661377,
+      "end": 7.440000057220459
+    },
+    {
+      "word": "for",
+      "start": 7.440000057220459,
+      "end": 7.639999866485596
+    },
+    {
+      "word": "me",
+      "start": 7.639999866485596,
+      "end": 7.920000076293945
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 9
+  },
+  "sourceFile": "public/episodes/human-in-the-loop/source-alex-take-1.mp3",
+  "sourceSha256": "bc5ef9c9a7ae7cafa2861f55b20a32961c30eb5bb776e83a19d68a3fc2623088",
+  "model": "whisper-1",
+  "requestId": "req_b19e1d77ed8c4ea59747e4808ddc4104",
+  "createdAt": "2026-11-18T10:18:26.225Z",
+  "automaticRetries": 0
+}

@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "worldFile": "world-v1.mp4",
+  "frameDir": "blender/microwave/frames-v1",
+  "blendFile": "blender/microwave/microwave-v1.blend",
+  "worldResolution": [
+    540,
+    960
+  ],
+  "deliveryResolution": [
+    1080,
+    1920
+  ],
+  "waveColour": "#9de6e2",
+  "captionPosition": 0.72,
+  "characterSheet": "public/pixel/microwave/miko-four-v1.png"
+}

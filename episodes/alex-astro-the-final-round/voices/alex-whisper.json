@@ -1,0 +1,102 @@
+{
+  "method": "OpenAI Whisper small.en independent transcription",
+  "text": " She's running the demo. I'll take the questions. It used to say bye. I added now.",
+  "words": [
+    {
+      "word": " She's",
+      "start": 0.0,
+      "end": 0.28,
+      "probability": 0.9405228495597839
+    },
+    {
+      "word": " running",
+      "start": 0.28,
+      "end": 0.44,
+      "probability": 0.9969960451126099
+    },
+    {
+      "word": " the",
+      "start": 0.44,
+      "end": 0.64,
+      "probability": 0.9962804913520813
+    },
+    {
+      "word": " demo.",
+      "start": 0.64,
+      "end": 0.9,
+      "probability": 0.9920759201049805
+    },
+    {
+      "word": " I'll",
+      "start": 1.36,
+      "end": 1.5,
+      "probability": 0.9946922361850739
+    },
+    {
+      "word": " take",
+      "start": 1.5,
+      "end": 1.64,
+      "probability": 0.9982495903968811
+    },
+    {
+      "word": " the",
+      "start": 1.64,
+      "end": 1.8,
+      "probability": 0.9920874238014221
+    },
+    {
+      "word": " questions.",
+      "start": 1.8,
+      "end": 2.14,
+      "probability": 0.9956281185150146
+    },
+    {
+      "word": " It",
+      "start": 2.84,
+      "end": 2.9,
+      "probability": 0.8086966276168823
+    },
+    {
+      "word": " used",
+      "start": 2.9,
+      "end": 3.14,
+      "probability": 0.9916325211524963
+    },
+    {
+      "word": " to",
+      "start": 3.14,
+      "end": 3.34,
+      "probability": 0.9986867308616638
+    },
+    {
+      "word": " say",
+      "start": 3.34,
+      "end": 3.56,
+      "probability": 0.9985098242759705
+    },
+    {
+      "word": " bye.",
+      "start": 3.56,
+      "end": 3.98,
+      "probability": 0.296328067779541
+    },
+    {
+      "word": " I",
+      "start": 4.52,
+      "end": 4.74,
+      "probability": 0.9979771971702576
+    },
+    {
+      "word": " added",
+      "start": 4.74,
+      "end": 5.06,
+      "probability": 0.9990813732147217
+    },
+    {
+      "word": " now.",
+      "start": 5.06,
+      "end": 5.52,
+      "probability": 0.8099386692047119
+    }
+  ]
+}

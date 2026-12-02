@@ -1,0 +1,202 @@
+{
+  "adult-look": {
+    "file": "episodes/billionaire-body-swap-5/art/adult-look.png",
+    "width": 578,
+    "height": 893,
+    "pivotX": 252.0,
+    "footY": 888,
+    "worldHeight": 1.86,
+    "sourceCell": 0,
+    "sourceCrop": [
+      250,
+      23,
+      828,
+      916
+    ],
+    "source": "output/imagegen/billionaire-swap-5/adult-sheet.png",
+    "processing": "Whole connected subject isolated from the original sheet. No RGB or body shape changes; row boundaries are not used as crop edges."
+  },
+  "adult-tap": {
+    "file": "episodes/billionaire-body-swap-5/art/adult-tap.png",
+    "width": 583,
+    "height": 885,
+    "pivotX": 255.0,
+    "footY": 880,
+    "worldHeight": 1.86,
+    "sourceCell": 1,
+    "sourceCrop": [
+      1147,
+      37,
+      1730,
+      922
+    ],
+    "source": "output/imagegen/billionaire-swap-5/adult-sheet.png",
+    "processing": "Whole connected subject isolated from the original sheet. No RGB or body shape changes; row boundaries are not used as crop edges."
+  },
+  "adult-listen": {
+    "file": "episodes/billionaire-body-swap-5/art/adult-listen.png",
+    "width": 566,
+    "height": 887,
+    "pivotX": 249.0,
+    "footY": 882,
+    "worldHeight": 1.86,
+    "sourceCell": 2,
+    "sourceCrop": [
+      270,
+      988,
+      836,
+      1875
+    ],
+    "source": "output/imagegen/billionaire-swap-5/adult-sheet.png",
+    "processing": "Whole connected subject isolated from the original sheet. No RGB or body shape changes; row boundaries are not used as crop edges."
+  },
+  "adult-wow": {
+    "file": "episodes/billionaire-body-swap-5/art/adult-wow.png",
+    "width": 623,
+    "height": 887,
+    "pivotX": 249.0,
+    "footY": 882,
+    "worldHeight": 1.86,
+    "sourceCell": 3,
+    "sourceCrop": [
+      1146,
+      1003,
+      1769,
+      1890
+    ],
+    "source": "output/imagegen/billionaire-swap-5/adult-sheet.png",
+    "processing": "Whole connected subject isolated from the original sheet. No RGB or body shape changes; row boundaries are not used as crop edges."
+  },
+  "hamster-plain": {
+    "file": "episodes/billionaire-body-swap-5/art/hamster-plain.png",
+    "width": 610,
+    "height": 729,
+    "pivotX": 304.0,
+    "footY": 724,
+    "worldHeight": 0.55,
+    "sourceCell": 0,
+    "sourceCrop": [
+      225,
+      138,
+      835,
+      867
+    ],
+    "source": "output/imagegen/billionaire-swap-5/hamster-sheet.png",
+    "processing": "Whole connected subject isolated from the original sheet. No RGB or body shape changes; row boundaries are not used as crop edges."
+  },
+  "hamster-run": {
+    "file": "episodes/billionaire-body-swap-5/art/hamster-run.png",
+    "width": 875,
+    "height": 606,
+    "pivotX": 168.5,
+    "footY": 601,
+    "worldHeight": 0.21,
+    "sourceCell": 1,
+    "sourceCrop": [
+      1053,
+      208,
+      1928,
+      814
+    ],
+    "source": "output/imagegen/billionaire-swap-5/hamster-sheet.png",
+    "processing": "Whole connected subject isolated from the original sheet. No RGB or body shape changes; row boundaries are not used as crop edges."
+  },
+  "hamster-guard": {
+    "file": "episodes/billionaire-body-swap-5/art/hamster-guard.png",
+    "width": 528,
+    "height": 848,
+    "pivotX": 251.5,
+    "footY": 843,
+    "worldHeight": 0.65,
+    "sourceCell": 2,
+    "sourceCrop": [
+      318,
+      1020,
+      846,
+      1868
+    ],
+    "source": "output/imagegen/billionaire-swap-5/hamster-sheet.png",
+    "processing": "Whole connected subject isolated from the original sheet. No RGB or body shape changes; row boundaries are not used as crop edges."
+  },
+  "hamster-salute": {
+    "file": "episodes/billionaire-body-swap-5/art/hamster-salute.png",
+    "width": 579,
+    "height": 857,
+    "pivotX": 302.5,
+    "footY": 852,
+    "worldHeight": 0.65,
+    "sourceCell": 3,
+    "sourceCrop": [
+      1189,
+      1020,
+      1768,
+      1877
+    ],
+    "source": "output/imagegen/billionaire-swap-5/hamster-sheet.png",
+    "processing": "Whole connected subject isolated from the original sheet. No RGB or body shape changes; row boundaries are not used as crop edges."
+  },
+  "adult-call": {
+    "file": "episodes/billionaire-body-swap-3/art/adult-call.png",
+    "width": 574,
+    "height": 898,
+    "pivotX": 252.5,
+    "footY": 893,
+    "worldHeight": 1.86,
+    "sourceCell": 1,
+    "sourceCrop": [
+      177,
+      35,
+      751,
+      933
+    ],
+    "source": "output/imagegen/billionaire-swap-3/adult-four.png"
+  },
+  "young-call": {
+    "file": "episodes/billionaire-body-swap-3/art/young-call.png",
+    "width": 444,
+    "height": 891,
+    "pivotX": 210.0,
+    "footY": 886,
+    "worldHeight": 1.78,
+    "sourceCell": 2,
+    "sourceCrop": [
+      325,
+      8,
+      769,
+      899
+    ],
+    "source": "output/imagegen/billionaire-swap-3/young-four.png"
+  },
+  "young-puzzled": {
+    "file": "episodes/billionaire-body-swap-3/art/young-puzzled.png",
+    "width": 449,
+    "height": 880,
+    "pivotX": 214.5,
+    "footY": 875,
+    "worldHeight": 1.78,
+    "sourceCell": 0,
+    "sourceCrop": [
+      320,
+      40,
+      769,
+      920
+    ],
+    "source": "output/imagegen/billionaire-swap-3/young-four.png"
+  },
+  "young-caught": {
+    "file": "episodes/billionaire-body-swap-3/art/young-caught.png",
+    "width": 443,
+    "height": 885,
+    "pivotX": 208.0,
+    "footY": 880,
+    "worldHeight": 1.78,
+    "sourceCell": 3,
+    "sourceCrop": [
+      209,
+      14,
+      652,
+      899
+    ],
+    "source": "output/imagegen/billionaire-swap-3/young-four.png"
+  }
+}

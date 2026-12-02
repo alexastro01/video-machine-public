@@ -1,0 +1,141 @@
+{
+  "text": " your brain sees faces in clouds. It finds patterns even when there aren't any.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 3.24,
+      "text": " your brain sees faces in clouds.",
+      "tokens": [
+        50363,
+        534,
+        3632,
+        7224,
+        6698,
+        287,
+        15114,
+        13,
+        50563
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.28443811156532983,
+      "compression_ratio": 1.04,
+      "no_speech_prob": 0.02471952885389328,
+      "words": [
+        {
+          "word": " your",
+          "start": 0.0,
+          "end": 0.36,
+          "probability": 0.4128754138946533
+        },
+        {
+          "word": " brain",
+          "start": 0.36,
+          "end": 0.72,
+          "probability": 0.9974564909934998
+        },
+        {
+          "word": " sees",
+          "start": 0.72,
+          "end": 1.08,
+          "probability": 0.9263845682144165
+        },
+        {
+          "word": " faces",
+          "start": 1.08,
+          "end": 1.68,
+          "probability": 0.996852457523346
+        },
+        {
+          "word": " in",
+          "start": 1.68,
+          "end": 2.52,
+          "probability": 0.6954057216644287
+        },
+        {
+          "word": " clouds.",
+          "start": 2.52,
+          "end": 3.24,
+          "probability": 0.9763753414154053
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 4.06,
+      "end": 6.82,
+      "text": " It finds patterns even when there aren't any.",
+      "tokens": [
+        50563,
+        632,
+        7228,
+        7572,
+        772,
+        618,
+        612,
+        3588,
+        470,
+        597,
+        13,
+        50713
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.28443811156532983,
+      "compression_ratio": 1.04,
+      "no_speech_prob": 0.02471952885389328,
+      "words": [
+        {
+          "word": " It",
+          "start": 4.06,
+          "end": 4.24,
+          "probability": 0.9834976196289062
+        },
+        {
+          "word": " finds",
+          "start": 4.24,
+          "end": 4.58,
+          "probability": 0.9977869987487793
+        },
+        {
+          "word": " patterns",
+          "start": 4.58,
+          "end": 5.22,
+          "probability": 0.9973050355911255
+        },
+        {
+          "word": " even",
+          "start": 5.22,
+          "end": 5.78,
+          "probability": 0.7994624972343445
+        },
+        {
+          "word": " when",
+          "start": 5.78,
+          "end": 6.04,
+          "probability": 0.9951470494270325
+        },
+        {
+          "word": " there",
+          "start": 6.04,
+          "end": 6.2,
+          "probability": 0.9967160224914551
+        },
+        {
+          "word": " aren't",
+          "start": 6.2,
+          "end": 6.58,
+          "probability": 0.9958663880825043
+        },
+        {
+          "word": " any.",
+          "start": 6.58,
+          "end": 6.82,
+          "probability": 0.9984511137008667
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

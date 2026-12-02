@@ -1,0 +1,87 @@
+{
+  "generation_id": "vHwcRJvcys2QbcpdPvpm",
+  "text": "Can I call my accountant? Help me pass your exam Technically me",
+  "model_id": "eleven_scribe_v1",
+  "word_count": 12,
+  "words": [
+    {
+      "text": "Can",
+      "type": "word",
+      "start": 0.12,
+      "end": 0.22
+    },
+    {
+      "text": "I",
+      "type": "word",
+      "start": 0.3,
+      "end": 0.36
+    },
+    {
+      "text": "call",
+      "type": "word",
+      "start": 0.4,
+      "end": 0.54
+    },
+    {
+      "text": "my",
+      "type": "word",
+      "start": 0.58,
+      "end": 0.7
+    },
+    {
+      "text": "accountant?",
+      "type": "word",
+      "start": 0.74,
+      "end": 1.22
+    },
+    {
+      "text": "Help",
+      "type": "word",
+      "start": 1.66,
+      "end": 1.8
+    },
+    {
+      "text": "me",
+      "type": "word",
+      "start": 1.82,
+      "end": 1.96
+    },
+    {
+      "text": "pass",
+      "type": "word",
+      "start": 2,
+      "end": 2.22
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 2.26,
+      "end": 2.36
+    },
+    {
+      "text": "exam",
+      "type": "word",
+      "start": 2.4,
+      "end": 2.88
+    },
+    {
+      "text": "Technically",
+      "type": "word",
+      "start": 3.5,
+      "end": 4.36
+    },
+    {
+      "text": "me",
+      "type": "word",
+      "start": 4.86,
+      "end": 5.12
+    }
+  ],
+  "language_code": "eng",
+  "language_probability": 0.8849298357963562,
+  "spoken_duration_secs": 5.12,
+  "product_link": {
+    "product": "speech_to_text",
+    "url": "https://elevenlabs.io/app/speech-to-text?mode=switchWorkspace&oobCode=47b8ee1f4f434d38b4836163b167a776"
+  }
+}

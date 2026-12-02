@@ -1,0 +1,17 @@
+{
+  "title": "Why Does Beer Make You Feel Good?",
+  "duration": 39.833333333333336,
+  "fps": 60,
+  "frames": 2390,
+  "selectedNarrationTake": 1,
+  "narrationSpeed": 1,
+  "reference": "output/rea/how-does-ketamine-work/reverse-engineering.html",
+  "characterStyle": "New OpenAI flat cartoon Miko, as requested in the follow-up",
+  "tools": [
+    "Blender 5.2",
+    "Remotion",
+    "OpenAI Image API and native GIF API",
+    "ElevenLabs MCP"
+  ],
+  "userApproval": false
+}

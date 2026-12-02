@@ -1,0 +1,29 @@
+{
+  "generation_id": "y0cdFGPLoWqMF7NDt4bV",
+  "text": "Don't move.\n\nYes.",
+  "word_count": 3,
+  "spoken_duration_secs": 2.08,
+  "words": [
+    {
+      "text": "Don't",
+      "type": "word",
+      "start": 0,
+      "end": 0.16
+    },
+    {
+      "text": "move.",
+      "type": "word",
+      "start": 0.24,
+      "end": 0.64
+    },
+    {
+      "text": "Yes.",
+      "type": "word",
+      "start": 0.96,
+      "end": 2.08
+    }
+  ],
+  "sourceTake": 1,
+  "sourceFile": "public/episodes/immortal/source-painter-full-take-1.mp3",
+  "removedDirectionTags": []
+}

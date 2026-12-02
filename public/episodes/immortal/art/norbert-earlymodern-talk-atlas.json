@@ -1,0 +1,96 @@
+{
+  "id": "norbert-earlymodern-talk",
+  "width": 3072,
+  "height": 2304,
+  "cellWidth": 768,
+  "cellHeight": 768,
+  "columns": 4,
+  "rows": 3,
+  "frameCount": 12,
+  "frameDurationMs": 200,
+  "crop": {
+    "x": 177,
+    "y": 39,
+    "width": 399,
+    "height": 706
+  },
+  "cells": [
+    {
+      "left": 180,
+      "top": 39,
+      "right": 575,
+      "bottom": 744
+    },
+    {
+      "left": 180,
+      "top": 39,
+      "right": 574,
+      "bottom": 744
+    },
+    {
+      "left": 180,
+      "top": 39,
+      "right": 573,
+      "bottom": 744
+    },
+    {
+      "left": 177,
+      "top": 39,
+      "right": 572,
+      "bottom": 744
+    },
+    {
+      "left": 180,
+      "top": 41,
+      "right": 575,
+      "bottom": 738
+    },
+    {
+      "left": 178,
+      "top": 41,
+      "right": 574,
+      "bottom": 738
+    },
+    {
+      "left": 178,
+      "top": 41,
+      "right": 573,
+      "bottom": 738
+    },
+    {
+      "left": 178,
+      "top": 41,
+      "right": 572,
+      "bottom": 738
+    },
+    {
+      "left": 179,
+      "top": 39,
+      "right": 575,
+      "bottom": 734
+    },
+    {
+      "left": 177,
+      "top": 39,
+      "right": 574,
+      "bottom": 734
+    },
+    {
+      "left": 179,
+      "top": 39,
+      "right": 573,
+      "bottom": 734
+    },
+    {
+      "left": 179,
+      "top": 39,
+      "right": 572,
+      "bottom": 734
+    }
+  ],
+  "background": false,
+  "worldHeight": 2.8,
+  "source": "output/imagegen/immortal-film-v2/norbert-earlymodern-talk/norbert-earlymodern-talk.gif",
+  "nativeAnimation": true,
+  "playback": "finite action then hold"
+}

@@ -1,0 +1,141 @@
+{
+  "id": "ai-typo",
+  "title": "I Asked AI to Fix One Typo",
+  "channel": "Alex Astro",
+  "fiction": true,
+  "aspectRatio": "9:16",
+  "fps": 60,
+  "targetDurationSeconds": [
+    32,
+    44
+  ],
+  "renderer": "remotion",
+  "style": "Apple-style morphing motion graphics with pixel-art Alex and a kawaii anime personification of Claude Opus 5.5",
+  "lines": [
+    {
+      "id": "hook",
+      "speaker": "alex",
+      "text": "I asked AI to fix one typo.",
+      "afterPause": 0.12
+    },
+    {
+      "id": "working",
+      "speaker": "ai",
+      "text": "Of course. Small change.",
+      "afterPause": 0.18
+    },
+    {
+      "id": "files",
+      "speaker": "alex",
+      "text": "Twelve files? It's one button.",
+      "afterPause": 0.16
+    },
+    {
+      "id": "components",
+      "speaker": "ai",
+      "text": "I noticed your components could be cleaner.",
+      "afterPause": 0.18
+    },
+    {
+      "id": "framework",
+      "speaker": "alex",
+      "text": "Fine. Why is there a new framework?",
+      "afterPause": 0.16
+    },
+    {
+      "id": "architecture",
+      "speaker": "ai",
+      "text": "The previous architecture was holding us back.",
+      "afterPause": 0.16
+    },
+    {
+      "id": "us",
+      "speaker": "alex",
+      "text": "Us? It's a login screen.",
+      "afterPause": 0.28
+    },
+    {
+      "id": "auth",
+      "speaker": "ai",
+      "text": "I also replaced authentication and updated your dependencies.",
+      "afterPause": 0.2
+    },
+    {
+      "id": "letters",
+      "speaker": "alex",
+      "text": "You changed the login system to swap two letters?",
+      "afterPause": 0.2
+    },
+    {
+      "id": "complete",
+      "speaker": "ai",
+      "text": "All done. Your app is now future-proof.",
+      "afterPause": 0.28
+    },
+    {
+      "id": "verify",
+      "speaker": "alex",
+      "text": "Great. Did you fix the typo?",
+      "afterPause": 0.22
+    },
+    {
+      "id": "reveal",
+      "speaker": "ai",
+      "text": "Here's your improved login screen.",
+      "afterPause": 0.3
+    },
+    {
+      "id": "payoff",
+      "speaker": "alex",
+      "text": "It still says sing in.",
+      "afterPause": 1.65
+    }
+  ],
+  "ui": {
+    "typo": "Sing in",
+    "correct": "Sign in",
+    "request": "Change “Sing in” to “Sign in”.",
+    "modelName": "Opus 5.5",
+    "initialCount": 1,
+    "componentsCount": 12,
+    "frameworkCount": 34,
+    "finalCount": 87,
+    "files": [
+      "Button.tsx",
+      "Login.tsx",
+      "tokens.css",
+      "package.json",
+      "auth.ts",
+      "lockfile.json"
+    ],
+    "stages": [
+      "Components",
+      "Framework",
+      "Authentication"
+    ],
+    "status": "Files changed",
+    "typoHighlight": [
+      2,
+      4
+    ],
+    "frameworkOld": "old-framework",
+    "frameworkNew": "new-framework",
+    "authenticationNodes": [
+      "Sessions",
+      "Packages",
+      "Keys"
+    ]
+  },
+  "music": {
+    "source": "public/episodes/profile-checks/music-takes-v3/take-3.mp3",
+    "provenance": "episodes/profile-checks/assets/music-original-v3.json",
+    "targetRms": 0.019
+  },
+  "approval": {
+    "productionRequestedByUser": true,
+    "finishedVideo": "pending"
+  },
+  "modelReference": "https://www.anthropic.com/claude-opus-5-5",
+  "editorialNote": "Fictional developer comedy, not a recorded Opus benchmark. Reveal the unchanged typo only on the final Alex line.",
+  "duration": 34.9
+}

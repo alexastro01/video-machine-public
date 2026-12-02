@@ -1,0 +1,52 @@
+[
+  {
+    "frame": 0,
+    "cue": "opening",
+    "sound": "chair"
+  },
+  {
+    "frame": 207,
+    "cue": "bugClick",
+    "sound": "click"
+  },
+  {
+    "frame": 213,
+    "cue": "chargeOne",
+    "sound": "charge"
+  },
+  {
+    "frame": 248,
+    "cue": "chargeTwo",
+    "sound": "charge"
+  },
+  {
+    "frame": 507,
+    "cue": "reset",
+    "sound": "move"
+  },
+  {
+    "frame": 569,
+    "cue": "fixClick",
+    "sound": "click"
+  },
+  {
+    "frame": 577,
+    "cue": "paid",
+    "sound": "charge"
+  },
+  {
+    "frame": 893,
+    "cue": "salaryMove",
+    "sound": "move"
+  },
+  {
+    "frame": 972,
+    "cue": "offerOut",
+    "sound": "paper"
+  },
+  {
+    "frame": 1055,
+    "cue": "catch",
+    "sound": "stop"
+  }
+]

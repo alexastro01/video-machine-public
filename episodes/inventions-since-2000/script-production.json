@@ -1,0 +1,118 @@
+{
+  "title": "Every Invention Since 2000 That Changed Your Life",
+  "aspectRatio": "16:9",
+  "runtimeDecision": "User explicitly selected the supplied script, approximately 6–7 minutes, on 10 November 2026. No runtime expansion. Limited factual corrections documented in FACTS.md. Natural 1.0x narration.",
+  "chapters": [
+    {
+      "id": "opening",
+      "title": "Cold open",
+      "visuals": [
+        "The red-scarf character wakes up in a voxel bedroom, and the phone on the nightstand glows."
+      ],
+      "narration": "In the last 25 years, eight inventions quietly rewired your entire life. You've probably used four of them today without even noticing. And number one? It's changing the world right now, while you watch this. Let's count them down."
+    },
+    {
+      "id": "wikipedia",
+      "rank": 8,
+      "year": 2001,
+      "title": "Wikipedia",
+      "visuals": [
+        "A wall of heavy encyclopedias, with the character struggling to lift one.",
+        "A glowing website builds itself out of floating blocks.",
+        "Thousands of tiny voxel people typing at once.",
+        "A dusty encyclopedia slams shut."
+      ],
+      "narration": "Before 2001, if you wanted to know something, you needed a library, or a 32-volume encyclopedia that cost a fortune. Then on January 15, 2001, Jimmy Wales and Larry Sanger launched a website that anyone could edit. Literally anyone. Including you. Everyone thought it would be chaos. Instead, volunteers wrote more than 7 million articles in English alone, for free, with no ads. In 2012, Encyclopaedia Britannica stopped printing after 244 years. Every school project, every pub argument, every 3am rabbit hole you've ever been down? That was Wikipedia. But knowing things is one thing. Getting somewhere is another…"
+    },
+    {
+      "id": "uber",
+      "rank": 7,
+      "year": 2010,
+      "title": "Uber",
+      "visuals": [
+        "Night, snow, the character waving at taxis that drive past.",
+        "A phone shows a tiny car moving on a map.",
+        "A huge, empty parking lot."
+      ],
+      "narration": "The story goes that on a cold night in Paris, Garrett Camp couldn't get a taxi. So he thought: what if you could just press a button? In 2010, Uber launched in San Francisco. You tap, a car comes to you. Later came upfront prices, before you even get in. One of the biggest transport companies in the world doesn't own most of the cars. Drivers and fleet partners supply them. And the same app habit spread to food, groceries and packages. 'I'll just order it' became normal. But how did that car know exactly where you were standing?"
+    },
+    {
+      "id": "maps",
+      "rank": 6,
+      "year": 2005,
+      "title": "Google Maps",
+      "visuals": [
+        "The character in a car, unfolding a paper map that covers the whole windscreen.",
+        "The world builds itself as a 3D voxel map.",
+        "Thousands of glowing dots moving along roads."
+      ],
+      "narration": "Before 2005, getting lost was normal. Paper maps, printed directions, and a lot of arguing in the car. In 2005, Google launched Maps. Two years later came Street View, bringing street-level images to your screen. That red traffic line? It uses information including aggregated location data from phones, possibly including yours, to estimate how traffic is moving. Over 2 billion people use Maps each month. Getting lost became a lot less normal. And while you were finding your way, the world started filming everything…"
+    },
+    {
+      "id": "youtube",
+      "rank": 5,
+      "year": 2005,
+      "title": "YouTube",
+      "visuals": [
+        "A tiny voxel elephant at a zoo, with a young guy filming in front of it.",
+        "The video multiplies into an endless wall of screens."
+      ],
+      "narration": "April 23, 2005. A guy named Jawed Karim uploads a short video of himself at a zoo, talking about elephants' trunks. It's called 'Me at the zoo'. That was the first video ever on YouTube. A year and a half later, Google bought the site for 1.65 billion dollars. YouTube has reported more than 500 hours of video uploaded every single minute. You learned to cook, fix a bike and pass exams here. You might be watching this on it right now. And then someone asked: what if videos were only a few seconds long…"
+    },
+    {
+      "id": "tiktok",
+      "rank": 4,
+      "year": 2016,
+      "title": "TikTok",
+      "visuals": [
+        "The character scrolling, the feed blurring past faster and faster.",
+        "A giant app swallows a smaller one.",
+        "A tiny account with 0 followers suddenly gets a flood of views."
+      ],
+      "narration": "In 2016, a Chinese company called ByteDance launched a short-video app called Douyin. A year later, TikTok launched internationally as a separate app. In 2018 it merged with Musical.ly, the lip-sync app, and it exploded. By 2021 it had more than a billion users every month. TikTok says follower count isn't a direct ranking factor. Watching, skipping and sharing help shape your feed. That's why a brand-new account can reach people who don't follow it. In 2020, Instagram launched Reels and YouTube began testing Shorts. Short videos already existed, but TikTok helped make the endless vertical feed normal. But everything so far fits in your pocket. Number three fits inside your cells."
+    },
+    {
+      "id": "crispr",
+      "rank": 3,
+      "year": 2012,
+      "title": "CRISPR",
+      "visuals": [
+        "The character shrinks down into a glowing DNA helix.",
+        "A bacterium fights off an invading virus.",
+        "Glowing scissors snip one block out and slot a new one in."
+      ],
+      "narration": "Your DNA is a 3-billion-letter instruction manual. One wrong letter can cause a disease you carry your whole life. In 2012, Jennifer Doudna, Emmanuelle Charpentier and their colleagues turned a bacterial defence system into a programmable DNA-cutting tool. A guide finds a matching sequence. Cas9 cuts. The cell repairs. They won the Nobel Prize in 2020. In 2023, the first CRISPR treatment was approved, for sickle cell disease. It edits blood stem cells to boost fetal haemoglobin, helping prevent severe pain crises in many patients. It's a demanding treatment, not an instant fix, and these edits aren't inherited by your children. It hasn't touched everyone's life yet. But it could change which diseases we can treat. And one invention put almost everything else on this list in your hand…"
+    },
+    {
+      "id": "iphone",
+      "rank": 2,
+      "year": 2007,
+      "title": "The iPhone",
+      "visuals": [
+        "On stage, a voxel man in a black turtleneck.",
+        "The character's pockets empty out: camera, map, music player, torch, wallet, all merging into one phone."
+      ],
+      "narration": "January 9, 2007. Steve Jobs says he's launching three things: an iPod, a phone and an internet communicator. Then he reveals it's one device. A camera, music, maps, the internet. Everything in one piece of glass. The first iPhone couldn't even copy and paste. And it had no App Store. That came a year later. Alongside Android and other smartphones, it helped Uber, Maps, YouTube and TikTok become daily habits. You probably checked a phone before you got out of bed this morning. So what could possibly beat the thing that runs your life? Something that can answer back."
+    },
+    {
+      "id": "chatgpt",
+      "rank": 1,
+      "year": 2022,
+      "title": "ChatGPT and AI chatbots",
+      "visuals": [
+        "The character types on a glowing screen, and words start writing themselves.",
+        "A counter spins: 1 MILLION, then 100 MILLION."
+      ],
+      "narration": "November 30, 2022. OpenAI releases ChatGPT, a chatbot you can just talk to. A million users in 5 days. Analysts estimated 100 million monthly users in about 2 months, a record-breaking launch at the time. The 'T' in GPT stands for Transformer, an architecture introduced by Google researchers in 2017. Google came up with the key idea, and someone else made it famous. Hundreds of millions of people now use it every week, for homework, code, emails and life advice. Its answers can be wrong, so checking still matters. And it's still only the beginning."
+    },
+    {
+      "id": "outro",
+      "title": "Outro",
+      "visuals": [
+        "Back in the bedroom from the cold open. The phone glows again.",
+        "The phone screen lights up the character's face, looping back to the opening shot."
+      ],
+      "narration": "Eight inventions, 25 years, and your whole life looks different. So which invention would you add? And which one will be number one in 2050? Tell me in the comments."
+    }
+  ]
+}

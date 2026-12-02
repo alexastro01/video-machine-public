@@ -1,0 +1,25 @@
+{
+  "reviewedAt": "2026-11-15T20:48:52.973180+00:00",
+  "source": "renders/start-the-task/start-the-task-v2-new-music.mp4",
+  "sourceSha256": "42dce50e6b8ad94d5be6be03a6d0a84000fb189c33a03f9030cdbf8a4a80ed6a",
+  "status": "editorial_revision_recommended",
+  "findings": "episodes/start-the-task/editorial-review-v2.md",
+  "proposedRecut": "episodes/start-the-task/editorial-recut-proposal.md",
+  "inspection": {
+    "allFramesDecodedAndMeasured": 1739,
+    "openingAndEndingVisualSampleFps": 5,
+    "middleVisualSampleFps": 2.5,
+    "exactTimingEvidence": "renders/start-the-task/editorial-review-v2",
+    "retentionOfThisVideo": "not measured"
+  },
+  "keyTimes": {
+    "conflictAppears": 2.68,
+    "fileStartsOpening": 15.280000000000001,
+    "firstSentenceComplete": 17.44,
+    "pageResets": 22.380000000000003,
+    "sameSentenceTypedAgain": 23.54,
+    "outroPoseChangeFirstFrame": 1498
+  },
+  "replacementVideoGenerated": false,
+  "userApproval": "pending"
+}

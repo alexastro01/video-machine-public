@@ -1,0 +1,23 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 0.7699999809265137,
+  "text": "Astra?",
+  "words": [
+    {
+      "word": "Astra",
+      "start": 0,
+      "end": 0.46000000834465027
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 1
+  },
+  "sourceFile": "renders/ai-review-loop/encoded-v4/astra-question.wav",
+  "sourceSha256": "1a50b954d9923441ac8b00c56d60640ff9f4a5fea28826fb938d8a9835365fdc",
+  "model": "whisper-1",
+  "requestId": "req_a3fe0dfb28e44db8b6380fa3441bc868",
+  "createdAt": "2026-11-17T19:38:05.474Z",
+  "automaticRetries": 0
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "action": "cup lifted",
+    "at": 0.26,
+    "sound": "glass",
+    "duration": 0.21
+  },
+  {
+    "action": "surface match",
+    "at": 2.467,
+    "sound": "swipe",
+    "duration": 0.27
+  },
+  {
+    "action": "caffeine appears",
+    "at": 4.317,
+    "sound": "pop",
+    "duration": 0.17
+  },
+  {
+    "action": "cherry opens",
+    "at": 7.13,
+    "sound": "tap",
+    "duration": 0.1
+  },
+  {
+    "action": "enter the brain",
+    "at": 9.96,
+    "sound": "swipe",
+    "duration": 0.29
+  },
+  {
+    "action": "chair feet touch down",
+    "at": 15.24,
+    "sound": "tap",
+    "duration": 0.13
+  },
+  {
+    "action": "adenosine lands",
+    "at": 17.04,
+    "sound": "pop",
+    "duration": 0.18
+  },
+  {
+    "action": "caffeine lands",
+    "at": 21.14,
+    "sound": "tap",
+    "duration": 0.16
+  },
+  {
+    "action": "adenosine rebounds",
+    "at": 23.62,
+    "sound": "pop",
+    "duration": 0.15
+  },
+  {
+    "action": "pillow drops",
+    "at": 28.7,
+    "sound": "tap",
+    "duration": 0.14
+  },
+  {
+    "action": "caffeine clears",
+    "at": 30.42,
+    "sound": "swipe",
+    "duration": 0.25
+  },
+  {
+    "action": "adenosine returns",
+    "at": 32.93,
+    "sound": "pop",
+    "duration": 0.16
+  }
+]

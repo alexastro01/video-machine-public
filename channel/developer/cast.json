@@ -1,0 +1,90 @@
+{
+  "alex": {
+    "name": "Alex",
+    "role": "Developer, representing the channel host",
+    "poseManifest": "episodes/ai-typo/assets/actors.json",
+    "voice": {
+      "provider": "ElevenLabs",
+      "name": "Chris - Charming, Down-to-Earth",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "approvedFutureDefault": false
+    }
+  },
+  "opus": {
+    "name": "Opus 5.5",
+    "role": "Fictional anime personification of the coding assistant",
+    "designApprovedByUser": true,
+    "approvedOn": "2026-11-16",
+    "approvalSource": "Robert selected the Astra-style/Opus-colour design and requested opus 5.5 on her shirt.",
+    "look": "Long chestnut hair, large amber eyes, soft blush, cream oversized jacket, charcoal skirt and ivory sneakers. Terracotta asterisk clip. Shirt reads opus and 5.5 in two lines.",
+    "nativePoseResolution": [
+      2048,
+      3072
+    ],
+    "poseManifest": "episodes/ai-typo/assets/actors.json",
+    "voice": {
+      "provider": "ElevenLabs",
+      "name": "Jessica - Playful, Bright, Warm",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "model": "eleven_v4",
+      "selection": "Robert chose an existing bright, conversational library voice and asked to skip auditions. Jessica was selected for Opus on that basis.",
+      "selectedOn": "2026-11-21",
+      "selectedForEpisode": "alex-astro-instagram-algorithm-rpg",
+      "approvedFutureDefault": false,
+      "referenceExport": "renders/alex-astro-instagram-algorithm-rpg/instagram-algorithm-quest-v1.mp4",
+      "previousVoice": {
+        "name": "Ayla - Bubbly, Cute & Expressive",
+        "voiceId": "b8JMPeNuVrqqWExQc8e9",
+        "referenceExport": "renders/ai-typo/ai-typo-v3-clean-audio.mp4"
+      }
+    }
+  },
+  "astra": {
+    "name": "Astra 6",
+    "role": "Anime personification of an AI assistant in developer comedy",
+    "designApprovedByUser": true,
+    "generationRequestedOn": "2026-11-17",
+    "look": "Long midnight-black hair with purple highlights, gold star clips, violet eyes, charcoal jacket, ivory astra 6 T-shirt, charcoal skirt, black star socks and ivory sneakers.",
+    "nativePoseResolution": [
+      2048,
+      3072
+    ],
+    "assetManifest": "channel/developer/assets/astra-gemini-v1.json",
+    "presentAsset": "developer/cast/astra-6/present-v1.png",
+    "voice": {
+      "provider": "ElevenLabs",
+      "name": "Layla - Buttery smooth, calm & versatile",
+      "voiceId": "WQhVGGVQ8EhNpBYHFE8c",
+      "model": "eleven_v4",
+      "selection": "Selected for Full-Stack Subscriber; awaiting Robert’s review as a future default.",
+      "selectedForEpisode": "full-stack-subscriber",
+      "approvedFutureDefault": false
+    },
+    "approvedOn": "2026-11-17",
+    "approvalSource": "Robert replied “perfect” to the generated Astra 6 and Gemini designs."
+  },
+  "gemini": {
+    "name": "Gemini",
+    "role": "Anime personification of an AI assistant in developer comedy",
+    "designApprovedByUser": true,
+    "generationRequestedOn": "2026-11-17",
+    "look": "Long periwinkle-blue hair with an indigo underlayer and side braid, sapphire-violet eyes, sparkle clip, cobalt/lavender jacket, ivory gemini T-shirt, navy skirt and ivory sneakers.",
+    "nativePoseResolution": [
+      2048,
+      3072
+    ],
+    "assetManifest": "channel/developer/assets/astra-gemini-v1.json",
+    "presentAsset": "developer/cast/gemini/present-v1.png",
+    "voice": {
+      "provider": "ElevenLabs",
+      "name": "Tilly - Bright, Spirited, Naive, Scrappy",
+      "voiceId": "MkTSSXNgnBULS6ek4pon",
+      "model": "eleven_v4",
+      "selection": "Selected for Full-Stack Subscriber; awaiting Robert’s review as a future default.",
+      "selectedForEpisode": "full-stack-subscriber",
+      "approvedFutureDefault": false
+    },
+    "approvedOn": "2026-11-17",
+    "approvalSource": "Robert replied “perfect” to the generated Astra 6 and Gemini designs."
+  }
+}

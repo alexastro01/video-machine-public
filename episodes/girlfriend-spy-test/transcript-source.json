@@ -1,0 +1,407 @@
+{
+  "sourceTake": {
+    "miko": 1,
+    "nerd": 2
+  },
+  "words": [
+    {
+      "text": "Is",
+      "start": 0,
+      "end": 0.043771,
+      "speaker": "miko",
+      "line": "hook"
+    },
+    {
+      "text": "your",
+      "start": 0.091771,
+      "end": 0.283771,
+      "speaker": "miko",
+      "line": "hook"
+    },
+    {
+      "text": "girlfriend",
+      "start": 0.327771,
+      "end": 0.763771,
+      "speaker": "miko",
+      "line": "hook"
+    },
+    {
+      "text": "a",
+      "start": 0.843771,
+      "end": 0.923771,
+      "speaker": "miko",
+      "line": "hook"
+    },
+    {
+      "text": "Chinese",
+      "start": 0.983771,
+      "end": 1.403771,
+      "speaker": "miko",
+      "line": "hook"
+    },
+    {
+      "text": "spy?",
+      "start": 1.523771,
+      "end": 2.203771,
+      "speaker": "miko",
+      "line": "hook"
+    },
+    {
+      "text": "Quick",
+      "start": 2.336771,
+      "end": 3.003771,
+      "speaker": "miko",
+      "line": "hook"
+    },
+    {
+      "text": "test.",
+      "start": 3.099771,
+      "end": 3.484771,
+      "speaker": "miko",
+      "line": "hook"
+    },
+    {
+      "text": "Is",
+      "start": 3.959188,
+      "end": 4.439188,
+      "speaker": "miko",
+      "line": "league"
+    },
+    {
+      "text": "she",
+      "start": 4.499187,
+      "end": 4.679187,
+      "speaker": "miko",
+      "line": "league"
+    },
+    {
+      "text": "way",
+      "start": 4.779188,
+      "end": 5.079187,
+      "speaker": "miko",
+      "line": "league"
+    },
+    {
+      "text": "out",
+      "start": 5.139188,
+      "end": 5.319187,
+      "speaker": "miko",
+      "line": "league"
+    },
+    {
+      "text": "of",
+      "start": 5.346188,
+      "end": 5.399188,
+      "speaker": "miko",
+      "line": "league"
+    },
+    {
+      "text": "your",
+      "start": 5.431188,
+      "end": 5.559188,
+      "speaker": "miko",
+      "line": "league"
+    },
+    {
+      "text": "league?",
+      "start": 5.605187,
+      "end": 6.093396,
+      "speaker": "miko",
+      "line": "league"
+    },
+    {
+      "text": "Do",
+      "start": 6.473396,
+      "end": 6.743125,
+      "speaker": "miko",
+      "line": "ai"
+    },
+    {
+      "text": "you",
+      "start": 6.763125,
+      "end": 6.823125,
+      "speaker": "miko",
+      "line": "ai"
+    },
+    {
+      "text": "work",
+      "start": 6.871125,
+      "end": 7.063125,
+      "speaker": "miko",
+      "line": "ai"
+    },
+    {
+      "text": "in",
+      "start": 7.090125,
+      "end": 7.143125,
+      "speaker": "miko",
+      "line": "ai"
+    },
+    {
+      "text": "AI?",
+      "start": 7.263125,
+      "end": 7.876167,
+      "speaker": "miko",
+      "line": "ai"
+    },
+    {
+      "text": "Does",
+      "start": 8.196167,
+      "end": 8.295417,
+      "speaker": "miko",
+      "line": "gpu"
+    },
+    {
+      "text": "she",
+      "start": 8.315417,
+      "end": 8.375417,
+      "speaker": "miko",
+      "line": "gpu"
+    },
+    {
+      "text": "look",
+      "start": 8.407417,
+      "end": 8.535417,
+      "speaker": "miko",
+      "line": "gpu"
+    },
+    {
+      "text": "at",
+      "start": 8.562417,
+      "end": 8.615417,
+      "speaker": "miko",
+      "line": "gpu"
+    },
+    {
+      "text": "your",
+      "start": 8.647417,
+      "end": 8.775417,
+      "speaker": "miko",
+      "line": "gpu"
+    },
+    {
+      "text": "GPU",
+      "start": 8.895417,
+      "end": 9.415417,
+      "speaker": "miko",
+      "line": "gpu"
+    },
+    {
+      "text": "the",
+      "start": 9.435417,
+      "end": 9.495417,
+      "speaker": "miko",
+      "line": "gpu"
+    },
+    {
+      "text": "way",
+      "start": 9.535417,
+      "end": 9.655417,
+      "speaker": "miko",
+      "line": "gpu"
+    },
+    {
+      "text": "she",
+      "start": 9.715417,
+      "end": 9.895417,
+      "speaker": "miko",
+      "line": "gpu"
+    },
+    {
+      "text": "never",
+      "start": 9.948417,
+      "end": 10.215417,
+      "speaker": "miko",
+      "line": "gpu"
+    },
+    {
+      "text": "looks",
+      "start": 10.255417,
+      "end": 10.455417,
+      "speaker": "miko",
+      "line": "gpu"
+    },
+    {
+      "text": "at",
+      "start": 10.482417,
+      "end": 10.535417,
+      "speaker": "miko",
+      "line": "gpu"
+    },
+    {
+      "text": "you?",
+      "start": 10.615417,
+      "end": 11.031646,
+      "speaker": "miko",
+      "line": "gpu"
+    },
+    {
+      "text": "Did",
+      "start": 11.381646,
+      "end": 11.702438,
+      "speaker": "miko",
+      "line": "taipei"
+    },
+    {
+      "text": "you",
+      "start": 11.722437,
+      "end": 11.782438,
+      "speaker": "miko",
+      "line": "taipei"
+    },
+    {
+      "text": "meet",
+      "start": 11.830438,
+      "end": 12.022438,
+      "speaker": "miko",
+      "line": "taipei"
+    },
+    {
+      "text": "in",
+      "start": 12.049437,
+      "end": 12.102438,
+      "speaker": "miko",
+      "line": "taipei"
+    },
+    {
+      "text": "a",
+      "start": 12.182438,
+      "end": 12.262438,
+      "speaker": "miko",
+      "line": "taipei"
+    },
+    {
+      "text": "bar",
+      "start": 12.342438,
+      "end": 12.582437,
+      "speaker": "miko",
+      "line": "taipei"
+    },
+    {
+      "text": "in",
+      "start": 12.635438,
+      "end": 12.742437,
+      "speaker": "miko",
+      "line": "taipei"
+    },
+    {
+      "text": "Taipei?",
+      "start": 12.833438,
+      "end": 13.382437,
+      "speaker": "miko",
+      "line": "taipei"
+    },
+    {
+      "text": "Bro...",
+      "start": 14.182688,
+      "end": 15.074146,
+      "speaker": "miko",
+      "line": "asset"
+    },
+    {
+      "text": "if",
+      "start": 15.127146,
+      "end": 15.234146,
+      "speaker": "miko",
+      "line": "asset"
+    },
+    {
+      "text": "she's",
+      "start": 15.294146,
+      "end": 15.554146,
+      "speaker": "miko",
+      "line": "asset"
+    },
+    {
+      "text": "a",
+      "start": 15.654146,
+      "end": 15.754146,
+      "speaker": "miko",
+      "line": "asset"
+    },
+    {
+      "text": "ten,",
+      "start": 15.804146,
+      "end": 16.274146,
+      "speaker": "miko",
+      "line": "asset"
+    },
+    {
+      "text": "you're",
+      "start": 16.314146,
+      "end": 16.514146,
+      "speaker": "miko",
+      "line": "asset"
+    },
+    {
+      "text": "an",
+      "start": 16.567146,
+      "end": 16.674146,
+      "speaker": "miko",
+      "line": "asset"
+    },
+    {
+      "text": "asset.",
+      "start": 16.741146,
+      "end": 17.234146,
+      "speaker": "miko",
+      "line": "asset"
+    },
+    {
+      "text": "Relax.",
+      "start": 17.694021,
+      "end": 18.294021,
+      "speaker": "nerd",
+      "line": "relax"
+    },
+    {
+      "text": "My",
+      "start": 18.334021,
+      "end": 18.414021,
+      "speaker": "nerd",
+      "line": "relax"
+    },
+    {
+      "text": "laptop",
+      "start": 18.460021,
+      "end": 18.734021,
+      "speaker": "nerd",
+      "line": "relax"
+    },
+    {
+      "text": "has",
+      "start": 18.794021,
+      "end": 18.974021,
+      "speaker": "nerd",
+      "line": "relax"
+    },
+    {
+      "text": "integrated",
+      "start": 19.018021,
+      "end": 19.454021,
+      "speaker": "nerd",
+      "line": "relax"
+    },
+    {
+      "text": "graphics.",
+      "start": 19.507021,
+      "end": 20.091271,
+      "speaker": "nerd",
+      "line": "relax"
+    },
+    {
+      "text": "Test",
+      "start": 21.291271,
+      "end": 21.5515,
+      "speaker": "miko",
+      "line": "complete"
+    },
+    {
+      "text": "complete.",
+      "start": 21.6045,
+      "end": 22.267958,
+      "speaker": "miko",
+      "line": "complete"
+    }
+  ]
+}

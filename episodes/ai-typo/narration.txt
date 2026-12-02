@@ -1,0 +1,25 @@
+ALEX: I asked AI to fix one typo.
+
+AI: Of course. Small change.
+
+ALEX: Twelve files? It's one button.
+
+AI: I noticed your components could be cleaner.
+
+ALEX: Fine. Why is there a new framework?
+
+AI: The previous architecture was holding us back.
+
+ALEX: Us? It's a login screen.
+
+AI: I also replaced authentication and updated your dependencies.
+
+ALEX: You changed the login system to swap two letters?
+
+AI: All done. Your app is now future-proof.
+
+ALEX: Great. Did you fix the typo?
+
+AI: Here's your improved login screen.
+
+ALEX: It still says sing in.

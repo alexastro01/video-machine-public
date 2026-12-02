@@ -1,0 +1,96 @@
+{
+  "id": "norbert-sign",
+  "width": 3072,
+  "height": 2304,
+  "cellWidth": 768,
+  "cellHeight": 768,
+  "columns": 4,
+  "rows": 3,
+  "frameCount": 12,
+  "frameDurationMs": 200,
+  "crop": {
+    "x": 155,
+    "y": 4,
+    "width": 450,
+    "height": 738
+  },
+  "cells": [
+    {
+      "left": 168,
+      "top": 6,
+      "right": 604,
+      "bottom": 741
+    },
+    {
+      "left": 168,
+      "top": 6,
+      "right": 604,
+      "bottom": 740
+    },
+    {
+      "left": 160,
+      "top": 6,
+      "right": 604,
+      "bottom": 741
+    },
+    {
+      "left": 155,
+      "top": 7,
+      "right": 604,
+      "bottom": 740
+    },
+    {
+      "left": 165,
+      "top": 9,
+      "right": 604,
+      "bottom": 739
+    },
+    {
+      "left": 167,
+      "top": 9,
+      "right": 604,
+      "bottom": 739
+    },
+    {
+      "left": 168,
+      "top": 8,
+      "right": 604,
+      "bottom": 739
+    },
+    {
+      "left": 168,
+      "top": 6,
+      "right": 604,
+      "bottom": 739
+    },
+    {
+      "left": 168,
+      "top": 5,
+      "right": 604,
+      "bottom": 739
+    },
+    {
+      "left": 168,
+      "top": 5,
+      "right": 604,
+      "bottom": 739
+    },
+    {
+      "left": 168,
+      "top": 5,
+      "right": 604,
+      "bottom": 739
+    },
+    {
+      "left": 168,
+      "top": 4,
+      "right": 604,
+      "bottom": 739
+    }
+  ],
+  "background": false,
+  "worldHeight": 2.747659755531487,
+  "nativeAnimation": true,
+  "source": "output/imagegen/immortal-sample-v1/norbert-sign/norbert-sign.gif",
+  "playback": "finite action then hold"
+}

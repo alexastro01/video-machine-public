@@ -1,0 +1,486 @@
+[
+  {
+    "id": "norbert-full",
+    "speaker": "norbert",
+    "voiceId": "S0ypc51SmsvcKXTWvjqJ",
+    "modelId": "eleven_v3",
+    "voiceName": "Kai",
+    "lines": [
+      {
+        "id": "a05",
+        "text": "Okay. Let me explain. It started a long time ago."
+      },
+      {
+        "id": "d04",
+        "text": "For us? Probably."
+      },
+      {
+        "id": "m03",
+        "text": "Uh... turnips?"
+      },
+      {
+        "id": "m06",
+        "text": "I thought we'd have more time."
+      },
+      {
+        "id": "m08",
+        "text": "Okay. New rule. No more friends."
+      },
+      {
+        "id": "m11",
+        "text": "Nope!"
+      },
+      {
+        "id": "b03",
+        "text": "Technically, yes."
+      },
+      {
+        "id": "b07",
+        "text": "No. Not yet."
+      },
+      {
+        "id": "p03",
+        "text": "Norbert. Tuesday. Yes."
+      },
+      {
+        "id": "p07",
+        "text": "Proud family tradition."
+      },
+      {
+        "id": "t03",
+        "text": "He's been through a lot."
+      },
+      {
+        "id": "t08",
+        "text": "For how long?"
+      },
+      {
+        "id": "t13",
+        "text": "Eh. Who's ever going to see this again?"
+      },
+      {
+        "id": "f04",
+        "text": "Perfect. Do it again."
+      },
+      {
+        "id": "s03",
+        "text": "I have... a rock."
+      },
+      {
+        "id": "s05",
+        "text": "You want the short answer?"
+      },
+      {
+        "id": "s08",
+        "text": "Getting... close."
+      },
+      {
+        "id": "r02",
+        "text": "Stop suggesting me as my own ancestor."
+      },
+      {
+        "id": "r05",
+        "text": "You know what? I've had enough."
+      },
+      {
+        "id": "e03",
+        "text": "Yeah. He's fifteen hundred and fifty. I'm fifteen hundred and seventy-two."
+      },
+      {
+        "id": "e07",
+        "text": "I've been training for this."
+      },
+      {
+        "id": "e09",
+        "text": "I wasn't scared of dying. I was scared of losing people, so I stopped living."
+      },
+      {
+        "id": "e11",
+        "text": "No. Not yet. But this time I'm making friends."
+      },
+      {
+        "id": "e15",
+        "text": "Norbert. Just Norbert."
+      }
+    ],
+    "words": 126,
+    "characters": 740,
+    "nodeId": "SK72XxR5RGzqeDcS4xVM"
+  },
+  {
+    "id": "narrator-full",
+    "speaker": "narrator",
+    "voiceId": "Lp5SU1ckjyd2NepgKkhH",
+    "modelId": "eleven_v4",
+    "voiceName": "Amara",
+    "lines": [
+      {
+        "id": "d05",
+        "text": "The empire was falling. But Norbert had a more immediate problem. That night, a wolf chases him straight into a witch's kitchen."
+      },
+      {
+        "id": "d11",
+        "text": "Without that pact, he would have died centuries ago. Now he does not age. Illness cannot kill him. And wounds heal. He checks for hidden fees. None that he understands."
+      },
+      {
+        "id": "m01",
+        "text": "At first, forever is excellent. Cuts close. Winters pass. He never wakes up with a bad back. Marcus, unfortunately, does."
+      },
+      {
+        "id": "m04",
+        "text": "The same joke works for years. Then Marcus needs help carrying the basket. Then he stops coming to the field."
+      },
+      {
+        "id": "m07",
+        "text": "By 531, Marcus is gone. Norbert still looks 22. He sets a second cup on the table before remembering."
+      },
+      {
+        "id": "m09",
+        "text": "He moves whenever his face starts raising questions. New village. New job. Same rock. Same empty chair."
+      },
+      {
+        "id": "m12",
+        "text": "Then an entire continent starts coughing. And he doesn't."
+      },
+      {
+        "id": "b01",
+        "text": "By 1348, the Black Death is tearing through Europe. Norbert carries water to his neighbours. He waits for a fever. Nothing."
+      },
+      {
+        "id": "b04",
+        "text": "Explaining the contract seems unwise. So he writes his own name on a burial list, leaves his coat beside a covered stretcher, and slips away."
+      },
+      {
+        "id": "b05",
+        "text": "He waits to see who comes looking. Nobody does. This time, there is nobody left who knows him."
+      },
+      {
+        "id": "b08",
+        "text": "He can survive the disease. He can't make himself go back. And soon, disappearing gets harder."
+      },
+      {
+        "id": "p01",
+        "text": "England, 1538. Parishes are ordered to record baptisms, marriages and burials. Norbert has spent centuries escaping his past. Now somebody wants it in a book."
+      },
+      {
+        "id": "p05",
+        "text": "He tries Norbertus. Then Norbert the Second. By the next register, he's running out of ideas."
+      },
+      {
+        "id": "p08",
+        "text": "A new name gets him through. Unfortunately, his next mistake comes with a frame."
+      },
+      {
+        "id": "t01",
+        "text": "Amsterdam, 1650. He meets Anna while arguing over the price of a turnip. She wins. He laughs before he remembers he isn't supposed to get attached."
+      },
+      {
+        "id": "t05",
+        "text": "For the first time in over a thousand years, he starts planning next week with another person."
+      },
+      {
+        "id": "t10",
+        "text": "When she sees the finished painting, she asks one ordinary question."
+      },
+      {
+        "id": "t12",
+        "text": "He sees Marcus's empty chair. That night, he packs before she wakes. The portrait stays."
+      },
+      {
+        "id": "t14",
+        "text": "Centuries later, a museum hangs it at eye level."
+      },
+      {
+        "id": "f01",
+        "text": "In 1839, Daguerre's photographic process is announced. A face can now be recorded without a painter. Norbert finds the one comforting detail."
+      },
+      {
+        "id": "f03",
+        "text": "He tries. A feather tickles his nose. The sneeze ruins his face and leaves the rock beautifully sharp."
+      },
+      {
+        "id": "f05",
+        "text": "He buys the plate. But he can't buy every camera that's coming."
+      },
+      {
+        "id": "s01",
+        "text": "Before the First World War, British travellers often went abroad without a passport. That changes. In 1920, an international conference agrees a standard passport format."
+      },
+      {
+        "id": "s06",
+        "text": "Behind him, a familiar woman shuffles forward in the queue."
+      },
+      {
+        "id": "s09",
+        "text": "Names can change. A photograph keeps asking the same question."
+      },
+      {
+        "id": "r01",
+        "text": "By 2026, he isn't dodging one photograph. He's dodging everybody's. A stranger's holiday video. A tagged group photo. A family-tree website that keeps connecting the same face."
+      },
+      {
+        "id": "r03",
+        "text": "Then he reaches the airport. The portrait is on the officer's screen. The rock rolls out of the X-ray machine."
+      },
+      {
+        "id": "r06",
+        "text": "The officer removes her cap."
+      },
+      {
+        "id": "e05",
+        "text": "The kid makes room on the bench. Norbert starts to walk away. Then he sits down."
+      },
+      {
+        "id": "e08",
+        "text": "Someone laughs, and he doesn't start planning how to leave."
+      },
+      {
+        "id": "e13",
+        "text": "His next check-in is a hundred years away. For once, he's making plans for tomorrow."
+      }
+    ],
+    "words": 540,
+    "characters": 3209,
+    "nodeId": "CQaqdngwDdJIym6ZU8qR"
+  },
+  {
+    "id": "marcus-full",
+    "speaker": "marcus",
+    "voiceId": "iP95p4xoKVk53GoZ742B",
+    "modelId": "eleven_v3",
+    "voiceName": "Chris",
+    "lines": [
+      {
+        "id": "m02",
+        "text": "Norbert... what's your skincare routine?"
+      }
+    ],
+    "words": 5,
+    "characters": 40,
+    "nodeId": "2MYysBbAVPxiqOig3EwP"
+  },
+  {
+    "id": "marcus-old-full",
+    "speaker": "marcus-old",
+    "voiceId": "iP95p4xoKVk53GoZ742B",
+    "modelId": "eleven_v3",
+    "voiceName": "Chris, quieter aged delivery",
+    "lines": [
+      {
+        "id": "m05",
+        "text": "You never changed. Not once."
+      }
+    ],
+    "words": 6,
+    "characters": 36,
+    "nodeId": "gSk3rmPzcuqQK7MqlvwY"
+  },
+  {
+    "id": "witch-full",
+    "speaker": "witch",
+    "voiceId": "cgSgspJ2msm6clMCkdW9",
+    "modelId": "eleven_v3",
+    "voiceName": "Jessica",
+    "lines": [
+      {
+        "id": "m10",
+        "text": "Had enough?"
+      },
+      {
+        "id": "b06",
+        "text": "Had enough?"
+      },
+      {
+        "id": "s07",
+        "text": "Had enough?"
+      },
+      {
+        "id": "r07",
+        "text": "Finally. Fifteen hundred and fifty years."
+      },
+      {
+        "id": "e01",
+        "text": "So? Yes?"
+      },
+      {
+        "id": "e10",
+        "text": "And now?"
+      },
+      {
+        "id": "e12",
+        "text": "Good. Your contract auto-renews."
+      }
+    ],
+    "words": 20,
+    "characters": 134,
+    "nodeId": "8FCOex56e1yFPvD1TYwg"
+  },
+  {
+    "id": "priest-full",
+    "speaker": "priest",
+    "voiceId": "pqHfZKP75CvOlQylNhV4",
+    "modelId": "eleven_v3",
+    "voiceName": "Bill",
+    "lines": [
+      {
+        "id": "b02",
+        "text": "You're the only healthy man in the village. That's witchcraft."
+      }
+    ],
+    "words": 10,
+    "characters": 62,
+    "nodeId": "Bw4uU26lYnkc0j4CvP9a"
+  },
+  {
+    "id": "clerk-full",
+    "speaker": "clerk",
+    "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+    "modelId": "eleven_v3",
+    "voiceName": "George",
+    "lines": [
+      {
+        "id": "p02",
+        "text": "Name? Baptism date? Parents?"
+      },
+      {
+        "id": "p04",
+        "text": "Your surname?"
+      },
+      {
+        "id": "p06",
+        "text": "Norbert Norbertson?"
+      }
+    ],
+    "words": 8,
+    "characters": 64,
+    "nodeId": "R9hELAV5Y7ZKpddxRdPo"
+  },
+  {
+    "id": "anna-full",
+    "speaker": "anna",
+    "voiceId": "NihRgaLj2HWAjvZ5XNxl",
+    "modelId": "eleven_v3",
+    "voiceName": "Matilda, young Australian",
+    "lines": [
+      {
+        "id": "t02",
+        "text": "Do you always carry that rock?"
+      },
+      {
+        "id": "t04",
+        "text": "He can come too."
+      },
+      {
+        "id": "t06",
+        "text": "Get your portrait done. For me."
+      },
+      {
+        "id": "t11",
+        "text": "Will you still be here in ten years?"
+      }
+    ],
+    "words": 24,
+    "characters": 119,
+    "nodeId": "pIrMzMTrhjx82BKoCJMu"
+  },
+  {
+    "id": "painter-full",
+    "speaker": "painter",
+    "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+    "modelId": "eleven_v3",
+    "voiceName": "Liam",
+    "lines": [
+      {
+        "id": "t07",
+        "text": "Don't move."
+      },
+      {
+        "id": "t09",
+        "text": "Yes."
+      }
+    ],
+    "words": 3,
+    "characters": 17,
+    "nodeId": "ae4I02qWr9mQJs8xL7fd"
+  },
+  {
+    "id": "photographer-full",
+    "speaker": "photographer",
+    "voiceId": "IKne3meq5aSn9XLyUdCD",
+    "modelId": "eleven_v3",
+    "voiceName": "Charlie",
+    "lines": [
+      {
+        "id": "f02",
+        "text": "Hold perfectly still for several minutes."
+      }
+    ],
+    "words": 6,
+    "characters": 41,
+    "nodeId": "MqkNGgC8NaWFTytKq9fB"
+  },
+  {
+    "id": "guard-full",
+    "speaker": "guard",
+    "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+    "modelId": "eleven_v3",
+    "voiceName": "George",
+    "lines": [
+      {
+        "id": "s02",
+        "text": "Papers?"
+      },
+      {
+        "id": "s04",
+        "text": "Date of birth?"
+      }
+    ],
+    "words": 4,
+    "characters": 23,
+    "nodeId": "joSHGrKsWzBoekO8UeMl"
+  },
+  {
+    "id": "officer-full",
+    "speaker": "officer",
+    "voiceId": "cgSgspJ2msm6clMCkdW9",
+    "modelId": "eleven_v3",
+    "voiceName": "Jessica, formal disguise",
+    "lines": [
+      {
+        "id": "r04",
+        "text": "Explain this."
+      }
+    ],
+    "words": 3,
+    "characters": 23,
+    "nodeId": "VuJAm3QSpIhNE9h3tTsS"
+  },
+  {
+    "id": "kid-full",
+    "speaker": "kid",
+    "voiceId": "loY1uopAz31XyhAEhNSa",
+    "modelId": "eleven_v3",
+    "voiceName": "VALF, youthful character",
+    "lines": [
+      {
+        "id": "e02",
+        "text": "Is that your pet?"
+      },
+      {
+        "id": "e04",
+        "text": "Cool. I'm nine."
+      },
+      {
+        "id": "e06",
+        "text": "Rock, paper, scissors?"
+      },
+      {
+        "id": "e14",
+        "text": "What's your name?"
+      }
+    ],
+    "words": 14,
+    "characters": 87,
+    "nodeId": "peGXsLwwDQH6sNnJSuHO"
+  }
+]

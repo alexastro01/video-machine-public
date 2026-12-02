@@ -1,0 +1,37 @@
+{
+  "sourceFile": "public/episodes/inbox-dot-png/source-gemini-take-1.mp3",
+  "sourceSha256": "d34556c6a6249ded750d19ea09267a99cfe63c4ba4e93ae7c62807647eeabb9c",
+  "method": "wav2vec2 ASR base 960h English CTC Viterbi alignment of verified script; 20 ms emission frames",
+  "words": [
+    {
+      "text": "I've",
+      "start": 0.095,
+      "end": 0.31
+    },
+    {
+      "text": "clicked",
+      "start": 0.375,
+      "end": 0.695
+    },
+    {
+      "text": "the",
+      "start": 0.695,
+      "end": 0.85
+    },
+    {
+      "text": "trash",
+      "start": 0.855,
+      "end": 1.23
+    },
+    {
+      "text": "three",
+      "start": 1.335,
+      "end": 1.67
+    },
+    {
+      "text": "times.",
+      "start": 1.735,
+      "end": 2.39
+    }
+  ]
+}

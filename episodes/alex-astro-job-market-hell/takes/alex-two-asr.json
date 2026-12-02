@@ -1,0 +1,33 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 1.5199999809265137,
+  "text": "I have too.",
+  "words": [
+    {
+      "word": "I",
+      "start": 0,
+      "end": 0.4399999976158142
+    },
+    {
+      "word": "have",
+      "start": 0.4399999976158142,
+      "end": 0.6800000071525574
+    },
+    {
+      "word": "too",
+      "start": 0.6800000071525574,
+      "end": 1.059999942779541
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 2
+  },
+  "sourceFile": "episodes/alex-astro-job-market-hell/takes/alex-two.mp3",
+  "sourceSha256": "04afef9436b97976820d603e420d8c1e95bb97037943b826715f0b0a407cd72a",
+  "model": "whisper-1",
+  "requestId": "req_5b57cf1f47054e38bd9af7fc2f4e1f28",
+  "createdAt": "2026-11-21T11:14:53.848Z",
+  "automaticRetries": 0
+}

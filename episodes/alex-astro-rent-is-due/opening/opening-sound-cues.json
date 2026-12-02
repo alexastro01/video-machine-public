@@ -1,0 +1,62 @@
+[
+  {
+    "action": "Learn to code",
+    "frame": 1,
+    "source": "mix/floraphonic-ui-pop-up-5-197889.mp3",
+    "sourceIn": 0.01,
+    "sourceOut": 0.088,
+    "sourceAccent": 0.025,
+    "outputStart": 0.001667,
+    "sha256": "eb83c3604f6501b4f16b9af9dfae04873e6c3ef38ba7e6bf963505f47ef190a3"
+  },
+  {
+    "action": "Use ChatGPT",
+    "frame": 93,
+    "source": "Clicks/Click_07.wav",
+    "sourceIn": 0,
+    "sourceOut": 0.061354,
+    "sourceAccent": 0.005021,
+    "outputStart": 1.544979,
+    "sha256": "cf7dd6f9e85c0101266b7b5868e7803cab5aa54c63a6f94e8ba838afc310fc03"
+  },
+  {
+    "action": "Use Claude",
+    "frame": 223,
+    "source": "Clicks/Click_07.wav",
+    "sourceIn": 0,
+    "sourceOut": 0.061354,
+    "sourceAccent": 0.005021,
+    "outputStart": 3.711646,
+    "sha256": "cf7dd6f9e85c0101266b7b5868e7803cab5aa54c63a6f94e8ba838afc310fc03"
+  },
+  {
+    "action": "Back to ChatGPT",
+    "frame": 307,
+    "source": "Clicks/Click_07.wav",
+    "sourceIn": 0,
+    "sourceOut": 0.061354,
+    "sourceAccent": 0.005021,
+    "outputStart": 5.111646,
+    "sha256": "cf7dd6f9e85c0101266b7b5868e7803cab5aa54c63a6f94e8ba838afc310fc03"
+  },
+  {
+    "action": "Use Opus 5.5",
+    "frame": 376,
+    "source": "mix/floraphonic-ui-pop-up-5-197889.mp3",
+    "sourceIn": 0.01,
+    "sourceOut": 0.088,
+    "sourceAccent": 0.025,
+    "outputStart": 6.251667,
+    "sha256": "eb83c3604f6501b4f16b9af9dfae04873e6c3ef38ba7e6bf963505f47ef190a3"
+  },
+  {
+    "action": "Tearful yell",
+    "frame": 449,
+    "source": "Clicks/Click_07.wav",
+    "sourceIn": 0,
+    "sourceOut": 0.061354,
+    "sourceAccent": 0.005021,
+    "outputStart": 7.478313,
+    "sha256": "cf7dd6f9e85c0101266b7b5868e7803cab5aa54c63a6f94e8ba838afc310fc03"
+  }
+]

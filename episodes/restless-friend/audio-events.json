@@ -1,0 +1,517 @@
+[
+  {
+    "at": 0,
+    "kind": "opening low hit",
+    "duration": 0.18
+  },
+  {
+    "at": 0.02,
+    "kind": "bite crunch",
+    "duration": 0.075
+  },
+  {
+    "at": 0.2,
+    "kind": "pizza crust crunch",
+    "duration": 0.1
+  },
+  {
+    "at": 0.37,
+    "kind": "ceramic contact",
+    "duration": 0.18
+  },
+  {
+    "at": 0.37,
+    "kind": "ceramic contact",
+    "duration": 0.18
+  },
+  {
+    "at": 0.37,
+    "kind": "ceramic contact",
+    "duration": 0.18
+  },
+  {
+    "at": 0.4,
+    "kind": "cheese pull",
+    "duration": 0.19
+  },
+  {
+    "at": 0.68,
+    "kind": "crumb drop",
+    "duration": 0.025
+  },
+  {
+    "at": 0.77,
+    "kind": "crumb drop",
+    "duration": 0.025
+  },
+  {
+    "at": 0.86,
+    "kind": "crumb drop",
+    "duration": 0.025
+  },
+  {
+    "at": 3,
+    "kind": "cut whoosh",
+    "duration": 0.17
+  },
+  {
+    "at": 3.566667,
+    "kind": "cut whoosh",
+    "duration": 0.17
+  },
+  {
+    "at": 9.866667,
+    "kind": "cut whoosh",
+    "duration": 0.17
+  },
+  {
+    "at": 13.6,
+    "kind": "cut whoosh",
+    "duration": 0.17
+  },
+  {
+    "at": 17.333333,
+    "kind": "cut whoosh",
+    "duration": 0.17
+  },
+  {
+    "at": 19.3,
+    "kind": "cut whoosh",
+    "duration": 0.17
+  },
+  {
+    "at": 26.633333,
+    "kind": "cut whoosh",
+    "duration": 0.17
+  },
+  {
+    "at": 29.6,
+    "kind": "cut whoosh",
+    "duration": 0.17
+  },
+  {
+    "at": 17.978935,
+    "kind": "cut whoosh",
+    "duration": 0.17
+  },
+  {
+    "at": 18.702027,
+    "kind": "cut whoosh",
+    "duration": 0.17
+  },
+  {
+    "at": 14.1,
+    "kind": "cut whoosh",
+    "duration": 0.17
+  },
+  {
+    "at": 1.65,
+    "kind": "shoe heel contact",
+    "duration": 0.055
+  },
+  {
+    "at": 1.65,
+    "kind": "dry shoe detail",
+    "duration": 0.045
+  },
+  {
+    "at": 2.25,
+    "kind": "shoe heel contact",
+    "duration": 0.055
+  },
+  {
+    "at": 2.25,
+    "kind": "dry shoe detail",
+    "duration": 0.045
+  },
+  {
+    "at": 3,
+    "kind": "freeze click",
+    "duration": 0.07
+  },
+  {
+    "at": 5.177747,
+    "kind": "ceramic contact",
+    "duration": 0.18
+  },
+  {
+    "at": 5.177747,
+    "kind": "ceramic contact",
+    "duration": 0.18
+  },
+  {
+    "at": 5.177747,
+    "kind": "ceramic contact",
+    "duration": 0.18
+  },
+  {
+    "at": 6.66108,
+    "kind": "ceramic contact",
+    "duration": 0.18
+  },
+  {
+    "at": 6.66108,
+    "kind": "ceramic contact",
+    "duration": 0.18
+  },
+  {
+    "at": 6.66108,
+    "kind": "ceramic contact",
+    "duration": 0.18
+  },
+  {
+    "at": 6.80108,
+    "kind": "ceramic contact",
+    "duration": 0.18
+  },
+  {
+    "at": 6.80108,
+    "kind": "ceramic contact",
+    "duration": 0.18
+  },
+  {
+    "at": 6.80108,
+    "kind": "ceramic contact",
+    "duration": 0.18
+  },
+  {
+    "at": 6.94108,
+    "kind": "ceramic contact",
+    "duration": 0.18
+  },
+  {
+    "at": 6.94108,
+    "kind": "ceramic contact",
+    "duration": 0.18
+  },
+  {
+    "at": 6.94108,
+    "kind": "ceramic contact",
+    "duration": 0.18
+  },
+  {
+    "at": 7.08108,
+    "kind": "ceramic contact",
+    "duration": 0.18
+  },
+  {
+    "at": 7.08108,
+    "kind": "ceramic contact",
+    "duration": 0.18
+  },
+  {
+    "at": 7.08108,
+    "kind": "ceramic contact",
+    "duration": 0.18
+  },
+  {
+    "at": 8.74457,
+    "kind": "calendar paper flip",
+    "duration": 0.16
+  },
+  {
+    "at": 10.52807,
+    "kind": "bar rise tick",
+    "duration": 0.055
+  },
+  {
+    "at": 10.64807,
+    "kind": "bar rise tick",
+    "duration": 0.055
+  },
+  {
+    "at": 10.76807,
+    "kind": "bar rise tick",
+    "duration": 0.055
+  },
+  {
+    "at": 12.175975,
+    "kind": "bar rise tick",
+    "duration": 0.055
+  },
+  {
+    "at": 12.295975,
+    "kind": "bar rise tick",
+    "duration": 0.055
+  },
+  {
+    "at": 12.415975,
+    "kind": "bar rise tick",
+    "duration": 0.055
+  },
+  {
+    "at": 12.725975,
+    "kind": "tall bar landing",
+    "duration": 0.13
+  },
+  {
+    "at": 14.734925,
+    "kind": "cut whoosh",
+    "duration": 0.17
+  },
+  {
+    "at": 14.0,
+    "kind": "shoe heel contact",
+    "duration": 0.055
+  },
+  {
+    "at": 14.0,
+    "kind": "dry shoe detail",
+    "duration": 0.045
+  },
+  {
+    "at": 14.6,
+    "kind": "shoe heel contact",
+    "duration": 0.055
+  },
+  {
+    "at": 14.6,
+    "kind": "dry shoe detail",
+    "duration": 0.045
+  },
+  {
+    "at": 15.2,
+    "kind": "shoe heel contact",
+    "duration": 0.055
+  },
+  {
+    "at": 15.2,
+    "kind": "dry shoe detail",
+    "duration": 0.045
+  },
+  {
+    "at": 15.8,
+    "kind": "shoe heel contact",
+    "duration": 0.055
+  },
+  {
+    "at": 15.8,
+    "kind": "dry shoe detail",
+    "duration": 0.045
+  },
+  {
+    "at": 16.4,
+    "kind": "shoe heel contact",
+    "duration": 0.055
+  },
+  {
+    "at": 16.4,
+    "kind": "dry shoe detail",
+    "duration": 0.045
+  },
+  {
+    "at": 17.0,
+    "kind": "shoe heel contact",
+    "duration": 0.055
+  },
+  {
+    "at": 17.0,
+    "kind": "dry shoe detail",
+    "duration": 0.045
+  },
+  {
+    "at": 17.6,
+    "kind": "shoe heel contact",
+    "duration": 0.055
+  },
+  {
+    "at": 17.6,
+    "kind": "dry shoe detail",
+    "duration": 0.045
+  },
+  {
+    "at": 27.033333,
+    "kind": "shoe heel contact",
+    "duration": 0.055
+  },
+  {
+    "at": 27.033333,
+    "kind": "dry shoe detail",
+    "duration": 0.045
+  },
+  {
+    "at": 27.633333,
+    "kind": "shoe heel contact",
+    "duration": 0.055
+  },
+  {
+    "at": 27.633333,
+    "kind": "dry shoe detail",
+    "duration": 0.045
+  },
+  {
+    "at": 28.233333,
+    "kind": "shoe heel contact",
+    "duration": 0.055
+  },
+  {
+    "at": 28.233333,
+    "kind": "dry shoe detail",
+    "duration": 0.045
+  },
+  {
+    "at": 28.833333,
+    "kind": "shoe heel contact",
+    "duration": 0.055
+  },
+  {
+    "at": 28.833333,
+    "kind": "dry shoe detail",
+    "duration": 0.045
+  },
+  {
+    "at": 29.433333,
+    "kind": "shoe heel contact",
+    "duration": 0.055
+  },
+  {
+    "at": 29.433333,
+    "kind": "dry shoe detail",
+    "duration": 0.045
+  },
+  {
+    "at": 26.0,
+    "kind": "shoe heel contact",
+    "duration": 0.055
+  },
+  {
+    "at": 26.0,
+    "kind": "dry shoe detail",
+    "duration": 0.045
+  },
+  {
+    "at": 26.6,
+    "kind": "shoe heel contact",
+    "duration": 0.055
+  },
+  {
+    "at": 26.6,
+    "kind": "dry shoe detail",
+    "duration": 0.045
+  },
+  {
+    "at": 18.058935,
+    "kind": "shoe heel contact",
+    "duration": 0.055
+  },
+  {
+    "at": 18.058935,
+    "kind": "dry shoe detail",
+    "duration": 0.045
+  },
+  {
+    "at": 18.608935,
+    "kind": "shoe heel contact",
+    "duration": 0.055
+  },
+  {
+    "at": 18.608935,
+    "kind": "dry shoe detail",
+    "duration": 0.045
+  },
+  {
+    "at": 23.149847,
+    "kind": "shoe heel contact",
+    "duration": 0.055
+  },
+  {
+    "at": 23.149847,
+    "kind": "dry shoe detail",
+    "duration": 0.045
+  },
+  {
+    "at": 23.699847,
+    "kind": "shoe heel contact",
+    "duration": 0.055
+  },
+  {
+    "at": 23.699847,
+    "kind": "dry shoe detail",
+    "duration": 0.045
+  },
+  {
+    "at": 24.249847,
+    "kind": "shoe heel contact",
+    "duration": 0.055
+  },
+  {
+    "at": 24.249847,
+    "kind": "dry shoe detail",
+    "duration": 0.045
+  },
+  {
+    "at": 24.799847,
+    "kind": "shoe heel contact",
+    "duration": 0.055
+  },
+  {
+    "at": 24.799847,
+    "kind": "dry shoe detail",
+    "duration": 0.045
+  },
+  {
+    "at": 25.349847,
+    "kind": "shoe heel contact",
+    "duration": 0.055
+  },
+  {
+    "at": 25.349847,
+    "kind": "dry shoe detail",
+    "duration": 0.045
+  },
+  {
+    "at": 18.782027,
+    "kind": "bench scrape",
+    "duration": 0.28
+  },
+  {
+    "at": 5.707747,
+    "kind": "pen writing stroke",
+    "duration": 0.065
+  },
+  {
+    "at": 6.277747,
+    "kind": "pen writing stroke",
+    "duration": 0.065
+  },
+  {
+    "at": 21.157215,
+    "kind": "counter settle",
+    "duration": 0.11
+  },
+  {
+    "at": 23.069847,
+    "kind": "cut whoosh",
+    "duration": 0.17
+  },
+  {
+    "at": 25.469234,
+    "kind": "cut whoosh",
+    "duration": 0.17
+  },
+  {
+    "at": 28.715279,
+    "kind": "shoe heel contact",
+    "duration": 0.055
+  },
+  {
+    "at": 28.715279,
+    "kind": "dry shoe detail",
+    "duration": 0.045
+  },
+  {
+    "at": 29.683333,
+    "kind": "ceramic contact",
+    "duration": 0.18
+  },
+  {
+    "at": 29.683333,
+    "kind": "ceramic contact",
+    "duration": 0.18
+  },
+  {
+    "at": 29.683333,
+    "kind": "ceramic contact",
+    "duration": 0.18
+  }
+]

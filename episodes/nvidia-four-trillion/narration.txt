@@ -1,0 +1,11 @@
+Jensen Huang's company nearly went bankrupt before it became worth four trillion dollars.
+In nineteen ninety-three, he and two co-founders started Nvidia over diner coffee.
+They wanted to make computer games look three-dimensional.
+But their early chip design hit a dead end. Cash was running out.
+Huang told Sega to find another chip maker, then asked Sega to pay Nvidia anyway.
+They agreed. That bought time for a fresh design.
+Their new chip, Riva one twenty-eight, took off.
+Years later, Nvidia opened its graphics chips to other kinds of calculations.
+That helped researchers train artificial intelligence.
+When the AI boom arrived, Nvidia already had the chips and the software.
+In July twenty twenty-five, Nvidia became the first public company to touch four trillion dollars in market value.

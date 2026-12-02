@@ -1,0 +1,66 @@
+import { existsSync, writeFileSync } from "node:fs";
+import type { Caption } from "@remotion/captions";
+import { checkpoint, duration, episodeId, json, loadEpisode } from "./common";
+import { reviewCaptionPages } from "../src/components/ReviewCaptions";
+const id = episodeId(process.argv[2]);
+const episode = loadEpisode(id);
+const captions = json<Caption[]>(`episodes/${id}/captions.json`);
+if (!captions.length)
+  throw new Error(
+    "Captions are missing. Run media:prepare after generating narration.",
+  );
+for (const item of episode.storyItems ?? [])
+  if (!existsSync(`public/${item.file}`))
+    throw new Error(`Missing story item: public/${item.file}`);
+let previousEnd = -1;
+for (const c of captions) {
+  if (
+    c.startMs < previousEnd - 30 ||
+    c.endMs <= c.startMs ||
+    c.endMs > episode.duration * 1000
+  )
+    throw new Error(`Invalid caption timing at "${c.text}"`);
+  previousEnd = c.endMs;
+}
+for (const [name, asset] of Object.entries(episode.audio)) {
+  if (typeof asset !== "string") continue;
+  const file = `public/${asset}`;
+  if (!existsSync(file)) throw new Error(`Missing ${name}: ${file}`);
+  const seconds = duration(file);
+  if (
+    name === "narration" &&
+    seconds + episode.audio.narrationOffset > episode.duration + 0.05
+  )
+    throw new Error("Narration is longer than the video");
+  if (name !== "narration" && Math.abs(seconds - episode.duration) > 0.1)
+    throw new Error(`${name} must cover the full episode`);
+}
+const srtTime = (ms: number) =>
+  `${String(Math.floor(ms / 3600000)).padStart(2, "0")}:${String(Math.floor(ms / 60000) % 60).padStart(2, "0")}:${String(Math.floor(ms / 1000) % 60).padStart(2, "0")},${String(ms % 1000).padStart(3, "0")}`;
+const exportCaptions =
+  episode.reviewEdit || episode.ukEdit
+    ? reviewCaptionPages(captions).map((p) => ({
+        startMs: p.start,
+        endMs: Math.min(p.end, episode.duration * 1000),
+        text: p.words.map((w) => w.text).join(" "),
+      }))
+    : captions;
+writeFileSync(
+  `episodes/${id}/captions.srt`,
+  exportCaptions
+    .map(
+      (c, i) =>
+        `${i + 1}\n${srtTime(c.startMs)} --> ${srtTime(c.endMs)}\n${c.text.trim()}\n`,
+    )
+    .join("\n"),
+);
+checkpoint(id, "validated", {
+  durationSeconds: episode.duration,
+  fps: episode.fps,
+  frames: Math.round(episode.duration * episode.fps),
+  scenes: episode.scenes.length,
+  words: captions.length,
+});
+console.log(
+  `PASS ${id}: continuous ${episode.duration}s timeline, local audio, timed captions and SRT.`,
+);

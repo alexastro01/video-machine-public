@@ -1,0 +1,31 @@
+{
+  "provider": "ElevenLabs MCP",
+  "flowId": "u7qXhaEyLwCxOWWJiZn8",
+  "voiceId": "Lp5SU1ckjyd2NepgKkhH",
+  "voiceName": "Amara -Warm Storytelling Voice",
+  "modelId": "eleven_v4",
+  "selectedTake": 2,
+  "transcriptionGenerationId": "pSaa8sNIfIrdNRkboc5Y",
+  "takes": [
+    {
+      "take": 1,
+      "generationId": "fsCB2QQcGwkIu1eBnd7U",
+      "duration": 57.12,
+      "price": {
+        "credits": 830.9168999999999,
+        "price_cents": 15.107579999999999,
+        "cost_fiat_currency": "usd"
+      }
+    },
+    {
+      "take": 2,
+      "generationId": "XfQyII2VZCSuTb8GunOx",
+      "duration": 56.8,
+      "price": {
+        "credits": 830.9168999999999,
+        "price_cents": 15.107579999999999,
+        "cost_fiat_currency": "usd"
+      }
+    }
+  ]
+}

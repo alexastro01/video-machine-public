@@ -1,0 +1,28 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 1.850000023841858,
+  "text": "Astra? Tomorrow.",
+  "words": [
+    {
+      "word": "Astra",
+      "start": 0,
+      "end": 0.6600000262260437
+    },
+    {
+      "word": "Tomorrow",
+      "start": 1.3200000524520874,
+      "end": 1.340000033378601
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 2
+  },
+  "sourceFile": "/tmp/subscriber-astra-exchange.wav",
+  "sourceSha256": "38b283862e83f84884afd5287ae7984fbcab9d5172d7febbfcb7472106b630b7",
+  "model": "whisper-1",
+  "requestId": "req_1acce714f7f04eb4bf3ef925beeca8bd",
+  "createdAt": "2026-11-17T09:26:25.758Z",
+  "automaticRetries": 0
+}

@@ -1,0 +1,291 @@
+{
+  "text": " At least I got the next steps. Are you for real? Okay, third stage. That's gotta mean something. Yeah, it's okay. I get it. Okay, coding interview. I can do this. But you guys use AI in your day job, right? Oh my god! I made it through all four! This is it! I'm getting a job!",
+  "words": [
+    {
+      "word": "At",
+      "start": 0.0,
+      "end": 0.3
+    },
+    {
+      "word": "least",
+      "start": 0.3,
+      "end": 0.42
+    },
+    {
+      "word": "I",
+      "start": 0.42,
+      "end": 0.62
+    },
+    {
+      "word": "got",
+      "start": 0.62,
+      "end": 0.72
+    },
+    {
+      "word": "the",
+      "start": 0.72,
+      "end": 0.84
+    },
+    {
+      "word": "next",
+      "start": 0.84,
+      "end": 1.04
+    },
+    {
+      "word": "steps.",
+      "start": 1.04,
+      "end": 1.42
+    },
+    {
+      "word": "Are",
+      "start": 1.92,
+      "end": 1.96
+    },
+    {
+      "word": "you",
+      "start": 1.96,
+      "end": 2.16
+    },
+    {
+      "word": "for",
+      "start": 2.16,
+      "end": 2.44
+    },
+    {
+      "word": "real?",
+      "start": 2.44,
+      "end": 2.7
+    },
+    {
+      "word": "Okay,",
+      "start": 3.38,
+      "end": 3.58
+    },
+    {
+      "word": "third",
+      "start": 4.12,
+      "end": 4.24
+    },
+    {
+      "word": "stage.",
+      "start": 4.24,
+      "end": 4.62
+    },
+    {
+      "word": "That's",
+      "start": 5.04,
+      "end": 5.3
+    },
+    {
+      "word": "gotta",
+      "start": 5.3,
+      "end": 5.48
+    },
+    {
+      "word": "mean",
+      "start": 5.48,
+      "end": 5.74
+    },
+    {
+      "word": "something.",
+      "start": 5.74,
+      "end": 6.18
+    },
+    {
+      "word": "Yeah,",
+      "start": 6.68,
+      "end": 7.0
+    },
+    {
+      "word": "it's",
+      "start": 7.26,
+      "end": 7.52
+    },
+    {
+      "word": "okay.",
+      "start": 7.52,
+      "end": 7.76
+    },
+    {
+      "word": "I",
+      "start": 8.1,
+      "end": 8.12
+    },
+    {
+      "word": "get",
+      "start": 8.12,
+      "end": 8.28
+    },
+    {
+      "word": "it.",
+      "start": 8.28,
+      "end": 8.76
+    },
+    {
+      "word": "Okay,",
+      "start": 9.06,
+      "end": 9.2
+    },
+    {
+      "word": "coding",
+      "start": 9.64,
+      "end": 9.82
+    },
+    {
+      "word": "interview.",
+      "start": 9.82,
+      "end": 10.18
+    },
+    {
+      "word": "I",
+      "start": 10.58,
+      "end": 10.66
+    },
+    {
+      "word": "can",
+      "start": 10.66,
+      "end": 10.86
+    },
+    {
+      "word": "do",
+      "start": 10.86,
+      "end": 11.04
+    },
+    {
+      "word": "this.",
+      "start": 11.04,
+      "end": 11.36
+    },
+    {
+      "word": "But",
+      "start": 11.78,
+      "end": 11.96
+    },
+    {
+      "word": "you",
+      "start": 11.96,
+      "end": 12.28
+    },
+    {
+      "word": "guys",
+      "start": 12.28,
+      "end": 12.56
+    },
+    {
+      "word": "use",
+      "start": 12.56,
+      "end": 12.74
+    },
+    {
+      "word": "AI",
+      "start": 12.74,
+      "end": 13.08
+    },
+    {
+      "word": "in",
+      "start": 13.08,
+      "end": 13.26
+    },
+    {
+      "word": "your",
+      "start": 13.26,
+      "end": 13.4
+    },
+    {
+      "word": "day",
+      "start": 13.4,
+      "end": 13.62
+    },
+    {
+      "word": "job,",
+      "start": 13.62,
+      "end": 13.92
+    },
+    {
+      "word": "right?",
+      "start": 14.0,
+      "end": 14.16
+    },
+    {
+      "word": "Oh",
+      "start": 14.62,
+      "end": 14.8
+    },
+    {
+      "word": "my",
+      "start": 14.8,
+      "end": 14.92
+    },
+    {
+      "word": "god!",
+      "start": 14.92,
+      "end": 15.28
+    },
+    {
+      "word": "I",
+      "start": 15.56,
+      "end": 15.72
+    },
+    {
+      "word": "made",
+      "start": 15.72,
+      "end": 15.88
+    },
+    {
+      "word": "it",
+      "start": 15.88,
+      "end": 16.02
+    },
+    {
+      "word": "through",
+      "start": 16.02,
+      "end": 16.14
+    },
+    {
+      "word": "all",
+      "start": 16.14,
+      "end": 16.32
+    },
+    {
+      "word": "four!",
+      "start": 16.32,
+      "end": 16.72
+    },
+    {
+      "word": "This",
+      "start": 17.0,
+      "end": 17.18
+    },
+    {
+      "word": "is",
+      "start": 17.18,
+      "end": 17.36
+    },
+    {
+      "word": "it!",
+      "start": 17.36,
+      "end": 17.54
+    },
+    {
+      "word": "I'm",
+      "start": 17.7,
+      "end": 17.92
+    },
+    {
+      "word": "getting",
+      "start": 17.92,
+      "end": 18.06
+    },
+    {
+      "word": "a",
+      "start": 18.06,
+      "end": 18.34
+    },
+    {
+      "word": "job!",
+      "start": 18.34,
+      "end": 18.58
+    }
+  ],
+  "model": "local small.en"
+}

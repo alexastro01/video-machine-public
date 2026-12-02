@@ -1,0 +1,123 @@
+{
+  "source": "public/episodes/make-no-mistakes/voices/pool-take1.wav",
+  "sha256": "2c12d1fd0c71f2e1dd44190383d638a5d189cd08fe77e7d9f6776072e2f1261d",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "NEARLY FIFTY READ COPIES AROUND THE WORLD HANDLED A READING AND A POOLER CALLED P G BOUNCER CUT CONNECTIONTINE FROM FIFTY MILL SECONDS TO FIVE",
+  "words": [
+    {
+      "text": "Nearly",
+      "start": 5.1825,
+      "end": 5.4225
+    },
+    {
+      "text": "50",
+      "start": 5.5025,
+      "end": 5.7825
+    },
+    {
+      "text": "read",
+      "start": 5.8625,
+      "end": 6.0025
+    },
+    {
+      "text": "copies",
+      "start": 6.0825,
+      "end": 6.4225
+    },
+    {
+      "text": "around",
+      "start": 6.4825,
+      "end": 6.6825
+    },
+    {
+      "text": "the",
+      "start": 6.7025,
+      "end": 6.7625
+    },
+    {
+      "text": "world",
+      "start": 6.8225,
+      "end": 7.0225
+    },
+    {
+      "text": "handle",
+      "start": 7.1225,
+      "end": 7.4025
+    },
+    {
+      "text": "the",
+      "start": 7.4425,
+      "end": 7.5025
+    },
+    {
+      "text": "reading,",
+      "start": 7.5625,
+      "end": 7.8225
+    },
+    {
+      "text": "and",
+      "start": 8.2425,
+      "end": 8.3025
+    },
+    {
+      "text": "a",
+      "start": 8.3625,
+      "end": 8.3825
+    },
+    {
+      "text": "pooler",
+      "start": 8.4225,
+      "end": 8.6825
+    },
+    {
+      "text": "called",
+      "start": 8.7225,
+      "end": 8.9225
+    },
+    {
+      "text": "PgBouncer",
+      "start": 9.0025,
+      "end": 9.7225
+    },
+    {
+      "text": "cut",
+      "start": 9.8425,
+      "end": 10.0025
+    },
+    {
+      "text": "connection",
+      "start": 10.0625,
+      "end": 10.4225
+    },
+    {
+      "text": "time",
+      "start": 10.4825,
+      "end": 10.6825
+    },
+    {
+      "text": "from",
+      "start": 10.7425,
+      "end": 10.8625
+    },
+    {
+      "text": "50",
+      "start": 10.9425,
+      "end": 11.2025
+    },
+    {
+      "text": "milliseconds",
+      "start": 11.2625,
+      "end": 11.8025
+    },
+    {
+      "text": "to",
+      "start": 11.8625,
+      "end": 11.9425
+    },
+    {
+      "text": "5.",
+      "start": 12.0025,
+      "end": 12.3425
+    }
+  ]
+}

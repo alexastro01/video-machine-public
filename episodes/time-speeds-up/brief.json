@@ -1,0 +1,25 @@
+{
+  "title": "Why Does Time Speed Up as You Get Older?",
+  "requestedByUser": true,
+  "date": "2026-11-12",
+  "aspectRatio": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "targetSeconds": 55,
+  "tone": "quiet, nostalgic, hopeful",
+  "music": "instrumental lo-fi, no vocals",
+  "voice": "approved young Norbert/Kai, restrained thoughtful delivery",
+  "narrationSpeed": 1,
+  "device": "a candle that keeps resetting, a shelf of distinct memories",
+  "fictionalExamples": [
+    "26th birthday",
+    "2008 and 2026 camera roll counts",
+    "one week feels longer than three months"
+  ],
+  "scienceQualifications": [
+    "Memory jars are a metaphor; repetition is not literally never encoded.",
+    "Proportional account is one theory with limited empirical support.",
+    "Holiday paradox describes a retrospective versus in-the-moment contrast, not a guaranteed seven-day intervention."
+  ],
+  "productionAuthorization": "New short requested; established OpenAI API images/native GIF workflow and ElevenLabs media authorization persist. Immortal budget is episode-specific and is not used here."
+}

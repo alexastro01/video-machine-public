@@ -1,0 +1,216 @@
+{
+  "sourceTake": 1,
+  "method": "Exact-take CTC, converted through saved cuts and WSOLA speech rates. Montage word onsets are in timeline.json.",
+  "words": [
+    {
+      "text": "Line",
+      "start": 0.01,
+      "end": 0.312917
+    },
+    {
+      "text": "12",
+      "start": 0.39625,
+      "end": 0.69625
+    },
+    {
+      "text": "is",
+      "start": 0.89625,
+      "end": 0.94625
+    },
+    {
+      "text": "broken.",
+      "start": 1.012917,
+      "end": 1.39625
+    },
+    {
+      "text": "You’re",
+      "start": 1.5,
+      "end": 1.80875
+    },
+    {
+      "text": "absolutely",
+      "start": 2.025417,
+      "end": 2.542083
+    },
+    {
+      "text": "right!",
+      "start": 2.625417,
+      "end": 2.925417
+    },
+    {
+      "text": "Wait.",
+      "start": 3.02,
+      "end": 3.318636
+    },
+    {
+      "text": "Line",
+      "start": 3.651364,
+      "end": 3.924091
+    },
+    {
+      "text": "12",
+      "start": 4.033182,
+      "end": 4.378636
+    },
+    {
+      "text": "was",
+      "start": 4.451364,
+      "end": 4.560455
+    },
+    {
+      "text": "fine.",
+      "start": 4.687727,
+      "end": 4.996818
+    },
+    {
+      "text": "You’re",
+      "start": 5.25,
+      "end": 5.55875
+    },
+    {
+      "text": "absolutely",
+      "start": 5.775417,
+      "end": 6.292083
+    },
+    {
+      "text": "right!",
+      "start": 6.375417,
+      "end": 6.675417
+    },
+    {
+      "text": "…It",
+      "start": 7.01,
+      "end": 7.184513
+    },
+    {
+      "text": "was",
+      "start": 7.343805,
+      "end": 7.609292
+    },
+    {
+      "text": "broken.",
+      "start": 7.821681,
+      "end": 8.281858
+    },
+    {
+      "text": "You’re",
+      "start": 8.433333,
+      "end": 8.742083
+    },
+    {
+      "text": "absolutely",
+      "start": 8.95875,
+      "end": 9.475417
+    },
+    {
+      "text": "right!",
+      "start": 9.55875,
+      "end": 9.85875
+    },
+    {
+      "text": "Tabs.",
+      "start": 10.01,
+      "end": 10.446186
+    },
+    {
+      "text": "You’re",
+      "start": 10.616667,
+      "end": 10.925417
+    },
+    {
+      "text": "absolutely",
+      "start": 11.142083,
+      "end": 11.65875
+    },
+    {
+      "text": "right!",
+      "start": 11.742083,
+      "end": 12.042083
+    },
+    {
+      "text": "Spaces.",
+      "start": 12.11,
+      "end": 12.705508
+    },
+    {
+      "text": "You’re",
+      "start": 12.85,
+      "end": 13.15875
+    },
+    {
+      "text": "absolutely",
+      "start": 13.375417,
+      "end": 13.892083
+    },
+    {
+      "text": "right!",
+      "start": 13.975417,
+      "end": 14.275417
+    },
+    {
+      "text": "Okay.",
+      "start": 16.0,
+      "end": 16.297826
+    },
+    {
+      "text": "You",
+      "start": 16.482174,
+      "end": 16.551739
+    },
+    {
+      "text": "haven’t",
+      "start": 16.656087,
+      "end": 16.916957
+    },
+    {
+      "text": "agreed",
+      "start": 16.986522,
+      "end": 17.212609
+    },
+    {
+      "text": "with",
+      "start": 17.247391,
+      "end": 17.334348
+    },
+    {
+      "text": "me",
+      "start": 17.386522,
+      "end": 17.473478
+    },
+    {
+      "text": "once.",
+      "start": 17.89087,
+      "end": 18.082174
+    },
+    {
+      "text": "You’re",
+      "start": 18.316667,
+      "end": 18.625417
+    },
+    {
+      "text": "absolutely",
+      "start": 18.842083,
+      "end": 19.35875
+    },
+    {
+      "text": "right!",
+      "start": 19.442083,
+      "end": 19.742083
+    },
+    {
+      "text": "You’re",
+      "start": 24.0,
+      "end": 24.30875
+    },
+    {
+      "text": "absolutely",
+      "start": 24.525417,
+      "end": 25.042083
+    },
+    {
+      "text": "right!",
+      "start": 25.125417,
+      "end": 25.425417
+    }
+  ]
+}

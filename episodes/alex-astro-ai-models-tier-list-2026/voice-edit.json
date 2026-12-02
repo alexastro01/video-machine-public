@@ -1,0 +1,118 @@
+{
+  "provider": "ElevenLabs",
+  "model": "eleven_v4",
+  "takes": {
+    "alex": {
+      "voice": "Chris - Charming, Down-to-Earth",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "flowId": "Ktkcb2Pp9VINla6Ujx1J",
+      "nodeId": "bU5rdbQBbH4PKsKVQLeb",
+      "generationId": "lPn054QNYJsF0vKXOqjW",
+      "prompt": "[casual, brisk] AI models tier list, twenty twenty-six. Let's go.",
+      "startFrame": 1,
+      "tempo": 1.27,
+      "gainDb": 3.0,
+      "file": "takes/alex.mp3",
+      "sha256": "b61b32e2f987827a7a47b242677fac31768f17c04a05829dc4f5426c9fd6c642",
+      "alignment": {
+        "model": "WAV2VEC2_ASR_BASE_960H",
+        "source": "alex-paced.wav",
+        "sha256": "589066f3060bcb40fd960b21cc61acee999ea5a620a37b7d9b451f2364370d1f",
+        "independentCTC": "A AI MODELS TEERLIST TWENTY TWENTY SIX LET'S GO",
+        "words": [
+          {
+            "text": "AI",
+            "start": 0.0625,
+            "end": 0.2425
+          },
+          {
+            "text": "models",
+            "start": 0.3025,
+            "end": 0.5625
+          },
+          {
+            "text": "tier",
+            "start": 0.5825,
+            "end": 0.7625
+          },
+          {
+            "text": "list,",
+            "start": 0.8025,
+            "end": 0.9825
+          },
+          {
+            "text": "twenty",
+            "start": 1.2225,
+            "end": 1.4025
+          },
+          {
+            "text": "twenty",
+            "start": 1.4225,
+            "end": 1.5825
+          },
+          {
+            "text": "six.",
+            "start": 1.6225,
+            "end": 1.7825
+          },
+          {
+            "text": "Let's",
+            "start": 2.1825,
+            "end": 2.3625
+          },
+          {
+            "text": "go.",
+            "start": 2.4025,
+            "end": 2.6625
+          }
+        ]
+      }
+    },
+    "opus": {
+      "voice": "Jessica - Playful, Bright, Warm",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "flowId": "TCdbta6MtJgCY2M6Fm2K",
+      "nodeId": "erGAgYOlPszpRNQS8qot",
+      "generationId": "MuzPkwrQNAqN2q0l9Etc",
+      "prompt": "[bright, feigning innocence] I saved you some time.",
+      "startFrame": 180,
+      "tempo": 1,
+      "gainDb": 4.5,
+      "file": "takes/opus.mp3",
+      "sha256": "d11f49554ff45cd44ff5d8e730fa4b0aa48449a76d19c1d5239ebdf4d7292a3d",
+      "alignment": {
+        "model": "WAV2VEC2_ASR_BASE_960H",
+        "source": "opus-paced.wav",
+        "sha256": "22d3d082da9440aefc2d43f653336462a2a622f1ca7f45876e60d970888212a6",
+        "independentCTC": "I SAVED YOU SOME TIME",
+        "words": [
+          {
+            "text": "I",
+            "start": 0.1825,
+            "end": 0.2025
+          },
+          {
+            "text": "saved",
+            "start": 0.3225,
+            "end": 0.5625
+          },
+          {
+            "text": "you",
+            "start": 0.6025,
+            "end": 0.6625
+          },
+          {
+            "text": "some",
+            "start": 0.7225,
+            "end": 0.8625
+          },
+          {
+            "text": "time.",
+            "start": 0.9225,
+            "end": 1.3425
+          }
+        ]
+      }
+    }
+  }
+}

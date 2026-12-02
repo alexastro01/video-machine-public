@@ -1,0 +1,90 @@
+[
+  {
+    "id": "swap",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/mix/universfield-magic-244951.mp3",
+    "localFile": "public/episodes/billionaire-body-swap/sfx/swap.mp3",
+    "sha256": "d527b2abe7dcdcce7f0a9145b98d6545060367f89260e5b4384799a554e2f35d",
+    "provider": "Robert-provided local SFX library",
+    "licenseDocument": null
+  },
+  {
+    "id": "snap",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/mix/snaping-42970.mp3",
+    "localFile": "public/episodes/billionaire-body-swap/sfx/snap.mp3",
+    "sha256": "1ce3fea53795164b7fb7cef55c4d776fa129be8d413090f389323c008a208c24",
+    "provider": "Robert-provided local SFX library",
+    "licenseDocument": null
+  },
+  {
+    "id": "swoosh",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/mix/Fast whip.wav",
+    "localFile": "public/episodes/billionaire-body-swap/sfx/swoosh.wav",
+    "sha256": "0db450b4b4da9cfa51bb8042a3cc2a8be736baeb3225cff83cd0ed69a17977af",
+    "provider": "Robert-provided local SFX library",
+    "licenseDocument": null
+  },
+  {
+    "id": "jet",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/Transition Sound Effects/Whoosh- jet pass- cripsly.mp3",
+    "localFile": "public/episodes/billionaire-body-swap/sfx/jet.mp3",
+    "sha256": "6addcfc54ed45831f06a3909be749e4e8790ef31ad468d0e500a972bd5127a0e",
+    "provider": "Robert-provided local SFX library",
+    "licenseDocument": null
+  },
+  {
+    "id": "money",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/mix/freesound_community-cha-ching-7053.mp3",
+    "localFile": "public/episodes/billionaire-body-swap/sfx/money.mp3",
+    "sha256": "579b21511258914ad8525745f6a3f73a6fa2e32aa5f0db4117b4a0e21d3a506c",
+    "provider": "Robert-provided local SFX library",
+    "licenseDocument": null
+  },
+  {
+    "id": "folder",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/mix/freesound_community-object-slide-on-table-65701.mp3",
+    "localFile": "public/episodes/billionaire-body-swap/sfx/folder.mp3",
+    "sha256": "3d7eb48f81683e0d113b48f12d85e5fbe83fd1d781ca1a1cb36291db374460d5",
+    "provider": "Robert-provided local SFX library",
+    "licenseDocument": null
+  },
+  {
+    "id": "phone",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/230 mixed sound effcts/Notifikasi iphone.mp3",
+    "localFile": "public/episodes/billionaire-body-swap/sfx/phone.mp3",
+    "sha256": "fb5511e51ff9b084a089b5d152962f25304185a814ad1a3de86b8b9ae2289e38",
+    "provider": "Robert-provided local SFX library",
+    "licenseDocument": null
+  },
+  {
+    "id": "door",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/230 mixed sound effcts/Minecraft Door (Open and Close) - Sound Effect (HD).mp3",
+    "localFile": "public/episodes/billionaire-body-swap/sfx/door.mp3",
+    "sha256": "6417376ae248ffb48ea3b9469a979f211a3f6f687132edfaa83f5a31ee781113",
+    "provider": "Robert-provided local SFX library",
+    "licenseDocument": null
+  },
+  {
+    "id": "tap",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/Clicks/Click_02.wav",
+    "localFile": "public/episodes/billionaire-body-swap/sfx/tap.wav",
+    "sha256": "74de383e54b0a830327b8870560efa288e4f0c1133f3c63417e9c4465552ea4f",
+    "provider": "Robert-provided local SFX library",
+    "licenseDocument": null
+  },
+  {
+    "id": "bite",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/336 SFX/memes/Cartoon Bite Sound Effect.mp3",
+    "localFile": "public/episodes/billionaire-body-swap/sfx/bite.mp3",
+    "sha256": "050044f9b31dd1710208c9bae84628e7b2391f1e14be89aeb0f2ccd79dcd6acf",
+    "provider": "Robert-provided local SFX library",
+    "licenseDocument": null
+  },
+  {
+    "id": "plate",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/mix/giridharani-knife-drag-on-wood-soft-scrape-asmr-428875.mp3",
+    "localFile": "public/episodes/billionaire-body-swap/sfx/plate.mp3",
+    "sha256": "53e4c0e4b70c49ac844520efdea16581935f47bdadb40bb0507c40c0a200e94f",
+    "provider": "Robert-provided local SFX library",
+    "licenseDocument": null
+  }
+]

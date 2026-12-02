@@ -1,0 +1,13 @@
+{
+  "source": "public/episodes/absolutely-right/voices/tabs.wav",
+  "sha256": "00d374ad3aaca9dc0650729bbf8900d9812a3020c7a8e557f8cc73889a8853bf",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "TABBS TABBS",
+  "words": [
+    {
+      "text": "Tabs.",
+      "start": 0.1625,
+      "end": 0.6625
+    }
+  ]
+}

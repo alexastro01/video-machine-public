@@ -1,0 +1,27 @@
+{
+  "sourceFile": "public/episodes/immortal/reuse-v1/d13.wav",
+  "sourceTake": 1,
+  "words": [
+    {
+      "text": "It's",
+      "start": -0.0,
+      "end": 0.206792,
+      "speaker": "norbert",
+      "line": "d13"
+    },
+    {
+      "text": "a",
+      "start": 0.246792,
+      "end": 0.286792,
+      "speaker": "norbert",
+      "line": "d13"
+    },
+    {
+      "text": "rock.",
+      "start": 0.398792,
+      "end": 1.321667,
+      "speaker": "norbert",
+      "line": "d13"
+    }
+  ]
+}

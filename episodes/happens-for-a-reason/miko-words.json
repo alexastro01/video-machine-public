@@ -1,0 +1,147 @@
+{
+  "speaker": "miko",
+  "sourceFile": "public/episodes/happens-for-a-reason/source-miko-take-1.mp3",
+  "model": "Whisper-small.en unprompted",
+  "words": [
+    {
+      "text": "Why",
+      "start": 0.12,
+      "end": 0.34
+    },
+    {
+      "text": "does",
+      "start": 0.34,
+      "end": 0.58
+    },
+    {
+      "text": "this",
+      "start": 0.58,
+      "end": 0.88
+    },
+    {
+      "text": "always",
+      "start": 0.98,
+      "end": 1.4
+    },
+    {
+      "text": "happen",
+      "start": 1.4,
+      "end": 1.82
+    },
+    {
+      "text": "to",
+      "start": 1.84,
+      "end": 2.1
+    },
+    {
+      "text": "me?",
+      "start": 2.1,
+      "end": 2.5
+    },
+    {
+      "text": "Really?",
+      "start": 3.64,
+      "end": 4.0
+    },
+    {
+      "text": "So",
+      "start": 4.66,
+      "end": 4.82
+    },
+    {
+      "text": "what's",
+      "start": 4.82,
+      "end": 5.12
+    },
+    {
+      "text": "the",
+      "start": 5.14,
+      "end": 5.26
+    },
+    {
+      "text": "reason?",
+      "start": 5.26,
+      "end": 5.56
+    },
+    {
+      "text": "Excuse",
+      "start": 6.7,
+      "end": 7.1
+    },
+    {
+      "text": "me?",
+      "start": 7.1,
+      "end": 7.28
+    },
+    {
+      "text": "Even",
+      "start": 7.88,
+      "end": 8.1
+    },
+    {
+      "text": "me?",
+      "start": 8.1,
+      "end": 8.48
+    },
+    {
+      "text": "Okay,",
+      "start": 9.82,
+      "end": 9.98
+    },
+    {
+      "text": "so",
+      "start": 10.58,
+      "end": 10.76
+    },
+    {
+      "text": "that",
+      "start": 10.76,
+      "end": 11.18
+    },
+    {
+      "text": "was",
+      "start": 11.18,
+      "end": 11.54
+    },
+    {
+      "text": "the",
+      "start": 11.54,
+      "end": 11.76
+    },
+    {
+      "text": "reason.",
+      "start": 11.76,
+      "end": 11.98
+    },
+    {
+      "text": "Tag",
+      "start": 13.34,
+      "end": 13.42
+    },
+    {
+      "text": "someone",
+      "start": 13.42,
+      "end": 13.72
+    },
+    {
+      "text": "who",
+      "start": 13.72,
+      "end": 13.92
+    },
+    {
+      "text": "always",
+      "start": 13.92,
+      "end": 14.34
+    },
+    {
+      "text": "says",
+      "start": 14.34,
+      "end": 14.62
+    },
+    {
+      "text": "this.",
+      "start": 14.62,
+      "end": 14.72
+    }
+  ]
+}

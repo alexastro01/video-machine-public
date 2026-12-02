@@ -1,0 +1,51 @@
+{
+  "sourceSha256": "b49084f1d3b43661fa36660119f0a6673adcfe22192d16c41ff1d742f13c5be1",
+  "method": "wav2vec2 ASR base 960h, full CTC Viterbi path on the selected WAV, 20 ms stride",
+  "words": [
+    {
+      "text": "I'm",
+      "start": 0.1025,
+      "end": 0.2225
+    },
+    {
+      "text": "not",
+      "start": 0.3425,
+      "end": 0.5625
+    },
+    {
+      "text": "the",
+      "start": 0.6225,
+      "end": 0.7225
+    },
+    {
+      "text": "worst.",
+      "start": 0.7825,
+      "end": 1.1225
+    },
+    {
+      "text": "I'm",
+      "start": 1.9025,
+      "end": 2.0025
+    },
+    {
+      "text": "just\u2026",
+      "start": 2.1225,
+      "end": 2.3825
+    },
+    {
+      "text": "not",
+      "start": 3.0825,
+      "end": 3.3225
+    },
+    {
+      "text": "for",
+      "start": 3.6625,
+      "end": 3.7825
+    },
+    {
+      "text": "everyone.",
+      "start": 3.9425,
+      "end": 4.3825
+    }
+  ]
+}

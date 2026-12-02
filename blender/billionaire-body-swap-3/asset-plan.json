@@ -1,0 +1,17 @@
+{
+  "sets": [
+    "Stage_Classroom",
+    "Stage_Office"
+  ],
+  "props": [
+    "Prop_Paper",
+    "Prop_Pencil",
+    "Prop_Phone"
+  ],
+  "delivery": [
+    1080,
+    1920,
+    30
+  ],
+  "lighting": "Warm window key and cool window rim. Runtime preserves this separation."
+}

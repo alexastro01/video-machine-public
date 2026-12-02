@@ -1,0 +1,107 @@
+{
+  "sourcePack": "FASTEDITOR / 450 cinematic sound effects",
+  "sourceFiles": [
+    "mix/floraphonic-ui-pop-up-5-197889.mp3",
+    "Clicks/Click_02.wav"
+  ],
+  "design": "Library transient envelopes drive pulse, triangle and stepped-noise chip voices.",
+  "sampleRate": 48000,
+  "speedsPitchPreserved": {
+    "alex-question": 1.3376,
+    "opus-reply": 1.3578,
+    "alex-two": 1.1869
+  },
+  "voiceEdit": [
+    {
+      "source": "alex-question",
+      "speaker": "alex",
+      "frame": 0,
+      "length": 119,
+      "keep": [
+        [
+          0.075,
+          2.728
+        ]
+      ]
+    },
+    {
+      "source": "opus-reply",
+      "speaker": "opus",
+      "frame": 122,
+      "length": 181,
+      "keep": [
+        [
+          0.0,
+          2.354
+        ],
+        [
+          2.551,
+          3.292
+        ],
+        [
+          3.377,
+          4.378
+        ]
+      ]
+    },
+    {
+      "source": "alex-two",
+      "speaker": "alex",
+      "frame": 329,
+      "length": 55,
+      "keep": [
+        [
+          0.203,
+          1.291
+        ]
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "frame": 6,
+      "sound": "stamp",
+      "relativeRmsDb": -11.0
+    },
+    {
+      "frame": 17,
+      "sound": "thunk",
+      "relativeRmsDb": -11.0
+    },
+    {
+      "frame": 77,
+      "sound": "thunk",
+      "relativeRmsDb": -11.0
+    },
+    {
+      "frame": 89,
+      "sound": "thunk",
+      "relativeRmsDb": -11.0
+    },
+    {
+      "frame": 161,
+      "sound": "thunk",
+      "relativeRmsDb": -11.0
+    },
+    {
+      "frame": 245,
+      "sound": "thunk",
+      "relativeRmsDb": -11.0
+    },
+    {
+      "frame": 258,
+      "sound": "thunk",
+      "relativeRmsDb": -11.0
+    },
+    {
+      "frame": 370,
+      "sound": "thunk",
+      "relativeRmsDb": -11.0
+    }
+  ],
+  "voiceActiveRmsDbfs": -18.88,
+  "masterLufs": -14.0,
+  "aacLufs": -14.0,
+  "aacTruePeakDbtp": -1.3,
+  "music": false
+}

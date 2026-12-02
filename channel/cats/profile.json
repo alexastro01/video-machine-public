@@ -1,0 +1,8 @@
+{
+  "name": "Explained by Cats",
+  "format": "Workplace explainers told through short cat sketches",
+  "primaryAspectRatio": "9:16",
+  "fps": 30,
+  "defaultRenderer": "remotion",
+  "firstEpisode": "unlimited-pto-explained-by-cats"
+}

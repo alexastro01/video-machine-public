@@ -1,0 +1,28 @@
+{
+  "voices": {
+    "alex": {
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "name": "Chris - Charming, Down-to-Earth",
+      "selectedTake": 1,
+      "approvedFutureDefault": false
+    },
+    "opus": {
+      "voiceId": "b8JMPeNuVrqqWExQc8e9",
+      "name": "Ayla - Bubbly, Cute & Expressive",
+      "selectedTake": 1,
+      "approvedFutureDefault": true
+    },
+    "astra": {
+      "voiceId": "WQhVGGVQ8EhNpBYHFE8c",
+      "name": "Layla - Buttery smooth, calm & versatile",
+      "selectedTake": 1,
+      "approvedFutureDefault": false
+    },
+    "gemini": {
+      "voiceId": "MkTSSXNgnBULS6ek4pon",
+      "name": "Tilly - Bright, Spirited, Naive, Scrappy",
+      "selectedTake": 1,
+      "approvedFutureDefault": false
+    }
+  }
+}

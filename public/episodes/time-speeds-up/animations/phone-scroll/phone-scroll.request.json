@@ -1,0 +1,19 @@
+{
+  "nativeAnimation": true,
+  "endpoint": "/v1/images/edits",
+  "request": {
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Animate the exact supplied crisp pixel-art scene and preserve its original portrait composition and warm/cool lighting. Keep Norbert's identity, hair, costume and red scarf consistent. One subtle thoughtful phone scrolling action. Thumb swipes once naturally, eyes follow the phone, shoulders settle, face becomes a little sad as he realises there are almost no memories. Keep complete head and both hands; no speaking mouth. FIXED ROOM AND FIXED CAMERA, no zooming or moving walls, no frame crop changes or flickering light. Do not show text. A finite action, no repetitive bouncing.\n",
+    "output_format": "gif",
+    "frame_count": 12,
+    "frame_duration_ms": 200,
+    "size": "576x1024",
+    "quality": "medium",
+    "n": 1,
+    "background": "opaque"
+  },
+  "reference": "output/imagegen/time-speeds-up-v1/bedroom.png",
+  "referenceSHA256": "ecbe30634740fc5f0713993a14c8f92a553e95a9593866a4338067411e307c55",
+  "startedAt": "2026-11-12T12:59:54.889Z",
+  "automaticRetries": 0
+}

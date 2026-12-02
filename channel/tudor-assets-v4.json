@@ -1,0 +1,166 @@
+{
+  "mode": "built-in image_gen",
+  "episode": "survive-1500",
+  "revision": "v4",
+  "assets": [
+    {
+      "key": "cottage",
+      "kind": "background",
+      "file": "public/pixel/tudor-scenes/cottage-v1.png",
+      "prompt": "channel/tudor-v3-prompts/cottage.txt",
+      "width": 941,
+      "height": 1672,
+      "alphaRequested": false
+    },
+    {
+      "key": "village",
+      "kind": "background",
+      "file": "public/pixel/tudor-scenes/village-v1.png",
+      "prompt": "channel/tudor-v3-prompts/village.txt",
+      "width": 941,
+      "height": 1672,
+      "alphaRequested": false
+    },
+    {
+      "key": "market",
+      "kind": "background",
+      "file": "public/pixel/tudor-scenes/market-v1.png",
+      "prompt": "channel/tudor-v3-prompts/market.txt",
+      "width": 941,
+      "height": 1672,
+      "alphaRequested": false
+    },
+    {
+      "key": "square",
+      "kind": "background",
+      "file": "public/pixel/tudor-scenes/square-v1.png",
+      "prompt": "channel/tudor-v3-prompts/square.txt",
+      "width": 941,
+      "height": 1672,
+      "alphaRequested": false
+    },
+    {
+      "key": "barber",
+      "kind": "background",
+      "file": "public/pixel/tudor-scenes/barber-v1.png",
+      "prompt": "channel/tudor-v3-prompts/barber.txt",
+      "width": 941,
+      "height": 1672,
+      "alphaRequested": false
+    },
+    {
+      "key": "germs",
+      "kind": "item",
+      "file": "public/pixel/story-items/germs-v1.png",
+      "prompt": "channel/tudor-v3-prompts/germs.txt",
+      "width": 1536,
+      "height": 1024,
+      "alphaRequested": true
+    },
+    {
+      "key": "anaesthetic",
+      "kind": "item",
+      "file": "public/pixel/story-items/anaesthetic-v1.png",
+      "prompt": "channel/tudor-v3-prompts/anaesthetic.txt",
+      "width": 1254,
+      "height": 1254,
+      "alphaRequested": true
+    },
+    {
+      "key": "shakespeare",
+      "kind": "item",
+      "file": "public/pixel/story-items/shakespeare-v1.png",
+      "prompt": "channel/tudor-v3-prompts/shakespeare.txt",
+      "width": 1254,
+      "height": 1254,
+      "alphaRequested": true
+    },
+    {
+      "key": "miko-extra",
+      "kind": "character",
+      "file": "public/pixel/miko-actions-four-extra-v1.png",
+      "prompt": "channel/tudor-v3-prompts/miko-extra.txt",
+      "width": 1254,
+      "height": 1254,
+      "alphaRequested": true
+    },
+    {
+      "key": "cottage-cold",
+      "kind": "background",
+      "file": "public/pixel/tudor-scenes/cottage-cold-v1.png",
+      "prompt": "channel/tudor-v3-prompts/cottage-cold.txt",
+      "selectedOver": "cottage",
+      "width": 941,
+      "height": 1672,
+      "alphaRequested": false
+    },
+    {
+      "key": "miko-core",
+      "kind": "character",
+      "file": "public/pixel/miko-actions-four-v1.png",
+      "prompt": "channel/miko-actions-four-v1-prompt.txt",
+      "poses": {
+        "shiver": 0,
+        "strike": 1,
+        "eat": 2,
+        "brace": 3
+      },
+      "width": 1254,
+      "height": 1254,
+      "alphaRequested": true
+    },
+    {
+      "key": "lighter",
+      "kind": "item",
+      "file": "public/pixel/story-items/lighter-v1.png",
+      "prompt": "channel/tudor-v4-prompts/lighter.txt",
+      "width": 1254,
+      "height": 1254,
+      "alphaRequested": true,
+      "transparentPixels": 1069952
+    },
+    {
+      "key": "matches",
+      "kind": "item",
+      "file": "public/pixel/story-items/matches-v1.png",
+      "prompt": "channel/tudor-v4-prompts/matches.txt",
+      "width": 1254,
+      "height": 1254,
+      "alphaRequested": true,
+      "transparentPixels": 971427
+    }
+  ],
+  "imageGenerationPriceReturned": false,
+  "activeBackgrounds": {
+    "cottage": "cottage-cold",
+    "village": "village",
+    "market": "market",
+    "square": "square",
+    "barber": "barber"
+  },
+  "characterPoses": {
+    "four-core": {
+      "shiver": 0,
+      "strike": 1,
+      "eat": 2,
+      "brace": 3
+    },
+    "four-extra": {
+      "wake": 0,
+      "speak": 1,
+      "stocks": 2,
+      "wrappedHand": 3
+    }
+  },
+  "storyItemMeaning": {
+    "shakespeare": "Future portrait with birth-year caption; absent in 1500",
+    "germs": "Magnified explanatory lens by wrapped hand",
+    "anaesthetic": "Crossed-out future thought image; not present in the Tudor room",
+    "lighter": "Crossed-out modern item aligned to its spoken phrase; unavailable in 1500",
+    "matches": "Crossed-out modern item aligned to its spoken phrase; unavailable in 1500"
+  },
+  "wipeColors": [
+    "#77644e",
+    "#53676a"
+  ]
+}

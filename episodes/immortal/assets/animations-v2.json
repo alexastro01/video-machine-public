@@ -1,0 +1,127 @@
+{
+  "witch-alert-talk": {
+    "file": "episodes/immortal/art/witch-alert-talk-atlas.png",
+    "metadata": "episodes/immortal/art/witch-alert-talk-atlas.json",
+    "worldHeight": 3.15
+  },
+  "witch-alert-contract": {
+    "file": "episodes/immortal/art/witch-alert-contract-atlas.png",
+    "metadata": "episodes/immortal/art/witch-alert-contract-atlas.json",
+    "worldHeight": 3.167073170731707
+  },
+  "witch-alert-kind": {
+    "file": "episodes/immortal/art/witch-alert-kind-atlas.png",
+    "metadata": "episodes/immortal/art/witch-alert-kind-atlas.json",
+    "worldHeight": 3.1629986244841817
+  },
+  "marcus-aching-back": {
+    "file": "episodes/immortal/art/marcus-aching-back-atlas.png",
+    "metadata": "episodes/immortal/art/marcus-aching-back-atlas.json",
+    "worldHeight": 2.9236467236467236
+  },
+  "anna-talk": {
+    "file": "episodes/immortal/art/anna-talk-atlas.png",
+    "metadata": "episodes/immortal/art/anna-talk-atlas.json",
+    "worldHeight": 2.8
+  },
+  "norbert-medieval-talk": {
+    "file": "episodes/immortal/art/norbert-medieval-talk-atlas.png",
+    "metadata": "episodes/immortal/art/norbert-medieval-talk-atlas.json",
+    "worldHeight": 2.8198581560283684
+  },
+  "norbert-earlymodern-talk": {
+    "file": "episodes/immortal/art/norbert-earlymodern-talk-atlas.png",
+    "metadata": "episodes/immortal/art/norbert-earlymodern-talk-atlas.json",
+    "worldHeight": 2.8
+  },
+  "norbert-industrial-talk": {
+    "file": "episodes/immortal/art/norbert-industrial-talk-atlas.png",
+    "metadata": "episodes/immortal/art/norbert-industrial-talk-atlas.json",
+    "worldHeight": 2.822982216142271
+  },
+  "gate-kid-talk": {
+    "file": "episodes/immortal/art/gate-kid-talk-atlas.png",
+    "metadata": "episodes/immortal/art/gate-kid-talk-atlas.json",
+    "worldHeight": 2.212482269503546
+  },
+  "rock-handoff-alert": {
+    "file": "episodes/immortal/art/rock-handoff-alert-atlas.png",
+    "metadata": "episodes/immortal/art/rock-handoff-alert-atlas.json",
+    "worldHeight": 3.15
+  },
+  "bedside-motion": {
+    "file": "episodes/immortal/art/bedside-motion-atlas.png",
+    "metadata": "episodes/immortal/art/bedside-motion-atlas.json",
+    "worldHeight": 6.8
+  },
+  "two-cups-motion": {
+    "file": "episodes/immortal/art/two-cups-motion-atlas.png",
+    "metadata": "episodes/immortal/art/two-cups-motion-atlas.json",
+    "worldHeight": 6.8
+  },
+  "anna-market-motion": {
+    "file": "episodes/immortal/art/anna-market-motion-atlas.png",
+    "metadata": "episodes/immortal/art/anna-market-motion-atlas.json",
+    "worldHeight": 6.8
+  },
+  "anna-question-motion": {
+    "file": "episodes/immortal/art/anna-question-motion-atlas.png",
+    "metadata": "episodes/immortal/art/anna-question-motion-atlas.json",
+    "worldHeight": 6.8
+  },
+  "packing-motion": {
+    "file": "episodes/immortal/art/packing-motion-atlas.png",
+    "metadata": "episodes/immortal/art/packing-motion-atlas.json",
+    "worldHeight": 6.8
+  },
+  "sneeze-motion": {
+    "file": "episodes/immortal/art/sneeze-motion-atlas.png",
+    "metadata": "episodes/immortal/art/sneeze-motion-atlas.json",
+    "worldHeight": 6.8
+  },
+  "bench-game-motion": {
+    "file": "episodes/immortal/art/bench-game-motion-atlas.png",
+    "metadata": "episodes/immortal/art/bench-game-motion-atlas.json",
+    "worldHeight": 6.8
+  },
+  "bench-invitation-motion": {
+    "file": "episodes/immortal/art/bench-invitation-motion-atlas.png",
+    "metadata": "episodes/immortal/art/bench-invitation-motion-atlas.json",
+    "worldHeight": 6.8
+  },
+  "bench-confession-motion": {
+    "file": "episodes/immortal/art/bench-confession-motion-atlas.png",
+    "metadata": "episodes/immortal/art/bench-confession-motion-atlas.json",
+    "worldHeight": 6.8
+  },
+  "officer-cap-reveal-v3": {
+    "file": "episodes/immortal/art/officer-cap-reveal-v3-atlas.png",
+    "metadata": "episodes/immortal/art/officer-cap-reveal-v3-atlas.json",
+    "worldHeight": 2.9666216216216212
+  },
+  "norbert-1650-talk": {
+    "file": "episodes/immortal/art/norbert-1650-talk-atlas.png",
+    "metadata": "episodes/immortal/art/norbert-1650-talk-atlas.json",
+    "worldHeight": 2.8153424657534245
+  },
+  "viewer-bench-game-motion": {
+    "file": "episodes/immortal/art/viewer-bench-game-motion-atlas.png",
+    "metadata": "episodes/immortal/art/viewer-bench-game-motion-atlas.json",
+    "worldHeight": 6.8
+  },
+  "viewer-bench-confession-motion": {
+    "file": "episodes/immortal/art/viewer-bench-confession-motion-atlas.png",
+    "metadata": "episodes/immortal/art/viewer-bench-confession-motion-atlas.json",
+    "worldHeight": 6.8
+  },
+  "viewer-1650-talk": {
+    "file": "episodes/immortal/art/viewer-1650-talk-atlas.png",
+    "metadata": "episodes/immortal/art/viewer-1650-talk-atlas.json",
+    "worldHeight": 2.81557719054242
+  },
+  "viewer-industrial-talk": {
+    "file": "episodes/immortal/art/viewer-industrial-talk-atlas.png",
+    "metadata": "episodes/immortal/art/viewer-industrial-talk-atlas.json",
+    "worldHeight": 2.81557719054242
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "source": "public/episodes/alex-astro-ai-slop-three-fixes/comment-design/paced-pickup.wav",
+  "sha256": "d7e9a2c7bd4b54ff85ca12fc840afb495f906e3c22ce52ecfa4298d3b27cf650",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "COMMENT DESIGN AND I'LL SEND YOU EVERYTHING FOR FREE",
+  "words": [
+    {
+      "text": "Comment",
+      "start": 0.0425,
+      "end": 0.3825
+    },
+    {
+      "text": "“design”",
+      "start": 0.6225,
+      "end": 1.0625
+    },
+    {
+      "text": "and",
+      "start": 1.3425,
+      "end": 1.4225
+    },
+    {
+      "text": "I’ll",
+      "start": 1.4425,
+      "end": 1.6025
+    },
+    {
+      "text": "send",
+      "start": 1.6225,
+      "end": 1.7425
+    },
+    {
+      "text": "you",
+      "start": 1.7825,
+      "end": 1.8625
+    },
+    {
+      "text": "everything",
+      "start": 2.0225,
+      "end": 2.3025
+    },
+    {
+      "text": "for",
+      "start": 2.3425,
+      "end": 2.4425
+    },
+    {
+      "text": "free.",
+      "start": 2.5225,
+      "end": 2.7225
+    }
+  ]
+}

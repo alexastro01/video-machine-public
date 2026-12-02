@@ -1,0 +1,436 @@
+[
+  {
+    "text": "Why",
+    "startMs": 0,
+    "endMs": 188,
+    "timestampMs": 0,
+    "confidence": null
+  },
+  {
+    "text": "does",
+    "startMs": 188,
+    "endMs": 406,
+    "timestampMs": 188,
+    "confidence": null
+  },
+  {
+    "text": "this",
+    "startMs": 406,
+    "endMs": 679,
+    "timestampMs": 406,
+    "confidence": null
+  },
+  {
+    "text": "ALWAYS",
+    "startMs": 770,
+    "endMs": 1152,
+    "timestampMs": 770,
+    "confidence": null
+  },
+  {
+    "text": "happen",
+    "startMs": 1152,
+    "endMs": 1534,
+    "timestampMs": 1152,
+    "confidence": null
+  },
+  {
+    "text": "to",
+    "startMs": 1552,
+    "endMs": 1788,
+    "timestampMs": 1552,
+    "confidence": null
+  },
+  {
+    "text": "ME?!",
+    "startMs": 1788,
+    "endMs": 2152,
+    "timestampMs": 1788,
+    "confidence": null
+  },
+  {
+    "text": "Because",
+    "startMs": 2659,
+    "endMs": 3132,
+    "timestampMs": 2659,
+    "confidence": null
+  },
+  {
+    "text": "everything",
+    "startMs": 3132,
+    "endMs": 3859,
+    "timestampMs": 3132,
+    "confidence": null
+  },
+  {
+    "text": "happens",
+    "startMs": 3859,
+    "endMs": 4568,
+    "timestampMs": 3859,
+    "confidence": null
+  },
+  {
+    "text": "for",
+    "startMs": 4568,
+    "endMs": 5150,
+    "timestampMs": 4568,
+    "confidence": null
+  },
+  {
+    "text": "a",
+    "startMs": 5150,
+    "endMs": 5459,
+    "timestampMs": 5150,
+    "confidence": null
+  },
+  {
+    "text": "reason\u2026",
+    "startMs": 5459,
+    "endMs": 5823,
+    "timestampMs": 5459,
+    "confidence": null
+  },
+  {
+    "text": "Really?!",
+    "startMs": 6256,
+    "endMs": 6583,
+    "timestampMs": 6256,
+    "confidence": null
+  },
+  {
+    "text": "So",
+    "startMs": 7183,
+    "endMs": 7329,
+    "timestampMs": 7183,
+    "confidence": null
+  },
+  {
+    "text": "what's",
+    "startMs": 7329,
+    "endMs": 7601,
+    "timestampMs": 7329,
+    "confidence": null
+  },
+  {
+    "text": "the",
+    "startMs": 7619,
+    "endMs": 7729,
+    "timestampMs": 7619,
+    "confidence": null
+  },
+  {
+    "text": "reason?",
+    "startMs": 7729,
+    "endMs": 8001,
+    "timestampMs": 7729,
+    "confidence": null
+  },
+  {
+    "text": "Excuse",
+    "startMs": 9759,
+    "endMs": 10123,
+    "timestampMs": 9759,
+    "confidence": null
+  },
+  {
+    "text": "me?",
+    "startMs": 10123,
+    "endMs": 10286,
+    "timestampMs": 10123,
+    "confidence": null
+  },
+  {
+    "text": "You",
+    "startMs": 10707,
+    "endMs": 10830,
+    "timestampMs": 10707,
+    "confidence": null
+  },
+  {
+    "text": "write",
+    "startMs": 10830,
+    "endMs": 10993,
+    "timestampMs": 10830,
+    "confidence": null
+  },
+  {
+    "text": "the",
+    "startMs": 10993,
+    "endMs": 11139,
+    "timestampMs": 10993,
+    "confidence": null
+  },
+  {
+    "text": "reason",
+    "startMs": 11139,
+    "endMs": 11375,
+    "timestampMs": 11139,
+    "confidence": null
+  },
+  {
+    "text": "yourself.",
+    "startMs": 11375,
+    "endMs": 11812,
+    "timestampMs": 11375,
+    "confidence": null
+  },
+  {
+    "text": "After",
+    "startMs": 12604,
+    "endMs": 12804,
+    "timestampMs": 12604,
+    "confidence": null
+  },
+  {
+    "text": "all,",
+    "startMs": 12804,
+    "endMs": 13022,
+    "timestampMs": 12804,
+    "confidence": null
+  },
+  {
+    "text": "your",
+    "startMs": 13332,
+    "endMs": 13368,
+    "timestampMs": 13332,
+    "confidence": null
+  },
+  {
+    "text": "brain",
+    "startMs": 13368,
+    "endMs": 13586,
+    "timestampMs": 13368,
+    "confidence": null
+  },
+  {
+    "text": "sees",
+    "startMs": 13586,
+    "endMs": 13804,
+    "timestampMs": 13586,
+    "confidence": null
+  },
+  {
+    "text": "faces",
+    "startMs": 13804,
+    "endMs": 14113,
+    "timestampMs": 13804,
+    "confidence": null
+  },
+  {
+    "text": "in",
+    "startMs": 14113,
+    "endMs": 14350,
+    "timestampMs": 14113,
+    "confidence": null
+  },
+  {
+    "text": "clouds.",
+    "startMs": 14350,
+    "endMs": 14677,
+    "timestampMs": 14350,
+    "confidence": null
+  },
+  {
+    "text": "It",
+    "startMs": 15222,
+    "endMs": 15313,
+    "timestampMs": 15222,
+    "confidence": null
+  },
+  {
+    "text": "finds",
+    "startMs": 15313,
+    "endMs": 15586,
+    "timestampMs": 15313,
+    "confidence": null
+  },
+  {
+    "text": "patterns",
+    "startMs": 15586,
+    "endMs": 16095,
+    "timestampMs": 15586,
+    "confidence": null
+  },
+  {
+    "text": "even",
+    "startMs": 16313,
+    "endMs": 16568,
+    "timestampMs": 16313,
+    "confidence": null
+  },
+  {
+    "text": "when",
+    "startMs": 16568,
+    "endMs": 16768,
+    "timestampMs": 16568,
+    "confidence": null
+  },
+  {
+    "text": "there",
+    "startMs": 16768,
+    "endMs": 16913,
+    "timestampMs": 16768,
+    "confidence": null
+  },
+  {
+    "text": "aren't",
+    "startMs": 16913,
+    "endMs": 17241,
+    "timestampMs": 16913,
+    "confidence": null
+  },
+  {
+    "text": "any.",
+    "startMs": 17241,
+    "endMs": 17368,
+    "timestampMs": 17241,
+    "confidence": null
+  },
+  {
+    "text": "Even",
+    "startMs": 17880,
+    "endMs": 18080,
+    "timestampMs": 17880,
+    "confidence": null
+  },
+  {
+    "text": "me?",
+    "startMs": 18080,
+    "endMs": 18426,
+    "timestampMs": 18080,
+    "confidence": null
+  },
+  {
+    "text": "Even",
+    "startMs": 18750,
+    "endMs": 18959,
+    "timestampMs": 18750,
+    "confidence": null
+  },
+  {
+    "text": "people",
+    "startMs": 18959,
+    "endMs": 19250,
+    "timestampMs": 18959,
+    "confidence": null
+  },
+  {
+    "text": "who",
+    "startMs": 19250,
+    "endMs": 19414,
+    "timestampMs": 19250,
+    "confidence": null
+  },
+  {
+    "text": "don't",
+    "startMs": 19414,
+    "endMs": 19632,
+    "timestampMs": 19414,
+    "confidence": null
+  },
+  {
+    "text": "believe",
+    "startMs": 19632,
+    "endMs": 19814,
+    "timestampMs": 19632,
+    "confidence": null
+  },
+  {
+    "text": "in",
+    "startMs": 19814,
+    "endMs": 20014,
+    "timestampMs": 19814,
+    "confidence": null
+  },
+  {
+    "text": "fate.",
+    "startMs": 20014,
+    "endMs": 20232,
+    "timestampMs": 20014,
+    "confidence": null
+  },
+  {
+    "text": "Okay\u2026",
+    "startMs": 21536,
+    "endMs": 21682,
+    "timestampMs": 21536,
+    "confidence": null
+  },
+  {
+    "text": "so",
+    "startMs": 22227,
+    "endMs": 22391,
+    "timestampMs": 22227,
+    "confidence": null
+  },
+  {
+    "text": "THAT",
+    "startMs": 22391,
+    "endMs": 22773,
+    "timestampMs": 22391,
+    "confidence": null
+  },
+  {
+    "text": "was",
+    "startMs": 22773,
+    "endMs": 23100,
+    "timestampMs": 22773,
+    "confidence": null
+  },
+  {
+    "text": "the",
+    "startMs": 23100,
+    "endMs": 23300,
+    "timestampMs": 23100,
+    "confidence": null
+  },
+  {
+    "text": "reason.",
+    "startMs": 23300,
+    "endMs": 23500,
+    "timestampMs": 23300,
+    "confidence": null
+  },
+  {
+    "text": "Tag",
+    "startMs": 24361,
+    "endMs": 24434,
+    "timestampMs": 24361,
+    "confidence": null
+  },
+  {
+    "text": "someone",
+    "startMs": 24434,
+    "endMs": 24706,
+    "timestampMs": 24434,
+    "confidence": null
+  },
+  {
+    "text": "who",
+    "startMs": 24706,
+    "endMs": 24888,
+    "timestampMs": 24706,
+    "confidence": null
+  },
+  {
+    "text": "always",
+    "startMs": 24888,
+    "endMs": 25270,
+    "timestampMs": 24888,
+    "confidence": null
+  },
+  {
+    "text": "says",
+    "startMs": 25270,
+    "endMs": 25524,
+    "timestampMs": 25270,
+    "confidence": null
+  },
+  {
+    "text": "this.",
+    "startMs": 25524,
+    "endMs": 25615,
+    "timestampMs": 25524,
+    "confidence": null
+  }
+]

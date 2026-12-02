@@ -1,0 +1,96 @@
+{
+  "id": "marcus-basket",
+  "width": 3072,
+  "height": 2304,
+  "cellWidth": 768,
+  "cellHeight": 768,
+  "columns": 4,
+  "rows": 3,
+  "frameCount": 12,
+  "frameDurationMs": 200,
+  "crop": {
+    "x": 195,
+    "y": 20,
+    "width": 336,
+    "height": 739
+  },
+  "cells": [
+    {
+      "left": 219,
+      "top": 22,
+      "right": 523,
+      "bottom": 758
+    },
+    {
+      "left": 219,
+      "top": 22,
+      "right": 522,
+      "bottom": 758
+    },
+    {
+      "left": 197,
+      "top": 21,
+      "right": 523,
+      "bottom": 758
+    },
+    {
+      "left": 195,
+      "top": 21,
+      "right": 529,
+      "bottom": 758
+    },
+    {
+      "left": 200,
+      "top": 20,
+      "right": 530,
+      "bottom": 757
+    },
+    {
+      "left": 200,
+      "top": 20,
+      "right": 530,
+      "bottom": 757
+    },
+    {
+      "left": 200,
+      "top": 21,
+      "right": 530,
+      "bottom": 757
+    },
+    {
+      "left": 199,
+      "top": 20,
+      "right": 530,
+      "bottom": 757
+    },
+    {
+      "left": 200,
+      "top": 20,
+      "right": 530,
+      "bottom": 758
+    },
+    {
+      "left": 200,
+      "top": 20,
+      "right": 530,
+      "bottom": 758
+    },
+    {
+      "left": 200,
+      "top": 20,
+      "right": 530,
+      "bottom": 758
+    },
+    {
+      "left": 200,
+      "top": 20,
+      "right": 530,
+      "bottom": 757
+    }
+  ],
+  "background": false,
+  "worldHeight": 2.8243501520386776,
+  "nativeAnimation": true,
+  "source": "output/imagegen/immortal-sample-v1/marcus-basket/marcus-basket.gif",
+  "playback": "finite action then hold"
+}

@@ -1,0 +1,443 @@
+[
+  {
+    "id": "pop",
+    "start": 0.0,
+    "duration": 0.14,
+    "movement": "hook-why",
+    "peakGain": 0.045
+  },
+  {
+    "id": "pop",
+    "start": 0.4399999976158142,
+    "duration": 0.14,
+    "movement": "hook-do",
+    "peakGain": 0.045
+  },
+  {
+    "id": "pop",
+    "start": 0.5600000023841858,
+    "duration": 0.14,
+    "movement": "hook-you",
+    "peakGain": 0.045
+  },
+  {
+    "id": "pop",
+    "start": 0.7599999904632568,
+    "duration": 0.14,
+    "movement": "hook-feel",
+    "peakGain": 0.045
+  },
+  {
+    "id": "pop",
+    "start": 1.0399999618530273,
+    "duration": 0.14,
+    "movement": "hook-alone",
+    "peakGain": 0.07
+  },
+  {
+    "id": "swipe",
+    "start": 1.0399999618530273,
+    "duration": 0.32,
+    "movement": "alone-shake-and-darken",
+    "peakGain": 0.065
+  },
+  {
+    "id": "receive",
+    "start": 1.0399999618530273,
+    "duration": 0.26,
+    "movement": "miko-dark-reveal",
+    "peakGain": 0.025
+  },
+  {
+    "id": "pop",
+    "start": 1.0399999618530273,
+    "duration": 0.16,
+    "movement": "crowd-arrival-0",
+    "peakGain": 0.019
+  },
+  {
+    "id": "pop",
+    "start": 1.0649999618530273,
+    "duration": 0.16,
+    "movement": "crowd-arrival-1",
+    "peakGain": 0.019
+  },
+  {
+    "id": "pop",
+    "start": 1.0899999618530274,
+    "duration": 0.16,
+    "movement": "crowd-arrival-2",
+    "peakGain": 0.019
+  },
+  {
+    "id": "pop",
+    "start": 1.1149999618530273,
+    "duration": 0.16,
+    "movement": "crowd-arrival-3",
+    "peakGain": 0.019
+  },
+  {
+    "id": "pop",
+    "start": 1.1399999618530274,
+    "duration": 0.16,
+    "movement": "crowd-arrival-4",
+    "peakGain": 0.019
+  },
+  {
+    "id": "pop",
+    "start": 1.1649999618530273,
+    "duration": 0.16,
+    "movement": "crowd-arrival-5",
+    "peakGain": 0.019
+  },
+  {
+    "id": "pop",
+    "start": 1.1899999618530273,
+    "duration": 0.16,
+    "movement": "crowd-arrival-6",
+    "peakGain": 0.019
+  },
+  {
+    "id": "pop",
+    "start": 1.2149999618530274,
+    "duration": 0.16,
+    "movement": "crowd-arrival-7",
+    "peakGain": 0.019
+  },
+  {
+    "id": "pop",
+    "start": 1.2399999618530273,
+    "duration": 0.16,
+    "movement": "crowd-arrival-8",
+    "peakGain": 0.019
+  },
+  {
+    "id": "pop",
+    "start": 1.2649999618530274,
+    "duration": 0.16,
+    "movement": "crowd-arrival-9",
+    "peakGain": 0.019
+  },
+  {
+    "id": "pop",
+    "start": 1.2899999618530273,
+    "duration": 0.16,
+    "movement": "crowd-arrival-10",
+    "peakGain": 0.019
+  },
+  {
+    "id": "pop",
+    "start": 1.3149999618530273,
+    "duration": 0.16,
+    "movement": "crowd-arrival-11",
+    "peakGain": 0.019
+  },
+  {
+    "id": "swipe",
+    "start": 2.2,
+    "duration": 0.48,
+    "movement": "crowd-fold-and-background-return",
+    "peakGain": 0.055
+  },
+  {
+    "id": "swipe",
+    "start": 2.2,
+    "duration": 0.42,
+    "movement": "message-form",
+    "peakGain": 0.035
+  },
+  {
+    "id": "pop",
+    "start": 2.62,
+    "duration": 0.12,
+    "movement": "message-settle",
+    "peakGain": 0.026
+  },
+  {
+    "id": "swipe",
+    "start": 5.593333333333334,
+    "duration": 0.54,
+    "movement": "message-to-connection",
+    "peakGain": 0.045
+  },
+  {
+    "id": "receive",
+    "start": 5.733333333333333,
+    "duration": 0.3,
+    "movement": "diagram-avatars",
+    "peakGain": 0.027
+  },
+  {
+    "id": "swipe",
+    "start": 6.775351333333334,
+    "duration": 0.25,
+    "movement": "connection-gap",
+    "peakGain": 0.043
+  },
+  {
+    "id": "sparkle",
+    "start": 9.175351333333335,
+    "duration": 1.3590625,
+    "movement": "felt-connection-shimmer",
+    "peakGain": 0.045
+  },
+  {
+    "id": "swipe",
+    "start": 6.855351333333334,
+    "duration": 0.48,
+    "movement": "signal-travel-0",
+    "peakGain": 0.021
+  },
+  {
+    "id": "swipe",
+    "start": 7.555351333333334,
+    "duration": 0.48,
+    "movement": "signal-travel-1",
+    "peakGain": 0.021
+  },
+  {
+    "id": "swipe",
+    "start": 8.255351333333333,
+    "duration": 0.48,
+    "movement": "signal-travel-2",
+    "peakGain": 0.021
+  },
+  {
+    "id": "swipe",
+    "start": 8.955351333333333,
+    "duration": 0.48,
+    "movement": "signal-travel-3",
+    "peakGain": 0.021
+  },
+  {
+    "id": "swipe",
+    "start": 9.655351333333334,
+    "duration": 0.48,
+    "movement": "signal-travel-4",
+    "peakGain": 0.021
+  },
+  {
+    "id": "swipe",
+    "start": 10.355351333333335,
+    "duration": 0.48,
+    "movement": "signal-travel-5",
+    "peakGain": 0.021
+  },
+  {
+    "id": "pop",
+    "start": 10.216666666666667,
+    "duration": 0.24,
+    "movement": "extra-person-0",
+    "peakGain": 0.023
+  },
+  {
+    "id": "pop",
+    "start": 10.281666666666666,
+    "duration": 0.24,
+    "movement": "extra-person-1",
+    "peakGain": 0.023
+  },
+  {
+    "id": "pop",
+    "start": 10.346666666666668,
+    "duration": 0.24,
+    "movement": "extra-person-2",
+    "peakGain": 0.023
+  },
+  {
+    "id": "pop",
+    "start": 10.411666666666667,
+    "duration": 0.24,
+    "movement": "extra-person-3",
+    "peakGain": 0.023
+  },
+  {
+    "id": "pop",
+    "start": 10.476666666666667,
+    "duration": 0.24,
+    "movement": "extra-person-4",
+    "peakGain": 0.023
+  },
+  {
+    "id": "pop",
+    "start": 10.541666666666666,
+    "duration": 0.24,
+    "movement": "extra-person-5",
+    "peakGain": 0.023
+  },
+  {
+    "id": "pop",
+    "start": 10.606666666666667,
+    "duration": 0.24,
+    "movement": "extra-person-6",
+    "peakGain": 0.023
+  },
+  {
+    "id": "pop",
+    "start": 10.671666666666667,
+    "duration": 0.24,
+    "movement": "extra-person-7",
+    "peakGain": 0.023
+  },
+  {
+    "id": "swipe",
+    "start": 12.85,
+    "duration": 0.4,
+    "movement": "fold-into-fine",
+    "peakGain": 0.05
+  },
+  {
+    "id": "swipe",
+    "start": 16.869909,
+    "duration": 0.3,
+    "movement": "miko-invisible",
+    "peakGain": 0.028
+  },
+  {
+    "id": "receive",
+    "start": 17.25,
+    "duration": 0.4,
+    "movement": "friend-chat-arrives",
+    "peakGain": 0.047
+  },
+  {
+    "id": "pop",
+    "start": 20.783333333333335,
+    "duration": 0.25,
+    "movement": "honest-answer-and-send-button",
+    "peakGain": 0.025
+  },
+  {
+    "id": "typing",
+    "start": 21.897913333333335,
+    "duration": 0.09,
+    "movement": "honest-word-0",
+    "peakGain": 0.024
+  },
+  {
+    "id": "typing",
+    "start": 22.097913333333334,
+    "duration": 0.09,
+    "movement": "honest-word-1",
+    "peakGain": 0.024
+  },
+  {
+    "id": "typing",
+    "start": 22.297913333333334,
+    "duration": 0.09,
+    "movement": "honest-word-2",
+    "peakGain": 0.024
+  },
+  {
+    "id": "typing",
+    "start": 22.377913333333332,
+    "duration": 0.09,
+    "movement": "honest-word-3",
+    "peakGain": 0.024
+  },
+  {
+    "id": "typing",
+    "start": 22.697913333333332,
+    "duration": 0.09,
+    "movement": "honest-word-4",
+    "peakGain": 0.024
+  },
+  {
+    "id": "swipe",
+    "start": 22.8170625,
+    "duration": 0.36,
+    "movement": "pointer-approach",
+    "peakGain": 0.025
+  },
+  {
+    "id": "tap",
+    "start": 23.177062499999998,
+    "duration": 0.09,
+    "movement": "send-contact",
+    "peakGain": 0.055
+  },
+  {
+    "id": "swipe",
+    "start": 23.177062499999998,
+    "duration": 0.42,
+    "movement": "send-flight",
+    "peakGain": 0.043
+  },
+  {
+    "id": "pop",
+    "start": 23.5970625,
+    "duration": 0.3,
+    "movement": "seated-pair-reveal",
+    "peakGain": 0.038
+  },
+  {
+    "id": "receive",
+    "start": 23.7,
+    "duration": 0.3,
+    "movement": "friend-reply-arrives",
+    "peakGain": 0.043
+  },
+  {
+    "id": "typing",
+    "start": 24.719999980926513,
+    "duration": 0.07,
+    "movement": "reply-word-0",
+    "peakGain": 0.017
+  },
+  {
+    "id": "typing",
+    "start": 25.160000038146972,
+    "duration": 0.07,
+    "movement": "reply-word-1",
+    "peakGain": 0.017
+  },
+  {
+    "id": "typing",
+    "start": 25.400000047683715,
+    "duration": 0.07,
+    "movement": "reply-word-2",
+    "peakGain": 0.017
+  },
+  {
+    "id": "typing",
+    "start": 25.579999995231628,
+    "duration": 0.07,
+    "movement": "reply-word-3",
+    "peakGain": 0.017
+  },
+  {
+    "id": "typing",
+    "start": 25.739999961853027,
+    "duration": 0.07,
+    "movement": "reply-word-4",
+    "peakGain": 0.017
+  },
+  {
+    "id": "typing",
+    "start": 25.959999990463256,
+    "duration": 0.07,
+    "movement": "reply-word-5",
+    "peakGain": 0.017
+  },
+  {
+    "id": "bite",
+    "start": 26.49999988555908,
+    "duration": 0.24,
+    "movement": "sandwich-bite",
+    "peakGain": 0.046
+  },
+  {
+    "id": "swipe",
+    "start": 27.07999988555908,
+    "duration": 0.1,
+    "movement": "sandwich-return",
+    "peakGain": 0.018
+  },
+  {
+    "id": "swipe",
+    "start": 26.71333333333333,
+    "duration": 0.42,
+    "movement": "closing-bubble-settle",
+    "peakGain": 0.03
+  }
+]

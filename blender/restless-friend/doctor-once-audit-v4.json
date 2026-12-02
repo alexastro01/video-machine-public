@@ -1,0 +1,960 @@
+{
+  "sourceBlend": "restless-friend-v3.blend",
+  "outputBlend": "restless-friend-v4.blend",
+  "actor": "CHR_ada",
+  "singlePass": true,
+  "nativeFrameRestarts": 0,
+  "anchor": 5.027746788989799,
+  "penStrokeTimes": [
+    5.707746788989799,
+    6.277746788989799
+  ],
+  "firstSettledAt": 7.6277467889898,
+  "frames": [
+    {
+      "outputFrame": 107,
+      "time": 3.566666666666667,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 108,
+      "time": 3.6,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 109,
+      "time": 3.6333333333333333,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 110,
+      "time": 3.6666666666666665,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 111,
+      "time": 3.7,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 112,
+      "time": 3.7333333333333334,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 113,
+      "time": 3.7666666666666666,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 114,
+      "time": 3.8,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 115,
+      "time": 3.8333333333333335,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 116,
+      "time": 3.8666666666666667,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 117,
+      "time": 3.9,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 118,
+      "time": 3.933333333333333,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 119,
+      "time": 3.966666666666667,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 120,
+      "time": 4.0,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 121,
+      "time": 4.033333333333333,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 122,
+      "time": 4.066666666666666,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 123,
+      "time": 4.1,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 124,
+      "time": 4.133333333333334,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 125,
+      "time": 4.166666666666667,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 126,
+      "time": 4.2,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 127,
+      "time": 4.233333333333333,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 128,
+      "time": 4.266666666666667,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 129,
+      "time": 4.3,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 130,
+      "time": 4.333333333333333,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 131,
+      "time": 4.366666666666666,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 132,
+      "time": 4.4,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 133,
+      "time": 4.433333333333334,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 134,
+      "time": 4.466666666666667,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 135,
+      "time": 4.5,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 136,
+      "time": 4.533333333333333,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 137,
+      "time": 4.566666666666666,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 138,
+      "time": 4.6,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 139,
+      "time": 4.633333333333334,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 140,
+      "time": 4.666666666666667,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 141,
+      "time": 4.7,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 142,
+      "time": 4.733333333333333,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 143,
+      "time": 4.766666666666667,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 144,
+      "time": 4.8,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 145,
+      "time": 4.833333333333333,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 146,
+      "time": 4.866666666666666,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 147,
+      "time": 4.9,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 148,
+      "time": 4.933333333333334,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 149,
+      "time": 4.966666666666667,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 150,
+      "time": 5.0,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 151,
+      "time": 5.033333333333333,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 152,
+      "time": 5.066666666666666,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 153,
+      "time": 5.1,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 154,
+      "time": 5.133333333333334,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 155,
+      "time": 5.166666666666667,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 156,
+      "time": 5.2,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 157,
+      "time": 5.233333333333333,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 158,
+      "time": 5.266666666666667,
+      "nativeFrame": 0
+    },
+    {
+      "outputFrame": 159,
+      "time": 5.3,
+      "nativeFrame": 1
+    },
+    {
+      "outputFrame": 160,
+      "time": 5.333333333333333,
+      "nativeFrame": 1
+    },
+    {
+      "outputFrame": 161,
+      "time": 5.366666666666666,
+      "nativeFrame": 1
+    },
+    {
+      "outputFrame": 162,
+      "time": 5.4,
+      "nativeFrame": 1
+    },
+    {
+      "outputFrame": 163,
+      "time": 5.433333333333334,
+      "nativeFrame": 1
+    },
+    {
+      "outputFrame": 164,
+      "time": 5.466666666666667,
+      "nativeFrame": 1
+    },
+    {
+      "outputFrame": 165,
+      "time": 5.5,
+      "nativeFrame": 2
+    },
+    {
+      "outputFrame": 166,
+      "time": 5.533333333333333,
+      "nativeFrame": 2
+    },
+    {
+      "outputFrame": 167,
+      "time": 5.566666666666666,
+      "nativeFrame": 2
+    },
+    {
+      "outputFrame": 168,
+      "time": 5.6,
+      "nativeFrame": 2
+    },
+    {
+      "outputFrame": 169,
+      "time": 5.633333333333334,
+      "nativeFrame": 2
+    },
+    {
+      "outputFrame": 170,
+      "time": 5.666666666666667,
+      "nativeFrame": 2
+    },
+    {
+      "outputFrame": 171,
+      "time": 5.7,
+      "nativeFrame": 2
+    },
+    {
+      "outputFrame": 172,
+      "time": 5.733333333333333,
+      "nativeFrame": 3
+    },
+    {
+      "outputFrame": 173,
+      "time": 5.766666666666667,
+      "nativeFrame": 3
+    },
+    {
+      "outputFrame": 174,
+      "time": 5.8,
+      "nativeFrame": 3
+    },
+    {
+      "outputFrame": 175,
+      "time": 5.833333333333333,
+      "nativeFrame": 3
+    },
+    {
+      "outputFrame": 176,
+      "time": 5.866666666666666,
+      "nativeFrame": 3
+    },
+    {
+      "outputFrame": 177,
+      "time": 5.9,
+      "nativeFrame": 3
+    },
+    {
+      "outputFrame": 178,
+      "time": 5.933333333333334,
+      "nativeFrame": 3
+    },
+    {
+      "outputFrame": 179,
+      "time": 5.966666666666667,
+      "nativeFrame": 3
+    },
+    {
+      "outputFrame": 180,
+      "time": 6.0,
+      "nativeFrame": 4
+    },
+    {
+      "outputFrame": 181,
+      "time": 6.033333333333333,
+      "nativeFrame": 4
+    },
+    {
+      "outputFrame": 182,
+      "time": 6.066666666666666,
+      "nativeFrame": 4
+    },
+    {
+      "outputFrame": 183,
+      "time": 6.1,
+      "nativeFrame": 4
+    },
+    {
+      "outputFrame": 184,
+      "time": 6.133333333333334,
+      "nativeFrame": 4
+    },
+    {
+      "outputFrame": 185,
+      "time": 6.166666666666667,
+      "nativeFrame": 4
+    },
+    {
+      "outputFrame": 186,
+      "time": 6.2,
+      "nativeFrame": 5
+    },
+    {
+      "outputFrame": 187,
+      "time": 6.233333333333333,
+      "nativeFrame": 5
+    },
+    {
+      "outputFrame": 188,
+      "time": 6.266666666666667,
+      "nativeFrame": 5
+    },
+    {
+      "outputFrame": 189,
+      "time": 6.3,
+      "nativeFrame": 5
+    },
+    {
+      "outputFrame": 190,
+      "time": 6.333333333333333,
+      "nativeFrame": 5
+    },
+    {
+      "outputFrame": 191,
+      "time": 6.366666666666666,
+      "nativeFrame": 5
+    },
+    {
+      "outputFrame": 192,
+      "time": 6.4,
+      "nativeFrame": 5
+    },
+    {
+      "outputFrame": 193,
+      "time": 6.433333333333334,
+      "nativeFrame": 6
+    },
+    {
+      "outputFrame": 194,
+      "time": 6.466666666666667,
+      "nativeFrame": 6
+    },
+    {
+      "outputFrame": 195,
+      "time": 6.5,
+      "nativeFrame": 6
+    },
+    {
+      "outputFrame": 196,
+      "time": 6.533333333333333,
+      "nativeFrame": 6
+    },
+    {
+      "outputFrame": 197,
+      "time": 6.566666666666666,
+      "nativeFrame": 6
+    },
+    {
+      "outputFrame": 198,
+      "time": 6.6,
+      "nativeFrame": 6
+    },
+    {
+      "outputFrame": 199,
+      "time": 6.633333333333334,
+      "nativeFrame": 6
+    },
+    {
+      "outputFrame": 200,
+      "time": 6.666666666666667,
+      "nativeFrame": 6
+    },
+    {
+      "outputFrame": 201,
+      "time": 6.7,
+      "nativeFrame": 7
+    },
+    {
+      "outputFrame": 202,
+      "time": 6.733333333333333,
+      "nativeFrame": 7
+    },
+    {
+      "outputFrame": 203,
+      "time": 6.766666666666667,
+      "nativeFrame": 7
+    },
+    {
+      "outputFrame": 204,
+      "time": 6.8,
+      "nativeFrame": 7
+    },
+    {
+      "outputFrame": 205,
+      "time": 6.833333333333333,
+      "nativeFrame": 7
+    },
+    {
+      "outputFrame": 206,
+      "time": 6.866666666666666,
+      "nativeFrame": 8
+    },
+    {
+      "outputFrame": 207,
+      "time": 6.9,
+      "nativeFrame": 8
+    },
+    {
+      "outputFrame": 208,
+      "time": 6.933333333333334,
+      "nativeFrame": 8
+    },
+    {
+      "outputFrame": 209,
+      "time": 6.966666666666667,
+      "nativeFrame": 8
+    },
+    {
+      "outputFrame": 210,
+      "time": 7.0,
+      "nativeFrame": 8
+    },
+    {
+      "outputFrame": 211,
+      "time": 7.033333333333333,
+      "nativeFrame": 8
+    },
+    {
+      "outputFrame": 212,
+      "time": 7.066666666666666,
+      "nativeFrame": 8
+    },
+    {
+      "outputFrame": 213,
+      "time": 7.1,
+      "nativeFrame": 9
+    },
+    {
+      "outputFrame": 214,
+      "time": 7.133333333333334,
+      "nativeFrame": 9
+    },
+    {
+      "outputFrame": 215,
+      "time": 7.166666666666667,
+      "nativeFrame": 9
+    },
+    {
+      "outputFrame": 216,
+      "time": 7.2,
+      "nativeFrame": 9
+    },
+    {
+      "outputFrame": 217,
+      "time": 7.233333333333333,
+      "nativeFrame": 9
+    },
+    {
+      "outputFrame": 218,
+      "time": 7.266666666666667,
+      "nativeFrame": 9
+    },
+    {
+      "outputFrame": 219,
+      "time": 7.3,
+      "nativeFrame": 9
+    },
+    {
+      "outputFrame": 220,
+      "time": 7.333333333333333,
+      "nativeFrame": 10
+    },
+    {
+      "outputFrame": 221,
+      "time": 7.366666666666666,
+      "nativeFrame": 10
+    },
+    {
+      "outputFrame": 222,
+      "time": 7.4,
+      "nativeFrame": 10
+    },
+    {
+      "outputFrame": 223,
+      "time": 7.433333333333334,
+      "nativeFrame": 10
+    },
+    {
+      "outputFrame": 224,
+      "time": 7.466666666666667,
+      "nativeFrame": 10
+    },
+    {
+      "outputFrame": 225,
+      "time": 7.5,
+      "nativeFrame": 10
+    },
+    {
+      "outputFrame": 226,
+      "time": 7.533333333333333,
+      "nativeFrame": 10
+    },
+    {
+      "outputFrame": 227,
+      "time": 7.566666666666666,
+      "nativeFrame": 10
+    },
+    {
+      "outputFrame": 228,
+      "time": 7.6,
+      "nativeFrame": 10
+    },
+    {
+      "outputFrame": 229,
+      "time": 7.633333333333334,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 230,
+      "time": 7.666666666666667,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 231,
+      "time": 7.7,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 232,
+      "time": 7.733333333333333,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 233,
+      "time": 7.766666666666667,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 234,
+      "time": 7.8,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 235,
+      "time": 7.833333333333333,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 236,
+      "time": 7.866666666666666,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 237,
+      "time": 7.9,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 238,
+      "time": 7.933333333333334,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 239,
+      "time": 7.966666666666667,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 240,
+      "time": 8.0,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 241,
+      "time": 8.033333333333333,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 242,
+      "time": 8.066666666666666,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 243,
+      "time": 8.1,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 244,
+      "time": 8.133333333333333,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 245,
+      "time": 8.166666666666666,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 246,
+      "time": 8.2,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 247,
+      "time": 8.233333333333333,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 248,
+      "time": 8.266666666666667,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 249,
+      "time": 8.3,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 250,
+      "time": 8.333333333333334,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 251,
+      "time": 8.366666666666667,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 252,
+      "time": 8.4,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 253,
+      "time": 8.433333333333334,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 254,
+      "time": 8.466666666666667,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 255,
+      "time": 8.5,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 256,
+      "time": 8.533333333333333,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 257,
+      "time": 8.566666666666666,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 258,
+      "time": 8.6,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 259,
+      "time": 8.633333333333333,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 260,
+      "time": 8.666666666666666,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 261,
+      "time": 8.7,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 262,
+      "time": 8.733333333333333,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 263,
+      "time": 8.766666666666667,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 264,
+      "time": 8.8,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 265,
+      "time": 8.833333333333334,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 266,
+      "time": 8.866666666666667,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 267,
+      "time": 8.9,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 268,
+      "time": 8.933333333333334,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 269,
+      "time": 8.966666666666667,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 270,
+      "time": 9.0,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 271,
+      "time": 9.033333333333333,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 272,
+      "time": 9.066666666666666,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 273,
+      "time": 9.1,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 274,
+      "time": 9.133333333333333,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 275,
+      "time": 9.166666666666666,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 276,
+      "time": 9.2,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 277,
+      "time": 9.233333333333333,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 278,
+      "time": 9.266666666666667,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 279,
+      "time": 9.3,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 280,
+      "time": 9.333333333333334,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 281,
+      "time": 9.366666666666667,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 282,
+      "time": 9.4,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 283,
+      "time": 9.433333333333334,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 284,
+      "time": 9.466666666666667,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 285,
+      "time": 9.5,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 286,
+      "time": 9.533333333333333,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 287,
+      "time": 9.566666666666666,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 288,
+      "time": 9.6,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 289,
+      "time": 9.633333333333333,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 290,
+      "time": 9.666666666666666,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 291,
+      "time": 9.7,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 292,
+      "time": 9.733333333333333,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 293,
+      "time": 9.766666666666667,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 294,
+      "time": 9.8,
+      "nativeFrame": 11
+    },
+    {
+      "outputFrame": 295,
+      "time": 9.833333333333334,
+      "nativeFrame": 11
+    }
+  ]
+}

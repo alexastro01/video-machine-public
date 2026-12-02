@@ -1,0 +1,106 @@
+[
+  {
+    "id": "norbert-full",
+    "nodeId": "SK72XxR5RGzqeDcS4xVM",
+    "transcriptionNodeId": "j56qs9LZWAc6ke7PC7gm",
+    "sessionIds": [
+      "H0YLW9a5BS2apY7L0yXy"
+    ]
+  },
+  {
+    "id": "narrator-full",
+    "nodeId": "CQaqdngwDdJIym6ZU8qR",
+    "transcriptionNodeId": "yOn6R1Nq3b66gUAs8XEm",
+    "sessionIds": [
+      "484gWgXrmAxdfSqE8slk"
+    ]
+  },
+  {
+    "id": "marcus-full",
+    "nodeId": "2MYysBbAVPxiqOig3EwP",
+    "transcriptionNodeId": "QkxMlVMzfcdrGmLYp0U8",
+    "sessionIds": [
+      "rPdSfqOtNPFLhj2c3yoK"
+    ]
+  },
+  {
+    "id": "marcus-old-full",
+    "nodeId": "gSk3rmPzcuqQK7MqlvwY",
+    "transcriptionNodeId": "f0QLUZzhHYnY6INPcT5Y",
+    "sessionIds": [
+      "r9L6VbhxfIgbIIoSDYsl"
+    ]
+  },
+  {
+    "id": "witch-full",
+    "nodeId": "8FCOex56e1yFPvD1TYwg",
+    "transcriptionNodeId": "r4GUS1bvGp7xz5GYfT5P",
+    "sessionIds": [
+      "SCkCyRLRdCqM8qzf674V"
+    ]
+  },
+  {
+    "id": "priest-full",
+    "nodeId": "Bw4uU26lYnkc0j4CvP9a",
+    "transcriptionNodeId": "3qPmRGov1WLFnYkSmW1R",
+    "sessionIds": [
+      "n6Gg6pyR2YWdgoMWhBAQ"
+    ]
+  },
+  {
+    "id": "clerk-full",
+    "nodeId": "R9hELAV5Y7ZKpddxRdPo",
+    "transcriptionNodeId": "spF6H6Sxx8jcdcAXlR4y",
+    "sessionIds": [
+      "Vvh2im11RGo1iJp3g1So"
+    ]
+  },
+  {
+    "id": "anna-full",
+    "nodeId": "pIrMzMTrhjx82BKoCJMu",
+    "transcriptionNodeId": "BYeu1hRWqo41jvJ6cvjg",
+    "sessionIds": [
+      "ccRQyaSY5g8nWvz9WsSC"
+    ]
+  },
+  {
+    "id": "painter-full",
+    "nodeId": "ae4I02qWr9mQJs8xL7fd",
+    "transcriptionNodeId": "E3vTbp9Kavw2zCP8gXNL",
+    "sessionIds": [
+      "ytm5nJLQ9ThPeshjKcRv"
+    ]
+  },
+  {
+    "id": "photographer-full",
+    "nodeId": "MqkNGgC8NaWFTytKq9fB",
+    "transcriptionNodeId": "OYw9QoqacII0MABkW3XL",
+    "sessionIds": [
+      "l7mAhhjIiJQVIbUsiP4y"
+    ]
+  },
+  {
+    "id": "guard-full",
+    "nodeId": "joSHGrKsWzBoekO8UeMl",
+    "transcriptionNodeId": "tkyFaQvN4qp1mrlr4LTa",
+    "sessionIds": [
+      "oiO9rvbl7jiI7CkgUdPH"
+    ]
+  },
+  {
+    "id": "officer-full",
+    "nodeId": "VuJAm3QSpIhNE9h3tTsS",
+    "transcriptionNodeId": "f0YPFc95yQS4umYcuRLN",
+    "sessionIds": [
+      "CrFd7ep1Rw0PXaYMkZGk"
+    ]
+  },
+  {
+    "id": "kid-full",
+    "nodeId": "peGXsLwwDQH6sNnJSuHO",
+    "transcriptionNodeId": "WVFhTnEOmlWtA3wFRFXu",
+    "sessionIds": [
+      "aQoXNnvyG5vqri5ETvD8"
+    ]
+  }
+]

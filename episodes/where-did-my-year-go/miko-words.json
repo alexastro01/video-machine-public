@@ -1,0 +1,304 @@
+{
+  "sourceTake": 1,
+  "script": "What?\n\nI…\n\nWorked.\n\nSo I tried to make one week feel longer.\n\nNew route. New food. Finally called Grandma.\n\nSunday came just as fast.\n\nI thought it hadn’t worked.\n\nThen I thought back.\n\nMonday: I got lost.\n\nTuesday: terrible soup.\n\nWednesday: Grandma laughing at her own joke.\n\nThe week still flew.\n\nBut this time, I remembered where it went.",
+  "independentText": "What?  I... worked.  So I tried to make one week feel longer.  New route,  new food.  Finally called Grandma.  Sunday came just as fast.  I thought it hadn't worked.  Then I thought back.  Monday,  I got lost.  Tuesday,  terrible soup.  Wednesday,  Grandma laughing at her own joke.  The leak still flew.  But this time, I remembered where it went.",
+  "independentMatchesScript": false,
+  "words": [
+    {
+      "text": "What?",
+      "start": 0.14,
+      "end": 0.46
+    },
+    {
+      "text": "I…",
+      "start": 1.06,
+      "end": 1.44
+    },
+    {
+      "text": "Worked.",
+      "start": 2.6,
+      "end": 2.98
+    },
+    {
+      "text": "So",
+      "start": 3.8,
+      "end": 4.14
+    },
+    {
+      "text": "I",
+      "start": 4.14,
+      "end": 4.54
+    },
+    {
+      "text": "tried",
+      "start": 4.62,
+      "end": 4.88
+    },
+    {
+      "text": "to",
+      "start": 4.88,
+      "end": 5.1
+    },
+    {
+      "text": "make",
+      "start": 5.1,
+      "end": 5.24
+    },
+    {
+      "text": "one",
+      "start": 5.24,
+      "end": 5.58
+    },
+    {
+      "text": "week",
+      "start": 5.66,
+      "end": 5.84
+    },
+    {
+      "text": "feel",
+      "start": 6.0,
+      "end": 6.1
+    },
+    {
+      "text": "longer.",
+      "start": 6.1,
+      "end": 6.48
+    },
+    {
+      "text": "New",
+      "start": 7.3,
+      "end": 7.48
+    },
+    {
+      "text": "route.",
+      "start": 7.48,
+      "end": 7.78
+    },
+    {
+      "text": "New",
+      "start": 8.32,
+      "end": 8.48
+    },
+    {
+      "text": "food.",
+      "start": 8.48,
+      "end": 8.94
+    },
+    {
+      "text": "Finally",
+      "start": 9.58,
+      "end": 9.84
+    },
+    {
+      "text": "called",
+      "start": 9.84,
+      "end": 10.32
+    },
+    {
+      "text": "Grandma.",
+      "start": 10.32,
+      "end": 11.5
+    },
+    {
+      "text": "Sunday",
+      "start": 11.5,
+      "end": 11.74
+    },
+    {
+      "text": "came",
+      "start": 11.74,
+      "end": 12.12
+    },
+    {
+      "text": "just",
+      "start": 12.12,
+      "end": 12.5
+    },
+    {
+      "text": "as",
+      "start": 12.5,
+      "end": 12.76
+    },
+    {
+      "text": "fast.",
+      "start": 12.76,
+      "end": 13.62
+    },
+    {
+      "text": "I",
+      "start": 13.76,
+      "end": 13.84
+    },
+    {
+      "text": "thought",
+      "start": 13.98,
+      "end": 14.08
+    },
+    {
+      "text": "it",
+      "start": 14.08,
+      "end": 14.24
+    },
+    {
+      "text": "hadn’t",
+      "start": 14.24,
+      "end": 14.54
+    },
+    {
+      "text": "worked.",
+      "start": 14.54,
+      "end": 14.82
+    },
+    {
+      "text": "Then",
+      "start": 15.58,
+      "end": 15.74
+    },
+    {
+      "text": "I",
+      "start": 15.74,
+      "end": 16.08
+    },
+    {
+      "text": "thought",
+      "start": 16.2,
+      "end": 16.3
+    },
+    {
+      "text": "back.",
+      "start": 16.3,
+      "end": 16.68
+    },
+    {
+      "text": "Monday:",
+      "start": 17.4,
+      "end": 17.78
+    },
+    {
+      "text": "I",
+      "start": 18.14,
+      "end": 18.32
+    },
+    {
+      "text": "got",
+      "start": 18.34,
+      "end": 18.44
+    },
+    {
+      "text": "lost.",
+      "start": 18.44,
+      "end": 19.04
+    },
+    {
+      "text": "Tuesday:",
+      "start": 19.56,
+      "end": 19.96
+    },
+    {
+      "text": "terrible",
+      "start": 20.56,
+      "end": 20.86
+    },
+    {
+      "text": "soup.",
+      "start": 20.86,
+      "end": 20.96
+    },
+    {
+      "text": "Wednesday:",
+      "start": 21.94,
+      "end": 22.14
+    },
+    {
+      "text": "Grandma",
+      "start": 22.86,
+      "end": 23.22
+    },
+    {
+      "text": "laughing",
+      "start": 23.22,
+      "end": 23.56
+    },
+    {
+      "text": "at",
+      "start": 23.56,
+      "end": 23.88
+    },
+    {
+      "text": "her",
+      "start": 23.88,
+      "end": 24.02
+    },
+    {
+      "text": "own",
+      "start": 24.02,
+      "end": 24.22
+    },
+    {
+      "text": "joke.",
+      "start": 24.22,
+      "end": 24.64
+    },
+    {
+      "text": "The",
+      "start": 25.12,
+      "end": 25.26
+    },
+    {
+      "text": "week",
+      "start": 25.26,
+      "end": 25.46
+    },
+    {
+      "text": "still",
+      "start": 25.5,
+      "end": 25.8
+    },
+    {
+      "text": "flew.",
+      "start": 25.8,
+      "end": 26.32
+    },
+    {
+      "text": "But",
+      "start": 26.9,
+      "end": 27.02
+    },
+    {
+      "text": "this",
+      "start": 27.12,
+      "end": 27.26
+    },
+    {
+      "text": "time,",
+      "start": 27.26,
+      "end": 27.66
+    },
+    {
+      "text": "I",
+      "start": 28.06,
+      "end": 28.16
+    },
+    {
+      "text": "remembered",
+      "start": 28.16,
+      "end": 28.54
+    },
+    {
+      "text": "where",
+      "start": 28.56,
+      "end": 28.88
+    },
+    {
+      "text": "it",
+      "start": 28.88,
+      "end": 29.0
+    },
+    {
+      "text": "went.",
+      "start": 29.0,
+      "end": 29.1
+    }
+  ],
+  "alignment": "Whisper small.en independent transcription and exact-script alignment on the selected take"
+}

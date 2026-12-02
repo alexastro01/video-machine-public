@@ -1,0 +1,20 @@
+[
+  {
+    "id": "grief",
+    "duration": 110,
+    "prompt": "Instrumental cinematic chamber underscore for a heartfelt pixel-art adventure about immortality. A simple recurring four-note motif D F E A at 76 BPM, felt piano, solo cello, restrained warm strings and airy room tone. Starts gently curious, becomes sparse and sad around 30 seconds, leaves room for dialogue. No drums during the central grief, no vocals, no big trailer rises. End with a soft unresolved breath. Original composition, not in the style of any named artist.",
+    "nodeId": "OIVH1yMS6AWX9nwtxdbG"
+  },
+  {
+    "id": "centuries",
+    "duration": 180,
+    "prompt": "Instrumental restrained cinematic chamber comedy/adventure underscore. A recurring four-note motif D F E A at 92 BPM. Plucked strings and soft woodwinds, subtle ticking hand percussion. First70 seconds slightly mysterious medieval timbre, middle60 seconds warmer lute and harpsichord colour for1650 Amsterdam, last50 seconds delicate clockwork piano and pizzicato for1839 photography and1920 paperwork. Clear quiet midrange for spoken dialogue, gentle small accents, no vocals, no abrupt huge drops, no imitation of any song or artist.",
+    "nodeId": "sREDu6Ulrcjy3zOjHOay"
+  },
+  {
+    "id": "choice",
+    "duration": 100,
+    "prompt": "Instrumental cinematic finale for a warm pixel-art adventure about choosing friendship after centuries of loneliness. Recurring four-note motif D F E A. First30 seconds restrained low pulse, soft piano and pizzicato suspense at88 BPM. Next25 seconds fall away to intimate felt piano, room for hesitant dialogue. Last45 seconds let the same four notes return on cello and gentle warm strings, hopeful without triumph. No vocals, no bombastic percussion. A tender resolved ending with a light playful final pizzicato note and a long soft tail.",
+    "nodeId": "RhAE0mcMffMXmJoeaJDP"
+  }
+]

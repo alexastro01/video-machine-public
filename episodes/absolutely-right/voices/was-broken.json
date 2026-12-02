@@ -1,0 +1,23 @@
+{
+  "source": "public/episodes/absolutely-right/voices/was-broken.wav",
+  "sha256": "94272a8d6e3a215e66bec07a332975124a630fc5aeebb422c12e15d14c86e7c7",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "IT WAS BROKEN",
+  "words": [
+    {
+      "text": "It",
+      "start": 0.2225,
+      "end": 0.3025
+    },
+    {
+      "text": "was",
+      "start": 0.4825,
+      "end": 0.7825
+    },
+    {
+      "text": "broken.",
+      "start": 1.0225,
+      "end": 1.5425
+    }
+  ]
+}

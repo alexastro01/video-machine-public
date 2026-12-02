@@ -1,0 +1,9343 @@
+[
+  {
+    "start": 0.0,
+    "end": 0.2,
+    "words": [
+      {
+        "text": "In",
+        "startMs": 0.0,
+        "endMs": 66.667,
+        "timestampMs": 0,
+        "confidence": 1
+      },
+      {
+        "text": "the",
+        "startMs": 133.333,
+        "endMs": 200.0,
+        "timestampMs": 160,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 0.33333333333333337,
+    "end": 0.46666666666666673,
+    "words": [
+      {
+        "text": "last",
+        "startMs": 333.333,
+        "endMs": 466.667,
+        "timestampMs": 400,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 0.6,
+    "end": 1.6333333333333333,
+    "words": [
+      {
+        "text": "25",
+        "startMs": 600.0,
+        "endMs": 1000.0,
+        "timestampMs": 720,
+        "confidence": 1
+      },
+      {
+        "text": "years,",
+        "startMs": 1066.667,
+        "endMs": 1633.333,
+        "timestampMs": 1280,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 1.8000000000000003,
+    "end": 2.666666666666667,
+    "words": [
+      {
+        "text": "eight",
+        "startMs": 1800.0,
+        "endMs": 1933.333,
+        "timestampMs": 2160,
+        "confidence": 1
+      },
+      {
+        "text": "inventions",
+        "startMs": 2000.0,
+        "endMs": 2666.667,
+        "timestampMs": 2400,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 2.8,
+    "end": 3.2,
+    "words": [
+      {
+        "text": "quietly",
+        "startMs": 2800.0,
+        "endMs": 3200.0,
+        "timestampMs": 3360,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 3.3333333333333335,
+    "end": 3.8666666666666667,
+    "words": [
+      {
+        "text": "rewired",
+        "startMs": 3333.333,
+        "endMs": 3666.667,
+        "timestampMs": 4000,
+        "confidence": 1
+      },
+      {
+        "text": "your",
+        "startMs": 3733.333,
+        "endMs": 3866.667,
+        "timestampMs": 4480,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 4.066666666666666,
+    "end": 4.533333333333334,
+    "words": [
+      {
+        "text": "entire",
+        "startMs": 4066.667,
+        "endMs": 4533.333,
+        "timestampMs": 4880,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 4.933333333333334,
+    "end": 5.355833333333333,
+    "words": [
+      {
+        "text": "life.",
+        "startMs": 4933.333,
+        "endMs": 5355.833,
+        "timestampMs": 5920,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 5.3775,
+    "end": 5.533333333333333,
+    "words": [
+      {
+        "text": "You've",
+        "startMs": 5377.5,
+        "endMs": 5533.333,
+        "timestampMs": 6453,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 5.7,
+    "end": 6.133333333333334,
+    "words": [
+      {
+        "text": "probably",
+        "startMs": 5700.0,
+        "endMs": 5866.667,
+        "timestampMs": 6840,
+        "confidence": 1
+      },
+      {
+        "text": "used",
+        "startMs": 5933.333,
+        "endMs": 6133.333,
+        "timestampMs": 7120,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 6.2,
+    "end": 6.466666666666667,
+    "words": [
+      {
+        "text": "four",
+        "startMs": 6200.0,
+        "endMs": 6333.333,
+        "timestampMs": 7440,
+        "confidence": 1
+      },
+      {
+        "text": "of",
+        "startMs": 6400.0,
+        "endMs": 6466.667,
+        "timestampMs": 7680,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 6.533333333333333,
+    "end": 6.933333333333334,
+    "words": [
+      {
+        "text": "them",
+        "startMs": 6533.333,
+        "endMs": 6600.0,
+        "timestampMs": 7840,
+        "confidence": 1
+      },
+      {
+        "text": "today",
+        "startMs": 6666.667,
+        "endMs": 6933.333,
+        "timestampMs": 8000,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 7.066666666666667,
+    "end": 7.400000000000001,
+    "words": [
+      {
+        "text": "without",
+        "startMs": 7066.667,
+        "endMs": 7200.0,
+        "timestampMs": 8480,
+        "confidence": 1
+      },
+      {
+        "text": "even",
+        "startMs": 7300.0,
+        "endMs": 7400.0,
+        "timestampMs": 8760,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 7.5,
+    "end": 8.233333333333334,
+    "words": [
+      {
+        "text": "noticing.",
+        "startMs": 7500.0,
+        "endMs": 8233.333,
+        "timestampMs": 9000,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 8.266666666666667,
+    "end": 8.533333333333333,
+    "words": [
+      {
+        "text": "And",
+        "startMs": 8266.667,
+        "endMs": 8533.333,
+        "timestampMs": 9920,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 8.666666666666668,
+    "end": 9.333333333333334,
+    "words": [
+      {
+        "text": "number",
+        "startMs": 8666.667,
+        "endMs": 8800.0,
+        "timestampMs": 10400,
+        "confidence": 1
+      },
+      {
+        "text": "one?",
+        "startMs": 8900.0,
+        "endMs": 9333.333,
+        "timestampMs": 10680,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 9.4,
+    "end": 9.6,
+    "words": [
+      {
+        "text": "It's",
+        "startMs": 9400.0,
+        "endMs": 9600.0,
+        "timestampMs": 11280,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 9.8,
+    "end": 10.133333333333335,
+    "words": [
+      {
+        "text": "changing",
+        "startMs": 9800.0,
+        "endMs": 10000.0,
+        "timestampMs": 11760,
+        "confidence": 1
+      },
+      {
+        "text": "the",
+        "startMs": 10066.667,
+        "endMs": 10133.333,
+        "timestampMs": 12080,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 10.333333333333334,
+    "end": 10.8,
+    "words": [
+      {
+        "text": "world",
+        "startMs": 10333.333,
+        "endMs": 10533.333,
+        "timestampMs": 12400,
+        "confidence": 1
+      },
+      {
+        "text": "right",
+        "startMs": 10600.0,
+        "endMs": 10800.0,
+        "timestampMs": 12720,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 11.033333333333333,
+    "end": 11.466666666666667,
+    "words": [
+      {
+        "text": "now,",
+        "startMs": 11033.333,
+        "endMs": 11333.333,
+        "timestampMs": 13240,
+        "confidence": 1
+      },
+      {
+        "text": "while",
+        "startMs": 11400.0,
+        "endMs": 11466.667,
+        "timestampMs": 13680,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 11.500000000000002,
+    "end": 11.8,
+    "words": [
+      {
+        "text": "you",
+        "startMs": 11500.0,
+        "endMs": 11533.333,
+        "timestampMs": 13800,
+        "confidence": 1
+      },
+      {
+        "text": "watch",
+        "startMs": 11600.0,
+        "endMs": 11800.0,
+        "timestampMs": 13920,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 12.1,
+    "end": 12.433333333333334,
+    "words": [
+      {
+        "text": "this.",
+        "startMs": 12100.0,
+        "endMs": 12433.333,
+        "timestampMs": 14520,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 12.466666666666669,
+    "end": 12.8,
+    "words": [
+      {
+        "text": "Let's",
+        "startMs": 12466.667,
+        "endMs": 12600.0,
+        "timestampMs": 14960,
+        "confidence": 1
+      },
+      {
+        "text": "count",
+        "startMs": 12666.667,
+        "endMs": 12800.0,
+        "timestampMs": 15200,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 12.866666666666667,
+    "end": 13.399999999999999,
+    "words": [
+      {
+        "text": "them",
+        "startMs": 12866.667,
+        "endMs": 12933.333,
+        "timestampMs": 15440,
+        "confidence": 1
+      },
+      {
+        "text": "down.",
+        "startMs": 13000.0,
+        "endMs": 13400.0,
+        "timestampMs": 15600,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 13.610833333333332,
+    "end": 14.9775,
+    "words": [
+      {
+        "text": "Before",
+        "startMs": 13610.833,
+        "endMs": 13877.5,
+        "timestampMs": 16333,
+        "confidence": 1
+      },
+      {
+        "text": "2001,",
+        "startMs": 13944.167,
+        "endMs": 14977.5,
+        "timestampMs": 16733,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 15.144166666666665,
+    "end": 15.410833333333333,
+    "words": [
+      {
+        "text": "if",
+        "startMs": 15144.167,
+        "endMs": 15277.5,
+        "timestampMs": 18173,
+        "confidence": 1
+      },
+      {
+        "text": "you",
+        "startMs": 15344.167,
+        "endMs": 15410.833,
+        "timestampMs": 18413,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 15.544166666666666,
+    "end": 15.744166666666668,
+    "words": [
+      {
+        "text": "wanted",
+        "startMs": 15544.167,
+        "endMs": 15677.5,
+        "timestampMs": 18653,
+        "confidence": 1
+      },
+      {
+        "text": "to",
+        "startMs": 15710.833,
+        "endMs": 15744.167,
+        "timestampMs": 18853,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 15.877500000000001,
+    "end": 16.010833333333334,
+    "words": [
+      {
+        "text": "know",
+        "startMs": 15877.5,
+        "endMs": 16010.833,
+        "timestampMs": 19053,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 16.144166666666667,
+    "end": 16.710833333333333,
+    "words": [
+      {
+        "text": "something,",
+        "startMs": 16144.167,
+        "endMs": 16710.833,
+        "timestampMs": 19373,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 16.8775,
+    "end": 17.210833333333333,
+    "words": [
+      {
+        "text": "you",
+        "startMs": 16877.5,
+        "endMs": 16944.167,
+        "timestampMs": 20253,
+        "confidence": 1
+      },
+      {
+        "text": "needed",
+        "startMs": 17010.833,
+        "endMs": 17210.833,
+        "timestampMs": 20413,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 17.2775,
+    "end": 17.344166666666666,
+    "words": [
+      {
+        "text": "a",
+        "startMs": 17277.5,
+        "endMs": 17344.167,
+        "timestampMs": 20733,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 17.4775,
+    "end": 18.110833333333336,
+    "words": [
+      {
+        "text": "library,",
+        "startMs": 17477.5,
+        "endMs": 18110.833,
+        "timestampMs": 20973,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 18.2775,
+    "end": 18.54416666666667,
+    "words": [
+      {
+        "text": "or",
+        "startMs": 18277.5,
+        "endMs": 18344.167,
+        "timestampMs": 21933,
+        "confidence": 1
+      },
+      {
+        "text": "a",
+        "startMs": 18410.833,
+        "endMs": 18544.167,
+        "timestampMs": 22093,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 18.610833333333332,
+    "end": 19.477500000000003,
+    "words": [
+      {
+        "text": "32-volume",
+        "startMs": 18610.833,
+        "endMs": 19477.5,
+        "timestampMs": 22333,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 19.610833333333336,
+    "end": 20.544166666666666,
+    "words": [
+      {
+        "text": "encyclopedia",
+        "startMs": 19610.833,
+        "endMs": 20344.167,
+        "timestampMs": 23533,
+        "confidence": 1
+      },
+      {
+        "text": "that",
+        "startMs": 20444.167,
+        "endMs": 20544.167,
+        "timestampMs": 24533,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 20.6775,
+    "end": 21.0775,
+    "words": [
+      {
+        "text": "cost",
+        "startMs": 20677.5,
+        "endMs": 20810.833,
+        "timestampMs": 24813,
+        "confidence": 1
+      },
+      {
+        "text": "a",
+        "startMs": 20877.5,
+        "endMs": 21077.5,
+        "timestampMs": 25053,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 21.144166666666667,
+    "end": 22.110833333333336,
+    "words": [
+      {
+        "text": "fortune.",
+        "startMs": 21144.167,
+        "endMs": 22110.833,
+        "timestampMs": 25373,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 22.144166666666667,
+    "end": 22.810833333333335,
+    "words": [
+      {
+        "text": "Then",
+        "startMs": 22144.167,
+        "endMs": 22544.167,
+        "timestampMs": 26573,
+        "confidence": 1
+      },
+      {
+        "text": "on",
+        "startMs": 22610.833,
+        "endMs": 22810.833,
+        "timestampMs": 27133,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 22.977500000000003,
+    "end": 23.810833333333335,
+    "words": [
+      {
+        "text": "January",
+        "startMs": 22977.5,
+        "endMs": 23144.167,
+        "timestampMs": 27573,
+        "confidence": 1
+      },
+      {
+        "text": "15,",
+        "startMs": 23210.833,
+        "endMs": 23810.833,
+        "timestampMs": 27853,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 23.8775,
+    "end": 25.2775,
+    "words": [
+      {
+        "text": "2001,",
+        "startMs": 23877.5,
+        "endMs": 25010.833,
+        "timestampMs": 28653,
+        "confidence": 1
+      },
+      {
+        "text": "Jimmy",
+        "startMs": 25077.5,
+        "endMs": 25277.5,
+        "timestampMs": 30093,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 25.344166666666666,
+    "end": 25.8775,
+    "words": [
+      {
+        "text": "Wales",
+        "startMs": 25344.167,
+        "endMs": 25677.5,
+        "timestampMs": 30413,
+        "confidence": 1
+      },
+      {
+        "text": "and",
+        "startMs": 25744.167,
+        "endMs": 25877.5,
+        "timestampMs": 30893,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 26.010833333333334,
+    "end": 26.610833333333336,
+    "words": [
+      {
+        "text": "Larry",
+        "startMs": 26010.833,
+        "endMs": 26144.167,
+        "timestampMs": 31213,
+        "confidence": 1
+      },
+      {
+        "text": "Sanger",
+        "startMs": 26210.833,
+        "endMs": 26610.833,
+        "timestampMs": 31453,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 26.6775,
+    "end": 27.077500000000004,
+    "words": [
+      {
+        "text": "launched",
+        "startMs": 26677.5,
+        "endMs": 26944.167,
+        "timestampMs": 32013,
+        "confidence": 1
+      },
+      {
+        "text": "a",
+        "startMs": 27010.833,
+        "endMs": 27077.5,
+        "timestampMs": 32413,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 27.2775,
+    "end": 27.81083333333333,
+    "words": [
+      {
+        "text": "website",
+        "startMs": 27277.5,
+        "endMs": 27477.5,
+        "timestampMs": 32733,
+        "confidence": 1
+      },
+      {
+        "text": "that",
+        "startMs": 27544.167,
+        "endMs": 27810.833,
+        "timestampMs": 33053,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 27.977500000000003,
+    "end": 28.410833333333336,
+    "words": [
+      {
+        "text": "anyone",
+        "startMs": 27977.5,
+        "endMs": 28277.5,
+        "timestampMs": 33573,
+        "confidence": 1
+      },
+      {
+        "text": "could",
+        "startMs": 28344.167,
+        "endMs": 28410.833,
+        "timestampMs": 34013,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 28.477500000000003,
+    "end": 29.144166666666667,
+    "words": [
+      {
+        "text": "edit.",
+        "startMs": 28477.5,
+        "endMs": 29144.167,
+        "timestampMs": 34173,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 29.210833333333333,
+    "end": 30.610833333333332,
+    "words": [
+      {
+        "text": "Literally",
+        "startMs": 29210.833,
+        "endMs": 29810.833,
+        "timestampMs": 35053,
+        "confidence": 1
+      },
+      {
+        "text": "anyone.",
+        "startMs": 29877.5,
+        "endMs": 30610.833,
+        "timestampMs": 35853,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 30.844166666666666,
+    "end": 31.744166666666672,
+    "words": [
+      {
+        "text": "Including",
+        "startMs": 30844.167,
+        "endMs": 31077.5,
+        "timestampMs": 37013,
+        "confidence": 1
+      },
+      {
+        "text": "you.",
+        "startMs": 31144.167,
+        "endMs": 31744.167,
+        "timestampMs": 37373,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 31.944166666666668,
+    "end": 32.410833333333336,
+    "words": [
+      {
+        "text": "Everyone",
+        "startMs": 31944.167,
+        "endMs": 32144.167,
+        "timestampMs": 38333,
+        "confidence": 1
+      },
+      {
+        "text": "thought",
+        "startMs": 32210.833,
+        "endMs": 32410.833,
+        "timestampMs": 38653,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 32.4775,
+    "end": 32.6775,
+    "words": [
+      {
+        "text": "it",
+        "startMs": 32477.5,
+        "endMs": 32544.167,
+        "timestampMs": 38973,
+        "confidence": 1
+      },
+      {
+        "text": "would",
+        "startMs": 32610.833,
+        "endMs": 32677.5,
+        "timestampMs": 39133,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 32.744166666666665,
+    "end": 33.74416666666667,
+    "words": [
+      {
+        "text": "be",
+        "startMs": 32744.167,
+        "endMs": 32810.833,
+        "timestampMs": 39293,
+        "confidence": 1
+      },
+      {
+        "text": "chaos.",
+        "startMs": 32877.5,
+        "endMs": 33744.167,
+        "timestampMs": 39453,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 33.977500000000006,
+    "end": 35.07750000000001,
+    "words": [
+      {
+        "text": "Instead,",
+        "startMs": 33977.5,
+        "endMs": 34477.5,
+        "timestampMs": 40773,
+        "confidence": 1
+      },
+      {
+        "text": "volunteers",
+        "startMs": 34544.167,
+        "endMs": 35077.5,
+        "timestampMs": 41453,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 35.14416666666667,
+    "end": 35.4775,
+    "words": [
+      {
+        "text": "wrote",
+        "startMs": 35144.167,
+        "endMs": 35344.167,
+        "timestampMs": 42173,
+        "confidence": 1
+      },
+      {
+        "text": "more",
+        "startMs": 35410.833,
+        "endMs": 35477.5,
+        "timestampMs": 42493,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 35.54416666666667,
+    "end": 36.14416666666666,
+    "words": [
+      {
+        "text": "than",
+        "startMs": 35544.167,
+        "endMs": 35810.833,
+        "timestampMs": 42653,
+        "confidence": 1
+      },
+      {
+        "text": "7",
+        "startMs": 35877.5,
+        "endMs": 36144.167,
+        "timestampMs": 43053,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 36.344166666666666,
+    "end": 37.21083333333333,
+    "words": [
+      {
+        "text": "million",
+        "startMs": 36344.167,
+        "endMs": 36677.5,
+        "timestampMs": 43613,
+        "confidence": 1
+      },
+      {
+        "text": "articles",
+        "startMs": 36744.167,
+        "endMs": 37210.833,
+        "timestampMs": 44093,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 37.277499999999996,
+    "end": 37.6775,
+    "words": [
+      {
+        "text": "in",
+        "startMs": 37277.5,
+        "endMs": 37344.167,
+        "timestampMs": 44733,
+        "confidence": 1
+      },
+      {
+        "text": "English",
+        "startMs": 37410.833,
+        "endMs": 37677.5,
+        "timestampMs": 44893,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 37.744166666666665,
+    "end": 38.54416666666667,
+    "words": [
+      {
+        "text": "alone,",
+        "startMs": 37744.167,
+        "endMs": 38344.167,
+        "timestampMs": 45293,
+        "confidence": 1
+      },
+      {
+        "text": "for",
+        "startMs": 38410.833,
+        "endMs": 38544.167,
+        "timestampMs": 46093,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 38.61083333333333,
+    "end": 39.344166666666666,
+    "words": [
+      {
+        "text": "free,",
+        "startMs": 38610.833,
+        "endMs": 39210.833,
+        "timestampMs": 46333,
+        "confidence": 1
+      },
+      {
+        "text": "with",
+        "startMs": 39277.5,
+        "endMs": 39344.167,
+        "timestampMs": 47133,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 39.410833333333336,
+    "end": 40.410833333333336,
+    "words": [
+      {
+        "text": "no",
+        "startMs": 39410.833,
+        "endMs": 39610.833,
+        "timestampMs": 47293,
+        "confidence": 1
+      },
+      {
+        "text": "ads.",
+        "startMs": 39677.5,
+        "endMs": 40410.833,
+        "timestampMs": 47613,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 40.4775,
+    "end": 41.410833333333336,
+    "words": [
+      {
+        "text": "In",
+        "startMs": 40477.5,
+        "endMs": 40544.167,
+        "timestampMs": 48573,
+        "confidence": 1
+      },
+      {
+        "text": "2012,",
+        "startMs": 40610.833,
+        "endMs": 41410.833,
+        "timestampMs": 48733,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 41.54416666666667,
+    "end": 42.744166666666665,
+    "words": [
+      {
+        "text": "Encyclopaedia",
+        "startMs": 41544.167,
+        "endMs": 42144.167,
+        "timestampMs": 49853,
+        "confidence": 1
+      },
+      {
+        "text": "Britannica",
+        "startMs": 42210.833,
+        "endMs": 42744.167,
+        "timestampMs": 50653,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 42.810833333333335,
+    "end": 43.14416666666667,
+    "words": [
+      {
+        "text": "stopped",
+        "startMs": 42810.833,
+        "endMs": 43144.167,
+        "timestampMs": 51373,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 43.344166666666666,
+    "end": 43.94416666666667,
+    "words": [
+      {
+        "text": "printing",
+        "startMs": 43344.167,
+        "endMs": 43544.167,
+        "timestampMs": 52013,
+        "confidence": 1
+      },
+      {
+        "text": "after",
+        "startMs": 43610.833,
+        "endMs": 43944.167,
+        "timestampMs": 52333,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 44.01083333333334,
+    "end": 46.1,
+    "words": [
+      {
+        "text": "244",
+        "startMs": 44010.833,
+        "endMs": 44210.833,
+        "timestampMs": 52813,
+        "confidence": 1
+      },
+      {
+        "text": "years.",
+        "startMs": 44244.167,
+        "endMs": 46100.0,
+        "timestampMs": 53093,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 46.18833333333334,
+    "end": 46.2775,
+    "words": [
+      {
+        "text": "Every",
+        "startMs": 46188.333,
+        "endMs": 46277.5,
+        "timestampMs": 55426,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 46.410833333333336,
+    "end": 46.54416666666667,
+    "words": [
+      {
+        "text": "school",
+        "startMs": 46410.833,
+        "endMs": 46544.167,
+        "timestampMs": 55693,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 46.7775,
+    "end": 47.4775,
+    "words": [
+      {
+        "text": "project,",
+        "startMs": 46777.5,
+        "endMs": 47210.833,
+        "timestampMs": 56133,
+        "confidence": 1
+      },
+      {
+        "text": "every",
+        "startMs": 47277.5,
+        "endMs": 47477.5,
+        "timestampMs": 56733,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 47.54416666666667,
+    "end": 48.54416666666667,
+    "words": [
+      {
+        "text": "pub",
+        "startMs": 47544.167,
+        "endMs": 47744.167,
+        "timestampMs": 57053,
+        "confidence": 1
+      },
+      {
+        "text": "argument,",
+        "startMs": 47810.833,
+        "endMs": 48544.167,
+        "timestampMs": 57373,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 48.61083333333333,
+    "end": 49.344166666666666,
+    "words": [
+      {
+        "text": "every",
+        "startMs": 48610.833,
+        "endMs": 48877.5,
+        "timestampMs": 58333,
+        "confidence": 1
+      },
+      {
+        "text": "3am",
+        "startMs": 48977.5,
+        "endMs": 49344.167,
+        "timestampMs": 58773,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 49.410833333333336,
+    "end": 49.810833333333335,
+    "words": [
+      {
+        "text": "rabbit",
+        "startMs": 49410.833,
+        "endMs": 49610.833,
+        "timestampMs": 59293,
+        "confidence": 1
+      },
+      {
+        "text": "hole",
+        "startMs": 49677.5,
+        "endMs": 49810.833,
+        "timestampMs": 59613,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 49.84416666666667,
+    "end": 50.21083333333333,
+    "words": [
+      {
+        "text": "you've",
+        "startMs": 49844.167,
+        "endMs": 50010.833,
+        "timestampMs": 59813,
+        "confidence": 1
+      },
+      {
+        "text": "ever",
+        "startMs": 50077.5,
+        "endMs": 50210.833,
+        "timestampMs": 60093,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 50.2775,
+    "end": 50.410833333333336,
+    "words": [
+      {
+        "text": "been",
+        "startMs": 50277.5,
+        "endMs": 50410.833,
+        "timestampMs": 60333,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 50.71083333333333,
+    "end": 51.0775,
+    "words": [
+      {
+        "text": "down?",
+        "startMs": 50710.833,
+        "endMs": 51077.5,
+        "timestampMs": 60853,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 51.14416666666666,
+    "end": 51.6775,
+    "words": [
+      {
+        "text": "That",
+        "startMs": 51144.167,
+        "endMs": 51477.5,
+        "timestampMs": 61373,
+        "confidence": 1
+      },
+      {
+        "text": "was",
+        "startMs": 51544.167,
+        "endMs": 51677.5,
+        "timestampMs": 61853,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 51.71083333333333,
+    "end": 52.721666666666664,
+    "words": [
+      {
+        "text": "Wikipedia.",
+        "startMs": 51710.833,
+        "endMs": 52721.667,
+        "timestampMs": 62053,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 52.766666666666666,
+    "end": 53.14416666666667,
+    "words": [
+      {
+        "text": "But",
+        "startMs": 52766.667,
+        "endMs": 52810.833,
+        "timestampMs": 63320,
+        "confidence": 1
+      },
+      {
+        "text": "knowing",
+        "startMs": 52877.5,
+        "endMs": 53144.167,
+        "timestampMs": 63453,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 53.21083333333333,
+    "end": 53.6775,
+    "words": [
+      {
+        "text": "things",
+        "startMs": 53210.833,
+        "endMs": 53477.5,
+        "timestampMs": 63853,
+        "confidence": 1
+      },
+      {
+        "text": "is",
+        "startMs": 53544.167,
+        "endMs": 53677.5,
+        "timestampMs": 64253,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 53.744166666666665,
+    "end": 53.944166666666675,
+    "words": [
+      {
+        "text": "one",
+        "startMs": 53744.167,
+        "endMs": 53944.167,
+        "timestampMs": 64493,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 54.21083333333333,
+    "end": 54.54416666666667,
+    "words": [
+      {
+        "text": "thing.",
+        "startMs": 54210.833,
+        "endMs": 54544.167,
+        "timestampMs": 65053,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 54.61083333333334,
+    "end": 55.4775,
+    "words": [
+      {
+        "text": "Getting",
+        "startMs": 54610.833,
+        "endMs": 54877.5,
+        "timestampMs": 65533,
+        "confidence": 1
+      },
+      {
+        "text": "somewhere",
+        "startMs": 54944.167,
+        "endMs": 55477.5,
+        "timestampMs": 65933,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 55.544166666666676,
+    "end": 55.61083333333334,
+    "words": [
+      {
+        "text": "is",
+        "startMs": 55544.167,
+        "endMs": 55610.833,
+        "timestampMs": 66653,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 55.810833333333335,
+    "end": 56.2775,
+    "words": [
+      {
+        "text": "another…",
+        "startMs": 55810.833,
+        "endMs": 56277.5,
+        "timestampMs": 66973,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 56.5,
+    "end": 56.63333333333333,
+    "words": [
+      {
+        "text": "The",
+        "startMs": 56500.0,
+        "endMs": 56633.333,
+        "timestampMs": 67800,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 56.8,
+    "end": 56.96666666666667,
+    "words": [
+      {
+        "text": "story",
+        "startMs": 56800.0,
+        "endMs": 56966.667,
+        "timestampMs": 68160,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 57.1,
+    "end": 57.699999999999996,
+    "words": [
+      {
+        "text": "goes",
+        "startMs": 57100.0,
+        "endMs": 57433.333,
+        "timestampMs": 68520,
+        "confidence": 1
+      },
+      {
+        "text": "that",
+        "startMs": 57500.0,
+        "endMs": 57700.0,
+        "timestampMs": 69000,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 57.766666666666666,
+    "end": 57.96666666666667,
+    "words": [
+      {
+        "text": "on",
+        "startMs": 57766.667,
+        "endMs": 57833.333,
+        "timestampMs": 69320,
+        "confidence": 1
+      },
+      {
+        "text": "a",
+        "startMs": 57900.0,
+        "endMs": 57966.667,
+        "timestampMs": 69480,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 58.03333333333334,
+    "end": 58.56666666666667,
+    "words": [
+      {
+        "text": "cold",
+        "startMs": 58033.333,
+        "endMs": 58300.0,
+        "timestampMs": 69640,
+        "confidence": 1
+      },
+      {
+        "text": "night",
+        "startMs": 58366.667,
+        "endMs": 58566.667,
+        "timestampMs": 70040,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 58.63333333333333,
+    "end": 59.50000000000001,
+    "words": [
+      {
+        "text": "in",
+        "startMs": 58633.333,
+        "endMs": 58700.0,
+        "timestampMs": 70360,
+        "confidence": 1
+      },
+      {
+        "text": "Paris,",
+        "startMs": 58766.667,
+        "endMs": 59500.0,
+        "timestampMs": 70520,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 59.56666666666667,
+    "end": 60.16666666666667,
+    "words": [
+      {
+        "text": "Garrett",
+        "startMs": 59566.667,
+        "endMs": 59833.333,
+        "timestampMs": 71480,
+        "confidence": 1
+      },
+      {
+        "text": "Camp",
+        "startMs": 59900.0,
+        "endMs": 60166.667,
+        "timestampMs": 71880,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 60.233333333333334,
+    "end": 60.56666666666668,
+    "words": [
+      {
+        "text": "couldn't",
+        "startMs": 60233.333,
+        "endMs": 60500.0,
+        "timestampMs": 72280,
+        "confidence": 1
+      },
+      {
+        "text": "get",
+        "startMs": 60533.333,
+        "endMs": 60566.667,
+        "timestampMs": 72640,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 60.63333333333334,
+    "end": 60.7,
+    "words": [
+      {
+        "text": "a",
+        "startMs": 60633.333,
+        "endMs": 60700.0,
+        "timestampMs": 72760,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 60.866666666666674,
+    "end": 61.56666666666666,
+    "words": [
+      {
+        "text": "taxi.",
+        "startMs": 60866.667,
+        "endMs": 61566.667,
+        "timestampMs": 73040,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 61.6,
+    "end": 61.833333333333336,
+    "words": [
+      {
+        "text": "So",
+        "startMs": 61600.0,
+        "endMs": 61633.333,
+        "timestampMs": 73920,
+        "confidence": 1
+      },
+      {
+        "text": "he",
+        "startMs": 61700.0,
+        "endMs": 61833.333,
+        "timestampMs": 74040,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 61.96666666666667,
+    "end": 62.63333333333333,
+    "words": [
+      {
+        "text": "thought:",
+        "startMs": 61966.667,
+        "endMs": 62433.333,
+        "timestampMs": 74360,
+        "confidence": 1
+      },
+      {
+        "text": "what",
+        "startMs": 62500.0,
+        "endMs": 62633.333,
+        "timestampMs": 75000,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 62.699999999999996,
+    "end": 62.83333333333334,
+    "words": [
+      {
+        "text": "if",
+        "startMs": 62700.0,
+        "endMs": 62766.667,
+        "timestampMs": 75240,
+        "confidence": 1
+      },
+      {
+        "text": "you",
+        "startMs": 62800.0,
+        "endMs": 62833.333,
+        "timestampMs": 75360,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 62.900000000000006,
+    "end": 63.366666666666674,
+    "words": [
+      {
+        "text": "could",
+        "startMs": 62900.0,
+        "endMs": 63033.333,
+        "timestampMs": 75480,
+        "confidence": 1
+      },
+      {
+        "text": "just",
+        "startMs": 63100.0,
+        "endMs": 63366.667,
+        "timestampMs": 75720,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 63.46666666666667,
+    "end": 63.7,
+    "words": [
+      {
+        "text": "press",
+        "startMs": 63466.667,
+        "endMs": 63566.667,
+        "timestampMs": 76160,
+        "confidence": 1
+      },
+      {
+        "text": "a",
+        "startMs": 63633.333,
+        "endMs": 63700.0,
+        "timestampMs": 76360,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 63.86666666666667,
+    "end": 64.50000000000001,
+    "words": [
+      {
+        "text": "button?",
+        "startMs": 63866.667,
+        "endMs": 64500.0,
+        "timestampMs": 76640,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 64.56666666666668,
+    "end": 64.63333333333334,
+    "words": [
+      {
+        "text": "In",
+        "startMs": 64566.667,
+        "endMs": 64633.333,
+        "timestampMs": 77480,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 64.76666666666667,
+    "end": 65.83333333333334,
+    "words": [
+      {
+        "text": "2010,",
+        "startMs": 64766.667,
+        "endMs": 65566.667,
+        "timestampMs": 77720,
+        "confidence": 1
+      },
+      {
+        "text": "Uber",
+        "startMs": 65633.333,
+        "endMs": 65833.333,
+        "timestampMs": 78760,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 65.9,
+    "end": 66.36666666666667,
+    "words": [
+      {
+        "text": "launched",
+        "startMs": 65900.0,
+        "endMs": 66166.667,
+        "timestampMs": 79080,
+        "confidence": 1
+      },
+      {
+        "text": "in",
+        "startMs": 66233.333,
+        "endMs": 66366.667,
+        "timestampMs": 79480,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 66.43333333333334,
+    "end": 67.5,
+    "words": [
+      {
+        "text": "San",
+        "startMs": 66433.333,
+        "endMs": 66500.0,
+        "timestampMs": 79720,
+        "confidence": 1
+      },
+      {
+        "text": "Francisco.",
+        "startMs": 66566.667,
+        "endMs": 67500.0,
+        "timestampMs": 79880,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 67.56666666666666,
+    "end": 67.63333333333334,
+    "words": [
+      {
+        "text": "You",
+        "startMs": 67566.667,
+        "endMs": 67633.333,
+        "timestampMs": 81080,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 67.8,
+    "end": 68.3,
+    "words": [
+      {
+        "text": "tap,",
+        "startMs": 67800.0,
+        "endMs": 68233.333,
+        "timestampMs": 81360,
+        "confidence": 1
+      },
+      {
+        "text": "a",
+        "startMs": 68266.667,
+        "endMs": 68300.0,
+        "timestampMs": 81920,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 68.36666666666667,
+    "end": 68.76666666666667,
+    "words": [
+      {
+        "text": "car",
+        "startMs": 68366.667,
+        "endMs": 68566.667,
+        "timestampMs": 82040,
+        "confidence": 1
+      },
+      {
+        "text": "comes",
+        "startMs": 68666.667,
+        "endMs": 68766.667,
+        "timestampMs": 82400,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 68.83333333333333,
+    "end": 69.50000000000001,
+    "words": [
+      {
+        "text": "to",
+        "startMs": 68833.333,
+        "endMs": 68900.0,
+        "timestampMs": 82600,
+        "confidence": 1
+      },
+      {
+        "text": "you.",
+        "startMs": 68966.667,
+        "endMs": 69500.0,
+        "timestampMs": 82760,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 69.56666666666668,
+    "end": 70.23333333333333,
+    "words": [
+      {
+        "text": "Later",
+        "startMs": 69566.667,
+        "endMs": 69900.0,
+        "timestampMs": 83480,
+        "confidence": 1
+      },
+      {
+        "text": "came",
+        "startMs": 69966.667,
+        "endMs": 70233.333,
+        "timestampMs": 83960,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 70.33333333333334,
+    "end": 70.63333333333334,
+    "words": [
+      {
+        "text": "upfront",
+        "startMs": 70333.333,
+        "endMs": 70633.333,
+        "timestampMs": 84400,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 70.86666666666667,
+    "end": 71.30000000000001,
+    "words": [
+      {
+        "text": "prices,",
+        "startMs": 70866.667,
+        "endMs": 71300.0,
+        "timestampMs": 85040,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 71.43333333333334,
+    "end": 71.7,
+    "words": [
+      {
+        "text": "before",
+        "startMs": 71433.333,
+        "endMs": 71566.667,
+        "timestampMs": 85720,
+        "confidence": 1
+      },
+      {
+        "text": "you",
+        "startMs": 71633.333,
+        "endMs": 71700.0,
+        "timestampMs": 85960,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 71.8,
+    "end": 72.1,
+    "words": [
+      {
+        "text": "even",
+        "startMs": 71800.0,
+        "endMs": 71900.0,
+        "timestampMs": 86160,
+        "confidence": 1
+      },
+      {
+        "text": "get",
+        "startMs": 71966.667,
+        "endMs": 72100.0,
+        "timestampMs": 86360,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 72.16666666666667,
+    "end": 72.7,
+    "words": [
+      {
+        "text": "in.",
+        "startMs": 72166.667,
+        "endMs": 72700.0,
+        "timestampMs": 86600,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 72.76666666666667,
+    "end": 72.96666666666667,
+    "words": [
+      {
+        "text": "One",
+        "startMs": 72766.667,
+        "endMs": 72833.333,
+        "timestampMs": 87320,
+        "confidence": 1
+      },
+      {
+        "text": "of",
+        "startMs": 72900.0,
+        "endMs": 72966.667,
+        "timestampMs": 87480,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 73.06666666666668,
+    "end": 73.5,
+    "words": [
+      {
+        "text": "the",
+        "startMs": 73066.667,
+        "endMs": 73166.667,
+        "timestampMs": 87680,
+        "confidence": 1
+      },
+      {
+        "text": "biggest",
+        "startMs": 73233.333,
+        "endMs": 73500.0,
+        "timestampMs": 87880,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 73.7,
+    "end": 74.3,
+    "words": [
+      {
+        "text": "transport",
+        "startMs": 73700.0,
+        "endMs": 73900.0,
+        "timestampMs": 88440,
+        "confidence": 1
+      },
+      {
+        "text": "companies",
+        "startMs": 73966.667,
+        "endMs": 74300.0,
+        "timestampMs": 88760,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 74.36666666666666,
+    "end": 74.56666666666668,
+    "words": [
+      {
+        "text": "in",
+        "startMs": 74366.667,
+        "endMs": 74433.333,
+        "timestampMs": 89240,
+        "confidence": 1
+      },
+      {
+        "text": "the",
+        "startMs": 74500.0,
+        "endMs": 74566.667,
+        "timestampMs": 89400,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 74.63333333333334,
+    "end": 75.43333333333334,
+    "words": [
+      {
+        "text": "world",
+        "startMs": 74633.333,
+        "endMs": 75100.0,
+        "timestampMs": 89560,
+        "confidence": 1
+      },
+      {
+        "text": "doesn't",
+        "startMs": 75200.0,
+        "endMs": 75433.333,
+        "timestampMs": 90240,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 75.5,
+    "end": 75.9,
+    "words": [
+      {
+        "text": "own",
+        "startMs": 75500.0,
+        "endMs": 75700.0,
+        "timestampMs": 90600,
+        "confidence": 1
+      },
+      {
+        "text": "most",
+        "startMs": 75800.0,
+        "endMs": 75900.0,
+        "timestampMs": 90960,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 75.93333333333334,
+    "end": 76.1,
+    "words": [
+      {
+        "text": "of",
+        "startMs": 75933.333,
+        "endMs": 75966.667,
+        "timestampMs": 91120,
+        "confidence": 1
+      },
+      {
+        "text": "the",
+        "startMs": 76033.333,
+        "endMs": 76100.0,
+        "timestampMs": 91240,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 76.46666666666667,
+    "end": 76.98916666666668,
+    "words": [
+      {
+        "text": "cars.",
+        "startMs": 76466.667,
+        "endMs": 76989.167,
+        "timestampMs": 91760,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 77.14416666666666,
+    "end": 77.5,
+    "words": [
+      {
+        "text": "Drivers",
+        "startMs": 77144.167,
+        "endMs": 77300.0,
+        "timestampMs": 92573,
+        "confidence": 1
+      },
+      {
+        "text": "and",
+        "startMs": 77400.0,
+        "endMs": 77500.0,
+        "timestampMs": 92880,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 77.63333333333334,
+    "end": 77.76666666666667,
+    "words": [
+      {
+        "text": "fleet",
+        "startMs": 77633.333,
+        "endMs": 77766.667,
+        "timestampMs": 93160,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 77.96666666666667,
+    "end": 78.16666666666667,
+    "words": [
+      {
+        "text": "partners",
+        "startMs": 77966.667,
+        "endMs": 78166.667,
+        "timestampMs": 93560,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 78.33333333333334,
+    "end": 79.05583333333334,
+    "words": [
+      {
+        "text": "supply",
+        "startMs": 78333.333,
+        "endMs": 78500.0,
+        "timestampMs": 94000,
+        "confidence": 1
+      },
+      {
+        "text": "them.",
+        "startMs": 78566.667,
+        "endMs": 79055.833,
+        "timestampMs": 94280,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 79.0775,
+    "end": 79.3,
+    "words": [
+      {
+        "text": "And",
+        "startMs": 79077.5,
+        "endMs": 79100.0,
+        "timestampMs": 94893,
+        "confidence": 1
+      },
+      {
+        "text": "the",
+        "startMs": 79166.667,
+        "endMs": 79300.0,
+        "timestampMs": 95000,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 79.36666666666666,
+    "end": 79.76666666666667,
+    "words": [
+      {
+        "text": "same",
+        "startMs": 79366.667,
+        "endMs": 79566.667,
+        "timestampMs": 95240,
+        "confidence": 1
+      },
+      {
+        "text": "app",
+        "startMs": 79633.333,
+        "endMs": 79766.667,
+        "timestampMs": 95560,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 79.83333333333333,
+    "end": 80.36666666666667,
+    "words": [
+      {
+        "text": "habit",
+        "startMs": 79833.333,
+        "endMs": 80100.0,
+        "timestampMs": 95800,
+        "confidence": 1
+      },
+      {
+        "text": "spread",
+        "startMs": 80166.667,
+        "endMs": 80366.667,
+        "timestampMs": 96200,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 80.43333333333334,
+    "end": 80.63333333333334,
+    "words": [
+      {
+        "text": "to",
+        "startMs": 80433.333,
+        "endMs": 80633.333,
+        "timestampMs": 96520,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 80.8,
+    "end": 81.7,
+    "words": [
+      {
+        "text": "food,",
+        "startMs": 80800.0,
+        "endMs": 81166.667,
+        "timestampMs": 96960,
+        "confidence": 1
+      },
+      {
+        "text": "groceries",
+        "startMs": 81233.333,
+        "endMs": 81700.0,
+        "timestampMs": 97480,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 81.76666666666668,
+    "end": 81.9,
+    "words": [
+      {
+        "text": "and",
+        "startMs": 81766.667,
+        "endMs": 81900.0,
+        "timestampMs": 98120,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 82.33333333333333,
+    "end": 82.78916666666666,
+    "words": [
+      {
+        "text": "packages.",
+        "startMs": 82333.333,
+        "endMs": 82789.167,
+        "timestampMs": 98800,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 82.81083333333333,
+    "end": 83.10000000000001,
+    "words": [
+      {
+        "text": "'I'll",
+        "startMs": 82810.833,
+        "endMs": 82900.0,
+        "timestampMs": 99373,
+        "confidence": 1
+      },
+      {
+        "text": "just",
+        "startMs": 82966.667,
+        "endMs": 83100.0,
+        "timestampMs": 99560,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 83.16666666666667,
+    "end": 83.76666666666667,
+    "words": [
+      {
+        "text": "order",
+        "startMs": 83166.667,
+        "endMs": 83366.667,
+        "timestampMs": 99800,
+        "confidence": 1
+      },
+      {
+        "text": "it'",
+        "startMs": 83433.333,
+        "endMs": 83766.667,
+        "timestampMs": 100120,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 83.83333333333333,
+    "end": 84.10000000000001,
+    "words": [
+      {
+        "text": "became",
+        "startMs": 83833.333,
+        "endMs": 84100.0,
+        "timestampMs": 100600,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 84.26666666666668,
+    "end": 84.83333333333333,
+    "words": [
+      {
+        "text": "normal.",
+        "startMs": 84266.667,
+        "endMs": 84833.333,
+        "timestampMs": 101120,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 84.96666666666667,
+    "end": 85.3,
+    "words": [
+      {
+        "text": "But",
+        "startMs": 84966.667,
+        "endMs": 85100.0,
+        "timestampMs": 101960,
+        "confidence": 1
+      },
+      {
+        "text": "how",
+        "startMs": 85166.667,
+        "endMs": 85300.0,
+        "timestampMs": 102200,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 85.36666666666667,
+    "end": 85.7,
+    "words": [
+      {
+        "text": "did",
+        "startMs": 85366.667,
+        "endMs": 85500.0,
+        "timestampMs": 102440,
+        "confidence": 1
+      },
+      {
+        "text": "that",
+        "startMs": 85600.0,
+        "endMs": 85700.0,
+        "timestampMs": 102720,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 85.76666666666667,
+    "end": 86.16666666666667,
+    "words": [
+      {
+        "text": "car",
+        "startMs": 85766.667,
+        "endMs": 85966.667,
+        "timestampMs": 102920,
+        "confidence": 1
+      },
+      {
+        "text": "know",
+        "startMs": 86033.333,
+        "endMs": 86166.667,
+        "timestampMs": 103240,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 86.23333333333333,
+    "end": 86.96666666666667,
+    "words": [
+      {
+        "text": "exactly",
+        "startMs": 86233.333,
+        "endMs": 86833.333,
+        "timestampMs": 103480,
+        "confidence": 1
+      },
+      {
+        "text": "where",
+        "startMs": 86900.0,
+        "endMs": 86966.667,
+        "timestampMs": 104280,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 87.00000000000001,
+    "end": 87.16666666666667,
+    "words": [
+      {
+        "text": "you",
+        "startMs": 87000.0,
+        "endMs": 87033.333,
+        "timestampMs": 104400,
+        "confidence": 1
+      },
+      {
+        "text": "were",
+        "startMs": 87100.0,
+        "endMs": 87166.667,
+        "timestampMs": 104520,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 87.23333333333335,
+    "end": 87.83333333333334,
+    "words": [
+      {
+        "text": "standing?",
+        "startMs": 87233.333,
+        "endMs": 87833.333,
+        "timestampMs": 104680,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 88.05583333333334,
+    "end": 88.3225,
+    "words": [
+      {
+        "text": "Before",
+        "startMs": 88055.833,
+        "endMs": 88322.5,
+        "timestampMs": 105667,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 88.45583333333335,
+    "end": 89.6225,
+    "words": [
+      {
+        "text": "2005,",
+        "startMs": 88455.833,
+        "endMs": 89622.5,
+        "timestampMs": 106147,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 89.78916666666667,
+    "end": 90.25583333333334,
+    "words": [
+      {
+        "text": "getting",
+        "startMs": 89789.167,
+        "endMs": 89989.167,
+        "timestampMs": 107747,
+        "confidence": 1
+      },
+      {
+        "text": "lost",
+        "startMs": 90055.833,
+        "endMs": 90255.833,
+        "timestampMs": 108067,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 90.3225,
+    "end": 90.45583333333333,
+    "words": [
+      {
+        "text": "was",
+        "startMs": 90322.5,
+        "endMs": 90455.833,
+        "timestampMs": 108387,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 90.58916666666667,
+    "end": 91.2225,
+    "words": [
+      {
+        "text": "normal.",
+        "startMs": 90589.167,
+        "endMs": 91222.5,
+        "timestampMs": 108707,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 91.45583333333333,
+    "end": 92.25583333333333,
+    "words": [
+      {
+        "text": "Paper",
+        "startMs": 91455.833,
+        "endMs": 91722.5,
+        "timestampMs": 109747,
+        "confidence": 1
+      },
+      {
+        "text": "maps,",
+        "startMs": 91789.167,
+        "endMs": 92255.833,
+        "timestampMs": 110147,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 92.3225,
+    "end": 92.58916666666667,
+    "words": [
+      {
+        "text": "printed",
+        "startMs": 92322.5,
+        "endMs": 92589.167,
+        "timestampMs": 110787,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 92.85583333333334,
+    "end": 93.25583333333333,
+    "words": [
+      {
+        "text": "directions,",
+        "startMs": 92855.833,
+        "endMs": 93255.833,
+        "timestampMs": 111427,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 93.45583333333335,
+    "end": 93.7225,
+    "words": [
+      {
+        "text": "and",
+        "startMs": 93455.833,
+        "endMs": 93589.167,
+        "timestampMs": 112147,
+        "confidence": 1
+      },
+      {
+        "text": "a",
+        "startMs": 93655.833,
+        "endMs": 93722.5,
+        "timestampMs": 112387,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 93.98916666666668,
+    "end": 94.38916666666667,
+    "words": [
+      {
+        "text": "lot",
+        "startMs": 93989.167,
+        "endMs": 94255.833,
+        "timestampMs": 112787,
+        "confidence": 1
+      },
+      {
+        "text": "of",
+        "startMs": 94322.5,
+        "endMs": 94389.167,
+        "timestampMs": 113187,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 94.45583333333333,
+    "end": 94.9225,
+    "words": [
+      {
+        "text": "arguing",
+        "startMs": 94455.833,
+        "endMs": 94855.833,
+        "timestampMs": 113347,
+        "confidence": 1
+      },
+      {
+        "text": "in",
+        "startMs": 94889.167,
+        "endMs": 94922.5,
+        "timestampMs": 113867,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 94.98916666666666,
+    "end": 95.65583333333335,
+    "words": [
+      {
+        "text": "the",
+        "startMs": 94989.167,
+        "endMs": 95055.833,
+        "timestampMs": 113987,
+        "confidence": 1
+      },
+      {
+        "text": "car.",
+        "startMs": 95122.5,
+        "endMs": 95655.833,
+        "timestampMs": 114147,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 95.9225,
+    "end": 97.05583333333334,
+    "words": [
+      {
+        "text": "In",
+        "startMs": 95922.5,
+        "endMs": 96055.833,
+        "timestampMs": 115107,
+        "confidence": 1
+      },
+      {
+        "text": "2005,",
+        "startMs": 96122.5,
+        "endMs": 97055.833,
+        "timestampMs": 115347,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 97.18916666666667,
+    "end": 97.85583333333334,
+    "words": [
+      {
+        "text": "Google",
+        "startMs": 97189.167,
+        "endMs": 97455.833,
+        "timestampMs": 116627,
+        "confidence": 1
+      },
+      {
+        "text": "launched",
+        "startMs": 97522.5,
+        "endMs": 97855.833,
+        "timestampMs": 117027,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 97.98916666666668,
+    "end": 98.6225,
+    "words": [
+      {
+        "text": "Maps.",
+        "startMs": 97989.167,
+        "endMs": 98622.5,
+        "timestampMs": 117587,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 98.85583333333334,
+    "end": 99.18916666666667,
+    "words": [
+      {
+        "text": "Two",
+        "startMs": 98855.833,
+        "endMs": 98922.5,
+        "timestampMs": 118627,
+        "confidence": 1
+      },
+      {
+        "text": "years",
+        "startMs": 98989.167,
+        "endMs": 99189.167,
+        "timestampMs": 118787,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 99.25583333333334,
+    "end": 99.52250000000001,
+    "words": [
+      {
+        "text": "later",
+        "startMs": 99255.833,
+        "endMs": 99522.5,
+        "timestampMs": 119107,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 99.65583333333333,
+    "end": 100.18916666666668,
+    "words": [
+      {
+        "text": "came",
+        "startMs": 99655.833,
+        "endMs": 99855.833,
+        "timestampMs": 119587,
+        "confidence": 1
+      },
+      {
+        "text": "Street",
+        "startMs": 99922.5,
+        "endMs": 100189.167,
+        "timestampMs": 119907,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 100.25583333333334,
+    "end": 101.05583333333334,
+    "words": [
+      {
+        "text": "View,",
+        "startMs": 100255.833,
+        "endMs": 100722.5,
+        "timestampMs": 120307,
+        "confidence": 1
+      },
+      {
+        "text": "bringing",
+        "startMs": 100789.167,
+        "endMs": 101055.833,
+        "timestampMs": 120947,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 101.2225,
+    "end": 101.58916666666667,
+    "words": [
+      {
+        "text": "street-level",
+        "startMs": 101222.5,
+        "endMs": 101589.167,
+        "timestampMs": 121467,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 101.7225,
+    "end": 102.18916666666667,
+    "words": [
+      {
+        "text": "images",
+        "startMs": 101722.5,
+        "endMs": 102055.833,
+        "timestampMs": 122067,
+        "confidence": 1
+      },
+      {
+        "text": "to",
+        "startMs": 102122.5,
+        "endMs": 102189.167,
+        "timestampMs": 122547,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 102.25583333333333,
+    "end": 103.0225,
+    "words": [
+      {
+        "text": "your",
+        "startMs": 102255.833,
+        "endMs": 102322.5,
+        "timestampMs": 122707,
+        "confidence": 1
+      },
+      {
+        "text": "screen.",
+        "startMs": 102389.167,
+        "endMs": 103022.5,
+        "timestampMs": 122867,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 103.25583333333333,
+    "end": 103.58916666666667,
+    "words": [
+      {
+        "text": "That",
+        "startMs": 103255.833,
+        "endMs": 103389.167,
+        "timestampMs": 123907,
+        "confidence": 1
+      },
+      {
+        "text": "red",
+        "startMs": 103489.167,
+        "endMs": 103589.167,
+        "timestampMs": 124187,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 103.7225,
+    "end": 104.4225,
+    "words": [
+      {
+        "text": "traffic",
+        "startMs": 103722.5,
+        "endMs": 103855.833,
+        "timestampMs": 124467,
+        "confidence": 1
+      },
+      {
+        "text": "line?",
+        "startMs": 103922.5,
+        "endMs": 104422.5,
+        "timestampMs": 124707,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 104.65583333333333,
+    "end": 104.72250000000001,
+    "words": [
+      {
+        "text": "It",
+        "startMs": 104655.833,
+        "endMs": 104722.5,
+        "timestampMs": 125587,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 104.85583333333334,
+    "end": 105.65583333333335,
+    "words": [
+      {
+        "text": "uses",
+        "startMs": 104855.833,
+        "endMs": 105055.833,
+        "timestampMs": 125827,
+        "confidence": 1
+      },
+      {
+        "text": "information",
+        "startMs": 105122.5,
+        "endMs": 105655.833,
+        "timestampMs": 126147,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 105.72250000000001,
+    "end": 106.1225,
+    "words": [
+      {
+        "text": "including",
+        "startMs": 105722.5,
+        "endMs": 106122.5,
+        "timestampMs": 126867,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 106.25583333333334,
+    "end": 107.18916666666668,
+    "words": [
+      {
+        "text": "aggregated",
+        "startMs": 106255.833,
+        "endMs": 106722.5,
+        "timestampMs": 127507,
+        "confidence": 1
+      },
+      {
+        "text": "location",
+        "startMs": 106789.167,
+        "endMs": 107189.167,
+        "timestampMs": 128147,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 107.25583333333333,
+    "end": 107.65583333333335,
+    "words": [
+      {
+        "text": "data",
+        "startMs": 107255.833,
+        "endMs": 107522.5,
+        "timestampMs": 128707,
+        "confidence": 1
+      },
+      {
+        "text": "from",
+        "startMs": 107589.167,
+        "endMs": 107655.833,
+        "timestampMs": 129107,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 107.78916666666667,
+    "end": 108.45583333333333,
+    "words": [
+      {
+        "text": "phones,",
+        "startMs": 107789.167,
+        "endMs": 108455.833,
+        "timestampMs": 129347,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 108.65583333333333,
+    "end": 108.85583333333335,
+    "words": [
+      {
+        "text": "possibly",
+        "startMs": 108655.833,
+        "endMs": 108855.833,
+        "timestampMs": 130387,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 109.02250000000001,
+    "end": 109.85583333333334,
+    "words": [
+      {
+        "text": "including",
+        "startMs": 109022.5,
+        "endMs": 109189.167,
+        "timestampMs": 130827,
+        "confidence": 1
+      },
+      {
+        "text": "yours,",
+        "startMs": 109255.833,
+        "endMs": 109855.833,
+        "timestampMs": 131107,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 109.92250000000001,
+    "end": 110.45583333333333,
+    "words": [
+      {
+        "text": "to",
+        "startMs": 109922.5,
+        "endMs": 109989.167,
+        "timestampMs": 131907,
+        "confidence": 1
+      },
+      {
+        "text": "estimate",
+        "startMs": 110055.833,
+        "endMs": 110455.833,
+        "timestampMs": 132067,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 110.52250000000001,
+    "end": 111.12250000000002,
+    "words": [
+      {
+        "text": "how",
+        "startMs": 110522.5,
+        "endMs": 110722.5,
+        "timestampMs": 132627,
+        "confidence": 1
+      },
+      {
+        "text": "traffic",
+        "startMs": 110789.167,
+        "endMs": 111122.5,
+        "timestampMs": 132947,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 111.18916666666667,
+    "end": 111.9225,
+    "words": [
+      {
+        "text": "is",
+        "startMs": 111189.167,
+        "endMs": 111255.833,
+        "timestampMs": 133427,
+        "confidence": 1
+      },
+      {
+        "text": "moving.",
+        "startMs": 111322.5,
+        "endMs": 111922.5,
+        "timestampMs": 133587,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 112.18916666666668,
+    "end": 112.78916666666667,
+    "words": [
+      {
+        "text": "Over",
+        "startMs": 112189.167,
+        "endMs": 112522.5,
+        "timestampMs": 134627,
+        "confidence": 1
+      },
+      {
+        "text": "2",
+        "startMs": 112589.167,
+        "endMs": 112789.167,
+        "timestampMs": 135107,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 113.05583333333334,
+    "end": 113.3225,
+    "words": [
+      {
+        "text": "billion",
+        "startMs": 113055.833,
+        "endMs": 113322.5,
+        "timestampMs": 135667,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 113.45583333333333,
+    "end": 113.98916666666668,
+    "words": [
+      {
+        "text": "people",
+        "startMs": 113455.833,
+        "endMs": 113789.167,
+        "timestampMs": 136147,
+        "confidence": 1
+      },
+      {
+        "text": "use",
+        "startMs": 113855.833,
+        "endMs": 113989.167,
+        "timestampMs": 136627,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 114.1225,
+    "end": 114.38916666666667,
+    "words": [
+      {
+        "text": "Maps",
+        "startMs": 114122.5,
+        "endMs": 114389.167,
+        "timestampMs": 136947,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 114.5225,
+    "end": 114.72250000000001,
+    "words": [
+      {
+        "text": "each",
+        "startMs": 114522.5,
+        "endMs": 114722.5,
+        "timestampMs": 137427,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 114.85583333333334,
+    "end": 115.35583333333334,
+    "words": [
+      {
+        "text": "month.",
+        "startMs": 114855.833,
+        "endMs": 115355.833,
+        "timestampMs": 137827,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 115.58916666666667,
+    "end": 116.12250000000002,
+    "words": [
+      {
+        "text": "Getting",
+        "startMs": 115589.167,
+        "endMs": 115789.167,
+        "timestampMs": 138707,
+        "confidence": 1
+      },
+      {
+        "text": "lost",
+        "startMs": 115855.833,
+        "endMs": 116122.5,
+        "timestampMs": 139027,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 116.18916666666667,
+    "end": 116.58916666666669,
+    "words": [
+      {
+        "text": "became",
+        "startMs": 116189.167,
+        "endMs": 116522.5,
+        "timestampMs": 139427,
+        "confidence": 1
+      },
+      {
+        "text": "a",
+        "startMs": 116555.833,
+        "endMs": 116589.167,
+        "timestampMs": 139867,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 116.78916666666666,
+    "end": 117.18916666666668,
+    "words": [
+      {
+        "text": "lot",
+        "startMs": 116789.167,
+        "endMs": 116989.167,
+        "timestampMs": 140147,
+        "confidence": 1
+      },
+      {
+        "text": "less",
+        "startMs": 117089.167,
+        "endMs": 117189.167,
+        "timestampMs": 140507,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 117.25583333333333,
+    "end": 118.05583333333334,
+    "words": [
+      {
+        "text": "normal.",
+        "startMs": 117255.833,
+        "endMs": 118055.833,
+        "timestampMs": 140707,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 118.08916666666667,
+    "end": 118.3225,
+    "words": [
+      {
+        "text": "And",
+        "startMs": 118089.167,
+        "endMs": 118122.5,
+        "timestampMs": 141707,
+        "confidence": 1
+      },
+      {
+        "text": "while",
+        "startMs": 118189.167,
+        "endMs": 118322.5,
+        "timestampMs": 141827,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 118.38916666666668,
+    "end": 118.58916666666666,
+    "words": [
+      {
+        "text": "you",
+        "startMs": 118389.167,
+        "endMs": 118455.833,
+        "timestampMs": 142067,
+        "confidence": 1
+      },
+      {
+        "text": "were",
+        "startMs": 118522.5,
+        "endMs": 118589.167,
+        "timestampMs": 142227,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 118.65583333333333,
+    "end": 119.05583333333333,
+    "words": [
+      {
+        "text": "finding",
+        "startMs": 118655.833,
+        "endMs": 118922.5,
+        "timestampMs": 142387,
+        "confidence": 1
+      },
+      {
+        "text": "your",
+        "startMs": 118989.167,
+        "endMs": 119055.833,
+        "timestampMs": 142787,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 119.1225,
+    "end": 119.78916666666669,
+    "words": [
+      {
+        "text": "way,",
+        "startMs": 119122.5,
+        "endMs": 119589.167,
+        "timestampMs": 142947,
+        "confidence": 1
+      },
+      {
+        "text": "the",
+        "startMs": 119655.833,
+        "endMs": 119789.167,
+        "timestampMs": 143587,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 119.85583333333334,
+    "end": 120.1225,
+    "words": [
+      {
+        "text": "world",
+        "startMs": 119855.833,
+        "endMs": 120122.5,
+        "timestampMs": 143827,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 120.3225,
+    "end": 121.12250000000002,
+    "words": [
+      {
+        "text": "started",
+        "startMs": 120322.5,
+        "endMs": 120522.5,
+        "timestampMs": 144387,
+        "confidence": 1
+      },
+      {
+        "text": "filming",
+        "startMs": 120589.167,
+        "endMs": 121122.5,
+        "timestampMs": 144707,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 121.18916666666667,
+    "end": 121.9225,
+    "words": [
+      {
+        "text": "everything…",
+        "startMs": 121189.167,
+        "endMs": 121922.5,
+        "timestampMs": 145427,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 122.13916666666668,
+    "end": 122.40583333333333,
+    "words": [
+      {
+        "text": "April",
+        "startMs": 122139.167,
+        "endMs": 122405.833,
+        "timestampMs": 146567,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 122.53916666666667,
+    "end": 124.5725,
+    "words": [
+      {
+        "text": "23,",
+        "startMs": 122539.167,
+        "endMs": 123305.833,
+        "timestampMs": 147047,
+        "confidence": 1
+      },
+      {
+        "text": "2005.",
+        "startMs": 123405.833,
+        "endMs": 124572.5,
+        "timestampMs": 148087,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 124.80583333333334,
+    "end": 125.13916666666667,
+    "words": [
+      {
+        "text": "A",
+        "startMs": 124805.833,
+        "endMs": 124872.5,
+        "timestampMs": 149767,
+        "confidence": 1
+      },
+      {
+        "text": "guy",
+        "startMs": 124939.167,
+        "endMs": 125139.167,
+        "timestampMs": 149927,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 125.20583333333335,
+    "end": 125.40583333333333,
+    "words": [
+      {
+        "text": "named",
+        "startMs": 125205.833,
+        "endMs": 125405.833,
+        "timestampMs": 150247,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 125.53916666666666,
+    "end": 125.8725,
+    "words": [
+      {
+        "text": "Jawed",
+        "startMs": 125539.167,
+        "endMs": 125872.5,
+        "timestampMs": 150647,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 126.00583333333333,
+    "end": 126.73916666666666,
+    "words": [
+      {
+        "text": "Karim",
+        "startMs": 126005.833,
+        "endMs": 126339.167,
+        "timestampMs": 151207,
+        "confidence": 1
+      },
+      {
+        "text": "uploads",
+        "startMs": 126405.833,
+        "endMs": 126739.167,
+        "timestampMs": 151687,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 126.80583333333334,
+    "end": 127.13916666666668,
+    "words": [
+      {
+        "text": "a",
+        "startMs": 126805.833,
+        "endMs": 126939.167,
+        "timestampMs": 152167,
+        "confidence": 1
+      },
+      {
+        "text": "short",
+        "startMs": 127039.167,
+        "endMs": 127139.167,
+        "timestampMs": 152447,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 127.27250000000001,
+    "end": 127.60583333333335,
+    "words": [
+      {
+        "text": "video",
+        "startMs": 127272.5,
+        "endMs": 127472.5,
+        "timestampMs": 152727,
+        "confidence": 1
+      },
+      {
+        "text": "of",
+        "startMs": 127539.167,
+        "endMs": 127605.833,
+        "timestampMs": 153047,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 127.70583333333335,
+    "end": 128.13916666666668,
+    "words": [
+      {
+        "text": "himself",
+        "startMs": 127705.833,
+        "endMs": 128005.833,
+        "timestampMs": 153247,
+        "confidence": 1
+      },
+      {
+        "text": "at",
+        "startMs": 128072.5,
+        "endMs": 128139.167,
+        "timestampMs": 153687,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 128.20583333333335,
+    "end": 128.7725,
+    "words": [
+      {
+        "text": "a",
+        "startMs": 128205.833,
+        "endMs": 128339.167,
+        "timestampMs": 153847,
+        "confidence": 1
+      },
+      {
+        "text": "zoo,",
+        "startMs": 128372.5,
+        "endMs": 128772.5,
+        "timestampMs": 154047,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 128.93916666666667,
+    "end": 129.40583333333333,
+    "words": [
+      {
+        "text": "talking",
+        "startMs": 128939.167,
+        "endMs": 129139.167,
+        "timestampMs": 154727,
+        "confidence": 1
+      },
+      {
+        "text": "about",
+        "startMs": 129205.833,
+        "endMs": 129405.833,
+        "timestampMs": 155047,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 129.4725,
+    "end": 130.67249999999999,
+    "words": [
+      {
+        "text": "elephants'",
+        "startMs": 129472.5,
+        "endMs": 129939.167,
+        "timestampMs": 155367,
+        "confidence": 1
+      },
+      {
+        "text": "trunks.",
+        "startMs": 130005.833,
+        "endMs": 130672.5,
+        "timestampMs": 156007,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 130.8725,
+    "end": 131.33916666666667,
+    "words": [
+      {
+        "text": "It's",
+        "startMs": 130872.5,
+        "endMs": 131005.833,
+        "timestampMs": 157047,
+        "confidence": 1
+      },
+      {
+        "text": "called",
+        "startMs": 131072.5,
+        "endMs": 131339.167,
+        "timestampMs": 157287,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 131.60583333333332,
+    "end": 131.87250000000003,
+    "words": [
+      {
+        "text": "'Me",
+        "startMs": 131605.833,
+        "endMs": 131872.5,
+        "timestampMs": 157927,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 132.00583333333336,
+    "end": 132.20583333333335,
+    "words": [
+      {
+        "text": "at",
+        "startMs": 132005.833,
+        "endMs": 132072.5,
+        "timestampMs": 158407,
+        "confidence": 1
+      },
+      {
+        "text": "the",
+        "startMs": 132139.167,
+        "endMs": 132205.833,
+        "timestampMs": 158567,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 132.2725,
+    "end": 132.53916666666666,
+    "words": [
+      {
+        "text": "zoo'.",
+        "startMs": 132272.5,
+        "endMs": 132539.167,
+        "timestampMs": 158727,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 133.07250000000002,
+    "end": 133.40583333333333,
+    "words": [
+      {
+        "text": "That",
+        "startMs": 133072.5,
+        "endMs": 133272.5,
+        "timestampMs": 159687,
+        "confidence": 1
+      },
+      {
+        "text": "was",
+        "startMs": 133339.167,
+        "endMs": 133405.833,
+        "timestampMs": 160007,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 133.4725,
+    "end": 133.60583333333335,
+    "words": [
+      {
+        "text": "the",
+        "startMs": 133472.5,
+        "endMs": 133605.833,
+        "timestampMs": 160167,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 133.73916666666668,
+    "end": 134.33916666666667,
+    "words": [
+      {
+        "text": "first",
+        "startMs": 133739.167,
+        "endMs": 134005.833,
+        "timestampMs": 160487,
+        "confidence": 1
+      },
+      {
+        "text": "video",
+        "startMs": 134072.5,
+        "endMs": 134339.167,
+        "timestampMs": 160887,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 134.60583333333332,
+    "end": 135.13916666666668,
+    "words": [
+      {
+        "text": "ever",
+        "startMs": 134605.833,
+        "endMs": 134939.167,
+        "timestampMs": 161527,
+        "confidence": 1
+      },
+      {
+        "text": "on",
+        "startMs": 135005.833,
+        "endMs": 135139.167,
+        "timestampMs": 162007,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 135.20583333333335,
+    "end": 135.8725,
+    "words": [
+      {
+        "text": "YouTube.",
+        "startMs": 135205.833,
+        "endMs": 135872.5,
+        "timestampMs": 162247,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 136.13916666666665,
+    "end": 136.40583333333336,
+    "words": [
+      {
+        "text": "A",
+        "startMs": 136139.167,
+        "endMs": 136205.833,
+        "timestampMs": 163367,
+        "confidence": 1
+      },
+      {
+        "text": "year",
+        "startMs": 136272.5,
+        "endMs": 136405.833,
+        "timestampMs": 163527,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 136.4725,
+    "end": 136.60583333333332,
+    "words": [
+      {
+        "text": "and",
+        "startMs": 136472.5,
+        "endMs": 136539.167,
+        "timestampMs": 163767,
+        "confidence": 1
+      },
+      {
+        "text": "a",
+        "startMs": 136572.5,
+        "endMs": 136605.833,
+        "timestampMs": 163887,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 136.70583333333335,
+    "end": 137.3725,
+    "words": [
+      {
+        "text": "half",
+        "startMs": 136705.833,
+        "endMs": 136805.833,
+        "timestampMs": 164047,
+        "confidence": 1
+      },
+      {
+        "text": "later,",
+        "startMs": 136872.5,
+        "endMs": 137372.5,
+        "timestampMs": 164247,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 137.53916666666666,
+    "end": 138.00583333333333,
+    "words": [
+      {
+        "text": "Google",
+        "startMs": 137539.167,
+        "endMs": 137805.833,
+        "timestampMs": 165047,
+        "confidence": 1
+      },
+      {
+        "text": "bought",
+        "startMs": 137872.5,
+        "endMs": 138005.833,
+        "timestampMs": 165447,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 138.07250000000002,
+    "end": 138.40583333333333,
+    "words": [
+      {
+        "text": "the",
+        "startMs": 138072.5,
+        "endMs": 138139.167,
+        "timestampMs": 165687,
+        "confidence": 1
+      },
+      {
+        "text": "site",
+        "startMs": 138205.833,
+        "endMs": 138405.833,
+        "timestampMs": 165847,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 138.4725,
+    "end": 139.07250000000002,
+    "words": [
+      {
+        "text": "for",
+        "startMs": 138472.5,
+        "endMs": 138672.5,
+        "timestampMs": 166167,
+        "confidence": 1
+      },
+      {
+        "text": "1.65",
+        "startMs": 138739.167,
+        "endMs": 139072.5,
+        "timestampMs": 166487,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 139.2725,
+    "end": 140.2725,
+    "words": [
+      {
+        "text": "billion",
+        "startMs": 139272.5,
+        "endMs": 140272.5,
+        "timestampMs": 167127,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 140.40583333333333,
+    "end": 141.10583333333335,
+    "words": [
+      {
+        "text": "dollars.",
+        "startMs": 140405.833,
+        "endMs": 141105.833,
+        "timestampMs": 168487,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 141.40583333333336,
+    "end": 141.80583333333334,
+    "words": [
+      {
+        "text": "YouTube",
+        "startMs": 141405.833,
+        "endMs": 141672.5,
+        "timestampMs": 169687,
+        "confidence": 1
+      },
+      {
+        "text": "has",
+        "startMs": 141739.167,
+        "endMs": 141805.833,
+        "timestampMs": 170087,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 142.0391666666667,
+    "end": 142.40583333333333,
+    "words": [
+      {
+        "text": "reported",
+        "startMs": 142039.167,
+        "endMs": 142272.5,
+        "timestampMs": 170447,
+        "confidence": 1
+      },
+      {
+        "text": "more",
+        "startMs": 142339.167,
+        "endMs": 142405.833,
+        "timestampMs": 170807,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 142.47250000000003,
+    "end": 143.20583333333335,
+    "words": [
+      {
+        "text": "than",
+        "startMs": 142472.5,
+        "endMs": 142672.5,
+        "timestampMs": 170967,
+        "confidence": 1
+      },
+      {
+        "text": "500",
+        "startMs": 142739.167,
+        "endMs": 143205.833,
+        "timestampMs": 171287,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 143.33916666666667,
+    "end": 143.6725,
+    "words": [
+      {
+        "text": "hours",
+        "startMs": 143339.167,
+        "endMs": 143539.167,
+        "timestampMs": 172007,
+        "confidence": 1
+      },
+      {
+        "text": "of",
+        "startMs": 143605.833,
+        "endMs": 143672.5,
+        "timestampMs": 172327,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 143.73916666666668,
+    "end": 144.5391666666667,
+    "words": [
+      {
+        "text": "video",
+        "startMs": 143739.167,
+        "endMs": 144005.833,
+        "timestampMs": 172487,
+        "confidence": 1
+      },
+      {
+        "text": "uploaded",
+        "startMs": 144072.5,
+        "endMs": 144539.167,
+        "timestampMs": 172887,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 144.6725,
+    "end": 145.00583333333336,
+    "words": [
+      {
+        "text": "every",
+        "startMs": 144672.5,
+        "endMs": 145005.833,
+        "timestampMs": 173607,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 145.13916666666668,
+    "end": 145.40583333333333,
+    "words": [
+      {
+        "text": "single",
+        "startMs": 145139.167,
+        "endMs": 145405.833,
+        "timestampMs": 174167,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 145.53916666666666,
+    "end": 146.13916666666665,
+    "words": [
+      {
+        "text": "minute.",
+        "startMs": 145539.167,
+        "endMs": 146139.167,
+        "timestampMs": 174647,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 146.40583333333336,
+    "end": 146.6725,
+    "words": [
+      {
+        "text": "You",
+        "startMs": 146405.833,
+        "endMs": 146472.5,
+        "timestampMs": 175687,
+        "confidence": 1
+      },
+      {
+        "text": "learned",
+        "startMs": 146539.167,
+        "endMs": 146672.5,
+        "timestampMs": 175847,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 146.73916666666668,
+    "end": 147.30583333333334,
+    "words": [
+      {
+        "text": "to",
+        "startMs": 146739.167,
+        "endMs": 146805.833,
+        "timestampMs": 176087,
+        "confidence": 1
+      },
+      {
+        "text": "cook,",
+        "startMs": 146872.5,
+        "endMs": 147305.833,
+        "timestampMs": 176247,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 147.47250000000003,
+    "end": 147.73916666666668,
+    "words": [
+      {
+        "text": "fix",
+        "startMs": 147472.5,
+        "endMs": 147672.5,
+        "timestampMs": 176967,
+        "confidence": 1
+      },
+      {
+        "text": "a",
+        "startMs": 147705.833,
+        "endMs": 147739.167,
+        "timestampMs": 177247,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 147.80583333333334,
+    "end": 148.07250000000002,
+    "words": [
+      {
+        "text": "bike",
+        "startMs": 147805.833,
+        "endMs": 148072.5,
+        "timestampMs": 177367,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 148.20583333333335,
+    "end": 148.60583333333335,
+    "words": [
+      {
+        "text": "and",
+        "startMs": 148205.833,
+        "endMs": 148339.167,
+        "timestampMs": 177847,
+        "confidence": 1
+      },
+      {
+        "text": "pass",
+        "startMs": 148405.833,
+        "endMs": 148605.833,
+        "timestampMs": 178087,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 148.6725,
+    "end": 149.07250000000002,
+    "words": [
+      {
+        "text": "exams",
+        "startMs": 148672.5,
+        "endMs": 149072.5,
+        "timestampMs": 178407,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 149.20583333333335,
+    "end": 149.5725,
+    "words": [
+      {
+        "text": "here.",
+        "startMs": 149205.833,
+        "endMs": 149572.5,
+        "timestampMs": 179047,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 149.80583333333334,
+    "end": 150.00583333333336,
+    "words": [
+      {
+        "text": "You",
+        "startMs": 149805.833,
+        "endMs": 149872.5,
+        "timestampMs": 179767,
+        "confidence": 1
+      },
+      {
+        "text": "might",
+        "startMs": 149939.167,
+        "endMs": 150005.833,
+        "timestampMs": 179927,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 150.0725,
+    "end": 150.40583333333333,
+    "words": [
+      {
+        "text": "be",
+        "startMs": 150072.5,
+        "endMs": 150139.167,
+        "timestampMs": 180087,
+        "confidence": 1
+      },
+      {
+        "text": "watching",
+        "startMs": 150239.167,
+        "endMs": 150405.833,
+        "timestampMs": 180287,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 150.47250000000003,
+    "end": 150.67249999999999,
+    "words": [
+      {
+        "text": "this",
+        "startMs": 150472.5,
+        "endMs": 150605.833,
+        "timestampMs": 180567,
+        "confidence": 1
+      },
+      {
+        "text": "on",
+        "startMs": 150639.167,
+        "endMs": 150672.5,
+        "timestampMs": 180767,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 150.73916666666668,
+    "end": 150.80583333333334,
+    "words": [
+      {
+        "text": "it",
+        "startMs": 150739.167,
+        "endMs": 150805.833,
+        "timestampMs": 180887,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 150.9391666666667,
+    "end": 151.13916666666665,
+    "words": [
+      {
+        "text": "right",
+        "startMs": 150939.167,
+        "endMs": 151139.167,
+        "timestampMs": 181127,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 151.30583333333334,
+    "end": 151.7725,
+    "words": [
+      {
+        "text": "now.",
+        "startMs": 151305.833,
+        "endMs": 151772.5,
+        "timestampMs": 181567,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 152.0725,
+    "end": 152.40583333333333,
+    "words": [
+      {
+        "text": "And",
+        "startMs": 152072.5,
+        "endMs": 152139.167,
+        "timestampMs": 182487,
+        "confidence": 1
+      },
+      {
+        "text": "then",
+        "startMs": 152205.833,
+        "endMs": 152405.833,
+        "timestampMs": 182647,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 152.47250000000003,
+    "end": 153.40583333333333,
+    "words": [
+      {
+        "text": "someone",
+        "startMs": 152472.5,
+        "endMs": 152739.167,
+        "timestampMs": 182967,
+        "confidence": 1
+      },
+      {
+        "text": "asked:",
+        "startMs": 152805.833,
+        "endMs": 153405.833,
+        "timestampMs": 183367,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 153.6725,
+    "end": 154.00583333333333,
+    "words": [
+      {
+        "text": "what",
+        "startMs": 153672.5,
+        "endMs": 153805.833,
+        "timestampMs": 184407,
+        "confidence": 1
+      },
+      {
+        "text": "if",
+        "startMs": 153872.5,
+        "endMs": 154005.833,
+        "timestampMs": 184647,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 154.20583333333335,
+    "end": 154.60583333333332,
+    "words": [
+      {
+        "text": "videos",
+        "startMs": 154205.833,
+        "endMs": 154405.833,
+        "timestampMs": 185047,
+        "confidence": 1
+      },
+      {
+        "text": "were",
+        "startMs": 154505.833,
+        "endMs": 154605.833,
+        "timestampMs": 185407,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 154.6725,
+    "end": 155.13916666666668,
+    "words": [
+      {
+        "text": "only",
+        "startMs": 154672.5,
+        "endMs": 154939.167,
+        "timestampMs": 185607,
+        "confidence": 1
+      },
+      {
+        "text": "a",
+        "startMs": 155005.833,
+        "endMs": 155139.167,
+        "timestampMs": 186007,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 155.20583333333335,
+    "end": 155.73916666666668,
+    "words": [
+      {
+        "text": "few",
+        "startMs": 155205.833,
+        "endMs": 155339.167,
+        "timestampMs": 186247,
+        "confidence": 1
+      },
+      {
+        "text": "seconds",
+        "startMs": 155405.833,
+        "endMs": 155739.167,
+        "timestampMs": 186487,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 155.80583333333334,
+    "end": 156.2725,
+    "words": [
+      {
+        "text": "long…",
+        "startMs": 155805.833,
+        "endMs": 156272.5,
+        "timestampMs": 186967,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 156.4725,
+    "end": 157.66166666666666,
+    "words": [
+      {
+        "text": "In",
+        "startMs": 156472.5,
+        "endMs": 156495.0,
+        "timestampMs": 187767,
+        "confidence": 1
+      },
+      {
+        "text": "2016,",
+        "startMs": 156561.667,
+        "endMs": 157661.667,
+        "timestampMs": 187874,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 157.82833333333335,
+    "end": 158.29500000000002,
+    "words": [
+      {
+        "text": "a",
+        "startMs": 157828.333,
+        "endMs": 157895.0,
+        "timestampMs": 189394,
+        "confidence": 1
+      },
+      {
+        "text": "Chinese",
+        "startMs": 157961.667,
+        "endMs": 158295.0,
+        "timestampMs": 189554,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 158.36166666666668,
+    "end": 159.02833333333334,
+    "words": [
+      {
+        "text": "company",
+        "startMs": 158361.667,
+        "endMs": 158695.0,
+        "timestampMs": 190034,
+        "confidence": 1
+      },
+      {
+        "text": "called",
+        "startMs": 158761.667,
+        "endMs": 159028.333,
+        "timestampMs": 190514,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 159.16166666666666,
+    "end": 159.76166666666668,
+    "words": [
+      {
+        "text": "ByteDance",
+        "startMs": 159161.667,
+        "endMs": 159761.667,
+        "timestampMs": 190994,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 159.895,
+    "end": 160.36166666666668,
+    "words": [
+      {
+        "text": "launched",
+        "startMs": 159895.0,
+        "endMs": 160161.667,
+        "timestampMs": 191874,
+        "confidence": 1
+      },
+      {
+        "text": "a",
+        "startMs": 160228.333,
+        "endMs": 160361.667,
+        "timestampMs": 192274,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 160.42833333333334,
+    "end": 161.22833333333332,
+    "words": [
+      {
+        "text": "short-video",
+        "startMs": 160428.333,
+        "endMs": 160961.667,
+        "timestampMs": 192514,
+        "confidence": 1
+      },
+      {
+        "text": "app",
+        "startMs": 161028.333,
+        "endMs": 161228.333,
+        "timestampMs": 193234,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 161.36166666666665,
+    "end": 161.495,
+    "words": [
+      {
+        "text": "called",
+        "startMs": 161361.667,
+        "endMs": 161495.0,
+        "timestampMs": 193634,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 161.62833333333336,
+    "end": 162.36166666666668,
+    "words": [
+      {
+        "text": "Douyin.",
+        "startMs": 161628.333,
+        "endMs": 162361.667,
+        "timestampMs": 193954,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 162.62833333333333,
+    "end": 162.895,
+    "words": [
+      {
+        "text": "A",
+        "startMs": 162628.333,
+        "endMs": 162695.0,
+        "timestampMs": 195154,
+        "confidence": 1
+      },
+      {
+        "text": "year",
+        "startMs": 162761.667,
+        "endMs": 162895.0,
+        "timestampMs": 195314,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 162.96166666666667,
+    "end": 164.095,
+    "words": [
+      {
+        "text": "later,",
+        "startMs": 162961.667,
+        "endMs": 163628.333,
+        "timestampMs": 195554,
+        "confidence": 1
+      },
+      {
+        "text": "TikTok",
+        "startMs": 163695.0,
+        "endMs": 164095.0,
+        "timestampMs": 196434,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 164.16166666666666,
+    "end": 165.22833333333335,
+    "words": [
+      {
+        "text": "launched",
+        "startMs": 164161.667,
+        "endMs": 164428.333,
+        "timestampMs": 196994,
+        "confidence": 1
+      },
+      {
+        "text": "internationally",
+        "startMs": 164495.0,
+        "endMs": 165228.333,
+        "timestampMs": 197394,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 165.29500000000002,
+    "end": 165.495,
+    "words": [
+      {
+        "text": "as",
+        "startMs": 165295.0,
+        "endMs": 165361.667,
+        "timestampMs": 198354,
+        "confidence": 1
+      },
+      {
+        "text": "a",
+        "startMs": 165428.333,
+        "endMs": 165495.0,
+        "timestampMs": 198514,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 165.595,
+    "end": 165.895,
+    "words": [
+      {
+        "text": "separate",
+        "startMs": 165595.0,
+        "endMs": 165895.0,
+        "timestampMs": 198714,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 166.02833333333334,
+    "end": 166.62833333333336,
+    "words": [
+      {
+        "text": "app.",
+        "startMs": 166028.333,
+        "endMs": 166628.333,
+        "timestampMs": 199234,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 166.695,
+    "end": 166.76166666666668,
+    "words": [
+      {
+        "text": "In",
+        "startMs": 166695.0,
+        "endMs": 166761.667,
+        "timestampMs": 200034,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 166.895,
+    "end": 167.22833333333335,
+    "words": [
+      {
+        "text": "2018",
+        "startMs": 166895.0,
+        "endMs": 167028.333,
+        "timestampMs": 200274,
+        "confidence": 1
+      },
+      {
+        "text": "it",
+        "startMs": 167095.0,
+        "endMs": 167228.333,
+        "timestampMs": 200514,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 167.76166666666666,
+    "end": 168.42833333333334,
+    "words": [
+      {
+        "text": "merged",
+        "startMs": 167761.667,
+        "endMs": 168228.333,
+        "timestampMs": 201314,
+        "confidence": 1
+      },
+      {
+        "text": "with",
+        "startMs": 168295.0,
+        "endMs": 168428.333,
+        "timestampMs": 201954,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 168.52833333333334,
+    "end": 169.62833333333333,
+    "words": [
+      {
+        "text": "Musical.ly,",
+        "startMs": 168528.333,
+        "endMs": 169561.667,
+        "timestampMs": 202234,
+        "confidence": 1
+      },
+      {
+        "text": "the",
+        "startMs": 169595.0,
+        "endMs": 169628.333,
+        "timestampMs": 203514,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 169.695,
+    "end": 170.56166666666667,
+    "words": [
+      {
+        "text": "lip-sync",
+        "startMs": 169695.0,
+        "endMs": 170028.333,
+        "timestampMs": 203634,
+        "confidence": 1
+      },
+      {
+        "text": "app,",
+        "startMs": 170095.0,
+        "endMs": 170561.667,
+        "timestampMs": 204114,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 170.69500000000002,
+    "end": 171.095,
+    "words": [
+      {
+        "text": "and",
+        "startMs": 170695.0,
+        "endMs": 170828.333,
+        "timestampMs": 204834,
+        "confidence": 1
+      },
+      {
+        "text": "it",
+        "startMs": 170895.0,
+        "endMs": 171095.0,
+        "timestampMs": 205074,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 171.1616666666667,
+    "end": 172.5616666666667,
+    "words": [
+      {
+        "text": "exploded.",
+        "startMs": 171161.667,
+        "endMs": 172561.667,
+        "timestampMs": 205394,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 172.62833333333333,
+    "end": 172.96166666666667,
+    "words": [
+      {
+        "text": "By",
+        "startMs": 172628.333,
+        "endMs": 172695.0,
+        "timestampMs": 207154,
+        "confidence": 1
+      },
+      {
+        "text": "2021",
+        "startMs": 172761.667,
+        "endMs": 172961.667,
+        "timestampMs": 207314,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 173.02833333333334,
+    "end": 174.16166666666666,
+    "words": [
+      {
+        "text": "it",
+        "startMs": 173028.333,
+        "endMs": 173895.0,
+        "timestampMs": 207634,
+        "confidence": 1
+      },
+      {
+        "text": "had",
+        "startMs": 173961.667,
+        "endMs": 174161.667,
+        "timestampMs": 208754,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 174.26166666666668,
+    "end": 174.495,
+    "words": [
+      {
+        "text": "more",
+        "startMs": 174261.667,
+        "endMs": 174361.667,
+        "timestampMs": 209114,
+        "confidence": 1
+      },
+      {
+        "text": "than",
+        "startMs": 174428.333,
+        "endMs": 174495.0,
+        "timestampMs": 209314,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 174.59500000000003,
+    "end": 175.095,
+    "words": [
+      {
+        "text": "a",
+        "startMs": 174595.0,
+        "endMs": 174695.0,
+        "timestampMs": 209514,
+        "confidence": 1
+      },
+      {
+        "text": "billion",
+        "startMs": 174761.667,
+        "endMs": 175095.0,
+        "timestampMs": 209714,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 175.16166666666666,
+    "end": 175.96166666666667,
+    "words": [
+      {
+        "text": "users",
+        "startMs": 175161.667,
+        "endMs": 175628.333,
+        "timestampMs": 210194,
+        "confidence": 1
+      },
+      {
+        "text": "every",
+        "startMs": 175695.0,
+        "endMs": 175961.667,
+        "timestampMs": 210834,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 176.02833333333334,
+    "end": 176.76166666666668,
+    "words": [
+      {
+        "text": "month.",
+        "startMs": 176028.333,
+        "endMs": 176761.667,
+        "timestampMs": 211234,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 177.16166666666666,
+    "end": 177.5616666666667,
+    "words": [
+      {
+        "text": "TikTok",
+        "startMs": 177161.667,
+        "endMs": 177561.667,
+        "timestampMs": 212594,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 177.69500000000002,
+    "end": 177.82833333333335,
+    "words": [
+      {
+        "text": "says",
+        "startMs": 177695.0,
+        "endMs": 177828.333,
+        "timestampMs": 213234,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 177.96166666666667,
+    "end": 178.56166666666667,
+    "words": [
+      {
+        "text": "follower",
+        "startMs": 177961.667,
+        "endMs": 178228.333,
+        "timestampMs": 213554,
+        "confidence": 1
+      },
+      {
+        "text": "count",
+        "startMs": 178295.0,
+        "endMs": 178561.667,
+        "timestampMs": 213954,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 178.695,
+    "end": 179.02833333333334,
+    "words": [
+      {
+        "text": "isn't",
+        "startMs": 178695.0,
+        "endMs": 178961.667,
+        "timestampMs": 214434,
+        "confidence": 1
+      },
+      {
+        "text": "a",
+        "startMs": 178995.0,
+        "endMs": 179028.333,
+        "timestampMs": 214794,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 179.095,
+    "end": 179.42833333333334,
+    "words": [
+      {
+        "text": "direct",
+        "startMs": 179095.0,
+        "endMs": 179428.333,
+        "timestampMs": 214914,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 179.56166666666667,
+    "end": 180.69500000000002,
+    "words": [
+      {
+        "text": "ranking",
+        "startMs": 179561.667,
+        "endMs": 179828.333,
+        "timestampMs": 215474,
+        "confidence": 1
+      },
+      {
+        "text": "factor.",
+        "startMs": 179895.0,
+        "endMs": 180695.0,
+        "timestampMs": 215874,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 180.76166666666666,
+    "end": 181.82833333333332,
+    "words": [
+      {
+        "text": "Watching,",
+        "startMs": 180761.667,
+        "endMs": 181361.667,
+        "timestampMs": 216914,
+        "confidence": 1
+      },
+      {
+        "text": "skipping",
+        "startMs": 181428.333,
+        "endMs": 181828.333,
+        "timestampMs": 217714,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 181.895,
+    "end": 181.96166666666667,
+    "words": [
+      {
+        "text": "and",
+        "startMs": 181895.0,
+        "endMs": 181961.667,
+        "timestampMs": 218274,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 182.09500000000003,
+    "end": 182.76166666666666,
+    "words": [
+      {
+        "text": "sharing",
+        "startMs": 182095.0,
+        "endMs": 182495.0,
+        "timestampMs": 218514,
+        "confidence": 1
+      },
+      {
+        "text": "help",
+        "startMs": 182561.667,
+        "endMs": 182761.667,
+        "timestampMs": 219074,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 182.82833333333335,
+    "end": 183.22833333333332,
+    "words": [
+      {
+        "text": "shape",
+        "startMs": 182828.333,
+        "endMs": 183028.333,
+        "timestampMs": 219394,
+        "confidence": 1
+      },
+      {
+        "text": "your",
+        "startMs": 183128.333,
+        "endMs": 183228.333,
+        "timestampMs": 219754,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 183.36166666666668,
+    "end": 183.96166666666667,
+    "words": [
+      {
+        "text": "feed.",
+        "startMs": 183361.667,
+        "endMs": 183961.667,
+        "timestampMs": 220034,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 184.06166666666667,
+    "end": 184.42833333333334,
+    "words": [
+      {
+        "text": "That's",
+        "startMs": 184061.667,
+        "endMs": 184228.333,
+        "timestampMs": 220874,
+        "confidence": 1
+      },
+      {
+        "text": "why",
+        "startMs": 184328.333,
+        "endMs": 184428.333,
+        "timestampMs": 221194,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 184.495,
+    "end": 184.62833333333333,
+    "words": [
+      {
+        "text": "a",
+        "startMs": 184495.0,
+        "endMs": 184628.333,
+        "timestampMs": 221394,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 184.76166666666668,
+    "end": 185.42833333333334,
+    "words": [
+      {
+        "text": "brand-new",
+        "startMs": 184761.667,
+        "endMs": 185028.333,
+        "timestampMs": 221714,
+        "confidence": 1
+      },
+      {
+        "text": "account",
+        "startMs": 185095.0,
+        "endMs": 185428.333,
+        "timestampMs": 222114,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 185.495,
+    "end": 185.895,
+    "words": [
+      {
+        "text": "can",
+        "startMs": 185495.0,
+        "endMs": 185628.333,
+        "timestampMs": 222594,
+        "confidence": 1
+      },
+      {
+        "text": "reach",
+        "startMs": 185695.0,
+        "endMs": 185895.0,
+        "timestampMs": 222834,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 186.02833333333334,
+    "end": 186.36166666666665,
+    "words": [
+      {
+        "text": "people",
+        "startMs": 186028.333,
+        "endMs": 186161.667,
+        "timestampMs": 223234,
+        "confidence": 1
+      },
+      {
+        "text": "who",
+        "startMs": 186261.667,
+        "endMs": 186361.667,
+        "timestampMs": 223514,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 186.42833333333334,
+    "end": 186.82833333333332,
+    "words": [
+      {
+        "text": "don't",
+        "startMs": 186428.333,
+        "endMs": 186628.333,
+        "timestampMs": 223714,
+        "confidence": 1
+      },
+      {
+        "text": "follow",
+        "startMs": 186728.333,
+        "endMs": 186828.333,
+        "timestampMs": 224074,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 186.895,
+    "end": 187.36166666666668,
+    "words": [
+      {
+        "text": "it.",
+        "startMs": 186895.0,
+        "endMs": 187361.667,
+        "timestampMs": 224274,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 187.62833333333333,
+    "end": 187.76166666666666,
+    "words": [
+      {
+        "text": "In",
+        "startMs": 187628.333,
+        "endMs": 187761.667,
+        "timestampMs": 225154,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 187.895,
+    "end": 188.76166666666668,
+    "words": [
+      {
+        "text": "2020,",
+        "startMs": 187895.0,
+        "endMs": 188761.667,
+        "timestampMs": 225474,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 189.02833333333334,
+    "end": 189.62833333333333,
+    "words": [
+      {
+        "text": "Instagram",
+        "startMs": 189028.333,
+        "endMs": 189295.0,
+        "timestampMs": 226834,
+        "confidence": 1
+      },
+      {
+        "text": "launched",
+        "startMs": 189361.667,
+        "endMs": 189628.333,
+        "timestampMs": 227234,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 189.76166666666668,
+    "end": 190.36166666666668,
+    "words": [
+      {
+        "text": "Reels",
+        "startMs": 189761.667,
+        "endMs": 190161.667,
+        "timestampMs": 227714,
+        "confidence": 1
+      },
+      {
+        "text": "and",
+        "startMs": 190228.333,
+        "endMs": 190361.667,
+        "timestampMs": 228274,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 190.495,
+    "end": 191.1616666666667,
+    "words": [
+      {
+        "text": "YouTube",
+        "startMs": 190495.0,
+        "endMs": 190828.333,
+        "timestampMs": 228594,
+        "confidence": 1
+      },
+      {
+        "text": "began",
+        "startMs": 190895.0,
+        "endMs": 191161.667,
+        "timestampMs": 229074,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 191.22833333333332,
+    "end": 191.495,
+    "words": [
+      {
+        "text": "testing",
+        "startMs": 191228.333,
+        "endMs": 191495.0,
+        "timestampMs": 229474,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 191.62833333333336,
+    "end": 192.26166666666668,
+    "words": [
+      {
+        "text": "Shorts.",
+        "startMs": 191628.333,
+        "endMs": 192261.667,
+        "timestampMs": 229954,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 192.495,
+    "end": 193.095,
+    "words": [
+      {
+        "text": "Short",
+        "startMs": 192495.0,
+        "endMs": 192695.0,
+        "timestampMs": 230994,
+        "confidence": 1
+      },
+      {
+        "text": "videos",
+        "startMs": 192761.667,
+        "endMs": 193095.0,
+        "timestampMs": 231314,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 193.1616666666667,
+    "end": 194.29500000000002,
+    "words": [
+      {
+        "text": "already",
+        "startMs": 193161.667,
+        "endMs": 193495.0,
+        "timestampMs": 231794,
+        "confidence": 1
+      },
+      {
+        "text": "existed,",
+        "startMs": 193561.667,
+        "endMs": 194295.0,
+        "timestampMs": 232274,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 194.395,
+    "end": 194.96166666666667,
+    "words": [
+      {
+        "text": "but",
+        "startMs": 194395.0,
+        "endMs": 194495.0,
+        "timestampMs": 233274,
+        "confidence": 1
+      },
+      {
+        "text": "TikTok",
+        "startMs": 194528.333,
+        "endMs": 194961.667,
+        "timestampMs": 233434,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 195.0616666666667,
+    "end": 195.42833333333334,
+    "words": [
+      {
+        "text": "helped",
+        "startMs": 195061.667,
+        "endMs": 195228.333,
+        "timestampMs": 234074,
+        "confidence": 1
+      },
+      {
+        "text": "make",
+        "startMs": 195295.0,
+        "endMs": 195428.333,
+        "timestampMs": 234354,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 195.495,
+    "end": 196.02833333333334,
+    "words": [
+      {
+        "text": "the",
+        "startMs": 195495.0,
+        "endMs": 195628.333,
+        "timestampMs": 234594,
+        "confidence": 1
+      },
+      {
+        "text": "endless",
+        "startMs": 195695.0,
+        "endMs": 196028.333,
+        "timestampMs": 234834,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 196.095,
+    "end": 196.42833333333334,
+    "words": [
+      {
+        "text": "vertical",
+        "startMs": 196095.0,
+        "endMs": 196428.333,
+        "timestampMs": 235314,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 196.56166666666667,
+    "end": 196.76166666666668,
+    "words": [
+      {
+        "text": "feed",
+        "startMs": 196561.667,
+        "endMs": 196761.667,
+        "timestampMs": 235874,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 196.895,
+    "end": 197.5616666666667,
+    "words": [
+      {
+        "text": "normal.",
+        "startMs": 196895.0,
+        "endMs": 197561.667,
+        "timestampMs": 236274,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 197.82833333333335,
+    "end": 198.42833333333334,
+    "words": [
+      {
+        "text": "But",
+        "startMs": 197828.333,
+        "endMs": 197961.667,
+        "timestampMs": 237394,
+        "confidence": 1
+      },
+      {
+        "text": "everything",
+        "startMs": 198028.333,
+        "endMs": 198428.333,
+        "timestampMs": 237634,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 198.495,
+    "end": 198.62833333333336,
+    "words": [
+      {
+        "text": "so",
+        "startMs": 198495.0,
+        "endMs": 198628.333,
+        "timestampMs": 238194,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 198.76166666666668,
+    "end": 198.96166666666667,
+    "words": [
+      {
+        "text": "far",
+        "startMs": 198761.667,
+        "endMs": 198961.667,
+        "timestampMs": 238514,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 199.095,
+    "end": 199.395,
+    "words": [
+      {
+        "text": "fits",
+        "startMs": 199095.0,
+        "endMs": 199295.0,
+        "timestampMs": 238914,
+        "confidence": 1
+      },
+      {
+        "text": "in",
+        "startMs": 199361.667,
+        "endMs": 199395.0,
+        "timestampMs": 239234,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 199.42833333333334,
+    "end": 199.495,
+    "words": [
+      {
+        "text": "your",
+        "startMs": 199428.333,
+        "endMs": 199495.0,
+        "timestampMs": 239314,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 199.62833333333333,
+    "end": 200.26166666666666,
+    "words": [
+      {
+        "text": "pocket.",
+        "startMs": 199628.333,
+        "endMs": 200261.667,
+        "timestampMs": 239554,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 200.495,
+    "end": 201.095,
+    "words": [
+      {
+        "text": "Number",
+        "startMs": 200495.0,
+        "endMs": 200695.0,
+        "timestampMs": 240594,
+        "confidence": 1
+      },
+      {
+        "text": "three",
+        "startMs": 200761.667,
+        "endMs": 201095.0,
+        "timestampMs": 240914,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 201.495,
+    "end": 201.76166666666668,
+    "words": [
+      {
+        "text": "fits",
+        "startMs": 201495.0,
+        "endMs": 201761.667,
+        "timestampMs": 241794,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 201.895,
+    "end": 202.42833333333334,
+    "words": [
+      {
+        "text": "inside",
+        "startMs": 201895.0,
+        "endMs": 202228.333,
+        "timestampMs": 242274,
+        "confidence": 1
+      },
+      {
+        "text": "your",
+        "startMs": 202295.0,
+        "endMs": 202428.333,
+        "timestampMs": 242754,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 202.5616666666667,
+    "end": 203.1616666666667,
+    "words": [
+      {
+        "text": "cells.",
+        "startMs": 202561.667,
+        "endMs": 203161.667,
+        "timestampMs": 243074,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 203.38916666666668,
+    "end": 204.18916666666667,
+    "words": [
+      {
+        "text": "Your",
+        "startMs": 203389.167,
+        "endMs": 203589.167,
+        "timestampMs": 244067,
+        "confidence": 1
+      },
+      {
+        "text": "DNA",
+        "startMs": 203655.833,
+        "endMs": 204189.167,
+        "timestampMs": 244387,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 204.25583333333333,
+    "end": 204.5225,
+    "words": [
+      {
+        "text": "is",
+        "startMs": 204255.833,
+        "endMs": 204322.5,
+        "timestampMs": 245107,
+        "confidence": 1
+      },
+      {
+        "text": "a",
+        "startMs": 204389.167,
+        "endMs": 204522.5,
+        "timestampMs": 245267,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 204.58916666666667,
+    "end": 205.65583333333333,
+    "words": [
+      {
+        "text": "3-billion-letter",
+        "startMs": 204589.167,
+        "endMs": 205655.833,
+        "timestampMs": 245507,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 205.9225,
+    "end": 206.92249999999999,
+    "words": [
+      {
+        "text": "instruction",
+        "startMs": 205922.5,
+        "endMs": 206189.167,
+        "timestampMs": 247107,
+        "confidence": 1
+      },
+      {
+        "text": "manual.",
+        "startMs": 206255.833,
+        "endMs": 206922.5,
+        "timestampMs": 247507,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 207.1891666666667,
+    "end": 207.58916666666667,
+    "words": [
+      {
+        "text": "One",
+        "startMs": 207189.167,
+        "endMs": 207389.167,
+        "timestampMs": 248627,
+        "confidence": 1
+      },
+      {
+        "text": "wrong",
+        "startMs": 207455.833,
+        "endMs": 207589.167,
+        "timestampMs": 248947,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 207.65583333333336,
+    "end": 208.05583333333334,
+    "words": [
+      {
+        "text": "letter",
+        "startMs": 207655.833,
+        "endMs": 207922.5,
+        "timestampMs": 249187,
+        "confidence": 1
+      },
+      {
+        "text": "can",
+        "startMs": 207989.167,
+        "endMs": 208055.833,
+        "timestampMs": 249587,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 208.12250000000003,
+    "end": 208.38916666666668,
+    "words": [
+      {
+        "text": "cause",
+        "startMs": 208122.5,
+        "endMs": 208322.5,
+        "timestampMs": 249747,
+        "confidence": 1
+      },
+      {
+        "text": "a",
+        "startMs": 208355.833,
+        "endMs": 208389.167,
+        "timestampMs": 250027,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 208.45583333333335,
+    "end": 208.9225,
+    "words": [
+      {
+        "text": "disease",
+        "startMs": 208455.833,
+        "endMs": 208789.167,
+        "timestampMs": 250147,
+        "confidence": 1
+      },
+      {
+        "text": "you",
+        "startMs": 208855.833,
+        "endMs": 208922.5,
+        "timestampMs": 250627,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 208.98916666666668,
+    "end": 209.45583333333335,
+    "words": [
+      {
+        "text": "carry",
+        "startMs": 208989.167,
+        "endMs": 209255.833,
+        "timestampMs": 250787,
+        "confidence": 1
+      },
+      {
+        "text": "your",
+        "startMs": 209355.833,
+        "endMs": 209455.833,
+        "timestampMs": 251227,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 209.5225,
+    "end": 210.5225,
+    "words": [
+      {
+        "text": "whole",
+        "startMs": 209522.5,
+        "endMs": 209789.167,
+        "timestampMs": 251427,
+        "confidence": 1
+      },
+      {
+        "text": "life.",
+        "startMs": 209855.833,
+        "endMs": 210522.5,
+        "timestampMs": 251827,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 210.7891666666667,
+    "end": 210.9225,
+    "words": [
+      {
+        "text": "In",
+        "startMs": 210789.167,
+        "endMs": 210922.5,
+        "timestampMs": 252947,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 211.05583333333334,
+    "end": 212.1891666666667,
+    "words": [
+      {
+        "text": "2012,",
+        "startMs": 211055.833,
+        "endMs": 211855.833,
+        "timestampMs": 253267,
+        "confidence": 1
+      },
+      {
+        "text": "Jennifer",
+        "startMs": 211922.5,
+        "endMs": 212189.167,
+        "timestampMs": 254307,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 212.25583333333333,
+    "end": 213.3225,
+    "words": [
+      {
+        "text": "Doudna,",
+        "startMs": 212255.833,
+        "endMs": 212922.5,
+        "timestampMs": 254707,
+        "confidence": 1
+      },
+      {
+        "text": "Emmanuelle",
+        "startMs": 212989.167,
+        "endMs": 213322.5,
+        "timestampMs": 255587,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 213.38916666666668,
+    "end": 214.25583333333336,
+    "words": [
+      {
+        "text": "Charpentier",
+        "startMs": 213389.167,
+        "endMs": 214055.833,
+        "timestampMs": 256067,
+        "confidence": 1
+      },
+      {
+        "text": "and",
+        "startMs": 214122.5,
+        "endMs": 214255.833,
+        "timestampMs": 256947,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 214.32250000000002,
+    "end": 214.85583333333335,
+    "words": [
+      {
+        "text": "their",
+        "startMs": 214322.5,
+        "endMs": 214389.167,
+        "timestampMs": 257187,
+        "confidence": 1
+      },
+      {
+        "text": "colleagues",
+        "startMs": 214455.833,
+        "endMs": 214855.833,
+        "timestampMs": 257347,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 215.1225,
+    "end": 215.38916666666665,
+    "words": [
+      {
+        "text": "turned",
+        "startMs": 215122.5,
+        "endMs": 215322.5,
+        "timestampMs": 258147,
+        "confidence": 1
+      },
+      {
+        "text": "a",
+        "startMs": 215355.833,
+        "endMs": 215389.167,
+        "timestampMs": 258427,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 215.4225,
+    "end": 216.3225,
+    "words": [
+      {
+        "text": "bacterial",
+        "startMs": 215422.5,
+        "endMs": 215922.5,
+        "timestampMs": 258507,
+        "confidence": 1
+      },
+      {
+        "text": "defence",
+        "startMs": 215989.167,
+        "endMs": 216322.5,
+        "timestampMs": 259187,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 216.5225,
+    "end": 216.98916666666668,
+    "words": [
+      {
+        "text": "system",
+        "startMs": 216522.5,
+        "endMs": 216722.5,
+        "timestampMs": 259827,
+        "confidence": 1
+      },
+      {
+        "text": "into",
+        "startMs": 216789.167,
+        "endMs": 216989.167,
+        "timestampMs": 260147,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 217.05583333333334,
+    "end": 217.12250000000003,
+    "words": [
+      {
+        "text": "a",
+        "startMs": 217055.833,
+        "endMs": 217122.5,
+        "timestampMs": 260467,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 217.3225,
+    "end": 217.78916666666666,
+    "words": [
+      {
+        "text": "programmable",
+        "startMs": 217322.5,
+        "endMs": 217789.167,
+        "timestampMs": 260787,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 217.9225,
+    "end": 218.65583333333333,
+    "words": [
+      {
+        "text": "DNA-cutting",
+        "startMs": 217922.5,
+        "endMs": 218655.833,
+        "timestampMs": 261507,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 218.7891666666667,
+    "end": 219.25583333333336,
+    "words": [
+      {
+        "text": "tool.",
+        "startMs": 218789.167,
+        "endMs": 219255.833,
+        "timestampMs": 262547,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 219.52250000000004,
+    "end": 219.9891666666667,
+    "words": [
+      {
+        "text": "A",
+        "startMs": 219522.5,
+        "endMs": 219589.167,
+        "timestampMs": 263427,
+        "confidence": 1
+      },
+      {
+        "text": "guide",
+        "startMs": 219655.833,
+        "endMs": 219989.167,
+        "timestampMs": 263587,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 220.05583333333334,
+    "end": 220.35583333333335,
+    "words": [
+      {
+        "text": "finds",
+        "startMs": 220055.833,
+        "endMs": 220289.167,
+        "timestampMs": 264067,
+        "confidence": 1
+      },
+      {
+        "text": "a",
+        "startMs": 220322.5,
+        "endMs": 220355.833,
+        "timestampMs": 264387,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 220.38916666666665,
+    "end": 221.25583333333336,
+    "words": [
+      {
+        "text": "matching",
+        "startMs": 220389.167,
+        "endMs": 220655.833,
+        "timestampMs": 264467,
+        "confidence": 1
+      },
+      {
+        "text": "sequence.",
+        "startMs": 220722.5,
+        "endMs": 221255.833,
+        "timestampMs": 264867,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 221.58916666666667,
+    "end": 222.05583333333334,
+    "words": [
+      {
+        "text": "Cas9",
+        "startMs": 221589.167,
+        "endMs": 222055.833,
+        "timestampMs": 265907,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 222.1891666666667,
+    "end": 222.5891666666667,
+    "words": [
+      {
+        "text": "cuts.",
+        "startMs": 222189.167,
+        "endMs": 222589.167,
+        "timestampMs": 266627,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 222.85583333333335,
+    "end": 223.25583333333333,
+    "words": [
+      {
+        "text": "The",
+        "startMs": 222855.833,
+        "endMs": 222922.5,
+        "timestampMs": 267427,
+        "confidence": 1
+      },
+      {
+        "text": "cell",
+        "startMs": 222989.167,
+        "endMs": 223255.833,
+        "timestampMs": 267587,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 223.38916666666668,
+    "end": 223.98916666666665,
+    "words": [
+      {
+        "text": "repairs.",
+        "startMs": 223389.167,
+        "endMs": 223989.167,
+        "timestampMs": 268067,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 224.38916666666668,
+    "end": 224.65583333333333,
+    "words": [
+      {
+        "text": "They",
+        "startMs": 224389.167,
+        "endMs": 224455.833,
+        "timestampMs": 269267,
+        "confidence": 1
+      },
+      {
+        "text": "won",
+        "startMs": 224522.5,
+        "endMs": 224655.833,
+        "timestampMs": 269427,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 224.7225,
+    "end": 225.1225,
+    "words": [
+      {
+        "text": "the",
+        "startMs": 224722.5,
+        "endMs": 224789.167,
+        "timestampMs": 269667,
+        "confidence": 1
+      },
+      {
+        "text": "Nobel",
+        "startMs": 224855.833,
+        "endMs": 225122.5,
+        "timestampMs": 269827,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 225.25583333333336,
+    "end": 225.65583333333333,
+    "words": [
+      {
+        "text": "Prize",
+        "startMs": 225255.833,
+        "endMs": 225522.5,
+        "timestampMs": 270307,
+        "confidence": 1
+      },
+      {
+        "text": "in",
+        "startMs": 225589.167,
+        "endMs": 225655.833,
+        "timestampMs": 270707,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 225.72250000000003,
+    "end": 226.9225,
+    "words": [
+      {
+        "text": "2020.",
+        "startMs": 225722.5,
+        "endMs": 226922.5,
+        "timestampMs": 270867,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 226.98916666666668,
+    "end": 228.18916666666667,
+    "words": [
+      {
+        "text": "In",
+        "startMs": 226989.167,
+        "endMs": 227055.833,
+        "timestampMs": 272387,
+        "confidence": 1
+      },
+      {
+        "text": "2023,",
+        "startMs": 227155.833,
+        "endMs": 228189.167,
+        "timestampMs": 272587,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 228.25583333333333,
+    "end": 228.5891666666667,
+    "words": [
+      {
+        "text": "the",
+        "startMs": 228255.833,
+        "endMs": 228322.5,
+        "timestampMs": 273907,
+        "confidence": 1
+      },
+      {
+        "text": "first",
+        "startMs": 228389.167,
+        "endMs": 228589.167,
+        "timestampMs": 274067,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 228.7225,
+    "end": 229.38916666666668,
+    "words": [
+      {
+        "text": "CRISPR",
+        "startMs": 228722.5,
+        "endMs": 229055.833,
+        "timestampMs": 274467,
+        "confidence": 1
+      },
+      {
+        "text": "treatment",
+        "startMs": 229089.167,
+        "endMs": 229389.167,
+        "timestampMs": 274907,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 229.45583333333332,
+    "end": 229.52250000000004,
+    "words": [
+      {
+        "text": "was",
+        "startMs": 229455.833,
+        "endMs": 229522.5,
+        "timestampMs": 275347,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 229.75583333333333,
+    "end": 230.18916666666667,
+    "words": [
+      {
+        "text": "approved,",
+        "startMs": 229755.833,
+        "endMs": 230122.5,
+        "timestampMs": 275707,
+        "confidence": 1
+      },
+      {
+        "text": "for",
+        "startMs": 230155.833,
+        "endMs": 230189.167,
+        "timestampMs": 276187,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 230.25583333333336,
+    "end": 230.65583333333333,
+    "words": [
+      {
+        "text": "sickle",
+        "startMs": 230255.833,
+        "endMs": 230455.833,
+        "timestampMs": 276307,
+        "confidence": 1
+      },
+      {
+        "text": "cell",
+        "startMs": 230522.5,
+        "endMs": 230655.833,
+        "timestampMs": 276627,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 230.72250000000003,
+    "end": 231.1891666666667,
+    "words": [
+      {
+        "text": "disease.",
+        "startMs": 230722.5,
+        "endMs": 231189.167,
+        "timestampMs": 276867,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 231.5225,
+    "end": 231.98916666666668,
+    "words": [
+      {
+        "text": "It",
+        "startMs": 231522.5,
+        "endMs": 231655.833,
+        "timestampMs": 277827,
+        "confidence": 1
+      },
+      {
+        "text": "edits",
+        "startMs": 231722.5,
+        "endMs": 231989.167,
+        "timestampMs": 278067,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 232.05583333333334,
+    "end": 232.5225,
+    "words": [
+      {
+        "text": "blood",
+        "startMs": 232055.833,
+        "endMs": 232255.833,
+        "timestampMs": 278467,
+        "confidence": 1
+      },
+      {
+        "text": "stem",
+        "startMs": 232322.5,
+        "endMs": 232522.5,
+        "timestampMs": 278787,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 232.5891666666667,
+    "end": 232.98916666666668,
+    "words": [
+      {
+        "text": "cells",
+        "startMs": 232589.167,
+        "endMs": 232855.833,
+        "timestampMs": 279107,
+        "confidence": 1
+      },
+      {
+        "text": "to",
+        "startMs": 232922.5,
+        "endMs": 232989.167,
+        "timestampMs": 279507,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 233.12250000000003,
+    "end": 233.32250000000002,
+    "words": [
+      {
+        "text": "boost",
+        "startMs": 233122.5,
+        "endMs": 233322.5,
+        "timestampMs": 279747,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 233.45583333333335,
+    "end": 234.65583333333333,
+    "words": [
+      {
+        "text": "fetal",
+        "startMs": 233455.833,
+        "endMs": 233722.5,
+        "timestampMs": 280147,
+        "confidence": 1
+      },
+      {
+        "text": "haemoglobin,",
+        "startMs": 233755.833,
+        "endMs": 234655.833,
+        "timestampMs": 280507,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 234.75583333333333,
+    "end": 234.9891666666667,
+    "words": [
+      {
+        "text": "helping",
+        "startMs": 234755.833,
+        "endMs": 234989.167,
+        "timestampMs": 281707,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 235.15583333333336,
+    "end": 235.72250000000003,
+    "words": [
+      {
+        "text": "prevent",
+        "startMs": 235155.833,
+        "endMs": 235322.5,
+        "timestampMs": 282187,
+        "confidence": 1
+      },
+      {
+        "text": "severe",
+        "startMs": 235422.5,
+        "endMs": 235722.5,
+        "timestampMs": 282507,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 235.7891666666667,
+    "end": 236.45583333333335,
+    "words": [
+      {
+        "text": "pain",
+        "startMs": 235789.167,
+        "endMs": 235989.167,
+        "timestampMs": 282947,
+        "confidence": 1
+      },
+      {
+        "text": "crises",
+        "startMs": 236055.833,
+        "endMs": 236455.833,
+        "timestampMs": 283267,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 236.5225,
+    "end": 236.9225,
+    "words": [
+      {
+        "text": "in",
+        "startMs": 236522.5,
+        "endMs": 236722.5,
+        "timestampMs": 283827,
+        "confidence": 1
+      },
+      {
+        "text": "many",
+        "startMs": 236822.5,
+        "endMs": 236922.5,
+        "timestampMs": 284187,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 236.98916666666668,
+    "end": 237.5225,
+    "words": [
+      {
+        "text": "patients.",
+        "startMs": 236989.167,
+        "endMs": 237522.5,
+        "timestampMs": 284387,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 237.9225,
+    "end": 238.08916666666667,
+    "words": [
+      {
+        "text": "It's",
+        "startMs": 237922.5,
+        "endMs": 238022.5,
+        "timestampMs": 285507,
+        "confidence": 1
+      },
+      {
+        "text": "a",
+        "startMs": 238055.833,
+        "endMs": 238089.167,
+        "timestampMs": 285667,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 238.12250000000003,
+    "end": 239.32250000000002,
+    "words": [
+      {
+        "text": "demanding",
+        "startMs": 238122.5,
+        "endMs": 238589.167,
+        "timestampMs": 285747,
+        "confidence": 1
+      },
+      {
+        "text": "treatment,",
+        "startMs": 238655.833,
+        "endMs": 239322.5,
+        "timestampMs": 286387,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 239.38916666666668,
+    "end": 239.58916666666667,
+    "words": [
+      {
+        "text": "not",
+        "startMs": 239389.167,
+        "endMs": 239522.5,
+        "timestampMs": 287267,
+        "confidence": 1
+      },
+      {
+        "text": "an",
+        "startMs": 239555.833,
+        "endMs": 239589.167,
+        "timestampMs": 287467,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 239.65583333333333,
+    "end": 240.72250000000003,
+    "words": [
+      {
+        "text": "instant",
+        "startMs": 239655.833,
+        "endMs": 239989.167,
+        "timestampMs": 287587,
+        "confidence": 1
+      },
+      {
+        "text": "fix,",
+        "startMs": 240055.833,
+        "endMs": 240722.5,
+        "timestampMs": 288067,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 240.7891666666667,
+    "end": 241.1225,
+    "words": [
+      {
+        "text": "and",
+        "startMs": 240789.167,
+        "endMs": 240855.833,
+        "timestampMs": 288947,
+        "confidence": 1
+      },
+      {
+        "text": "these",
+        "startMs": 240922.5,
+        "endMs": 241122.5,
+        "timestampMs": 289107,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 241.1891666666667,
+    "end": 241.45583333333335,
+    "words": [
+      {
+        "text": "edits",
+        "startMs": 241189.167,
+        "endMs": 241455.833,
+        "timestampMs": 289427,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 241.58916666666667,
+    "end": 242.3225,
+    "words": [
+      {
+        "text": "aren't",
+        "startMs": 241589.167,
+        "endMs": 241789.167,
+        "timestampMs": 289907,
+        "confidence": 1
+      },
+      {
+        "text": "inherited",
+        "startMs": 241855.833,
+        "endMs": 242322.5,
+        "timestampMs": 290227,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 242.38916666666668,
+    "end": 242.5891666666667,
+    "words": [
+      {
+        "text": "by",
+        "startMs": 242389.167,
+        "endMs": 242455.833,
+        "timestampMs": 290867,
+        "confidence": 1
+      },
+      {
+        "text": "your",
+        "startMs": 242522.5,
+        "endMs": 242589.167,
+        "timestampMs": 291027,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 242.65583333333336,
+    "end": 243.2891666666667,
+    "words": [
+      {
+        "text": "children.",
+        "startMs": 242655.833,
+        "endMs": 243289.167,
+        "timestampMs": 291187,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 243.52249999999998,
+    "end": 243.9225,
+    "words": [
+      {
+        "text": "It",
+        "startMs": 243522.5,
+        "endMs": 243589.167,
+        "timestampMs": 292227,
+        "confidence": 1
+      },
+      {
+        "text": "hasn't",
+        "startMs": 243655.833,
+        "endMs": 243922.5,
+        "timestampMs": 292387,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 243.95583333333335,
+    "end": 244.65583333333333,
+    "words": [
+      {
+        "text": "touched",
+        "startMs": 243955.833,
+        "endMs": 244189.167,
+        "timestampMs": 292747,
+        "confidence": 1
+      },
+      {
+        "text": "everyone's",
+        "startMs": 244255.833,
+        "endMs": 244655.833,
+        "timestampMs": 293107,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 244.7225,
+    "end": 244.92249999999999,
+    "words": [
+      {
+        "text": "life",
+        "startMs": 244722.5,
+        "endMs": 244922.5,
+        "timestampMs": 293667,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 245.05583333333334,
+    "end": 245.25583333333336,
+    "words": [
+      {
+        "text": "yet.",
+        "startMs": 245055.833,
+        "endMs": 245255.833,
+        "timestampMs": 294067,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 245.65583333333333,
+    "end": 245.85583333333332,
+    "words": [
+      {
+        "text": "But",
+        "startMs": 245655.833,
+        "endMs": 245855.833,
+        "timestampMs": 294787,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 245.98916666666668,
+    "end": 246.38916666666665,
+    "words": [
+      {
+        "text": "it",
+        "startMs": 245989.167,
+        "endMs": 246122.5,
+        "timestampMs": 295187,
+        "confidence": 1
+      },
+      {
+        "text": "could",
+        "startMs": 246189.167,
+        "endMs": 246389.167,
+        "timestampMs": 295427,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 246.45583333333335,
+    "end": 246.72250000000003,
+    "words": [
+      {
+        "text": "change",
+        "startMs": 246455.833,
+        "endMs": 246722.5,
+        "timestampMs": 295747,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 246.85583333333332,
+    "end": 247.45583333333335,
+    "words": [
+      {
+        "text": "which",
+        "startMs": 246855.833,
+        "endMs": 246989.167,
+        "timestampMs": 296227,
+        "confidence": 1
+      },
+      {
+        "text": "diseases",
+        "startMs": 247055.833,
+        "endMs": 247455.833,
+        "timestampMs": 296467,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 247.5225,
+    "end": 247.78916666666666,
+    "words": [
+      {
+        "text": "we",
+        "startMs": 247522.5,
+        "endMs": 247589.167,
+        "timestampMs": 297027,
+        "confidence": 1
+      },
+      {
+        "text": "can",
+        "startMs": 247655.833,
+        "endMs": 247789.167,
+        "timestampMs": 297187,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 247.85583333333335,
+    "end": 248.5891666666667,
+    "words": [
+      {
+        "text": "treat.",
+        "startMs": 247855.833,
+        "endMs": 248589.167,
+        "timestampMs": 297427,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 248.65583333333333,
+    "end": 248.7225,
+    "words": [
+      {
+        "text": "And",
+        "startMs": 248655.833,
+        "endMs": 248722.5,
+        "timestampMs": 298387,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 248.85583333333335,
+    "end": 249.52250000000004,
+    "words": [
+      {
+        "text": "one",
+        "startMs": 248855.833,
+        "endMs": 248989.167,
+        "timestampMs": 298627,
+        "confidence": 1
+      },
+      {
+        "text": "invention",
+        "startMs": 249055.833,
+        "endMs": 249522.5,
+        "timestampMs": 298867,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 249.58916666666667,
+    "end": 249.7891666666667,
+    "words": [
+      {
+        "text": "put",
+        "startMs": 249589.167,
+        "endMs": 249789.167,
+        "timestampMs": 299507,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 249.9891666666667,
+    "end": 250.65583333333333,
+    "words": [
+      {
+        "text": "almost",
+        "startMs": 249989.167,
+        "endMs": 250189.167,
+        "timestampMs": 299987,
+        "confidence": 1
+      },
+      {
+        "text": "everything",
+        "startMs": 250255.833,
+        "endMs": 250655.833,
+        "timestampMs": 300307,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 250.72250000000003,
+    "end": 250.98916666666668,
+    "words": [
+      {
+        "text": "else",
+        "startMs": 250722.5,
+        "endMs": 250855.833,
+        "timestampMs": 300867,
+        "confidence": 1
+      },
+      {
+        "text": "on",
+        "startMs": 250922.5,
+        "endMs": 250989.167,
+        "timestampMs": 301107,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 251.0891666666667,
+    "end": 251.5225,
+    "words": [
+      {
+        "text": "this",
+        "startMs": 251089.167,
+        "endMs": 251189.167,
+        "timestampMs": 301307,
+        "confidence": 1
+      },
+      {
+        "text": "list",
+        "startMs": 251255.833,
+        "endMs": 251522.5,
+        "timestampMs": 301507,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 251.58916666666667,
+    "end": 251.85583333333332,
+    "words": [
+      {
+        "text": "in",
+        "startMs": 251589.167,
+        "endMs": 251655.833,
+        "timestampMs": 301907,
+        "confidence": 1
+      },
+      {
+        "text": "your",
+        "startMs": 251755.833,
+        "endMs": 251855.833,
+        "timestampMs": 302107,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 252.02250000000004,
+    "end": 252.38916666666668,
+    "words": [
+      {
+        "text": "hand…",
+        "startMs": 252022.5,
+        "endMs": 252389.167,
+        "timestampMs": 302427,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 252.61083333333332,
+    "end": 252.9441666666667,
+    "words": [
+      {
+        "text": "January",
+        "startMs": 252610.833,
+        "endMs": 252944.167,
+        "timestampMs": 303133,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 253.0775,
+    "end": 254.94416666666666,
+    "words": [
+      {
+        "text": "9,",
+        "startMs": 253077.5,
+        "endMs": 253544.167,
+        "timestampMs": 303693,
+        "confidence": 1
+      },
+      {
+        "text": "2007.",
+        "startMs": 253610.833,
+        "endMs": 254944.167,
+        "timestampMs": 304333,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 255.07750000000001,
+    "end": 255.54416666666668,
+    "words": [
+      {
+        "text": "Steve",
+        "startMs": 255077.5,
+        "endMs": 255210.833,
+        "timestampMs": 306093,
+        "confidence": 1
+      },
+      {
+        "text": "Jobs",
+        "startMs": 255277.5,
+        "endMs": 255544.167,
+        "timestampMs": 306333,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 255.6775,
+    "end": 256.0108333333334,
+    "words": [
+      {
+        "text": "says",
+        "startMs": 255677.5,
+        "endMs": 255810.833,
+        "timestampMs": 306813,
+        "confidence": 1
+      },
+      {
+        "text": "he's",
+        "startMs": 255844.167,
+        "endMs": 256010.833,
+        "timestampMs": 307013,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 256.14416666666665,
+    "end": 256.6775,
+    "words": [
+      {
+        "text": "launching",
+        "startMs": 256144.167,
+        "endMs": 256477.5,
+        "timestampMs": 307373,
+        "confidence": 1
+      },
+      {
+        "text": "three",
+        "startMs": 256544.167,
+        "endMs": 256677.5,
+        "timestampMs": 307853,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 256.81083333333333,
+    "end": 257.61083333333335,
+    "words": [
+      {
+        "text": "things:",
+        "startMs": 256810.833,
+        "endMs": 257477.5,
+        "timestampMs": 308173,
+        "confidence": 1
+      },
+      {
+        "text": "an",
+        "startMs": 257544.167,
+        "endMs": 257610.833,
+        "timestampMs": 309053,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 257.6775,
+    "end": 258.41083333333336,
+    "words": [
+      {
+        "text": "iPod,",
+        "startMs": 257677.5,
+        "endMs": 258344.167,
+        "timestampMs": 309213,
+        "confidence": 1
+      },
+      {
+        "text": "a",
+        "startMs": 258377.5,
+        "endMs": 258410.833,
+        "timestampMs": 310053,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 258.5441666666667,
+    "end": 258.87750000000005,
+    "words": [
+      {
+        "text": "phone",
+        "startMs": 258544.167,
+        "endMs": 258877.5,
+        "timestampMs": 310253,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 259.0775,
+    "end": 259.4775,
+    "words": [
+      {
+        "text": "and",
+        "startMs": 259077.5,
+        "endMs": 259277.5,
+        "timestampMs": 310893,
+        "confidence": 1
+      },
+      {
+        "text": "an",
+        "startMs": 259344.167,
+        "endMs": 259477.5,
+        "timestampMs": 311213,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 259.5441666666667,
+    "end": 261.0108333333334,
+    "words": [
+      {
+        "text": "internet",
+        "startMs": 259544.167,
+        "endMs": 259877.5,
+        "timestampMs": 311453,
+        "confidence": 1
+      },
+      {
+        "text": "communicator.",
+        "startMs": 259944.167,
+        "endMs": 261010.833,
+        "timestampMs": 311933,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 261.14416666666665,
+    "end": 261.4775,
+    "words": [
+      {
+        "text": "Then",
+        "startMs": 261144.167,
+        "endMs": 261277.5,
+        "timestampMs": 313373,
+        "confidence": 1
+      },
+      {
+        "text": "he",
+        "startMs": 261344.167,
+        "endMs": 261477.5,
+        "timestampMs": 313613,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 261.5775,
+    "end": 262.21083333333337,
+    "words": [
+      {
+        "text": "reveals",
+        "startMs": 261577.5,
+        "endMs": 261877.5,
+        "timestampMs": 313893,
+        "confidence": 1
+      },
+      {
+        "text": "it's",
+        "startMs": 261944.167,
+        "endMs": 262210.833,
+        "timestampMs": 314333,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 262.27750000000003,
+    "end": 263.27750000000003,
+    "words": [
+      {
+        "text": "one",
+        "startMs": 262277.5,
+        "endMs": 262410.833,
+        "timestampMs": 314733,
+        "confidence": 1
+      },
+      {
+        "text": "device.",
+        "startMs": 262477.5,
+        "endMs": 263277.5,
+        "timestampMs": 314973,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 263.34416666666664,
+    "end": 264.0775,
+    "words": [
+      {
+        "text": "A",
+        "startMs": 263344.167,
+        "endMs": 263410.833,
+        "timestampMs": 316013,
+        "confidence": 1
+      },
+      {
+        "text": "camera,",
+        "startMs": 263477.5,
+        "endMs": 264077.5,
+        "timestampMs": 316173,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 264.1441666666667,
+    "end": 265.41083333333336,
+    "words": [
+      {
+        "text": "music,",
+        "startMs": 264144.167,
+        "endMs": 264744.167,
+        "timestampMs": 316973,
+        "confidence": 1
+      },
+      {
+        "text": "maps,",
+        "startMs": 264810.833,
+        "endMs": 265410.833,
+        "timestampMs": 317773,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 265.4775,
+    "end": 266.41083333333336,
+    "words": [
+      {
+        "text": "the",
+        "startMs": 265477.5,
+        "endMs": 265544.167,
+        "timestampMs": 318573,
+        "confidence": 1
+      },
+      {
+        "text": "internet.",
+        "startMs": 265610.833,
+        "endMs": 266410.833,
+        "timestampMs": 318733,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 266.71083333333337,
+    "end": 267.27750000000003,
+    "words": [
+      {
+        "text": "Everything",
+        "startMs": 266710.833,
+        "endMs": 267010.833,
+        "timestampMs": 320053,
+        "confidence": 1
+      },
+      {
+        "text": "in",
+        "startMs": 267077.5,
+        "endMs": 267277.5,
+        "timestampMs": 320493,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 267.3775,
+    "end": 267.6775,
+    "words": [
+      {
+        "text": "one",
+        "startMs": 267377.5,
+        "endMs": 267477.5,
+        "timestampMs": 320853,
+        "confidence": 1
+      },
+      {
+        "text": "piece",
+        "startMs": 267544.167,
+        "endMs": 267677.5,
+        "timestampMs": 321053,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 267.7441666666667,
+    "end": 268.6775,
+    "words": [
+      {
+        "text": "of",
+        "startMs": 267744.167,
+        "endMs": 267810.833,
+        "timestampMs": 321293,
+        "confidence": 1
+      },
+      {
+        "text": "glass.",
+        "startMs": 267877.5,
+        "endMs": 268677.5,
+        "timestampMs": 321453,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 268.7441666666667,
+    "end": 269.0775,
+    "words": [
+      {
+        "text": "The",
+        "startMs": 268744.167,
+        "endMs": 268810.833,
+        "timestampMs": 322493,
+        "confidence": 1
+      },
+      {
+        "text": "first",
+        "startMs": 268877.5,
+        "endMs": 269077.5,
+        "timestampMs": 322653,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 269.1441666666667,
+    "end": 269.7441666666667,
+    "words": [
+      {
+        "text": "iPhone",
+        "startMs": 269144.167,
+        "endMs": 269544.167,
+        "timestampMs": 322973,
+        "confidence": 1
+      },
+      {
+        "text": "couldn't",
+        "startMs": 269610.833,
+        "endMs": 269744.167,
+        "timestampMs": 323533,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 269.8775,
+    "end": 270.0108333333333,
+    "words": [
+      {
+        "text": "even",
+        "startMs": 269877.5,
+        "endMs": 270010.833,
+        "timestampMs": 323853,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 270.1441666666667,
+    "end": 270.41083333333336,
+    "words": [
+      {
+        "text": "copy",
+        "startMs": 270144.167,
+        "endMs": 270277.5,
+        "timestampMs": 324173,
+        "confidence": 1
+      },
+      {
+        "text": "and",
+        "startMs": 270344.167,
+        "endMs": 270410.833,
+        "timestampMs": 324413,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 270.61083333333335,
+    "end": 271.07750000000004,
+    "words": [
+      {
+        "text": "paste.",
+        "startMs": 270610.833,
+        "endMs": 271077.5,
+        "timestampMs": 324733,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 271.11083333333335,
+    "end": 271.27750000000003,
+    "words": [
+      {
+        "text": "And",
+        "startMs": 271110.833,
+        "endMs": 271144.167,
+        "timestampMs": 325333,
+        "confidence": 1
+      },
+      {
+        "text": "it",
+        "startMs": 271210.833,
+        "endMs": 271277.5,
+        "timestampMs": 325453,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 271.37750000000005,
+    "end": 271.7441666666667,
+    "words": [
+      {
+        "text": "had",
+        "startMs": 271377.5,
+        "endMs": 271477.5,
+        "timestampMs": 325653,
+        "confidence": 1
+      },
+      {
+        "text": "no",
+        "startMs": 271544.167,
+        "endMs": 271744.167,
+        "timestampMs": 325853,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 271.81083333333333,
+    "end": 272.4775,
+    "words": [
+      {
+        "text": "App",
+        "startMs": 271810.833,
+        "endMs": 271877.5,
+        "timestampMs": 326173,
+        "confidence": 1
+      },
+      {
+        "text": "Store.",
+        "startMs": 271944.167,
+        "endMs": 272477.5,
+        "timestampMs": 326333,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 272.57750000000004,
+    "end": 272.8775,
+    "words": [
+      {
+        "text": "That",
+        "startMs": 272577.5,
+        "endMs": 272677.5,
+        "timestampMs": 327093,
+        "confidence": 1
+      },
+      {
+        "text": "came",
+        "startMs": 272777.5,
+        "endMs": 272877.5,
+        "timestampMs": 327333,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 272.9216666666667,
+    "end": 273.1441666666667,
+    "words": [
+      {
+        "text": "a",
+        "startMs": 272921.667,
+        "endMs": 272966.667,
+        "timestampMs": 327506,
+        "confidence": 1
+      },
+      {
+        "text": "year",
+        "startMs": 273010.833,
+        "endMs": 273144.167,
+        "timestampMs": 327613,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 273.31083333333333,
+    "end": 273.94416666666666,
+    "words": [
+      {
+        "text": "later.",
+        "startMs": 273310.833,
+        "endMs": 273944.167,
+        "timestampMs": 327973,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 274.11083333333335,
+    "end": 274.94416666666666,
+    "words": [
+      {
+        "text": "Alongside",
+        "startMs": 274110.833,
+        "endMs": 274477.5,
+        "timestampMs": 328933,
+        "confidence": 1
+      },
+      {
+        "text": "Android",
+        "startMs": 274544.167,
+        "endMs": 274944.167,
+        "timestampMs": 329453,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 275.0108333333333,
+    "end": 275.27750000000003,
+    "words": [
+      {
+        "text": "and",
+        "startMs": 275010.833,
+        "endMs": 275077.5,
+        "timestampMs": 330013,
+        "confidence": 1
+      },
+      {
+        "text": "other",
+        "startMs": 275144.167,
+        "endMs": 275277.5,
+        "timestampMs": 330173,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 275.3441666666667,
+    "end": 276.2108333333333,
+    "words": [
+      {
+        "text": "smartphones,",
+        "startMs": 275344.167,
+        "endMs": 276077.5,
+        "timestampMs": 330413,
+        "confidence": 1
+      },
+      {
+        "text": "it",
+        "startMs": 276144.167,
+        "endMs": 276210.833,
+        "timestampMs": 331373,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 276.31083333333333,
+    "end": 277.14416666666665,
+    "words": [
+      {
+        "text": "helped",
+        "startMs": 276310.833,
+        "endMs": 276544.167,
+        "timestampMs": 331573,
+        "confidence": 1
+      },
+      {
+        "text": "Uber,",
+        "startMs": 276610.833,
+        "endMs": 277144.167,
+        "timestampMs": 331933,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 277.3108333333334,
+    "end": 278.0775,
+    "words": [
+      {
+        "text": "Maps,",
+        "startMs": 277310.833,
+        "endMs": 277677.5,
+        "timestampMs": 332773,
+        "confidence": 1
+      },
+      {
+        "text": "YouTube",
+        "startMs": 277744.167,
+        "endMs": 278077.5,
+        "timestampMs": 333293,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 278.21083333333337,
+    "end": 278.87750000000005,
+    "words": [
+      {
+        "text": "and",
+        "startMs": 278210.833,
+        "endMs": 278410.833,
+        "timestampMs": 333853,
+        "confidence": 1
+      },
+      {
+        "text": "TikTok",
+        "startMs": 278477.5,
+        "endMs": 278877.5,
+        "timestampMs": 334173,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 278.94416666666666,
+    "end": 279.5441666666667,
+    "words": [
+      {
+        "text": "become",
+        "startMs": 278944.167,
+        "endMs": 279210.833,
+        "timestampMs": 334733,
+        "confidence": 1
+      },
+      {
+        "text": "daily",
+        "startMs": 279277.5,
+        "endMs": 279544.167,
+        "timestampMs": 335133,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 279.64416666666665,
+    "end": 280.3441666666667,
+    "words": [
+      {
+        "text": "habits.",
+        "startMs": 279644.167,
+        "endMs": 280344.167,
+        "timestampMs": 335573,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 280.41083333333336,
+    "end": 280.81083333333333,
+    "words": [
+      {
+        "text": "You",
+        "startMs": 280410.833,
+        "endMs": 280477.5,
+        "timestampMs": 336493,
+        "confidence": 1
+      },
+      {
+        "text": "probably",
+        "startMs": 280544.167,
+        "endMs": 280810.833,
+        "timestampMs": 336653,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 280.8775,
+    "end": 281.2108333333333,
+    "words": [
+      {
+        "text": "checked",
+        "startMs": 280877.5,
+        "endMs": 281077.5,
+        "timestampMs": 337053,
+        "confidence": 1
+      },
+      {
+        "text": "a",
+        "startMs": 281144.167,
+        "endMs": 281210.833,
+        "timestampMs": 337373,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 281.31083333333333,
+    "end": 281.6775,
+    "words": [
+      {
+        "text": "phone",
+        "startMs": 281310.833,
+        "endMs": 281410.833,
+        "timestampMs": 337573,
+        "confidence": 1
+      },
+      {
+        "text": "before",
+        "startMs": 281477.5,
+        "endMs": 281677.5,
+        "timestampMs": 337773,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 281.71083333333337,
+    "end": 281.8775,
+    "words": [
+      {
+        "text": "you",
+        "startMs": 281710.833,
+        "endMs": 281744.167,
+        "timestampMs": 338053,
+        "confidence": 1
+      },
+      {
+        "text": "got",
+        "startMs": 281810.833,
+        "endMs": 281877.5,
+        "timestampMs": 338173,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 281.9441666666667,
+    "end": 282.21083333333337,
+    "words": [
+      {
+        "text": "out",
+        "startMs": 281944.167,
+        "endMs": 282010.833,
+        "timestampMs": 338333,
+        "confidence": 1
+      },
+      {
+        "text": "of",
+        "startMs": 282077.5,
+        "endMs": 282210.833,
+        "timestampMs": 338493,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 282.27750000000003,
+    "end": 282.5441666666667,
+    "words": [
+      {
+        "text": "bed",
+        "startMs": 282277.5,
+        "endMs": 282344.167,
+        "timestampMs": 338733,
+        "confidence": 1
+      },
+      {
+        "text": "this",
+        "startMs": 282410.833,
+        "endMs": 282544.167,
+        "timestampMs": 338893,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 282.61083333333335,
+    "end": 283.34416666666664,
+    "words": [
+      {
+        "text": "morning.",
+        "startMs": 282610.833,
+        "endMs": 283344.167,
+        "timestampMs": 339133,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 283.44416666666666,
+    "end": 283.5441666666667,
+    "words": [
+      {
+        "text": "So",
+        "startMs": 283444.167,
+        "endMs": 283544.167,
+        "timestampMs": 340133,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 283.81083333333333,
+    "end": 284.21083333333337,
+    "words": [
+      {
+        "text": "what",
+        "startMs": 283810.833,
+        "endMs": 283944.167,
+        "timestampMs": 340573,
+        "confidence": 1
+      },
+      {
+        "text": "could",
+        "startMs": 284010.833,
+        "endMs": 284210.833,
+        "timestampMs": 340813,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 284.2775,
+    "end": 284.6775,
+    "words": [
+      {
+        "text": "possibly",
+        "startMs": 284277.5,
+        "endMs": 284677.5,
+        "timestampMs": 341133,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 284.8108333333334,
+    "end": 285.1441666666667,
+    "words": [
+      {
+        "text": "beat",
+        "startMs": 284810.833,
+        "endMs": 285010.833,
+        "timestampMs": 341773,
+        "confidence": 1
+      },
+      {
+        "text": "the",
+        "startMs": 285077.5,
+        "endMs": 285144.167,
+        "timestampMs": 342093,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 285.2441666666667,
+    "end": 285.4775,
+    "words": [
+      {
+        "text": "thing",
+        "startMs": 285244.167,
+        "endMs": 285344.167,
+        "timestampMs": 342293,
+        "confidence": 1
+      },
+      {
+        "text": "that",
+        "startMs": 285410.833,
+        "endMs": 285477.5,
+        "timestampMs": 342493,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 285.5775,
+    "end": 285.81083333333333,
+    "words": [
+      {
+        "text": "runs",
+        "startMs": 285577.5,
+        "endMs": 285677.5,
+        "timestampMs": 342693,
+        "confidence": 1
+      },
+      {
+        "text": "your",
+        "startMs": 285744.167,
+        "endMs": 285810.833,
+        "timestampMs": 342893,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 285.8775,
+    "end": 286.6775,
+    "words": [
+      {
+        "text": "life?",
+        "startMs": 285877.5,
+        "endMs": 286677.5,
+        "timestampMs": 343053,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 286.7441666666667,
+    "end": 287.27750000000003,
+    "words": [
+      {
+        "text": "Something",
+        "startMs": 286744.167,
+        "endMs": 287144.167,
+        "timestampMs": 344093,
+        "confidence": 1
+      },
+      {
+        "text": "that",
+        "startMs": 287210.833,
+        "endMs": 287277.5,
+        "timestampMs": 344653,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 287.3441666666667,
+    "end": 287.8775,
+    "words": [
+      {
+        "text": "can",
+        "startMs": 287344.167,
+        "endMs": 287544.167,
+        "timestampMs": 344813,
+        "confidence": 1
+      },
+      {
+        "text": "answer",
+        "startMs": 287610.833,
+        "endMs": 287877.5,
+        "timestampMs": 345133,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 287.9441666666667,
+    "end": 288.41083333333336,
+    "words": [
+      {
+        "text": "back.",
+        "startMs": 287944.167,
+        "endMs": 288410.833,
+        "timestampMs": 345533,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 288.61083333333335,
+    "end": 289.0108333333333,
+    "words": [
+      {
+        "text": "November",
+        "startMs": 288610.833,
+        "endMs": 289010.833,
+        "timestampMs": 346333,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 289.21083333333337,
+    "end": 290.0108333333333,
+    "words": [
+      {
+        "text": "30,",
+        "startMs": 289210.833,
+        "endMs": 290010.833,
+        "timestampMs": 347053,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 290.1441666666667,
+    "end": 290.94416666666666,
+    "words": [
+      {
+        "text": "2022.",
+        "startMs": 290144.167,
+        "endMs": 290944.167,
+        "timestampMs": 348173,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 291.4775,
+    "end": 292.61083333333335,
+    "words": [
+      {
+        "text": "OpenAI",
+        "startMs": 291477.5,
+        "endMs": 292144.167,
+        "timestampMs": 349773,
+        "confidence": 1
+      },
+      {
+        "text": "releases",
+        "startMs": 292210.833,
+        "endMs": 292610.833,
+        "timestampMs": 350653,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 292.7441666666667,
+    "end": 294.0108333333333,
+    "words": [
+      {
+        "text": "ChatGPT,",
+        "startMs": 292744.167,
+        "endMs": 293877.5,
+        "timestampMs": 351293,
+        "confidence": 1
+      },
+      {
+        "text": "a",
+        "startMs": 293944.167,
+        "endMs": 294010.833,
+        "timestampMs": 352733,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 294.0775,
+    "end": 294.61083333333335,
+    "words": [
+      {
+        "text": "chatbot",
+        "startMs": 294077.5,
+        "endMs": 294477.5,
+        "timestampMs": 352893,
+        "confidence": 1
+      },
+      {
+        "text": "you",
+        "startMs": 294544.167,
+        "endMs": 294610.833,
+        "timestampMs": 353453,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 294.6775,
+    "end": 294.94416666666666,
+    "words": [
+      {
+        "text": "can",
+        "startMs": 294677.5,
+        "endMs": 294744.167,
+        "timestampMs": 353613,
+        "confidence": 1
+      },
+      {
+        "text": "just",
+        "startMs": 294844.167,
+        "endMs": 294944.167,
+        "timestampMs": 353813,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 295.07750000000004,
+    "end": 295.6441666666667,
+    "words": [
+      {
+        "text": "talk",
+        "startMs": 295077.5,
+        "endMs": 295210.833,
+        "timestampMs": 354093,
+        "confidence": 1
+      },
+      {
+        "text": "to.",
+        "startMs": 295310.833,
+        "endMs": 295644.167,
+        "timestampMs": 354373,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 295.8775,
+    "end": 295.94416666666666,
+    "words": [
+      {
+        "text": "A",
+        "startMs": 295877.5,
+        "endMs": 295944.167,
+        "timestampMs": 355053,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 296.14416666666665,
+    "end": 296.4775,
+    "words": [
+      {
+        "text": "million",
+        "startMs": 296144.167,
+        "endMs": 296477.5,
+        "timestampMs": 355373,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 296.61083333333335,
+    "end": 297.21083333333337,
+    "words": [
+      {
+        "text": "users",
+        "startMs": 296610.833,
+        "endMs": 296944.167,
+        "timestampMs": 355933,
+        "confidence": 1
+      },
+      {
+        "text": "in",
+        "startMs": 297010.833,
+        "endMs": 297210.833,
+        "timestampMs": 356413,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 297.27750000000003,
+    "end": 297.5441666666667,
+    "words": [
+      {
+        "text": "5",
+        "startMs": 297277.5,
+        "endMs": 297544.167,
+        "timestampMs": 356733,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 297.6775,
+    "end": 298.27750000000003,
+    "words": [
+      {
+        "text": "days.",
+        "startMs": 297677.5,
+        "endMs": 298277.5,
+        "timestampMs": 357213,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 298.4775,
+    "end": 299.4775,
+    "words": [
+      {
+        "text": "Analysts",
+        "startMs": 298477.5,
+        "endMs": 298877.5,
+        "timestampMs": 358173,
+        "confidence": 1
+      },
+      {
+        "text": "estimated",
+        "startMs": 298944.167,
+        "endMs": 299477.5,
+        "timestampMs": 358733,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 299.61083333333335,
+    "end": 300.4775,
+    "words": [
+      {
+        "text": "100",
+        "startMs": 299610.833,
+        "endMs": 299744.167,
+        "timestampMs": 359533,
+        "confidence": 1
+      },
+      {
+        "text": "million",
+        "startMs": 299810.833,
+        "endMs": 300477.5,
+        "timestampMs": 359773,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 300.61083333333335,
+    "end": 301.3441666666667,
+    "words": [
+      {
+        "text": "monthly",
+        "startMs": 300610.833,
+        "endMs": 300944.167,
+        "timestampMs": 360733,
+        "confidence": 1
+      },
+      {
+        "text": "users",
+        "startMs": 301010.833,
+        "endMs": 301344.167,
+        "timestampMs": 361213,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 301.41083333333336,
+    "end": 301.7441666666667,
+    "words": [
+      {
+        "text": "in",
+        "startMs": 301410.833,
+        "endMs": 301444.167,
+        "timestampMs": 361693,
+        "confidence": 1
+      },
+      {
+        "text": "about",
+        "startMs": 301477.5,
+        "endMs": 301744.167,
+        "timestampMs": 361773,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 301.81083333333333,
+    "end": 301.8775,
+    "words": [
+      {
+        "text": "2",
+        "startMs": 301810.833,
+        "endMs": 301877.5,
+        "timestampMs": 362173,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 302.0108333333334,
+    "end": 302.7441666666667,
+    "words": [
+      {
+        "text": "months,",
+        "startMs": 302010.833,
+        "endMs": 302610.833,
+        "timestampMs": 362413,
+        "confidence": 1
+      },
+      {
+        "text": "a",
+        "startMs": 302677.5,
+        "endMs": 302744.167,
+        "timestampMs": 363213,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 302.8775,
+    "end": 303.81083333333333,
+    "words": [
+      {
+        "text": "record-breaking",
+        "startMs": 302877.5,
+        "endMs": 303544.167,
+        "timestampMs": 363453,
+        "confidence": 1
+      },
+      {
+        "text": "launch",
+        "startMs": 303610.833,
+        "endMs": 303810.833,
+        "timestampMs": 364333,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 303.8441666666667,
+    "end": 304.0108333333333,
+    "words": [
+      {
+        "text": "at",
+        "startMs": 303844.167,
+        "endMs": 303877.5,
+        "timestampMs": 364613,
+        "confidence": 1
+      },
+      {
+        "text": "the",
+        "startMs": 303944.167,
+        "endMs": 304010.833,
+        "timestampMs": 364733,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 304.0775,
+    "end": 304.8108333333334,
+    "words": [
+      {
+        "text": "time.",
+        "startMs": 304077.5,
+        "endMs": 304810.833,
+        "timestampMs": 364893,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 304.8441666666667,
+    "end": 304.8775,
+    "words": [
+      {
+        "text": "The",
+        "startMs": 304844.167,
+        "endMs": 304877.5,
+        "timestampMs": 365813,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 305.0108333333333,
+    "end": 305.61083333333335,
+    "words": [
+      {
+        "text": "'T'",
+        "startMs": 305010.833,
+        "endMs": 305410.833,
+        "timestampMs": 366013,
+        "confidence": 1
+      },
+      {
+        "text": "in",
+        "startMs": 305477.5,
+        "endMs": 305610.833,
+        "timestampMs": 366573,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 305.6775,
+    "end": 306.61083333333335,
+    "words": [
+      {
+        "text": "GPT",
+        "startMs": 305677.5,
+        "endMs": 306277.5,
+        "timestampMs": 366813,
+        "confidence": 1
+      },
+      {
+        "text": "stands",
+        "startMs": 306344.167,
+        "endMs": 306610.833,
+        "timestampMs": 367613,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 306.6775,
+    "end": 307.7441666666667,
+    "words": [
+      {
+        "text": "for",
+        "startMs": 306677.5,
+        "endMs": 306744.167,
+        "timestampMs": 368013,
+        "confidence": 1
+      },
+      {
+        "text": "Transformer,",
+        "startMs": 306810.833,
+        "endMs": 307744.167,
+        "timestampMs": 368173,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 307.81083333333333,
+    "end": 308.4775,
+    "words": [
+      {
+        "text": "an",
+        "startMs": 307810.833,
+        "endMs": 307877.5,
+        "timestampMs": 369373,
+        "confidence": 1
+      },
+      {
+        "text": "architecture",
+        "startMs": 307944.167,
+        "endMs": 308477.5,
+        "timestampMs": 369533,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 308.5441666666667,
+    "end": 309.0775,
+    "words": [
+      {
+        "text": "introduced",
+        "startMs": 308544.167,
+        "endMs": 308944.167,
+        "timestampMs": 370253,
+        "confidence": 1
+      },
+      {
+        "text": "by",
+        "startMs": 309010.833,
+        "endMs": 309077.5,
+        "timestampMs": 370813,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 309.21083333333337,
+    "end": 309.94416666666666,
+    "words": [
+      {
+        "text": "Google",
+        "startMs": 309210.833,
+        "endMs": 309410.833,
+        "timestampMs": 371053,
+        "confidence": 1
+      },
+      {
+        "text": "researchers",
+        "startMs": 309477.5,
+        "endMs": 309944.167,
+        "timestampMs": 371373,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 310.0108333333333,
+    "end": 311.41083333333336,
+    "words": [
+      {
+        "text": "in",
+        "startMs": 310010.833,
+        "endMs": 310077.5,
+        "timestampMs": 372013,
+        "confidence": 1
+      },
+      {
+        "text": "2017.",
+        "startMs": 310144.167,
+        "endMs": 311410.833,
+        "timestampMs": 372173,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 311.4775,
+    "end": 311.9441666666667,
+    "words": [
+      {
+        "text": "Google",
+        "startMs": 311477.5,
+        "endMs": 311744.167,
+        "timestampMs": 373773,
+        "confidence": 1
+      },
+      {
+        "text": "came",
+        "startMs": 311810.833,
+        "endMs": 311944.167,
+        "timestampMs": 374173,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 312.0108333333334,
+    "end": 312.21083333333337,
+    "words": [
+      {
+        "text": "up",
+        "startMs": 312010.833,
+        "endMs": 312077.5,
+        "timestampMs": 374413,
+        "confidence": 1
+      },
+      {
+        "text": "with",
+        "startMs": 312144.167,
+        "endMs": 312210.833,
+        "timestampMs": 374573,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 312.27750000000003,
+    "end": 312.5441666666667,
+    "words": [
+      {
+        "text": "the",
+        "startMs": 312277.5,
+        "endMs": 312344.167,
+        "timestampMs": 374733,
+        "confidence": 1
+      },
+      {
+        "text": "key",
+        "startMs": 312410.833,
+        "endMs": 312544.167,
+        "timestampMs": 374893,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 312.77750000000003,
+    "end": 313.34416666666664,
+    "words": [
+      {
+        "text": "idea,",
+        "startMs": 312777.5,
+        "endMs": 313144.167,
+        "timestampMs": 375333,
+        "confidence": 1
+      },
+      {
+        "text": "and",
+        "startMs": 313244.167,
+        "endMs": 313344.167,
+        "timestampMs": 375893,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 313.4775,
+    "end": 313.87750000000005,
+    "words": [
+      {
+        "text": "someone",
+        "startMs": 313477.5,
+        "endMs": 313610.833,
+        "timestampMs": 376173,
+        "confidence": 1
+      },
+      {
+        "text": "else",
+        "startMs": 313677.5,
+        "endMs": 313877.5,
+        "timestampMs": 376413,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 313.94416666666666,
+    "end": 314.21083333333337,
+    "words": [
+      {
+        "text": "made",
+        "startMs": 313944.167,
+        "endMs": 314077.5,
+        "timestampMs": 376733,
+        "confidence": 1
+      },
+      {
+        "text": "it",
+        "startMs": 314144.167,
+        "endMs": 314210.833,
+        "timestampMs": 376973,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 314.2441666666667,
+    "end": 315.0108333333333,
+    "words": [
+      {
+        "text": "famous.",
+        "startMs": 314244.167,
+        "endMs": 315010.833,
+        "timestampMs": 377093,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 315.2108333333333,
+    "end": 315.61083333333335,
+    "words": [
+      {
+        "text": "Hundreds",
+        "startMs": 315210.833,
+        "endMs": 315410.833,
+        "timestampMs": 378253,
+        "confidence": 1
+      },
+      {
+        "text": "of",
+        "startMs": 315477.5,
+        "endMs": 315610.833,
+        "timestampMs": 378573,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 315.7441666666667,
+    "end": 316.2108333333333,
+    "words": [
+      {
+        "text": "millions",
+        "startMs": 315744.167,
+        "endMs": 316077.5,
+        "timestampMs": 378893,
+        "confidence": 1
+      },
+      {
+        "text": "of",
+        "startMs": 316144.167,
+        "endMs": 316210.833,
+        "timestampMs": 379373,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 316.37750000000005,
+    "end": 316.81083333333333,
+    "words": [
+      {
+        "text": "people",
+        "startMs": 316377.5,
+        "endMs": 316544.167,
+        "timestampMs": 379653,
+        "confidence": 1
+      },
+      {
+        "text": "now",
+        "startMs": 316610.833,
+        "endMs": 316810.833,
+        "timestampMs": 379933,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 316.8775,
+    "end": 317.21083333333337,
+    "words": [
+      {
+        "text": "use",
+        "startMs": 316877.5,
+        "endMs": 317010.833,
+        "timestampMs": 380253,
+        "confidence": 1
+      },
+      {
+        "text": "it",
+        "startMs": 317110.833,
+        "endMs": 317210.833,
+        "timestampMs": 380533,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 317.27750000000003,
+    "end": 318.0775,
+    "words": [
+      {
+        "text": "every",
+        "startMs": 317277.5,
+        "endMs": 317544.167,
+        "timestampMs": 380733,
+        "confidence": 1
+      },
+      {
+        "text": "week,",
+        "startMs": 317610.833,
+        "endMs": 318077.5,
+        "timestampMs": 381133,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 318.1441666666667,
+    "end": 318.94416666666666,
+    "words": [
+      {
+        "text": "for",
+        "startMs": 318144.167,
+        "endMs": 318210.833,
+        "timestampMs": 381773,
+        "confidence": 1
+      },
+      {
+        "text": "homework,",
+        "startMs": 318277.5,
+        "endMs": 318944.167,
+        "timestampMs": 381933,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 319.0108333333333,
+    "end": 319.61083333333335,
+    "words": [
+      {
+        "text": "code,",
+        "startMs": 319010.833,
+        "endMs": 319610.833,
+        "timestampMs": 382813,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 319.8441666666667,
+    "end": 320.27750000000003,
+    "words": [
+      {
+        "text": "emails",
+        "startMs": 319844.167,
+        "endMs": 320077.5,
+        "timestampMs": 383813,
+        "confidence": 1
+      },
+      {
+        "text": "and",
+        "startMs": 320144.167,
+        "endMs": 320277.5,
+        "timestampMs": 384173,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 320.3441666666667,
+    "end": 321.3441666666667,
+    "words": [
+      {
+        "text": "life",
+        "startMs": 320344.167,
+        "endMs": 320544.167,
+        "timestampMs": 384413,
+        "confidence": 1
+      },
+      {
+        "text": "advice.",
+        "startMs": 320610.833,
+        "endMs": 321344.167,
+        "timestampMs": 384733,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 321.44416666666666,
+    "end": 321.5441666666667,
+    "words": [
+      {
+        "text": "Its",
+        "startMs": 321444.167,
+        "endMs": 321544.167,
+        "timestampMs": 385733,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 321.7441666666667,
+    "end": 322.21083333333337,
+    "words": [
+      {
+        "text": "answers",
+        "startMs": 321744.167,
+        "endMs": 321944.167,
+        "timestampMs": 386093,
+        "confidence": 1
+      },
+      {
+        "text": "can",
+        "startMs": 322010.833,
+        "endMs": 322210.833,
+        "timestampMs": 386413,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 322.27750000000003,
+    "end": 322.4108333333333,
+    "words": [
+      {
+        "text": "be",
+        "startMs": 322277.5,
+        "endMs": 322410.833,
+        "timestampMs": 386733,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 322.5441666666667,
+    "end": 322.81083333333333,
+    "words": [
+      {
+        "text": "wrong,",
+        "startMs": 322544.167,
+        "endMs": 322810.833,
+        "timestampMs": 387053,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 322.9441666666667,
+    "end": 323.0775,
+    "words": [
+      {
+        "text": "so",
+        "startMs": 322944.167,
+        "endMs": 323077.5,
+        "timestampMs": 387533,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 323.27750000000003,
+    "end": 323.81083333333333,
+    "words": [
+      {
+        "text": "checking",
+        "startMs": 323277.5,
+        "endMs": 323477.5,
+        "timestampMs": 387933,
+        "confidence": 1
+      },
+      {
+        "text": "still",
+        "startMs": 323544.167,
+        "endMs": 323810.833,
+        "timestampMs": 388253,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 323.94416666666666,
+    "end": 324.61083333333335,
+    "words": [
+      {
+        "text": "matters.",
+        "startMs": 323944.167,
+        "endMs": 324610.833,
+        "timestampMs": 388733,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 324.7441666666667,
+    "end": 325.1441666666667,
+    "words": [
+      {
+        "text": "And",
+        "startMs": 324744.167,
+        "endMs": 324877.5,
+        "timestampMs": 389693,
+        "confidence": 1
+      },
+      {
+        "text": "it's",
+        "startMs": 324944.167,
+        "endMs": 325144.167,
+        "timestampMs": 389933,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 325.3441666666667,
+    "end": 325.5441666666667,
+    "words": [
+      {
+        "text": "still",
+        "startMs": 325344.167,
+        "endMs": 325544.167,
+        "timestampMs": 390413,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 325.6775,
+    "end": 325.9775,
+    "words": [
+      {
+        "text": "only",
+        "startMs": 325677.5,
+        "endMs": 325877.5,
+        "timestampMs": 390813,
+        "confidence": 1
+      },
+      {
+        "text": "the",
+        "startMs": 325944.167,
+        "endMs": 325977.5,
+        "timestampMs": 391133,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 326.0108333333334,
+    "end": 326.61083333333335,
+    "words": [
+      {
+        "text": "beginning.",
+        "startMs": 326010.833,
+        "endMs": 326610.833,
+        "timestampMs": 391213,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 326.8333333333333,
+    "end": 328.1,
+    "words": [
+      {
+        "text": "Eight",
+        "startMs": 326833.333,
+        "endMs": 327033.333,
+        "timestampMs": 392200,
+        "confidence": 1
+      },
+      {
+        "text": "inventions,",
+        "startMs": 327100.0,
+        "endMs": 328100.0,
+        "timestampMs": 392520,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 328.23333333333335,
+    "end": 328.83333333333337,
+    "words": [
+      {
+        "text": "25",
+        "startMs": 328233.333,
+        "endMs": 328833.333,
+        "timestampMs": 393880,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 329.0333333333333,
+    "end": 329.6,
+    "words": [
+      {
+        "text": "years,",
+        "startMs": 329033.333,
+        "endMs": 329600.0,
+        "timestampMs": 394840,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 329.7666666666667,
+    "end": 330.1,
+    "words": [
+      {
+        "text": "and",
+        "startMs": 329766.667,
+        "endMs": 329900.0,
+        "timestampMs": 395720,
+        "confidence": 1
+      },
+      {
+        "text": "your",
+        "startMs": 330000.0,
+        "endMs": 330100.0,
+        "timestampMs": 396000,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 330.1666666666667,
+    "end": 330.3666666666667,
+    "words": [
+      {
+        "text": "whole",
+        "startMs": 330166.667,
+        "endMs": 330366.667,
+        "timestampMs": 396200,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 330.50000000000006,
+    "end": 330.9666666666667,
+    "words": [
+      {
+        "text": "life",
+        "startMs": 330500.0,
+        "endMs": 330766.667,
+        "timestampMs": 396600,
+        "confidence": 1
+      },
+      {
+        "text": "looks",
+        "startMs": 330833.333,
+        "endMs": 330966.667,
+        "timestampMs": 397000,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 331.03333333333336,
+    "end": 331.73333333333335,
+    "words": [
+      {
+        "text": "different.",
+        "startMs": 331033.333,
+        "endMs": 331733.333,
+        "timestampMs": 397240,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 332.03333333333336,
+    "end": 332.23333333333335,
+    "words": [
+      {
+        "text": "So",
+        "startMs": 332033.333,
+        "endMs": 332233.333,
+        "timestampMs": 398440,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 332.5,
+    "end": 333.1,
+    "words": [
+      {
+        "text": "which",
+        "startMs": 332500.0,
+        "endMs": 332633.333,
+        "timestampMs": 399000,
+        "confidence": 1
+      },
+      {
+        "text": "invention",
+        "startMs": 332700.0,
+        "endMs": 333100.0,
+        "timestampMs": 399240,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 333.2,
+    "end": 333.43333333333334,
+    "words": [
+      {
+        "text": "would",
+        "startMs": 333200.0,
+        "endMs": 333300.0,
+        "timestampMs": 399840,
+        "confidence": 1
+      },
+      {
+        "text": "you",
+        "startMs": 333366.667,
+        "endMs": 333433.333,
+        "timestampMs": 400040,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 333.5,
+    "end": 333.9666666666667,
+    "words": [
+      {
+        "text": "add?",
+        "startMs": 333500.0,
+        "endMs": 333966.667,
+        "timestampMs": 400200,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 334.1666666666667,
+    "end": 334.3,
+    "words": [
+      {
+        "text": "And",
+        "startMs": 334166.667,
+        "endMs": 334300.0,
+        "timestampMs": 401000,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 334.43333333333334,
+    "end": 334.83333333333337,
+    "words": [
+      {
+        "text": "which",
+        "startMs": 334433.333,
+        "endMs": 334633.333,
+        "timestampMs": 401320,
+        "confidence": 1
+      },
+      {
+        "text": "one",
+        "startMs": 334700.0,
+        "endMs": 334833.333,
+        "timestampMs": 401640,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 334.90000000000003,
+    "end": 335.03333333333336,
+    "words": [
+      {
+        "text": "will",
+        "startMs": 334900.0,
+        "endMs": 334966.667,
+        "timestampMs": 401880,
+        "confidence": 1
+      },
+      {
+        "text": "be",
+        "startMs": 335000.0,
+        "endMs": 335033.333,
+        "timestampMs": 402000,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 335.1,
+    "end": 335.3,
+    "words": [
+      {
+        "text": "number",
+        "startMs": 335100.0,
+        "endMs": 335300.0,
+        "timestampMs": 402120,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 335.50000000000006,
+    "end": 335.9,
+    "words": [
+      {
+        "text": "one",
+        "startMs": 335500.0,
+        "endMs": 335700.0,
+        "timestampMs": 402600,
+        "confidence": 1
+      },
+      {
+        "text": "in",
+        "startMs": 335766.667,
+        "endMs": 335900.0,
+        "timestampMs": 402920,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 336.03333333333336,
+    "end": 336.8666666666667,
+    "words": [
+      {
+        "text": "2050?",
+        "startMs": 336033.333,
+        "endMs": 336866.667,
+        "timestampMs": 403240,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 337.1,
+    "end": 337.3,
+    "words": [
+      {
+        "text": "Tell",
+        "startMs": 337100.0,
+        "endMs": 337233.333,
+        "timestampMs": 404520,
+        "confidence": 1
+      },
+      {
+        "text": "me",
+        "startMs": 337266.667,
+        "endMs": 337300.0,
+        "timestampMs": 404720,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 337.3666666666667,
+    "end": 337.5,
+    "words": [
+      {
+        "text": "in",
+        "startMs": 337366.667,
+        "endMs": 337433.333,
+        "timestampMs": 404840,
+        "confidence": 1
+      },
+      {
+        "text": "the",
+        "startMs": 337466.667,
+        "endMs": 337500.0,
+        "timestampMs": 404960,
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "start": 337.56666666666666,
+    "end": 338.1,
+    "words": [
+      {
+        "text": "comments.",
+        "startMs": 337566.667,
+        "endMs": 338100.0,
+        "timestampMs": 405080,
+        "confidence": 1
+      }
+    ]
+  }
+]

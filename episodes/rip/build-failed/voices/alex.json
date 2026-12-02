@@ -1,0 +1,28 @@
+{
+  "source": "public/episodes/rip/build-failed/voices/alex.wav",
+  "sha256": "76c549680d4cf81969234c1e7c383ffd200f6910801237a0b94c777aeb022f06",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "ALEC TO A SECOND",
+  "words": [
+    {
+      "text": "Alex?",
+      "start": 1.1625,
+      "end": 1.3425
+    },
+    {
+      "text": "Got",
+      "start": 2.0025,
+      "end": 2.1025
+    },
+    {
+      "text": "a",
+      "start": 2.1625,
+      "end": 2.1825
+    },
+    {
+      "text": "second?",
+      "start": 2.2425,
+      "end": 2.5025
+    }
+  ]
+}

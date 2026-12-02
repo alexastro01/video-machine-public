@@ -1,0 +1,96 @@
+{
+  "id": "witch-alert-kind",
+  "width": 3072,
+  "height": 2304,
+  "cellWidth": 768,
+  "cellHeight": 768,
+  "columns": 4,
+  "rows": 3,
+  "frameCount": 12,
+  "frameDurationMs": 200,
+  "crop": {
+    "x": 196,
+    "y": 21,
+    "width": 416,
+    "height": 730
+  },
+  "cells": [
+    {
+      "left": 196,
+      "top": 24,
+      "right": 611,
+      "bottom": 750
+    },
+    {
+      "left": 197,
+      "top": 24,
+      "right": 611,
+      "bottom": 750
+    },
+    {
+      "left": 196,
+      "top": 24,
+      "right": 611,
+      "bottom": 750
+    },
+    {
+      "left": 197,
+      "top": 24,
+      "right": 611,
+      "bottom": 750
+    },
+    {
+      "left": 196,
+      "top": 24,
+      "right": 611,
+      "bottom": 750
+    },
+    {
+      "left": 197,
+      "top": 24,
+      "right": 578,
+      "bottom": 750
+    },
+    {
+      "left": 196,
+      "top": 24,
+      "right": 544,
+      "bottom": 750
+    },
+    {
+      "left": 197,
+      "top": 24,
+      "right": 537,
+      "bottom": 750
+    },
+    {
+      "left": 196,
+      "top": 21,
+      "right": 539,
+      "bottom": 747
+    },
+    {
+      "left": 197,
+      "top": 21,
+      "right": 538,
+      "bottom": 747
+    },
+    {
+      "left": 196,
+      "top": 21,
+      "right": 538,
+      "bottom": 747
+    },
+    {
+      "left": 197,
+      "top": 21,
+      "right": 537,
+      "bottom": 747
+    }
+  ],
+  "background": false,
+  "worldHeight": 3.1629986244841817,
+  "source": "output/imagegen/immortal-film-v2/witch-alert-kind/witch-alert-kind.gif",
+  "nativeAnimation": true,
+  "playback": "finite action then hold"
+}

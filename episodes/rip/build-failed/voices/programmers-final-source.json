@@ -1,0 +1,30 @@
+{
+  "provider": "OpenAI",
+  "voice": "Astra Spark",
+  "voiceId": "voice_6afdd1643fa881918f7de7ec65518be3",
+  "model": "gpt-live-1",
+  "input": "Claude killed programmers.",
+  "kind": "edited source WAV",
+  "segments": [
+    {
+      "id": "kill-programmers",
+      "session": "live_u0_Em2t6p3oNJwDcWTZBAIeLGRQQ4XHdChI",
+      "wav": "public/episodes/rip/build-failed/voices/kill-programmers.wav",
+      "receipt": "episodes/rip/build-failed/voices/kill-programmers-source.json",
+      "sourceStart": 0,
+      "sourceEnd": 2.245
+    },
+    {
+      "silence": 0.045
+    },
+    {
+      "id": "kill-programmers",
+      "session": "live_u0_Em2t6p3oNJwDcWTZBAIeLGRQQ4XHdChI",
+      "wav": "public/episodes/rip/build-failed/voices/kill-programmers.wav",
+      "receipt": "episodes/rip/build-failed/voices/kill-programmers-source.json",
+      "sourceStart": 2.33
+    }
+  ],
+  "edgeFadeSamples": 95,
+  "sampleRate": 24000
+}

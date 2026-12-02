@@ -1,0 +1,19 @@
+{
+  "nativeAnimation": true,
+  "endpoint": "/v1/images/edits",
+  "request": {
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Animate only this exact supplied Miko in the same smooth flat cartoon style, full body, fixed camera, on a perfectly uniform solid magenta #FF00FF background. Preserve his charcoal tousled hair, warm skin, teal jacket, ivory shirt, navy trousers, shoes and warm red scarf. One adult cartoon man with exactly two arms, two hands and two legs; no props.\nOne quiet finite reaction over twelve frames: his shoulders relax slightly, his open presenting palm turns upward a little, he gives one small contented head nod, blinks once and ends with both eyes comfortably open and a small calm smile. His other hand stays on his hip or relaxed in its starting place. Both feet stay planted at the same baseline and the torso does not drift. Scarf has one very small follow-through and settles. Keep his entire hair, scarf, fingers and both shoes inside the frame with generous margins. Finish the gesture and hold; no repeated bobbing or loop. No scenery, shadows, new objects, extra hands, image grid, duplicated strips, effects or text.\n",
+    "output_format": "gif",
+    "frame_count": 12,
+    "frame_duration_ms": 100,
+    "size": "768x768",
+    "quality": "high",
+    "n": 1,
+    "background": "opaque"
+  },
+  "reference": "public/episodes/beer-feels-good/art/miko-relaxed-key.png",
+  "referenceSHA256": "7367327155439647d938de81924db83191d06a70c5bb4db5c60595a32357dbf0",
+  "startedAt": "2026-11-17T18:10:15.692Z",
+  "automaticRetries": 0
+}

@@ -1,0 +1,12 @@
+{
+  "continuous": true,
+  "gainAutomation": "none",
+  "targetRms": 0.017,
+  "duration": 30.066666666666666,
+  "minimumHalfSecondRms": 0.0029840092174708843,
+  "source": "public/episodes/time-speeds-up/music-takes/take-2.mp3",
+  "sourceOffset": 8,
+  "sourceProvenance": "episodes/time-speeds-up/music-provenance.json",
+  "generationId": "55Uymm7eM5d59hOcXSaT",
+  "selection": "Continuous instrumental passage, avoiding the original cue\u2019s outro and long rests."
+}

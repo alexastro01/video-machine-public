@@ -1,0 +1,13 @@
+{
+  "provider": "ElevenLabs MCP Creative Studio",
+  "flowId": "4kghH2sZ5w2mR7aCkizZ",
+  "generationId": "qpbMFmXGg5QUQu82NBRw",
+  "modelId": "eleven_music_v2",
+  "seconds": 45,
+  "prompt": "Instrumental cinematic electronic tension, around 45 seconds, 92 BPM. Muted analogue synth pulses, low bowed strings, soft ticking percussion and deep restrained bass; clear space for narration, a gradual move from curious tension to cold uncertainty, no vocals or choir, no triumphant climax.",
+  "reportedPrice": {
+    "credits": 899.8,
+    "price_cents": 16.36,
+    "cost_fiat_currency": "usd"
+  }
+}

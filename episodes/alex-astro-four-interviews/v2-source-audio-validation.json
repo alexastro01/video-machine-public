@@ -1,0 +1,18 @@
+{
+  "frames": 3218,
+  "durationSeconds": 53.63333333333333,
+  "sampleIdenticalRegionsForBothStemsAndMaster": [
+    "opening and next steps",
+    "third and fourth interviews",
+    "decision ping immediately after speech",
+    "open rejection, coffee reaction and final caption"
+  ],
+  "aiPitchRatioMedian": 1.0,
+  "aiVoicedWindowsCompared": 18,
+  "secondBeepHz": 1000.0,
+  "secondsFromLastWordToDecision": 0.02967,
+  "readHoldFrames": 105,
+  "captionHoldFrames": 108,
+  "loudnessLUFS": -16.0,
+  "truePeakDBTP": -2.0
+}

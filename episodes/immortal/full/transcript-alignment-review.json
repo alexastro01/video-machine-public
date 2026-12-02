@@ -1,0 +1,93 @@
+[
+  {
+    "id": "norbert-full",
+    "matchRatio": 1.0,
+    "expectedWords": 126,
+    "actualWords": 126,
+    "mismatches": []
+  },
+  {
+    "id": "narrator-full",
+    "matchRatio": 1.0,
+    "expectedWords": 540,
+    "actualWords": 540,
+    "mismatches": []
+  },
+  {
+    "id": "marcus-full",
+    "matchRatio": 1.0,
+    "expectedWords": 5,
+    "actualWords": 5,
+    "mismatches": []
+  },
+  {
+    "id": "marcus-old-full",
+    "matchRatio": 1.0,
+    "expectedWords": 5,
+    "actualWords": 5,
+    "mismatches": []
+  },
+  {
+    "id": "witch-full",
+    "matchRatio": 1.0,
+    "expectedWords": 20,
+    "actualWords": 20,
+    "mismatches": []
+  },
+  {
+    "id": "priest-full",
+    "matchRatio": 1.0,
+    "expectedWords": 10,
+    "actualWords": 10,
+    "mismatches": []
+  },
+  {
+    "id": "clerk-full",
+    "matchRatio": 1.0,
+    "expectedWords": 8,
+    "actualWords": 8,
+    "mismatches": []
+  },
+  {
+    "id": "anna-full",
+    "matchRatio": 1.0,
+    "expectedWords": 24,
+    "actualWords": 24,
+    "mismatches": []
+  },
+  {
+    "id": "painter-full",
+    "matchRatio": 1.0,
+    "expectedWords": 3,
+    "actualWords": 3,
+    "mismatches": []
+  },
+  {
+    "id": "photographer-full",
+    "matchRatio": 1.0,
+    "expectedWords": 6,
+    "actualWords": 6,
+    "mismatches": []
+  },
+  {
+    "id": "guard-full",
+    "matchRatio": 1.0,
+    "expectedWords": 4,
+    "actualWords": 4,
+    "mismatches": []
+  },
+  {
+    "id": "officer-full",
+    "matchRatio": 1.0,
+    "expectedWords": 2,
+    "actualWords": 2,
+    "mismatches": []
+  },
+  {
+    "id": "kid-full",
+    "matchRatio": 1.0,
+    "expectedWords": 13,
+    "actualWords": 13,
+    "mismatches": []
+  }
+]

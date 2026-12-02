@@ -1,0 +1,94 @@
+{
+  "sourceTake": 1,
+  "provider": "ElevenLabs Scribe",
+  "generationId": "NNpP9zBvFx37PIL4m4Nc",
+  "sourceNode": "jNi45qudlPOTjRbhH1LS",
+  "text": "[firm] PUT THE PHONE DOWN.\n\n[curious] Tell me one thing you did this year.",
+  "words": [
+    {
+      "text": "[firm]",
+      "type": "word",
+      "start": 0,
+      "end": 0.064
+    },
+    {
+      "text": "PUT",
+      "type": "word",
+      "start": 0.08,
+      "end": 0.24
+    },
+    {
+      "text": "THE",
+      "type": "word",
+      "start": 0.32,
+      "end": 0.4
+    },
+    {
+      "text": "PHONE",
+      "type": "word",
+      "start": 0.64,
+      "end": 0.96
+    },
+    {
+      "text": "DOWN.",
+      "type": "word",
+      "start": 1.28,
+      "end": 1.8
+    },
+    {
+      "text": "[curious]",
+      "type": "word",
+      "start": 1.84,
+      "end": 2.28
+    },
+    {
+      "text": "Tell",
+      "type": "word",
+      "start": 2.32,
+      "end": 2.4
+    },
+    {
+      "text": "me",
+      "type": "word",
+      "start": 2.48,
+      "end": 2.72
+    },
+    {
+      "text": "one",
+      "type": "word",
+      "start": 2.8,
+      "end": 2.96
+    },
+    {
+      "text": "thing",
+      "type": "word",
+      "start": 3.04,
+      "end": 3.2
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 3.28,
+      "end": 3.36
+    },
+    {
+      "text": "did",
+      "type": "word",
+      "start": 3.44,
+      "end": 3.52
+    },
+    {
+      "text": "this",
+      "type": "word",
+      "start": 3.6,
+      "end": 3.68
+    },
+    {
+      "text": "year.",
+      "type": "word",
+      "start": 3.76,
+      "end": 4.32
+    }
+  ],
+  "spokenDurationSeconds": 4.32
+}

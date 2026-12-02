@@ -1,0 +1,268 @@
+[
+  {
+    "text": "You've cleaned",
+    "startMs": 60,
+    "endMs": 580,
+    "timestampMs": 60,
+    "confidence": null
+  },
+  {
+    "text": "your desk.",
+    "startMs": 620,
+    "endMs": 1180,
+    "timestampMs": 620,
+    "confidence": null
+  },
+  {
+    "text": "Made coffee.",
+    "startMs": 1500,
+    "endMs": 2160,
+    "timestampMs": 1500,
+    "confidence": null
+  },
+  {
+    "text": "Still haven't",
+    "startMs": 2680,
+    "endMs": 3180,
+    "timestampMs": 2680,
+    "confidence": null
+  },
+  {
+    "text": "started.",
+    "startMs": 3240,
+    "endMs": 3620,
+    "timestampMs": 3240,
+    "confidence": null
+  },
+  {
+    "text": "The plan",
+    "startMs": 4160,
+    "endMs": 4660,
+    "timestampMs": 4160,
+    "confidence": null
+  },
+  {
+    "text": "is, Finish",
+    "startMs": 4740,
+    "endMs": 5700,
+    "timestampMs": 4740,
+    "confidence": null
+  },
+  {
+    "text": "the project.",
+    "startMs": 5740,
+    "endMs": 6480,
+    "timestampMs": 5740,
+    "confidence": null
+  },
+  {
+    "text": "Give it",
+    "startMs": 6900,
+    "endMs": 7100,
+    "timestampMs": 6900,
+    "confidence": null
+  },
+  {
+    "text": "a starting",
+    "startMs": 7160,
+    "endMs": 7600,
+    "timestampMs": 7160,
+    "confidence": null
+  },
+  {
+    "text": "point.",
+    "startMs": 7700,
+    "endMs": 7980,
+    "timestampMs": 7700,
+    "confidence": null
+  },
+  {
+    "text": "In experiments,",
+    "startMs": 8420,
+    "endMs": 9320,
+    "timestampMs": 8420,
+    "confidence": null
+  },
+  {
+    "text": "people delayed",
+    "startMs": 9560,
+    "endMs": 10180,
+    "timestampMs": 9560,
+    "confidence": null
+  },
+  {
+    "text": "a task",
+    "startMs": 10220,
+    "endMs": 10660,
+    "timestampMs": 10220,
+    "confidence": null
+  },
+  {
+    "text": "less when",
+    "startMs": 10820,
+    "endMs": 11300,
+    "timestampMs": 10820,
+    "confidence": null
+  },
+  {
+    "text": "they thought",
+    "startMs": 11340,
+    "endMs": 11700,
+    "timestampMs": 11340,
+    "confidence": null
+  },
+  {
+    "text": "about it",
+    "startMs": 11800,
+    "endMs": 12100,
+    "timestampMs": 11800,
+    "confidence": null
+  },
+  {
+    "text": "concretely.",
+    "startMs": 12140,
+    "endMs": 12860,
+    "timestampMs": 12140,
+    "confidence": null
+  },
+  {
+    "text": "So change",
+    "startMs": 13240,
+    "endMs": 13780,
+    "timestampMs": 13240,
+    "confidence": null
+  },
+  {
+    "text": "the instruction.",
+    "startMs": 13820,
+    "endMs": 14580,
+    "timestampMs": 13820,
+    "confidence": null
+  },
+  {
+    "text": "Open the",
+    "startMs": 14920,
+    "endMs": 15240,
+    "timestampMs": 14920,
+    "confidence": null
+  },
+  {
+    "text": "file.",
+    "startMs": 15280,
+    "endMs": 15640,
+    "timestampMs": 15280,
+    "confidence": null
+  },
+  {
+    "text": "Write one",
+    "startMs": 15920,
+    "endMs": 16520,
+    "timestampMs": 15920,
+    "confidence": null
+  },
+  {
+    "text": "rough sentence.",
+    "startMs": 16660,
+    "endMs": 17480,
+    "timestampMs": 16660,
+    "confidence": null
+  },
+  {
+    "text": "Try it",
+    "startMs": 17860,
+    "endMs": 18140,
+    "timestampMs": 17860,
+    "confidence": null
+  },
+  {
+    "text": "with something",
+    "startMs": 18180,
+    "endMs": 18660,
+    "timestampMs": 18180,
+    "confidence": null
+  },
+  {
+    "text": "you're avoiding.",
+    "startMs": 18700,
+    "endMs": 19340,
+    "timestampMs": 18700,
+    "confidence": null
+  },
+  {
+    "text": "Name the",
+    "startMs": 19720,
+    "endMs": 20100,
+    "timestampMs": 19720,
+    "confidence": null
+  },
+  {
+    "text": "next action",
+    "startMs": 20160,
+    "endMs": 20880,
+    "timestampMs": 20160,
+    "confidence": null
+  },
+  {
+    "text": "you can",
+    "startMs": 20920,
+    "endMs": 21240,
+    "timestampMs": 20920,
+    "confidence": null
+  },
+  {
+    "text": "actually take.",
+    "startMs": 21340,
+    "endMs": 22160,
+    "timestampMs": 21340,
+    "confidence": null
+  },
+  {
+    "text": "For me,",
+    "startMs": 22560,
+    "endMs": 22940,
+    "timestampMs": 22560,
+    "confidence": null
+  },
+  {
+    "text": "that was",
+    "startMs": 23200,
+    "endMs": 23520,
+    "timestampMs": 23200,
+    "confidence": null
+  },
+  {
+    "text": "writing the",
+    "startMs": 23540,
+    "endMs": 23940,
+    "timestampMs": 23540,
+    "confidence": null
+  },
+  {
+    "text": "first line.",
+    "startMs": 23980,
+    "endMs": 24560,
+    "timestampMs": 23980,
+    "confidence": null
+  },
+  {
+    "text": "There. One",
+    "startMs": 24960,
+    "endMs": 25880,
+    "timestampMs": 24960,
+    "confidence": null
+  },
+  {
+    "text": "sentence.",
+    "startMs": 26000,
+    "endMs": 26500,
+    "timestampMs": 26000,
+    "confidence": null
+  },
+  {
+    "text": "Three coffees.",
+    "startMs": 26940,
+    "endMs": 27820,
+    "timestampMs": 26940,
+    "confidence": null
+  }
+]

@@ -1,0 +1,194 @@
+[
+  {
+    "file": "public/episodes/happens-for-a-reason/sfx/rain.mp3",
+    "at": 0.0,
+    "duration": 2.0,
+    "gain": 0.13
+  },
+  {
+    "file": "public/episodes/happens-for-a-reason/sfx/rain.mp3",
+    "at": 1.85,
+    "duration": 2.0,
+    "gain": 0.13
+  },
+  {
+    "file": "public/episodes/happens-for-a-reason/sfx/rain.mp3",
+    "at": 3.7,
+    "duration": 2.0,
+    "gain": 0.13
+  },
+  {
+    "file": "public/episodes/happens-for-a-reason/sfx/rain.mp3",
+    "at": 5.550000000000001,
+    "duration": 2.0,
+    "gain": 0.13
+  },
+  {
+    "file": "public/episodes/happens-for-a-reason/sfx/rain.mp3",
+    "at": 7.4,
+    "duration": 2.0,
+    "gain": 0.13
+  },
+  {
+    "file": "public/episodes/happens-for-a-reason/sfx/rain.mp3",
+    "at": 9.25,
+    "duration": 2.0,
+    "gain": 0.13
+  },
+  {
+    "file": "public/episodes/happens-for-a-reason/sfx/rain.mp3",
+    "at": 11.100000000000001,
+    "duration": 2.0,
+    "gain": 0.13
+  },
+  {
+    "file": "public/episodes/happens-for-a-reason/sfx/rain.mp3",
+    "at": 12.950000000000001,
+    "duration": 2.0,
+    "gain": 0.13
+  },
+  {
+    "file": "public/episodes/happens-for-a-reason/sfx/rain.mp3",
+    "at": 14.8,
+    "duration": 2.0,
+    "gain": 0.13
+  },
+  {
+    "file": "public/episodes/happens-for-a-reason/sfx/rain.mp3",
+    "at": 16.650000000000002,
+    "duration": 2.0,
+    "gain": 0.13
+  },
+  {
+    "file": "public/episodes/happens-for-a-reason/sfx/rain.mp3",
+    "at": 18.5,
+    "duration": 2.0,
+    "gain": 0.13
+  },
+  {
+    "file": "public/episodes/happens-for-a-reason/sfx/rain.mp3",
+    "at": 20.35,
+    "duration": 2.0,
+    "gain": 0.13
+  },
+  {
+    "file": "public/episodes/happens-for-a-reason/sfx/rain.mp3",
+    "at": 22.200000000000003,
+    "duration": 2.0,
+    "gain": 0.13
+  },
+  {
+    "file": "public/episodes/happens-for-a-reason/sfx/rain.mp3",
+    "at": 24.05,
+    "duration": 2.0,
+    "gain": 0.13
+  },
+  {
+    "file": "public/episodes/happens-for-a-reason/sfx/rain.mp3",
+    "at": 25.900000000000002,
+    "duration": 0.6,
+    "gain": 0.13
+  },
+  {
+    "file": "public/episodes/happens-for-a-reason/sfx/bus.mp3",
+    "at": 0,
+    "duration": 2.0,
+    "gain": 0.7
+  },
+  {
+    "file": "public/episodes/happens-for-a-reason/sfx/magic.mp3",
+    "at": 2.4792291666666664,
+    "duration": 0.85,
+    "gain": 0.55
+  },
+  {
+    "file": "public/episodes/happens-for-a-reason/sfx/magic.mp3",
+    "at": 8.095979166666666,
+    "duration": 0.45,
+    "gain": 0.32
+  },
+  {
+    "file": "public/episodes/inventions-since-2000/sfx/book.mp3",
+    "at": 8.405979166666667,
+    "duration": 0.62,
+    "gain": 0.45
+  },
+  {
+    "file": "public/episodes/happens-for-a-reason/sfx/magic.mp3",
+    "at": 12.524288,
+    "duration": 0.8,
+    "gain": 0.42
+  },
+  {
+    "file": "public/episodes/happens-for-a-reason/sfx/magic.mp3",
+    "at": 14.229742000000002,
+    "duration": 0.25,
+    "gain": 0.16
+  },
+  {
+    "file": "public/episodes/inventions-since-2000/sfx/book.mp3",
+    "at": 16.863379,
+    "duration": 0.15,
+    "gain": 0.13
+  },
+  {
+    "file": "public/episodes/happens-for-a-reason/sfx/bus.mp3",
+    "at": 20.260020833333332,
+    "duration": 0.65,
+    "gain": 0.23
+  },
+  {
+    "file": "public/episodes/happens-for-a-reason/sfx/magic.mp3",
+    "at": 26.22,
+    "duration": 0.26,
+    "gain": 0.22
+  },
+  {
+    "file": "public/episodes/inventions-since-2000/sfx/book.mp3",
+    "at": 6.166666666666667,
+    "duration": 0.1,
+    "gain": 0.1
+  },
+  {
+    "file": "public/episodes/inventions-since-2000/sfx/book.mp3",
+    "at": 9.633333333333333,
+    "duration": 0.1,
+    "gain": 0.1
+  },
+  {
+    "file": "public/episodes/inventions-since-2000/sfx/book.mp3",
+    "at": 10.666666666666666,
+    "duration": 0.1,
+    "gain": 0.1
+  },
+  {
+    "file": "public/episodes/inventions-since-2000/sfx/book.mp3",
+    "at": 13.7,
+    "duration": 0.1,
+    "gain": 0.1
+  },
+  {
+    "file": "public/episodes/inventions-since-2000/sfx/book.mp3",
+    "at": 15.166666666666666,
+    "duration": 0.1,
+    "gain": 0.1
+  },
+  {
+    "file": "public/episodes/inventions-since-2000/sfx/book.mp3",
+    "at": 17.833333333333332,
+    "duration": 0.1,
+    "gain": 0.1
+  },
+  {
+    "file": "public/episodes/inventions-since-2000/sfx/book.mp3",
+    "at": 18.733333333333334,
+    "duration": 0.1,
+    "gain": 0.1
+  },
+  {
+    "file": "public/episodes/inventions-since-2000/sfx/book.mp3",
+    "at": 23.966666666666665,
+    "duration": 0.1,
+    "gain": 0.1
+  }
+]

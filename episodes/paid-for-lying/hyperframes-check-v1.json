@@ -1,0 +1,111 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 22
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "duration": 34.06666666666667,
+    "samples": [
+      1.893,
+      5.678,
+      9.463,
+      13.248,
+      17.033,
+      20.819,
+      24.604,
+      28.389,
+      32.174
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 0,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.893,
+      9.463,
+      17.033,
+      24.604,
+      32.174
+    ],
+    "checked": 7,
+    "passed": 7
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 273
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "0ac236e7-7100-4e83-80c7-7713a3d6c6f9",
+    "revision": "64f90c5c-6d60-4f50-baa2-43d48f6a7271",
+    "report": "/Users/robert/Documents/ChatGPT/video-machine/episodes/paid-for-lying/hyperframes/.hyperframes/artifacts/checks/0ac236e7-7100-4e83-80c7-7713a3d6c6f9.json",
+    "attribution": "recorded-revision"
+  },
+  "_meta": {
+    "version": "0.9.33",
+    "latestVersion": "0.9.41",
+    "updateAvailable": true,
+    "checkedAt": "2026-11-13T11:28:25.685Z",
+    "skillsOutdated": 2,
+    "skillsMissing": 2
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "coral",
+  "input": "…I'll be back Monday.",
+  "response_format": "wav",
+  "instructions": "English, American. Opus is a bright young adult woman with a light warm clear voice in a dry anime office comedy. She is speaking to someone nearby. Use the supplied words exactly and stop. No introductory noises or other voices. The laptop has just let her down. Quietly resigned, dry and direct without trying to sell the joke. A small drop in pitch on Monday. About 1.4 seconds.",
+  "requestId": "req_075e8562647d4cc3b8cc8b80bc65eb2b",
+  "sha256": "63349dff64deeecdeddd62490f78c80fc7d8c555f60d944c10499ca2e93db920",
+  "file": "public/episodes/rip/voices/monday.wav"
+}

@@ -1,0 +1,16 @@
+{
+  "provider": "OpenAI API",
+  "endpoint": "/v1/audio/speech",
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "ash",
+  "input": "Okay. You haven’t agreed with me once.",
+  "instructions": "Young adult American man, natural mid-range speaking voice. Conversational developer at a desk, dry low-key timing. Speak only the exact dialogue. Direct and quick, no preamble, audible breaths or extra words. Casual deadpan. A tiny beat after Okay. Slight stress on once. Keep this under 2.15 seconds.",
+  "response_format": "wav",
+  "speed": 1,
+  "createdAt": "2026-11-19T15:09:04.790Z",
+  "requestId": "req_913ce3e199524578ba0f71a6e9298e46",
+  "sourceFile": "public/episodes/absolutely-right/voices/once.wav",
+  "automaticRetries": 0,
+  "disclosure": "Narration generated with OpenAI's ash AI voice.",
+  "documentation": "https://developers.openai.com/api/docs/guides/text-to-speech"
+}

@@ -1,0 +1,19 @@
+{
+  "nativeAnimation": true,
+  "endpoint": "/v1/images/edits",
+  "request": {
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Animate the attached last frame of a phone connection as ONE quiet finite listening reaction in exactly 12 coherent frames. Preserve this exact Miko face, navy spiky hair, blue jacket, cream shirt, red scarf, dark trousers and shoes. Same bench, background, camera and body contact remain absolutely fixed. The phone stays in his LEFT hand at his LEFT ear; his RIGHT hand stays resting on his lap. He hears Grandma laughing: his eyes brighten, eyebrows relax, and a warm small smile spreads. One gentle head tilt toward the phone, then he holds the smile, as if enjoying her silly joke. Both eyes stay open except at most one brief natural blink. No body bouncing, rocking, moving feet, arm gestures, extra hands, phone duplication or scene cuts. No mouth words, subtitles, labels or new people. The camera is locked and the illustrated pixel-art texture stays crisp. End smiling warmly and still listening.\n",
+    "output_format": "gif",
+    "frame_count": 12,
+    "frame_duration_ms": 140,
+    "size": "512x912",
+    "quality": "medium",
+    "n": 1,
+    "background": "opaque"
+  },
+  "reference": "public/episodes/where-did-my-year-go/animations/connect/last.png",
+  "referenceSHA256": "c417dfa2f2ef21395b6ed1992f8ab90ac7a6b9472ba0eca47ed3f3fda12c773a",
+  "startedAt": "2026-11-12T17:12:04.360Z",
+  "automaticRetries": 0
+}

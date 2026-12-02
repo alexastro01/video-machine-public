@@ -1,0 +1,62 @@
+{
+  "id": "iypp86OQhL30yydwUAOz",
+  "model": "eleven_scribe_v1",
+  "source": "public/episodes/ai-review-loop/source-v5-alex-take-2.mp3",
+  "text": "[conversational] Opus, can you help me review Astra's code?",
+  "words": [
+    {
+      "text": "[conversational]",
+      "type": "word",
+      "start": 0,
+      "end": 0.069
+    },
+    {
+      "text": "Opus,",
+      "type": "word",
+      "start": 0.08,
+      "end": 0.64
+    },
+    {
+      "text": "can",
+      "type": "word",
+      "start": 0.8,
+      "end": 0.96
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 1.04,
+      "end": 1.12
+    },
+    {
+      "text": "help",
+      "type": "word",
+      "start": 1.2,
+      "end": 1.28
+    },
+    {
+      "text": "me",
+      "type": "word",
+      "start": 1.36,
+      "end": 1.44
+    },
+    {
+      "text": "review",
+      "type": "word",
+      "start": 1.64,
+      "end": 1.84
+    },
+    {
+      "text": "Astra's",
+      "type": "word",
+      "start": 1.92,
+      "end": 2.32
+    },
+    {
+      "text": "code?",
+      "type": "word",
+      "start": 2.48,
+      "end": 2.96
+    }
+  ]
+}

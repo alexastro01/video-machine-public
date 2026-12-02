@@ -1,0 +1,233 @@
+{
+  "id": "full-stack-subscriber",
+  "title": "Full-Stack Subscriber",
+  "channel": "Alex Astro",
+  "fiction": true,
+  "renderer": "remotion",
+  "aspectRatio": "9:16",
+  "fps": 60,
+  "targetDuration": [
+    35,
+    40
+  ],
+  "script": [
+    {
+      "id": "ask_opus",
+      "speaker": "alex",
+      "text": "Opus, fix my login.",
+      "afterPause": 0.1
+    },
+    {
+      "id": "limit_opus",
+      "speaker": "opus",
+      "text": "Limit reached.",
+      "afterPause": 0.1
+    },
+    {
+      "id": "ask_astra",
+      "speaker": "alex",
+      "text": "Astra?",
+      "afterPause": 0.1
+    },
+    {
+      "id": "limit_astra",
+      "speaker": "astra",
+      "text": "Tomorrow.",
+      "afterPause": 0.1
+    },
+    {
+      "id": "ask_gemini",
+      "speaker": "alex",
+      "text": "Gemini?",
+      "afterPause": 0.1
+    },
+    {
+      "id": "limit_gemini",
+      "speaker": "gemini",
+      "text": "Same.",
+      "afterPause": 0.15
+    },
+    {
+      "id": "clock",
+      "speaker": "alex",
+      "text": "Fine. I'll change the clock.",
+      "afterPause": 0.14
+    },
+    {
+      "id": "clock_reply",
+      "speaker": "astra",
+      "text": "That isn't how tomorrow works.",
+      "afterPause": 0.16
+    },
+    {
+      "id": "trial",
+      "speaker": "alex",
+      "text": "New email. Free trial.",
+      "afterPause": 0.16
+    },
+    {
+      "id": "recognize",
+      "speaker": "opus",
+      "text": "Hi, Alex. Again.",
+      "afterPause": 0.18
+    },
+    {
+      "id": "upgrade",
+      "speaker": "alex",
+      "text": "Fine. Upgrade all three.",
+      "afterPause": 0.14
+    },
+    {
+      "id": "paid",
+      "speaker": "gemini",
+      "text": "Done!",
+      "afterPause": 0.14
+    },
+    {
+      "id": "compare",
+      "speaker": "alex",
+      "text": "Compare the plans. Find the best one.",
+      "afterPause": 0.16
+    },
+    {
+      "id": "limit_again",
+      "speaker": "astra",
+      "text": "You've used your new allowance comparing the plans.",
+      "afterPause": 0.18
+    },
+    {
+      "id": "inventory",
+      "speaker": "alex",
+      "text": "I've managed three subscriptions, six reset timers, and five billing dashboards. That's my entire morning.",
+      "afterPause": 0.18
+    },
+    {
+      "id": "app_check",
+      "speaker": "opus",
+      "text": "And your app?",
+      "afterPause": 0.15
+    },
+    {
+      "id": "broken",
+      "speaker": "alex",
+      "text": "Still broken.",
+      "afterPause": 0.2
+    },
+    {
+      "id": "cv_question",
+      "speaker": "gemini",
+      "text": "What do you put on your CV?",
+      "afterPause": 0.18
+    },
+    {
+      "id": "cv_title",
+      "speaker": "alex",
+      "text": "Full-stack developer.",
+      "afterPause": 2.8
+    }
+  ],
+  "ui": {
+    "appTitle": "My app",
+    "appState": "Build failed",
+    "appError": "Login is broken",
+    "assistantNames": {
+      "opus": "Opus 5.5",
+      "astra": "Astra 6",
+      "gemini": "Gemini"
+    },
+    "assistantColors": {
+      "opus": "#bc7657",
+      "astra": "#7d6bba",
+      "gemini": "#4d7de0"
+    },
+    "limit": "Limit reached",
+    "tomorrow": "Back tomorrow",
+    "clockTitle": "Date & Time",
+    "clockLabel": "Set automatically",
+    "clockCurrent": "09:00",
+    "clockFuture": "23:59",
+    "trialTitle": "Create an account",
+    "email": "alex@dev.test",
+    "trialEmail": "alex.again@dev.test",
+    "trialAction": "Start free trial",
+    "recognized": "Welcome back, Alex",
+    "billingTitle": "Subscriptions",
+    "upgradeAction": "Upgrade",
+    "active": "Active",
+    "plans": [
+      "Monthly plan",
+      "Monthly plan",
+      "Monthly plan"
+    ],
+    "comparePrompt": "Compare the plans. Find the best one.",
+    "comparisonTitle": "Plan comparison",
+    "subCount": 3,
+    "timerCount": 6,
+    "dashboardCount": 5,
+    "metrics": [
+      "Subscriptions",
+      "Reset timers",
+      "Billing dashboards"
+    ],
+    "cvName": "ALEX",
+    "cvLabel": "Experience",
+    "cvPrefix": "FULL-STACK",
+    "cvBefore": "DEVELOPER",
+    "cvAfter": "SUBSCRIBER",
+    "ready": "Ready",
+    "today": "Today",
+    "compareRows": [
+      "Messages",
+      "Context",
+      "Reset",
+      "Billing"
+    ],
+    "trialPlaceholder": "you@dev.test",
+    "cvExperience": [
+      "Subscriptions",
+      "Reset timers",
+      "Billing dashboards"
+    ],
+    "appButton": "Sign in",
+    "recognizedShort": "Welcome back"
+  },
+  "music": {
+    "source": "public/episodes/profile-checks/music-takes-v3/take-3.mp3",
+    "provenance": "episodes/profile-checks/assets/music-original-v3.json",
+    "targetRms": 0.019
+  },
+  "voiceChoices": {
+    "alex": {
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "name": "Chris - Charming, Down-to-Earth",
+      "prompt": "[hurried] Opus, fix my login.\n\n[questioning] Astra?\n\n[questioning] Gemini?\n\n[determined] Fine. I'll change the clock.\n\n[hopeful] New email. Free trial.\n\n[resigned] Fine. Upgrade all three.\n\n[focused] Compare the plans. Find the best one.\n\n[incredulous] I've managed three subscriptions, six reset timers, and five billing dashboards. That's my entire morning.\n\n[deadpan] Still broken.\n\n[hesitant] Full-stack developer."
+    },
+    "opus": {
+      "voiceId": "b8JMPeNuVrqqWExQc8e9",
+      "name": "Ayla - Bubbly, Cute & Expressive",
+      "prompt": "[cheerful] Limit reached.\n\n[brightly] Hi, Alex. Again.\n\n[curious] And your app?"
+    },
+    "astra": {
+      "voiceId": "WQhVGGVQ8EhNpBYHFE8c",
+      "name": "Layla - Buttery smooth, calm & versatile",
+      "prompt": "[calmly] Tomorrow.\n\n[dryly] That isn't how tomorrow works.\n\n[matter of fact] You've used your new allowance comparing the plans."
+    },
+    "gemini": {
+      "voiceId": "MkTSSXNgnBULS6ek4pon",
+      "name": "Tilly - Bright, Spirited, Naive, Scrappy",
+      "prompt": "[apologetic] Same.\n\n[brightly] Done!\n\n[curious] What do you put on your CV?"
+    }
+  },
+  "approval": {
+    "productionRequestedByUser": true,
+    "approvedDesigns": [
+      "opus",
+      "astra",
+      "gemini"
+    ],
+    "opusVoiceApproved": true,
+    "newVoiceDefaults": false,
+    "finishedVideo": "pending"
+  },
+  "duration": 37.833333333333336
+}

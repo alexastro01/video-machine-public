@@ -1,0 +1,74 @@
+[
+  {
+    "line": "hook",
+    "source": "public/episodes/lonely-around-people/source-hook-v3-take-1.mp3",
+    "sourceStart": 0,
+    "sourceEnd": 1.92,
+    "outputStart": 0.0,
+    "outputEnd": 1.92
+  },
+  {
+    "line": "included",
+    "source": "public/episodes/lonely-around-people/source-narrator-take-1.mp3",
+    "sourceStart": 5.449683,
+    "sourceEnd": 8.777574,
+    "outputStart": 2.2,
+    "outputEnd": 5.527895833333334
+  },
+  {
+    "line": "gap",
+    "source": "public/episodes/lonely-around-people/source-narrator-take-1.mp3",
+    "sourceStart": 9.097982,
+    "sourceEnd": 13.58907,
+    "outputStart": 5.633333333333334,
+    "outputEnd": 10.124416666666667
+  },
+  {
+    "line": "more",
+    "source": "public/episodes/lonely-around-people/source-narrator-take-1.mp3",
+    "sourceStart": 13.834036,
+    "sourceEnd": 16.363175000000002,
+    "outputStart": 10.216666666666667,
+    "outputEnd": 12.745791666666667
+  },
+  {
+    "line": "fine",
+    "source": "public/episodes/lonely-around-people/source-narrator-take-1.mp3",
+    "sourceStart": 16.560091,
+    "sourceEnd": 20.867143000000002,
+    "outputStart": 12.85,
+    "outputEnd": 17.1570625
+  },
+  {
+    "line": "trust",
+    "source": "public/episodes/lonely-around-people/source-narrator-take-1.mp3",
+    "sourceStart": 21.112834,
+    "sourceEnd": 24.552313,
+    "outputStart": 17.25,
+    "outputEnd": 20.689479166666665
+  },
+  {
+    "line": "honest",
+    "source": "public/episodes/lonely-around-people/source-narrator-take-1.mp3",
+    "sourceStart": 24.80542,
+    "sourceEnd": 27.119138000000003,
+    "outputStart": 20.783333333333335,
+    "outputEnd": 23.0970625
+  },
+  {
+    "line": "snacks",
+    "source": "public/episodes/lonely-around-people/source-friend-take-1.mp3",
+    "sourceStart": 0,
+    "sourceEnd": 2.96,
+    "outputStart": 23.7,
+    "outputEnd": 26.66
+  },
+  {
+    "line": "payoff",
+    "source": "public/episodes/lonely-around-people/source-narrator-take-1.mp3",
+    "sourceStart": 27.27873,
+    "sourceEnd": 29.6,
+    "outputStart": 26.833333333333332,
+    "outputEnd": 29.154604166666665
+  }
+]

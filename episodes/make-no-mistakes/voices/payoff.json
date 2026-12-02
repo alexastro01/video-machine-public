@@ -1,0 +1,158 @@
+{
+  "source": "public/episodes/make-no-mistakes/voices/payoff-take3.wav",
+  "sha256": "ef1c4cba56df3f200d5ac4066a2b357292aa9d8fb27d4341a4926a60613359f6",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "SO DOES MAKE NO MISTAKES WORK TO THE MODEL IT'S THREE MORE TOKENS BUT OPEN THE EYES G P T FIVE LAUNCH POST SAYS THINK HARD ABOUT THIS CAN ROOT YOU TO A THINKING MODEL",
+  "words": [
+    {
+      "text": "So",
+      "start": 1.5025,
+      "end": 1.6025
+    },
+    {
+      "text": "does",
+      "start": 1.6825,
+      "end": 1.8625
+    },
+    {
+      "text": "'make",
+      "start": 2.0625,
+      "end": 2.2625
+    },
+    {
+      "text": "no",
+      "start": 2.3625,
+      "end": 2.4625
+    },
+    {
+      "text": "mistakes'",
+      "start": 2.5625,
+      "end": 3.0825
+    },
+    {
+      "text": "work?",
+      "start": 3.1425,
+      "end": 3.3425
+    },
+    {
+      "text": "To",
+      "start": 3.7825,
+      "end": 3.8625
+    },
+    {
+      "text": "the",
+      "start": 3.9225,
+      "end": 3.9825
+    },
+    {
+      "text": "model,",
+      "start": 4.0225,
+      "end": 4.2825
+    },
+    {
+      "text": "it's",
+      "start": 4.4425,
+      "end": 4.5425
+    },
+    {
+      "text": "three",
+      "start": 4.6225,
+      "end": 4.8025
+    },
+    {
+      "text": "more",
+      "start": 4.8625,
+      "end": 5.0025
+    },
+    {
+      "text": "tokens.",
+      "start": 5.0625,
+      "end": 5.4825
+    },
+    {
+      "text": "But",
+      "start": 5.8225,
+      "end": 5.9225
+    },
+    {
+      "text": "OpenAI's",
+      "start": 6.0425,
+      "end": 6.5425
+    },
+    {
+      "text": "GPT-5",
+      "start": 6.6225,
+      "end": 7.5025
+    },
+    {
+      "text": "launch",
+      "start": 7.6025,
+      "end": 7.8425
+    },
+    {
+      "text": "post",
+      "start": 7.9225,
+      "end": 8.1425
+    },
+    {
+      "text": "says",
+      "start": 8.3025,
+      "end": 8.4825
+    },
+    {
+      "text": "'think",
+      "start": 8.6825,
+      "end": 8.8425
+    },
+    {
+      "text": "hard",
+      "start": 8.9425,
+      "end": 9.0825
+    },
+    {
+      "text": "about",
+      "start": 9.1425,
+      "end": 9.3425
+    },
+    {
+      "text": "this'",
+      "start": 9.3825,
+      "end": 9.5625
+    },
+    {
+      "text": "can",
+      "start": 9.9025,
+      "end": 10.0225
+    },
+    {
+      "text": "route",
+      "start": 10.1225,
+      "end": 10.3225
+    },
+    {
+      "text": "you",
+      "start": 10.3625,
+      "end": 10.4625
+    },
+    {
+      "text": "to",
+      "start": 10.5825,
+      "end": 10.6625
+    },
+    {
+      "text": "a",
+      "start": 10.7225,
+      "end": 10.7425
+    },
+    {
+      "text": "thinking",
+      "start": 10.8025,
+      "end": 11.0825
+    },
+    {
+      "text": "model.",
+      "start": 11.1225,
+      "end": 11.4025
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "generation_id": "79pIe4E5E20Y0ozrJbzR",
+  "text": "Three coffees, still zero words? Change \"finish the project\" to \"open the file.\" Write one bad sentence. In experiments, people delayed tasks less when they thought about them concretely. Now pick one action you can do. There, you started. The coffee was optional",
+  "model_id": "eleven_scribe_v1",
+  "word_count": 43,
+  "words": [
+    {
+      "text": "Three",
+      "type": "word",
+      "start": 0.14,
+      "end": 0.34
+    },
+    {
+      "text": "coffees,",
+      "type": "word",
+      "start": 0.52,
+      "end": 1.2
+    },
+    {
+      "text": "still",
+      "type": "word",
+      "start": 1.78,
+      "end": 1.94
+    },
+    {
+      "text": "zero",
+      "type": "word",
+      "start": 2.04,
+      "end": 2.26
+    },
+    {
+      "text": "words?",
+      "type": "word",
+      "start": 2.38,
+      "end": 2.82
+    },
+    {
+      "text": "Change",
+      "type": "word",
+      "start": 3.42,
+      "end": 3.76
+    },
+    {
+      "text": "\"finish",
+      "type": "word",
+      "start": 3.96,
+      "end": 4.32
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 4.36,
+      "end": 4.4
+    },
+    {
+      "text": "project\"",
+      "type": "word",
+      "start": 4.52,
+      "end": 5.04
+    },
+    {
+      "text": "to",
+      "type": "word",
+      "start": 5.28,
+      "end": 5.48
+    },
+    {
+      "text": "\"open",
+      "type": "word",
+      "start": 5.7,
+      "end": 6.02
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 6.06,
+      "end": 6.18
+    },
+    {
+      "text": "file.\"",
+      "type": "word",
+      "start": 6.24,
+      "end": 6.62
+    },
+    {
+      "text": "Write",
+      "type": "word",
+      "start": 7.02,
+      "end": 7.24
+    },
+    {
+      "text": "one",
+      "type": "word",
+      "start": 7.46,
+      "end": 7.66
+    },
+    {
+      "text": "bad",
+      "type": "word",
+      "start": 7.76,
+      "end": 7.98
+    },
+    {
+      "text": "sentence.",
+      "type": "word",
+      "start": 8.06,
+      "end": 8.54
+    },
+    {
+      "text": "In",
+      "type": "word",
+      "start": 8.98,
+      "end": 9.04
+    },
+    {
+      "text": "experiments,",
+      "type": "word",
+      "start": 9.08,
+      "end": 9.86
+    },
+    {
+      "text": "people",
+      "type": "word",
+      "start": 10.1,
+      "end": 10.38
+    },
+    {
+      "text": "delayed",
+      "type": "word",
+      "start": 10.42,
+      "end": 10.74
+    },
+    {
+      "text": "tasks",
+      "type": "word",
+      "start": 10.82,
+      "end": 11.18
+    },
+    {
+      "text": "less",
+      "type": "word",
+      "start": 11.32,
+      "end": 11.68
+    },
+    {
+      "text": "when",
+      "type": "word",
+      "start": 11.72,
+      "end": 11.82
+    },
+    {
+      "text": "they",
+      "type": "word",
+      "start": 11.86,
+      "end": 12
+    },
+    {
+      "text": "thought",
+      "type": "word",
+      "start": 12.04,
+      "end": 12.22
+    },
+    {
+      "text": "about",
+      "type": "word",
+      "start": 12.28,
+      "end": 12.52
+    },
+    {
+      "text": "them",
+      "type": "word",
+      "start": 12.56,
+      "end": 12.7
+    },
+    {
+      "text": "concretely.",
+      "type": "word",
+      "start": 12.76,
+      "end": 13.42
+    },
+    {
+      "text": "Now",
+      "type": "word",
+      "start": 13.88,
+      "end": 14.06
+    },
+    {
+      "text": "pick",
+      "type": "word",
+      "start": 14.1,
+      "end": 14.26
+    },
+    {
+      "text": "one",
+      "type": "word",
+      "start": 14.48,
+      "end": 14.66
+    },
+    {
+      "text": "action",
+      "type": "word",
+      "start": 14.82,
+      "end": 15.18
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 15.24,
+      "end": 15.3
+    },
+    {
+      "text": "can",
+      "type": "word",
+      "start": 15.34,
+      "end": 15.5
+    },
+    {
+      "text": "do.",
+      "type": "word",
+      "start": 15.54,
+      "end": 15.76
+    },
+    {
+      "text": "There,",
+      "type": "word",
+      "start": 16.18,
+      "end": 16.46
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 16.84,
+      "end": 16.96
+    },
+    {
+      "text": "started.",
+      "type": "word",
+      "start": 17.04,
+      "end": 17.46
+    },
+    {
+      "text": "The",
+      "type": "word",
+      "start": 17.92,
+      "end": 18
+    },
+    {
+      "text": "coffee",
+      "type": "word",
+      "start": 18.06,
+      "end": 18.42
+    },
+    {
+      "text": "was",
+      "type": "word",
+      "start": 18.46,
+      "end": 18.58
+    },
+    {
+      "text": "optional",
+      "type": "word",
+      "start": 18.66,
+      "end": 19.08
+    }
+  ],
+  "language_code": "eng",
+  "language_probability": 0.9532613754272461,
+  "spoken_duration_secs": 19.08,
+  "product_link": {
+    "product": "speech_to_text",
+    "url": "https://elevenlabs.io/app/speech-to-text?mode=switchWorkspace&oobCode=47b8ee1f4f434d38b4836163b167a776"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "generation_id": "x4m72MSK9hHmBLOBylfq",
+  "text": "Do you always carry that rock?\n\nHe can come too.\n\nGet your portrait done. For me.\n\nWill you still be here in ten years?",
+  "word_count": 24,
+  "spoken_duration_secs": 10.88,
+  "words": [
+    {
+      "text": "Do",
+      "type": "word",
+      "start": 0,
+      "end": 0.08
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 0.1,
+      "end": 0.16
+    },
+    {
+      "text": "always",
+      "type": "word",
+      "start": 0.217,
+      "end": 0.56
+    },
+    {
+      "text": "carry",
+      "type": "word",
+      "start": 0.627,
+      "end": 0.96
+    },
+    {
+      "text": "that",
+      "type": "word",
+      "start": 0.992,
+      "end": 1.12
+    },
+    {
+      "text": "rock?",
+      "type": "word",
+      "start": 1.216,
+      "end": 1.68
+    },
+    {
+      "text": "He",
+      "type": "word",
+      "start": 2.053,
+      "end": 2.8
+    },
+    {
+      "text": "can",
+      "type": "word",
+      "start": 2.84,
+      "end": 2.96
+    },
+    {
+      "text": "come",
+      "type": "word",
+      "start": 3.008,
+      "end": 3.2
+    },
+    {
+      "text": "too.",
+      "type": "word",
+      "start": 3.32,
+      "end": 3.76
+    },
+    {
+      "text": "Get",
+      "type": "word",
+      "start": 4.08,
+      "end": 5.04
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 5.072,
+      "end": 5.2
+    },
+    {
+      "text": "portrait",
+      "type": "word",
+      "start": 5.244,
+      "end": 5.6
+    },
+    {
+      "text": "done.",
+      "type": "word",
+      "start": 5.68,
+      "end": 6.08
+    },
+    {
+      "text": "For",
+      "type": "word",
+      "start": 6.28,
+      "end": 6.88
+    },
+    {
+      "text": "me.",
+      "type": "word",
+      "start": 7.013,
+      "end": 7.44
+    },
+    {
+      "text": "Will",
+      "type": "word",
+      "start": 7.728,
+      "end": 8.88
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 8.92,
+      "end": 9.04
+    },
+    {
+      "text": "still",
+      "type": "word",
+      "start": 9.093,
+      "end": 9.36
+    },
+    {
+      "text": "be",
+      "type": "word",
+      "start": 9.413,
+      "end": 9.52
+    },
+    {
+      "text": "here",
+      "type": "word",
+      "start": 9.568,
+      "end": 9.76
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 9.84,
+      "end": 10
+    },
+    {
+      "text": "ten",
+      "type": "word",
+      "start": 10.06,
+      "end": 10.24
+    },
+    {
+      "text": "years?",
+      "type": "word",
+      "start": 10.32,
+      "end": 10.88
+    }
+  ],
+  "sourceTake": 1,
+  "sourceFile": "public/episodes/immortal/source-anna-full-take-1.mp3",
+  "removedDirectionTags": []
+}

@@ -1,0 +1,42 @@
+{
+  "model": "eleven_scribe_v1",
+  "generationId": "wVLRjHJuta5gk3u2NFc9",
+  "nodeId": "CxFG8gYfaug08uX3Pq2u",
+  "sourceGenerationId": "bZl8AUjhmscAJ9TFWn48",
+  "sourceFile": "public/episodes/astra-one-quick-test/source-astra-backflip-v2-take-2.mp3",
+  "sourceSha256": "08d22acce8d2d3d7fc04f89f052488f8c844a8837d04b156f816541d5fdd4534",
+  "text": "[quietly pleased] The backflip works.",
+  "words": [
+    {
+      "text": "[quietly",
+      "type": "word",
+      "start": 0,
+      "end": 0.071
+    },
+    {
+      "text": "pleased]",
+      "type": "word",
+      "start": 0.089,
+      "end": 0.142
+    },
+    {
+      "text": "The",
+      "type": "word",
+      "start": 0.16,
+      "end": 0.24
+    },
+    {
+      "text": "backflip",
+      "type": "word",
+      "start": 0.32,
+      "end": 0.88
+    },
+    {
+      "text": "works.",
+      "type": "word",
+      "start": 0.96,
+      "end": 1.84
+    }
+  ],
+  "captionsSource": "whisper-astra-backflip-v2.json"
+}

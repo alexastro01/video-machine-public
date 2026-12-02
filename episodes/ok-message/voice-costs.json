@@ -1,0 +1,46 @@
+{
+  "reportedTotalUsd": 0.06762959999999998,
+  "reportedTotalCredits": 371.9627999999999,
+  "generations": [
+    {
+      "id": "y7cbjSaMtptJ5ztYsyX5",
+      "credits": 77.9922,
+      "usd": 0.0141804
+    },
+    {
+      "id": "KfhT7u2ne70d3eUhxv5a",
+      "credits": 77.9922,
+      "usd": 0.0141804
+    },
+    {
+      "id": "RA1EpIju64pGjXhvRSKU",
+      "credits": 77.9922,
+      "usd": 0.0141804
+    },
+    {
+      "id": "BWnGy68aiKyRajo0sdPA",
+      "credits": 77.9922,
+      "usd": 0.0141804
+    },
+    {
+      "id": "j16dtOdnwyFQqygp8NHK",
+      "credits": 14.9985,
+      "usd": 0.002727
+    },
+    {
+      "id": "KKcUxTd8h52tCAsOZqqB",
+      "credits": 14.9985,
+      "usd": 0.002727
+    },
+    {
+      "id": "9YEfL7jBCFJGYqFPyZhs",
+      "credits": 14.9985,
+      "usd": 0.002727
+    },
+    {
+      "id": "9BVchxYQPYdUXfGt183b",
+      "credits": 14.9985,
+      "usd": 0.002727
+    }
+  ]
+}

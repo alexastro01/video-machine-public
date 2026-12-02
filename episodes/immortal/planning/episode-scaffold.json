@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "renderer": "pixel3d",
+  "hook": "tudor-awakening",
+  "world": "tudor",
+  "pixelArt": "rpg",
+  "closingFade": true,
+  "id": "immortal",
+  "title": "What If You Were Immortal?",
+  "number": 13,
+  "shadowLeadSeconds": 0,
+  "premise": "A fictional immortal avoids attachment across 1550 years, then chooses friendship.",
+  "fiction": true,
+  "duration": 400,
+  "aspectRatio": "16:9",
+  "fps": 30,
+  "cast": [
+    "miko",
+    "nova"
+  ],
+  "audio": {
+    "narration": "episodes/immortal/narration.wav",
+    "music": "episodes/immortal/music.wav",
+    "effects": "episodes/immortal/effects.wav",
+    "narrationOffset": 0.8,
+    "narrationTail": 3.2,
+    "narrationTrimStart": 0,
+    "pauses": []
+  },
+  "scenes": [
+    {
+      "id": "opening",
+      "set": "tudor-cottage",
+      "action": "wake",
+      "start": 0,
+      "duration": 45,
+      "anchor": "What if",
+      "label": "Opening question",
+      "timeOfDay": "day"
+    }
+  ],
+  "planningStatus": "Archived starter template. Placeholder scenes are not authored for this film. Do not render."
+}

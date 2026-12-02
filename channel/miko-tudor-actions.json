@@ -1,0 +1,9 @@
+{
+  "asset": "public/pixel/miko-tudor-actions.png",
+  "metadata": "public/pixel/miko-tudor-actions.json",
+  "prompt": "channel/miko-tudor-actions-prompt.txt",
+  "mode": "built-in image_gen",
+  "reference": "public/pixel/miko-rpg-atlas.png",
+  "poses": {"wake":0,"shiver":1,"strike":2,"speak":3,"eat":4,"stocks":5,"cutHand":6,"brace":7},
+  "notes": "Original Miko action poses. Preserve the recurring red scarf, face and clean pixel grid. This sheet has no walk cycle."
+}

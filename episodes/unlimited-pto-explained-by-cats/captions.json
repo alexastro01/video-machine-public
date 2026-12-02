@@ -1,0 +1,646 @@
+[
+  {
+    "text": "Unlimited",
+    "startMs": 20,
+    "endMs": 400,
+    "timestampMs": 20,
+    "confidence": null
+  },
+  {
+    "text": " paid",
+    "startMs": 420,
+    "endMs": 780,
+    "timestampMs": 420,
+    "confidence": null
+  },
+  {
+    "text": " time",
+    "startMs": 780,
+    "endMs": 1080,
+    "timestampMs": 780,
+    "confidence": null
+  },
+  {
+    "text": " off,",
+    "startMs": 1080,
+    "endMs": 1517,
+    "timestampMs": 1080,
+    "confidence": null
+  },
+  {
+    "text": " explained",
+    "startMs": 1718,
+    "endMs": 2140,
+    "timestampMs": 1718,
+    "confidence": null
+  },
+  {
+    "text": " by",
+    "startMs": 2140,
+    "endMs": 2320,
+    "timestampMs": 2140,
+    "confidence": null
+  },
+  {
+    "text": " Cat.",
+    "startMs": 2320,
+    "endMs": 2705,
+    "timestampMs": 2320,
+    "confidence": null
+  },
+  {
+    "text": " Cat",
+    "startMs": 3080,
+    "endMs": 3320,
+    "timestampMs": 3080,
+    "confidence": null
+  },
+  {
+    "text": " gets",
+    "startMs": 3380,
+    "endMs": 3500,
+    "timestampMs": 3380,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 3500,
+    "endMs": 3680,
+    "timestampMs": 3500,
+    "confidence": null
+  },
+  {
+    "text": " new",
+    "startMs": 3680,
+    "endMs": 3800,
+    "timestampMs": 3680,
+    "confidence": null
+  },
+  {
+    "text": " job.",
+    "startMs": 3800,
+    "endMs": 4310,
+    "timestampMs": 3800,
+    "confidence": null
+  },
+  {
+    "text": " Unlimited",
+    "startMs": 4583,
+    "endMs": 4960,
+    "timestampMs": 4583,
+    "confidence": null
+  },
+  {
+    "text": " paid",
+    "startMs": 4960,
+    "endMs": 5320,
+    "timestampMs": 4960,
+    "confidence": null
+  },
+  {
+    "text": " time",
+    "startMs": 5320,
+    "endMs": 5620,
+    "timestampMs": 5320,
+    "confidence": null
+  },
+  {
+    "text": " off.",
+    "startMs": 5620,
+    "endMs": 6010,
+    "timestampMs": 5620,
+    "confidence": null
+  },
+  {
+    "text": " No",
+    "startMs": 6248,
+    "endMs": 6460,
+    "timestampMs": 6248,
+    "confidence": null
+  },
+  {
+    "text": " set",
+    "startMs": 6460,
+    "endMs": 6660,
+    "timestampMs": 6460,
+    "confidence": null
+  },
+  {
+    "text": " number",
+    "startMs": 6660,
+    "endMs": 6880,
+    "timestampMs": 6660,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 6880,
+    "endMs": 7080,
+    "timestampMs": 6880,
+    "confidence": null
+  },
+  {
+    "text": " vacation",
+    "startMs": 7080,
+    "endMs": 7420,
+    "timestampMs": 7080,
+    "confidence": null
+  },
+  {
+    "text": " days.",
+    "startMs": 7420,
+    "endMs": 7947,
+    "timestampMs": 7420,
+    "confidence": null
+  },
+  {
+    "text": " Same",
+    "startMs": 8215,
+    "endMs": 8460,
+    "timestampMs": 8215,
+    "confidence": null
+  },
+  {
+    "text": " paycheck.",
+    "startMs": 8460,
+    "endMs": 8973,
+    "timestampMs": 8460,
+    "confidence": null
+  },
+  {
+    "text": " Cat",
+    "startMs": 9533,
+    "endMs": 9720,
+    "timestampMs": 9533,
+    "confidence": null
+  },
+  {
+    "text": " packs",
+    "startMs": 9720,
+    "endMs": 10000,
+    "timestampMs": 9720,
+    "confidence": null
+  },
+  {
+    "text": " sunglasses.",
+    "startMs": 10000,
+    "endMs": 10902,
+    "timestampMs": 10000,
+    "confidence": null
+  },
+  {
+    "text": " Tuna.",
+    "startMs": 11280,
+    "endMs": 11678,
+    "timestampMs": 11280,
+    "confidence": null
+  },
+  {
+    "text": " Backup",
+    "startMs": 12077,
+    "endMs": 12320,
+    "timestampMs": 12077,
+    "confidence": null
+  },
+  {
+    "text": " tuna.",
+    "startMs": 12320,
+    "endMs": 12831,
+    "timestampMs": 12320,
+    "confidence": null
+  },
+  {
+    "text": " Cat",
+    "startMs": 13309,
+    "endMs": 13520,
+    "timestampMs": 13309,
+    "confidence": null
+  },
+  {
+    "text": " picks",
+    "startMs": 13520,
+    "endMs": 13780,
+    "timestampMs": 13520,
+    "confidence": null
+  },
+  {
+    "text": " two",
+    "startMs": 13860,
+    "endMs": 14040,
+    "timestampMs": 13860,
+    "confidence": null
+  },
+  {
+    "text": " weeks",
+    "startMs": 14040,
+    "endMs": 14240,
+    "timestampMs": 14040,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 14360,
+    "endMs": 14460,
+    "timestampMs": 14360,
+    "confidence": null
+  },
+  {
+    "text": " July.",
+    "startMs": 14460,
+    "endMs": 14947,
+    "timestampMs": 14460,
+    "confidence": null
+  },
+  {
+    "text": " Before",
+    "startMs": 15485,
+    "endMs": 15720,
+    "timestampMs": 15485,
+    "confidence": null
+  },
+  {
+    "text": " hitting",
+    "startMs": 15720,
+    "endMs": 16020,
+    "timestampMs": 15720,
+    "confidence": null
+  },
+  {
+    "text": " send,",
+    "startMs": 16020,
+    "endMs": 16506,
+    "timestampMs": 16020,
+    "confidence": null
+  },
+  {
+    "text": " Cat",
+    "startMs": 16736,
+    "endMs": 16900,
+    "timestampMs": 16736,
+    "confidence": null
+  },
+  {
+    "text": " checks",
+    "startMs": 16900,
+    "endMs": 17220,
+    "timestampMs": 16900,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 17220,
+    "endMs": 17440,
+    "timestampMs": 17220,
+    "confidence": null
+  },
+  {
+    "text": " team",
+    "startMs": 17520,
+    "endMs": 17660,
+    "timestampMs": 17520,
+    "confidence": null
+  },
+  {
+    "text": " calendar.",
+    "startMs": 17660,
+    "endMs": 18272,
+    "timestampMs": 17660,
+    "confidence": null
+  },
+  {
+    "text": " Tabby",
+    "startMs": 18736,
+    "endMs": 19040,
+    "timestampMs": 18736,
+    "confidence": null
+  },
+  {
+    "text": " took",
+    "startMs": 19040,
+    "endMs": 19160,
+    "timestampMs": 19040,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 19160,
+    "endMs": 19360,
+    "timestampMs": 19160,
+    "confidence": null
+  },
+  {
+    "text": " Friday.",
+    "startMs": 19360,
+    "endMs": 19869,
+    "timestampMs": 19360,
+    "confidence": null
+  },
+  {
+    "text": " Mittens",
+    "startMs": 20130,
+    "endMs": 20480,
+    "timestampMs": 20130,
+    "confidence": null
+  },
+  {
+    "text": " took",
+    "startMs": 20480,
+    "endMs": 20680,
+    "timestampMs": 20480,
+    "confidence": null
+  },
+  {
+    "text": " half",
+    "startMs": 20680,
+    "endMs": 20960,
+    "timestampMs": 20680,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 20960,
+    "endMs": 21140,
+    "timestampMs": 20960,
+    "confidence": null
+  },
+  {
+    "text": " Friday.",
+    "startMs": 21140,
+    "endMs": 21605,
+    "timestampMs": 21140,
+    "confidence": null
+  },
+  {
+    "text": " Boss",
+    "startMs": 22080,
+    "endMs": 22300,
+    "timestampMs": 22080,
+    "confidence": null
+  },
+  {
+    "text": " Cat",
+    "startMs": 22300,
+    "endMs": 22540,
+    "timestampMs": 22300,
+    "confidence": null
+  },
+  {
+    "text": " went",
+    "startMs": 22540,
+    "endMs": 22740,
+    "timestampMs": 22540,
+    "confidence": null
+  },
+  {
+    "text": " to",
+    "startMs": 22740,
+    "endMs": 22900,
+    "timestampMs": 22740,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 22900,
+    "endMs": 23060,
+    "timestampMs": 22900,
+    "confidence": null
+  },
+  {
+    "text": " vet",
+    "startMs": 23060,
+    "endMs": 23240,
+    "timestampMs": 23060,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 23240,
+    "endMs": 23540,
+    "timestampMs": 23240,
+    "confidence": null
+  },
+  {
+    "text": " joined",
+    "startMs": 23540,
+    "endMs": 23760,
+    "timestampMs": 23540,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 23760,
+    "endMs": 23900,
+    "timestampMs": 23760,
+    "confidence": null
+  },
+  {
+    "text": " meeting",
+    "startMs": 23900,
+    "endMs": 24120,
+    "timestampMs": 23900,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 24120,
+    "endMs": 24320,
+    "timestampMs": 24120,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 24320,
+    "endMs": 24460,
+    "timestampMs": 24320,
+    "confidence": null
+  },
+  {
+    "text": " cone.",
+    "startMs": 24460,
+    "endMs": 24915,
+    "timestampMs": 24460,
+    "confidence": null
+  },
+  {
+    "text": " Cat",
+    "startMs": 25487,
+    "endMs": 25700,
+    "timestampMs": 25487,
+    "confidence": null
+  },
+  {
+    "text": " changes",
+    "startMs": 25740,
+    "endMs": 26040,
+    "timestampMs": 25740,
+    "confidence": null
+  },
+  {
+    "text": " two",
+    "startMs": 26040,
+    "endMs": 26360,
+    "timestampMs": 26040,
+    "confidence": null
+  },
+  {
+    "text": " weeks",
+    "startMs": 26360,
+    "endMs": 26640,
+    "timestampMs": 26360,
+    "confidence": null
+  },
+  {
+    "text": " to",
+    "startMs": 26780,
+    "endMs": 26880,
+    "timestampMs": 26780,
+    "confidence": null
+  },
+  {
+    "text": " one",
+    "startMs": 26880,
+    "endMs": 27080,
+    "timestampMs": 26880,
+    "confidence": null
+  },
+  {
+    "text": " week.",
+    "startMs": 27080,
+    "endMs": 27427,
+    "timestampMs": 27080,
+    "confidence": null
+  },
+  {
+    "text": " One",
+    "startMs": 27791,
+    "endMs": 27960,
+    "timestampMs": 27791,
+    "confidence": null
+  },
+  {
+    "text": " week",
+    "startMs": 27960,
+    "endMs": 28160,
+    "timestampMs": 27960,
+    "confidence": null
+  },
+  {
+    "text": " to",
+    "startMs": 28160,
+    "endMs": 28380,
+    "timestampMs": 28160,
+    "confidence": null
+  },
+  {
+    "text": " Friday.",
+    "startMs": 28380,
+    "endMs": 28873,
+    "timestampMs": 28380,
+    "confidence": null
+  },
+  {
+    "text": " Deletes",
+    "startMs": 29297,
+    "endMs": 29640,
+    "timestampMs": 29297,
+    "confidence": null
+  },
+  {
+    "text": " Friday.",
+    "startMs": 29640,
+    "endMs": 30199,
+    "timestampMs": 29640,
+    "confidence": null
+  },
+  {
+    "text": " Friday",
+    "startMs": 30717,
+    "endMs": 31020,
+    "timestampMs": 30717,
+    "confidence": null
+  },
+  {
+    "text": " comes.",
+    "startMs": 31020,
+    "endMs": 31586,
+    "timestampMs": 31020,
+    "confidence": null
+  },
+  {
+    "text": " Cat’s",
+    "startMs": 31999,
+    "endMs": 32300,
+    "timestampMs": 31999,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 32300,
+    "endMs": 32360,
+    "timestampMs": 32300,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 32360,
+    "endMs": 32500,
+    "timestampMs": 32360,
+    "confidence": null
+  },
+  {
+    "text": " suitcase,",
+    "startMs": 32500,
+    "endMs": 33040,
+    "timestampMs": 32500,
+    "confidence": null
+  },
+  {
+    "text": " eating",
+    "startMs": 33200,
+    "endMs": 33400,
+    "timestampMs": 33200,
+    "confidence": null
+  },
+  {
+    "text": " tuna.",
+    "startMs": 33400,
+    "endMs": 33915,
+    "timestampMs": 33400,
+    "confidence": null
+  },
+  {
+    "text": " Suitcase",
+    "startMs": 34300,
+    "endMs": 34720,
+    "timestampMs": 34300,
+    "confidence": null
+  },
+  {
+    "text": " is",
+    "startMs": 34720,
+    "endMs": 34900,
+    "timestampMs": 34720,
+    "confidence": null
+  },
+  {
+    "text": " under",
+    "startMs": 34900,
+    "endMs": 35060,
+    "timestampMs": 34900,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 35060,
+    "endMs": 35240,
+    "timestampMs": 35060,
+    "confidence": null
+  },
+  {
+    "text": " desk.",
+    "startMs": 35240,
+    "endMs": 35707,
+    "timestampMs": 35240,
+    "confidence": null
+  }
+]

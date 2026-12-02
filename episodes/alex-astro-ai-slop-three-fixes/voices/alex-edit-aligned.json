@@ -1,0 +1,658 @@
+{
+  "source": "public/episodes/alex-astro-ai-slop-three-fixes/narration.wav",
+  "sha256": "b7d348bec7f8029bdeefd99ae55e3d7e544cba8b69e775e37dff84152ea5e2b9",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "IF YOUR PRODUCT STILL LOOKS LIKE A I SLOP AFTER A THOUSAND DOLLARS SPENT ON CLOD YOU'RE MAKING THESE BEGINNER MISTAKES FIRST SEND CLAD REFERENCES AND SAY WHAT TO BORROW I WANT THIS BIG SARAPH HEADLINE THAT LITTLE SWING AS A FLAG COMES FORWARD AND THE DATES LINED UP ON THE RIGHT OF THIS LIST SECOND YOU MUST INSTALL THESE TWO SKILLS TASTE SKILL'S DEMO SWAPS THREE FEATURE CARDS FOR A LOOK INSIDE THE NOTESAP IMPECCABLE'S DISTILL COMMAND TAKES FOUR COMPETING NUMBERS AND PUTS REVENUE FIRST THIRD LET THINGS BREATHE A NEW SIGHT NEEDS ALL THOSE HEADLINES APPLE GIVES PHONE CASES A WHOLE CARD ON THIS PAYWALL I SAW THE STAR RADING BEFORE I FOUND THE BUTTON LOSE THE BADGE AND DARKEN THE BUTTON NOW I KNOW WHERE TO TAP",
+  "words": [
+    {
+      "text": "If",
+      "start": 0.0425,
+      "end": 0.0825
+    },
+    {
+      "text": "your",
+      "start": 0.1425,
+      "end": 0.2625
+    },
+    {
+      "text": "product",
+      "start": 0.3425,
+      "end": 0.6625
+    },
+    {
+      "text": "still",
+      "start": 0.7225,
+      "end": 0.9425
+    },
+    {
+      "text": "looks",
+      "start": 0.9825,
+      "end": 1.1425
+    },
+    {
+      "text": "like",
+      "start": 1.1825,
+      "end": 1.3225
+    },
+    {
+      "text": "AI",
+      "start": 1.5425,
+      "end": 1.7625
+    },
+    {
+      "text": "slop",
+      "start": 1.9225,
+      "end": 2.2625
+    },
+    {
+      "text": "after",
+      "start": 2.3825,
+      "end": 2.5825
+    },
+    {
+      "text": "a",
+      "start": 2.6625,
+      "end": 2.6825
+    },
+    {
+      "text": "thousand",
+      "start": 2.8425,
+      "end": 3.2625
+    },
+    {
+      "text": "dollars",
+      "start": 3.3025,
+      "end": 3.6025
+    },
+    {
+      "text": "spent",
+      "start": 3.6425,
+      "end": 3.8825
+    },
+    {
+      "text": "on",
+      "start": 3.9825,
+      "end": 4.0225
+    },
+    {
+      "text": "Claude,",
+      "start": 4.1425,
+      "end": 4.4825
+    },
+    {
+      "text": "you’re",
+      "start": 4.9225,
+      "end": 5.1425
+    },
+    {
+      "text": "making",
+      "start": 5.1825,
+      "end": 5.4425
+    },
+    {
+      "text": "these",
+      "start": 5.5825,
+      "end": 5.8025
+    },
+    {
+      "text": "beginner",
+      "start": 5.9025,
+      "end": 6.2425
+    },
+    {
+      "text": "mistakes.",
+      "start": 6.2825,
+      "end": 6.7425
+    },
+    {
+      "text": "First,",
+      "start": 7.4225,
+      "end": 7.7025
+    },
+    {
+      "text": "send",
+      "start": 8.1425,
+      "end": 8.3425
+    },
+    {
+      "text": "Claude",
+      "start": 8.4425,
+      "end": 8.7225
+    },
+    {
+      "text": "references",
+      "start": 8.8025,
+      "end": 9.3425
+    },
+    {
+      "text": "and",
+      "start": 9.4425,
+      "end": 9.5225
+    },
+    {
+      "text": "say",
+      "start": 9.6225,
+      "end": 9.7825
+    },
+    {
+      "text": "what",
+      "start": 9.8225,
+      "end": 9.9425
+    },
+    {
+      "text": "to",
+      "start": 9.9825,
+      "end": 10.0625
+    },
+    {
+      "text": "borrow.",
+      "start": 10.1225,
+      "end": 10.4025
+    },
+    {
+      "text": "I",
+      "start": 10.9825,
+      "end": 11.0025
+    },
+    {
+      "text": "want",
+      "start": 11.0625,
+      "end": 11.1825
+    },
+    {
+      "text": "this",
+      "start": 11.2225,
+      "end": 11.3625
+    },
+    {
+      "text": "big",
+      "start": 11.5225,
+      "end": 11.7025
+    },
+    {
+      "text": "serif",
+      "start": 11.8225,
+      "end": 12.1225
+    },
+    {
+      "text": "headline,",
+      "start": 12.2025,
+      "end": 12.6225
+    },
+    {
+      "text": "that",
+      "start": 12.9025,
+      "end": 13.0425
+    },
+    {
+      "text": "little",
+      "start": 13.1025,
+      "end": 13.3225
+    },
+    {
+      "text": "swing",
+      "start": 13.4625,
+      "end": 13.7625
+    },
+    {
+      "text": "as",
+      "start": 13.8025,
+      "end": 13.8625
+    },
+    {
+      "text": "a",
+      "start": 13.9425,
+      "end": 13.9625
+    },
+    {
+      "text": "flag",
+      "start": 14.0625,
+      "end": 14.3425
+    },
+    {
+      "text": "comes",
+      "start": 14.4225,
+      "end": 14.6225
+    },
+    {
+      "text": "forward,",
+      "start": 14.7025,
+      "end": 15.0625
+    },
+    {
+      "text": "and",
+      "start": 15.4225,
+      "end": 15.5025
+    },
+    {
+      "text": "the",
+      "start": 15.5425,
+      "end": 15.6225
+    },
+    {
+      "text": "dates",
+      "start": 15.7025,
+      "end": 15.9825
+    },
+    {
+      "text": "lined",
+      "start": 16.0425,
+      "end": 16.2625
+    },
+    {
+      "text": "up",
+      "start": 16.3225,
+      "end": 16.3825
+    },
+    {
+      "text": "on",
+      "start": 16.4625,
+      "end": 16.5025
+    },
+    {
+      "text": "the",
+      "start": 16.5425,
+      "end": 16.6025
+    },
+    {
+      "text": "right",
+      "start": 16.7625,
+      "end": 16.9425
+    },
+    {
+      "text": "of",
+      "start": 16.9825,
+      "end": 17.0225
+    },
+    {
+      "text": "this",
+      "start": 17.1025,
+      "end": 17.2225
+    },
+    {
+      "text": "list.",
+      "start": 17.3025,
+      "end": 17.5625
+    },
+    {
+      "text": "Second,",
+      "start": 18.3425,
+      "end": 18.6225
+    },
+    {
+      "text": "you",
+      "start": 18.9825,
+      "end": 19.0825
+    },
+    {
+      "text": "must",
+      "start": 19.2825,
+      "end": 19.5225
+    },
+    {
+      "text": "install",
+      "start": 19.6225,
+      "end": 20.0025
+    },
+    {
+      "text": "these",
+      "start": 20.1225,
+      "end": 20.3225
+    },
+    {
+      "text": "two",
+      "start": 20.4025,
+      "end": 20.5425
+    },
+    {
+      "text": "skills.",
+      "start": 20.6625,
+      "end": 21.0225
+    },
+    {
+      "text": "Taste",
+      "start": 21.5825,
+      "end": 21.8825
+    },
+    {
+      "text": "Skill’s",
+      "start": 21.9825,
+      "end": 22.3025
+    },
+    {
+      "text": "demo",
+      "start": 22.3825,
+      "end": 22.6825
+    },
+    {
+      "text": "swaps",
+      "start": 22.8625,
+      "end": 23.1625
+    },
+    {
+      "text": "three",
+      "start": 23.2825,
+      "end": 23.5025
+    },
+    {
+      "text": "feature",
+      "start": 23.5825,
+      "end": 23.8825
+    },
+    {
+      "text": "cards",
+      "start": 23.9425,
+      "end": 24.2425
+    },
+    {
+      "text": "for",
+      "start": 24.3225,
+      "end": 24.4425
+    },
+    {
+      "text": "a",
+      "start": 24.5025,
+      "end": 24.5225
+    },
+    {
+      "text": "look",
+      "start": 24.5825,
+      "end": 24.7225
+    },
+    {
+      "text": "inside",
+      "start": 24.7625,
+      "end": 25.1025
+    },
+    {
+      "text": "the",
+      "start": 25.1625,
+      "end": 25.2225
+    },
+    {
+      "text": "notes",
+      "start": 25.3025,
+      "end": 25.5225
+    },
+    {
+      "text": "app.",
+      "start": 25.6225,
+      "end": 25.7225
+    },
+    {
+      "text": "Impeccable’s",
+      "start": 26.3025,
+      "end": 26.8625
+    },
+    {
+      "text": "distill",
+      "start": 26.9625,
+      "end": 27.4225
+    },
+    {
+      "text": "command",
+      "start": 27.4825,
+      "end": 27.8025
+    },
+    {
+      "text": "takes",
+      "start": 28.0025,
+      "end": 28.2025
+    },
+    {
+      "text": "four",
+      "start": 28.3625,
+      "end": 28.5625
+    },
+    {
+      "text": "competing",
+      "start": 28.6425,
+      "end": 29.0425
+    },
+    {
+      "text": "numbers",
+      "start": 29.0825,
+      "end": 29.4025
+    },
+    {
+      "text": "and",
+      "start": 29.6625,
+      "end": 29.7425
+    },
+    {
+      "text": "puts",
+      "start": 29.7825,
+      "end": 29.9825
+    },
+    {
+      "text": "revenue",
+      "start": 30.1025,
+      "end": 30.5025
+    },
+    {
+      "text": "first.",
+      "start": 30.6025,
+      "end": 30.9025
+    },
+    {
+      "text": "Third,",
+      "start": 31.6625,
+      "end": 31.9225
+    },
+    {
+      "text": "let",
+      "start": 32.4025,
+      "end": 32.5425
+    },
+    {
+      "text": "things",
+      "start": 32.6025,
+      "end": 32.8225
+    },
+    {
+      "text": "breathe.",
+      "start": 32.9425,
+      "end": 33.4425
+    },
+    {
+      "text": "A",
+      "start": 34.0625,
+      "end": 34.0825
+    },
+    {
+      "text": "news",
+      "start": 34.1825,
+      "end": 34.3825
+    },
+    {
+      "text": "site",
+      "start": 34.4425,
+      "end": 34.6625
+    },
+    {
+      "text": "needs",
+      "start": 34.7025,
+      "end": 34.9225
+    },
+    {
+      "text": "all",
+      "start": 35.2425,
+      "end": 35.3425
+    },
+    {
+      "text": "those",
+      "start": 35.4225,
+      "end": 35.5825
+    },
+    {
+      "text": "headlines.",
+      "start": 35.6425,
+      "end": 36.1225
+    },
+    {
+      "text": "Apple",
+      "start": 36.7425,
+      "end": 36.9825
+    },
+    {
+      "text": "gives",
+      "start": 37.0225,
+      "end": 37.2025
+    },
+    {
+      "text": "phone",
+      "start": 37.3025,
+      "end": 37.5225
+    },
+    {
+      "text": "cases",
+      "start": 37.6025,
+      "end": 37.9425
+    },
+    {
+      "text": "a",
+      "start": 38.0225,
+      "end": 38.0425
+    },
+    {
+      "text": "whole",
+      "start": 38.1225,
+      "end": 38.3025
+    },
+    {
+      "text": "card.",
+      "start": 38.3825,
+      "end": 38.7225
+    },
+    {
+      "text": "On",
+      "start": 39.4025,
+      "end": 39.4425
+    },
+    {
+      "text": "this",
+      "start": 39.4825,
+      "end": 39.6225
+    },
+    {
+      "text": "paywall,",
+      "start": 39.7025,
+      "end": 40.1225
+    },
+    {
+      "text": "I",
+      "start": 40.4225,
+      "end": 40.4425
+    },
+    {
+      "text": "saw",
+      "start": 40.5225,
+      "end": 40.6425
+    },
+    {
+      "text": "the",
+      "start": 40.7225,
+      "end": 40.8025
+    },
+    {
+      "text": "star",
+      "start": 40.9025,
+      "end": 41.1825
+    },
+    {
+      "text": "rating",
+      "start": 41.2825,
+      "end": 41.5425
+    },
+    {
+      "text": "before",
+      "start": 41.6025,
+      "end": 41.9825
+    },
+    {
+      "text": "I",
+      "start": 42.0225,
+      "end": 42.0625
+    },
+    {
+      "text": "found",
+      "start": 42.1425,
+      "end": 42.3225
+    },
+    {
+      "text": "the",
+      "start": 42.3625,
+      "end": 42.4225
+    },
+    {
+      "text": "button.",
+      "start": 42.4625,
+      "end": 42.7225
+    },
+    {
+      "text": "Lose",
+      "start": 43.3025,
+      "end": 43.5425
+    },
+    {
+      "text": "the",
+      "start": 43.6225,
+      "end": 43.7025
+    },
+    {
+      "text": "badge",
+      "start": 43.7625,
+      "end": 44.0825
+    },
+    {
+      "text": "and",
+      "start": 44.1825,
+      "end": 44.2625
+    },
+    {
+      "text": "darken",
+      "start": 44.4025,
+      "end": 44.7425
+    },
+    {
+      "text": "the",
+      "start": 44.8025,
+      "end": 44.8825
+    },
+    {
+      "text": "button.",
+      "start": 44.9225,
+      "end": 45.1625
+    },
+    {
+      "text": "Now",
+      "start": 45.7225,
+      "end": 45.9025
+    },
+    {
+      "text": "I",
+      "start": 46.0025,
+      "end": 46.0225
+    },
+    {
+      "text": "know",
+      "start": 46.0825,
+      "end": 46.2025
+    },
+    {
+      "text": "where",
+      "start": 46.2225,
+      "end": 46.3625
+    },
+    {
+      "text": "to",
+      "start": 46.4225,
+      "end": 46.4825
+    },
+    {
+      "text": "tap.",
+      "start": 46.5225,
+      "end": 46.7825
+    }
+  ]
+}

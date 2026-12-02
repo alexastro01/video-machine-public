@@ -1,0 +1,74 @@
+{
+  "flowId": "uvFDOkNJ9BoWScrTb03o",
+  "model": "eleven_v4",
+  "performances": [
+    {
+      "speaker": "alex",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "prompt": "[casual] Opus, quick check before I ship?\n\n[curious] Any change?",
+      "selectedTake": 1,
+      "takes": [
+        {
+          "role": "alex",
+          "take": 1,
+          "output": "public/episodes/ai-review-loop/source-v4-alex-take-1.mp3",
+          "id": "7TSj06W74IrlkL9PMWkX",
+          "duration": 3.2,
+          "price": {
+            "credits": 63.99360000000001,
+            "price_cents": 1.16352,
+            "cost_fiat_currency": "usd"
+          },
+          "sourceSha256": "59132f9f4a2462dbebdb85521a0572b16a92f92d399113518b6bbf1ad0cc1a1e"
+        },
+        {
+          "role": "alex",
+          "take": 2,
+          "output": "public/episodes/ai-review-loop/source-v4-alex-take-2.mp3",
+          "id": "dp5aC3GHuzEYYTKCupU9",
+          "duration": 3.12,
+          "price": {
+            "credits": 63.99360000000001,
+            "price_cents": 1.16352,
+            "cost_fiat_currency": "usd"
+          },
+          "sourceSha256": "58eeb1940285eb841f0c131cb9252413c7e89dca73842ddd12709e89a8815eaa"
+        }
+      ]
+    },
+    {
+      "speaker": "gemini",
+      "voiceId": "MkTSSXNgnBULS6ek4pon",
+      "prompt": "[confident] Too simple. This needs a factory.",
+      "selectedTake": 1,
+      "takes": [
+        {
+          "role": "gemini",
+          "take": 1,
+          "output": "public/episodes/ai-review-loop/source-v4-gemini-take-1.mp3",
+          "id": "SFNxrQHa1Hpyzr5GkosU",
+          "duration": 3.04,
+          "price": {
+            "credits": 44.9955,
+            "price_cents": 0.8180999999999999,
+            "cost_fiat_currency": "usd"
+          },
+          "sourceSha256": "2e1b4e603757ba419b4102a2eb152e68eaf55d324c559d100f1d8913ab625468"
+        },
+        {
+          "role": "gemini",
+          "take": 2,
+          "output": "public/episodes/ai-review-loop/source-v4-gemini-take-2.mp3",
+          "id": "8ewDIw1XbK2Vb1qeJAZr",
+          "duration": 2.96,
+          "price": {
+            "credits": 44.9955,
+            "price_cents": 0.8180999999999999,
+            "cost_fiat_currency": "usd"
+          },
+          "sourceSha256": "a6dc8de031b0aa5605002780fe9c8682b36614c27bde287662eb90693701e857"
+        }
+      ]
+    }
+  ]
+}

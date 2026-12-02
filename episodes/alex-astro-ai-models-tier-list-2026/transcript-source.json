@@ -1,0 +1,186 @@
+{
+  "alignment": "wav2vec2 CTC after pitch-preserving tempo edit",
+  "words": [
+    {
+      "text": "AI",
+      "start": 0.07917,
+      "end": 0.25917,
+      "speaker": "alex"
+    },
+    {
+      "text": "models",
+      "start": 0.31917,
+      "end": 0.57917,
+      "speaker": "alex"
+    },
+    {
+      "text": "tier",
+      "start": 0.59917,
+      "end": 0.77917,
+      "speaker": "alex"
+    },
+    {
+      "text": "list,",
+      "start": 0.81917,
+      "end": 0.99917,
+      "speaker": "alex"
+    },
+    {
+      "text": "twenty",
+      "start": 1.23917,
+      "end": 1.41917,
+      "speaker": "alex"
+    },
+    {
+      "text": "twenty",
+      "start": 1.43917,
+      "end": 1.59917,
+      "speaker": "alex"
+    },
+    {
+      "text": "six.",
+      "start": 1.63917,
+      "end": 1.79917,
+      "speaker": "alex"
+    },
+    {
+      "text": "Let's",
+      "start": 2.19917,
+      "end": 2.37917,
+      "speaker": "alex"
+    },
+    {
+      "text": "go.",
+      "start": 2.41917,
+      "end": 2.67917,
+      "speaker": "alex"
+    },
+    {
+      "text": "I",
+      "start": 3.1825,
+      "end": 3.2025,
+      "speaker": "opus"
+    },
+    {
+      "text": "saved",
+      "start": 3.3225,
+      "end": 3.5625,
+      "speaker": "opus"
+    },
+    {
+      "text": "you",
+      "start": 3.6025,
+      "end": 3.6625,
+      "speaker": "opus"
+    },
+    {
+      "text": "some",
+      "start": 3.7225,
+      "end": 3.8625,
+      "speaker": "opus"
+    },
+    {
+      "text": "time.",
+      "start": 3.9225,
+      "end": 4.3425,
+      "speaker": "opus"
+    }
+  ],
+  "pages": [
+    {
+      "speaker": "alex",
+      "words": [
+        {
+          "text": "AI",
+          "start": 0.07917,
+          "gold": true
+        },
+        {
+          "text": "models",
+          "start": 0.31917,
+          "gold": true
+        },
+        {
+          "text": "tier",
+          "start": 0.59917,
+          "gold": false
+        },
+        {
+          "text": "list,",
+          "start": 0.81917,
+          "gold": false
+        }
+      ],
+      "start": 0.07917,
+      "end": 1.23917
+    },
+    {
+      "speaker": "alex",
+      "words": [
+        {
+          "text": "2026.",
+          "start": 1.23917,
+          "gold": true
+        }
+      ],
+      "start": 1.23917,
+      "end": 2.19917
+    },
+    {
+      "speaker": "alex",
+      "words": [
+        {
+          "text": "Let's",
+          "start": 2.19917,
+          "gold": false
+        },
+        {
+          "text": "go.",
+          "start": 2.41917,
+          "gold": true
+        }
+      ],
+      "start": 2.19917,
+      "end": 2.79917
+    },
+    {
+      "speaker": "opus",
+      "words": [
+        {
+          "text": "I",
+          "start": 3.1825,
+          "gold": false
+        },
+        {
+          "text": "saved",
+          "start": 3.3225,
+          "gold": true
+        },
+        {
+          "text": "you",
+          "start": 3.6025,
+          "gold": false
+        }
+      ],
+      "start": 3.1825,
+      "end": 3.7225
+    },
+    {
+      "speaker": "opus",
+      "words": [
+        {
+          "text": "some",
+          "start": 3.7225,
+          "gold": false
+        },
+        {
+          "text": "time.",
+          "start": 3.9225,
+          "gold": true
+        }
+      ],
+      "start": 3.7225,
+      "end": 4.4625
+    }
+  ]
+}

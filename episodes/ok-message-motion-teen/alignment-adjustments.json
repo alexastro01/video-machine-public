@@ -1,0 +1,174 @@
+{
+  "method": "independent ASR labels plus measured recorded pauses, no text-conditioned re-transcription",
+  "silences": [
+    {
+      "start": 0.0,
+      "end": 0.0719048
+    },
+    {
+      "start": 0.987415,
+      "end": 1.378231
+    },
+    {
+      "start": 3.940612,
+      "end": 4.370998
+    },
+    {
+      "start": 4.871043,
+      "end": 5.15458
+    },
+    {
+      "start": 5.60585,
+      "end": 6.087846
+    },
+    {
+      "start": 6.804807,
+      "end": 6.997642
+    },
+    {
+      "start": 8.048118,
+      "end": 8.431655
+    },
+    {
+      "start": 9.571247,
+      "end": 9.64873
+    },
+    {
+      "start": 9.827574,
+      "end": 10.096281
+    },
+    {
+      "start": 13.305737,
+      "end": 13.700408
+    },
+    {
+      "start": 14.698889,
+      "end": 14.827528
+    },
+    {
+      "start": 16.289796,
+      "end": 16.388435
+    },
+    {
+      "start": 18.065601,
+      "end": 18.361224
+    },
+    {
+      "start": 18.65873,
+      "end": 18.740862
+    },
+    {
+      "start": 19.489342,
+      "end": 19.570703
+    },
+    {
+      "start": 20.686395,
+      "end": 20.8061
+    },
+    {
+      "start": 21.319887,
+      "end": 21.403719
+    },
+    {
+      "start": 21.688571,
+      "end": 21.941224
+    },
+    {
+      "start": 22.965941,
+      "end": 23.289977
+    },
+    {
+      "start": 26.477415,
+      "end": 26.780816
+    },
+    {
+      "start": 27.929796,
+      "end": 28.008776
+    },
+    {
+      "start": 28.018209,
+      "end": 28.324966
+    },
+    {
+      "start": 29.773741,
+      "end": 29.92
+    }
+  ],
+  "lineBoundaries": [
+    {
+      "start": 3.940612,
+      "end": 4.370998
+    },
+    {
+      "start": 8.048118,
+      "end": 8.431655
+    },
+    {
+      "start": 13.305737,
+      "end": 13.700408
+    },
+    {
+      "start": 18.065601,
+      "end": 18.361224
+    },
+    {
+      "start": 22.965941,
+      "end": 23.289977
+    },
+    {
+      "start": 26.477415,
+      "end": 26.780816
+    }
+  ],
+  "adjustments": [
+    {
+      "wordIndex": 10,
+      "text": "You",
+      "asrStart": 4.420000076293945,
+      "alignedStart": 4.370998,
+      "basis": "end of measured -40dB recorded pause"
+    },
+    {
+      "wordIndex": 20,
+      "text": "Text",
+      "asrStart": 8.739999771118164,
+      "alignedStart": 8.431655,
+      "basis": "end of measured -40dB recorded pause"
+    },
+    {
+      "wordIndex": 33,
+      "text": "In",
+      "asrStart": 13.460000038146973,
+      "alignedStart": 13.700408,
+      "basis": "end of measured -40dB recorded pause"
+    },
+    {
+      "wordIndex": 45,
+      "text": "So",
+      "asrStart": 18.31999969482422,
+      "alignedStart": 18.361224,
+      "basis": "end of measured -40dB recorded pause"
+    },
+    {
+      "wordIndex": 57,
+      "text": "She's",
+      "asrStart": 23.299999237060547,
+      "alignedStart": 23.289977,
+      "basis": "end of measured -40dB recorded pause"
+    },
+    {
+      "wordIndex": 66,
+      "text": "You're",
+      "asrStart": 26.739999771118164,
+      "alignedStart": 26.780816,
+      "basis": "end of measured -40dB recorded pause"
+    },
+    {
+      "wordIndex": 12,
+      "text": "okay",
+      "asrStart": 5.579999923706055,
+      "alignedStart": 5.15458,
+      "basis": "zero-duration ASR token aligned to preceding recorded pause"
+    }
+  ]
+}

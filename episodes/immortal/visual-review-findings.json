@@ -1,0 +1,58 @@
+{
+  "reviewer": "fresh visual reviewer, supplied only storyboard and three key-frame sheets",
+  "p0": [],
+  "p1": [
+    {
+      "at": [
+        7.17,
+        20.07
+      ],
+      "issue": "Airport tray overlaps legs",
+      "disposition": "Moved Norbert and camera right; full soles are clear of tray."
+    },
+    {
+      "at": [
+        28.2
+      ],
+      "issue": "Compact head/body ratio may read young",
+      "disposition": "Kept deliberately: user requested recurring chibi pixel identity and chose a youthful voice."
+    },
+    {
+      "at": [
+        41.42
+      ],
+      "issue": "Basket action repeats the earlier root pull",
+      "disposition": "Camera focuses Marcus; Norbert holds a different standing pose."
+    },
+    {
+      "at": [
+        73.05
+      ],
+      "issue": "Rolled scroll reappears after opening contract",
+      "disposition": "New finite empty-handed witch speaking performance."
+    },
+    {
+      "at": [
+        75.88
+      ],
+      "issue": "Nib/hand contact unclear",
+      "disposition": "Replaced writing and reading with one coherent generated scene animation, preserving the same paper."
+    },
+    {
+      "at": [
+        83.27
+      ],
+      "issue": "Tilted parchment intersects table and reads as two sheets",
+      "disposition": "Same joint scene animation places the quill down and lifts the single sheet."
+    }
+  ],
+  "additionalEncodedReviewFix": {
+    "at": [
+      16,
+      17.5
+    ],
+    "issue": "Rock settled below palm",
+    "disposition": "Corrected final rock coordinates and re-exported; target frames inspected."
+  },
+  "audioAuditionedByModel": false
+}

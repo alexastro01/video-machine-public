@@ -1,0 +1,597 @@
+{
+  "version": 3,
+  "title": "What Would Happen If You Became Immortal?",
+  "status": "full-production-approved-with-review-corrections",
+  "language": "en",
+  "targetDurationSeconds": [
+    360,
+    480
+  ],
+  "timingStatus": "Selected dialogue takes; runtime and captions derived from the recorded audio.",
+  "chapters": [
+    {
+      "id": "airport-open",
+      "title": "The face in the painting",
+      "year": 2026,
+      "visual": "The scanner flashes red on frame 1. An officer turns a monitor towards you: your present face beside the 1650 portrait. Your passport sits in the scanner tray. Keep the officer's identity hidden.",
+      "beats": [
+        {
+          "id": "a01",
+          "speaker": "officer",
+          "text": "Sir... your face matches a painting. From 1650."
+        },
+        {
+          "id": "a02",
+          "speaker": "you",
+          "text": "Would you believe I have a twin?",
+          "delivery": "Quick hopeful improvisation, then an uncertain smile."
+        },
+        {
+          "id": "a03",
+          "speaker": "officer",
+          "text": "The painting is in a museum."
+        },
+        {
+          "id": "a04",
+          "speaker": "narrator",
+          "text": "You've survived fifteen hundred and fifty years. Airport security might finally be the thing that gets you."
+        },
+        {
+          "id": "a05",
+          "speaker": "you",
+          "text": "Okay. Let me explain. It started a long time ago.",
+          "delivery": "Turn towards the viewer and begin the flashback."
+        }
+      ],
+      "transition": "The scanner roller becomes a cart wheel. A turnip rolls into your hand as the rewind resolves into birds and field work."
+    },
+    {
+      "id": "the-deal",
+      "title": "The deal",
+      "year": 476,
+      "visual": "Late-antique farmland outside Ravenna, then a night chase into the witch's hut. Your red scarf stays consistent. Show healing only after you sign.",
+      "beats": [
+        {
+          "id": "d01",
+          "speaker": "narrator",
+          "text": "Italy. The year is 476. You're 22, farming with your best friend Marcus, when a messenger brings news."
+        },
+        {
+          "id": "d02",
+          "speaker": "messenger",
+          "text": "They've overthrown the emperor in Ravenna!"
+        },
+        {
+          "id": "d03",
+          "speaker": "marcus",
+          "text": "Is that bad?"
+        },
+        {
+          "id": "d04",
+          "speaker": "you",
+          "text": "For us? Probably."
+        },
+        {
+          "id": "d05",
+          "speaker": "narrator",
+          "text": "The empire is falling. But you have a more immediate problem. That night, a wolf chases you straight into a witch's kitchen."
+        },
+        {
+          "id": "d06",
+          "speaker": "witch",
+          "text": "You're terrified of dying."
+        },
+        {
+          "id": "d07",
+          "speaker": "you",
+          "text": "I'm 22. Around here that's basically retired."
+        },
+        {
+          "id": "d08",
+          "speaker": "narrator",
+          "text": "You're not actually old. High childhood mortality drags down the average. But the wolf hasn't read the statistics."
+        },
+        {
+          "id": "d09",
+          "speaker": "witch",
+          "text": "I can fix that. Forever. Every century or so, when you least expect me, I'll ask one question. Had enough? Say yes, and it ends."
+        },
+        {
+          "id": "d10",
+          "speaker": "you",
+          "text": "I will never say yes.",
+          "delivery": "Signs much too confidently."
+        },
+        {
+          "id": "d11",
+          "speaker": "narrator",
+          "text": "Without that pact, you would have died centuries ago. Now you stop aging. Illness can't kill you. And wounds heal. You check for hidden fees. None that you understand."
+        },
+        {
+          "id": "d12",
+          "speaker": "witch",
+          "text": "The healing doesn't stop it from hurting.",
+          "delivery": "Explain the pain caveat plainly while you react to the healing cut."
+        },
+        {
+          "id": "d13",
+          "speaker": "you",
+          "text": "You could have led with that."
+        },
+        {
+          "id": "d14",
+          "speaker": "witch",
+          "text": "You were running from a wolf."
+        }
+      ],
+      "transition": "A finite healing reaction leads into the passing seasons on the farm."
+    },
+    {
+      "id": "marcus",
+      "title": "You don't age",
+      "year": 531,
+      "visual": "Repeat the shared field composition while Marcus ages and you remain unchanged. Baskets grow harder for Marcus to lift. After his death, you set out a second cup before remembering.",
+      "beats": [
+        {
+          "id": "m01",
+          "speaker": "narrator",
+          "text": "At first, forever is excellent. Cuts close. Winters pass. You never wake up with a bad back. Marcus, unfortunately, does."
+        },
+        {
+          "id": "m02",
+          "speaker": "marcus",
+          "text": "What's your skincare routine?"
+        },
+        {
+          "id": "m03",
+          "speaker": "you",
+          "text": "Uh... turnips?"
+        },
+        {
+          "id": "m04",
+          "speaker": "narrator",
+          "text": "The same joke works for years. Then Marcus needs help carrying the basket. Then he stops coming to the field."
+        },
+        {
+          "id": "m05",
+          "speaker": "marcus-old",
+          "text": "You never changed. Not once.",
+          "delivery": "Warm recognition, not an accusation."
+        },
+        {
+          "id": "m06",
+          "speaker": "you",
+          "text": "I thought we'd have more time.",
+          "delivery": "Quiet and direct. No sobbing performance."
+        },
+        {
+          "id": "m07",
+          "speaker": "narrator",
+          "text": "By 531, Marcus is gone. You still look 22. You set a second cup on the table before remembering."
+        },
+        {
+          "id": "m08",
+          "speaker": "you",
+          "text": "Okay. New rule. No more friends."
+        },
+        {
+          "id": "m09",
+          "speaker": "narrator",
+          "text": "Whenever your face starts raising questions, you move. New village. New job. Same empty chair."
+        },
+        {
+          "id": "m10",
+          "speaker": "witch",
+          "text": "Had enough?",
+          "delivery": "Appears in a later-century haystack scene, after the village moves."
+        },
+        {
+          "id": "m11",
+          "speaker": "you",
+          "text": "Nope!"
+        },
+        {
+          "id": "m12",
+          "speaker": "narrator",
+          "text": "Then an entire continent starts coughing. And you don't."
+        }
+      ],
+      "quietAction": "A brief cup-placement hesitation remains visibly active, with room tone and the ceramic contact audible."
+    },
+    {
+      "id": "black-death",
+      "title": "The Black Death",
+      "year": 1348,
+      "visual": "You bring water to sick neighbours in an Italian village, leave a coat beside a covered stretcher and add a false burial entry. Use non-graphic illness. This is a local list, not a national registration system.",
+      "beats": [
+        {
+          "id": "b01",
+          "speaker": "narrator",
+          "text": "By 1348, the Black Death is tearing through Europe. You carry water to your neighbours. You wait for a fever. Nothing."
+        },
+        {
+          "id": "b02",
+          "speaker": "priest",
+          "text": "You're the only healthy man in the village. That's witchcraft."
+        },
+        {
+          "id": "b03",
+          "speaker": "you",
+          "text": "Technically, yes."
+        },
+        {
+          "id": "b04",
+          "speaker": "narrator",
+          "text": "Explaining the contract seems unwise. So you add a fake name to a burial list, leave your coat beside a covered stretcher, and slip away."
+        },
+        {
+          "id": "b05",
+          "speaker": "narrator",
+          "text": "You wait to see who comes looking. Nobody does. This time, there's nobody left who knows you."
+        },
+        {
+          "id": "b06",
+          "speaker": "witch",
+          "text": "Had enough?",
+          "delivery": "Gentle, without a comic entrance."
+        },
+        {
+          "id": "b07",
+          "speaker": "you",
+          "text": "No. Not yet.",
+          "pauseBeforeSeconds": 3,
+          "delivery": "Look away before answering; hold the pause."
+        },
+        {
+          "id": "b08",
+          "speaker": "narrator",
+          "text": "You can survive the disease. You can't make yourself go back. And soon, disappearing gets harder."
+        }
+      ]
+    },
+    {
+      "id": "paperwork",
+      "title": "The paperwork",
+      "year": 1538,
+      "visual": "English parish desk. Pen, register, a waiting person and a credible readable entry. The naming gag changes the written name rather than placing decorative floating labels around the actor.",
+      "beats": [
+        {
+          "id": "p01",
+          "speaker": "narrator",
+          "text": "England, 1538. Parishes are ordered to record baptisms, marriages and burials. You've spent centuries escaping your past. Now somebody wants it in a book."
+        },
+        {
+          "id": "p02",
+          "speaker": "clerk",
+          "text": "Name? Baptism date? Parents?"
+        },
+        {
+          "id": "p03",
+          "speaker": "you",
+          "text": "Smith. Tuesday. Yes."
+        },
+        {
+          "id": "p04",
+          "speaker": "clerk",
+          "text": "Your surname?"
+        },
+        {
+          "id": "p05",
+          "speaker": "narrator",
+          "text": "You try John Smith. Then John Smith the Second. By the next register, you're running out of ideas."
+        },
+        {
+          "id": "p06",
+          "speaker": "clerk",
+          "text": "John Smith the Third?"
+        },
+        {
+          "id": "p07",
+          "speaker": "you",
+          "text": "Proud family tradition."
+        },
+        {
+          "id": "p08",
+          "speaker": "narrator",
+          "text": "A new name gets you through. Unfortunately, your next mistake comes with a frame."
+        }
+      ]
+    },
+    {
+      "id": "painting",
+      "title": "The painting",
+      "year": 1650,
+      "visual": "You meet Anna in an Amsterdam canal market, then sit for a portrait in a warm studio. Match the thumbnail's face and amber-blue lighting. You leave before dawn. The painting stays behind.",
+      "beats": [
+        {
+          "id": "t01",
+          "speaker": "narrator",
+          "text": "Amsterdam, 1650. You meet Anna while arguing over the price of a turnip. She wins. You laugh before you remember you aren't supposed to get attached."
+        },
+        {
+          "id": "t02",
+          "speaker": "anna",
+          "text": "Do you ever stay in one place long enough to miss it?"
+        },
+        {
+          "id": "t03",
+          "speaker": "you",
+          "text": "I don't stay anywhere for long."
+        },
+        {
+          "id": "t04",
+          "speaker": "anna",
+          "text": "Then stop today. Come with me."
+        },
+        {
+          "id": "t05",
+          "speaker": "narrator",
+          "text": "For the first time in over a thousand years, you start planning next week with another person."
+        },
+        {
+          "id": "t06",
+          "speaker": "anna",
+          "text": "Get your portrait done. For me."
+        },
+        {
+          "id": "t07",
+          "speaker": "painter",
+          "text": "Don't move."
+        },
+        {
+          "id": "t08",
+          "speaker": "you",
+          "text": "For how long?"
+        },
+        {
+          "id": "t09",
+          "speaker": "painter",
+          "text": "Yes."
+        },
+        {
+          "id": "t10",
+          "speaker": "narrator",
+          "text": "When she sees the finished painting, she asks one ordinary question."
+        },
+        {
+          "id": "t11",
+          "speaker": "anna",
+          "text": "Will you still be here in ten years?"
+        },
+        {
+          "id": "t12",
+          "speaker": "narrator",
+          "text": "You see Marcus's empty chair. That night, you leave before Anna wakes. The portrait stays."
+        },
+        {
+          "id": "t13",
+          "speaker": "you",
+          "text": "Eh. Who's ever going to see this again?"
+        },
+        {
+          "id": "t14",
+          "speaker": "narrator",
+          "text": "Centuries later, a museum hangs it at eye level."
+        }
+      ],
+      "continuity": "The portrait retains your face, period clothing and red fabric. It contains no pet rock. Use the same painted face on the airport monitor."
+    },
+    {
+      "id": "photography",
+      "title": "The photograph",
+      "year": 1839,
+      "visual": "An 1839 sliding-box camera takes a long exposure. A feather triggers one sneeze. Your face blurs on the metal plate while the studio remains sharp. Use no later bellows or magnesium flash.",
+      "beats": [
+        {
+          "id": "f01",
+          "speaker": "narrator",
+          "text": "In 1839, Daguerre's photographic process is announced. A face can now be recorded without a painter. You find the one comforting detail."
+        },
+        {
+          "id": "f02",
+          "speaker": "photographer",
+          "text": "Hold perfectly still for several minutes."
+        },
+        {
+          "id": "f03",
+          "speaker": "narrator",
+          "text": "You try. A feather tickles your nose. The sneeze ruins your face. Everything else comes out perfectly sharp."
+        },
+        {
+          "id": "f04",
+          "speaker": "you",
+          "text": "Perfect. Do it again."
+        },
+        {
+          "id": "f05",
+          "speaker": "narrator",
+          "text": "You buy the plate. But you can't buy every camera that's coming."
+        }
+      ]
+    },
+    {
+      "id": "passports",
+      "title": "Papers, please",
+      "year": 1920,
+      "visual": "Contrast a permissive pre-war crossing with a 1920 passport queue. Keep your long teal coat throughout. The guard compares your face with the passport. The witch waits behind you.",
+      "beats": [
+        {
+          "id": "s01",
+          "speaker": "narrator",
+          "text": "Before the First World War, British travellers often went abroad without a passport. That changes. In 1920, an international conference agrees a standard passport format."
+        },
+        {
+          "id": "s02",
+          "speaker": "guard",
+          "text": "Papers?"
+        },
+        {
+          "id": "s03",
+          "speaker": "you",
+          "text": "I think it's slightly out of date."
+        },
+        {
+          "id": "s04",
+          "speaker": "guard",
+          "text": "Date of birth?"
+        },
+        {
+          "id": "s05",
+          "speaker": "you",
+          "text": "You want the short answer?"
+        },
+        {
+          "id": "s06",
+          "speaker": "narrator",
+          "text": "Behind you, a familiar woman shuffles forward in the queue."
+        },
+        {
+          "id": "s07",
+          "speaker": "witch",
+          "text": "Had enough?"
+        },
+        {
+          "id": "s08",
+          "speaker": "you",
+          "text": "Getting... close."
+        },
+        {
+          "id": "s09",
+          "speaker": "narrator",
+          "text": "Names can change. A photograph keeps asking the same question."
+        }
+      ]
+    },
+    {
+      "id": "the-trap",
+      "title": "The trap",
+      "year": 2026,
+      "visual": "Phone cameras, accidental tags and an absurd family-tree interface. Match the opening airport's positions, scanner direction, portrait crop and lighting. The officer removes her cap to reveal the familiar witch.",
+      "beats": [
+        {
+          "id": "r01",
+          "speaker": "narrator",
+          "text": "By 2026, you aren't dodging one photograph. You're dodging everybody's. A stranger's holiday video. A tagged group photo. A family-tree website that keeps connecting your face to your own ancestors."
+        },
+        {
+          "id": "r02",
+          "speaker": "you",
+          "text": "Stop suggesting me as my own ancestor."
+        },
+        {
+          "id": "r03",
+          "speaker": "narrator",
+          "text": "Then you reach the airport. The portrait is on the officer's screen. Your passport is on the desk. Same face. Nearly four centuries apart."
+        },
+        {
+          "id": "r04",
+          "speaker": "officer",
+          "text": "Explain this."
+        },
+        {
+          "id": "r05",
+          "speaker": "you",
+          "text": "You know what? I've had enough.",
+          "delivery": "Exhaustion, not a triumphant punchline."
+        },
+        {
+          "id": "r06",
+          "speaker": "narrator",
+          "text": "The officer removes her cap."
+        },
+        {
+          "id": "r07",
+          "speaker": "witch",
+          "text": "Finally. Fifteen hundred and fifty years."
+        }
+      ],
+      "fictionNote": "The portrait-matching airport and family-tree results are fictional story devices, not claims about real security or ancestry services."
+    },
+    {
+      "id": "the-choice",
+      "title": "Not yet",
+      "year": 2026,
+      "visual": "A child makes room on the bench. You nearly leave, then sit beside him. A brief rock-paper-scissors game gives you a reason to stay. Keep both players seated through the closing question.",
+      "beats": [
+        {
+          "id": "e01",
+          "speaker": "witch",
+          "text": "So? Yes?"
+        },
+        {
+          "id": "e02",
+          "speaker": "kid",
+          "text": "Are you really that old?"
+        },
+        {
+          "id": "e03",
+          "speaker": "you",
+          "text": "Fifteen hundred and seventy-two."
+        },
+        {
+          "id": "e04",
+          "speaker": "kid",
+          "text": "Cool. I'm nine."
+        },
+        {
+          "id": "e05",
+          "speaker": "narrator",
+          "text": "The kid makes room on the bench. You start to walk away. Then you sit down."
+        },
+        {
+          "id": "e06",
+          "speaker": "kid",
+          "text": "Rock, paper, scissors?"
+        },
+        {
+          "id": "e07",
+          "speaker": "you",
+          "text": "I've been training for this."
+        },
+        {
+          "id": "e08",
+          "speaker": "narrator",
+          "text": "Someone laughs, and you don't start planning how to leave."
+        },
+        {
+          "id": "e09",
+          "speaker": "you",
+          "text": "I wasn't scared of dying. I was scared of losing people, so I stopped living."
+        },
+        {
+          "id": "e10",
+          "speaker": "witch",
+          "text": "And now?"
+        },
+        {
+          "id": "e11",
+          "speaker": "you",
+          "text": "No. Not yet. But this time I'm making friends."
+        },
+        {
+          "id": "e12",
+          "speaker": "witch",
+          "text": "Good. Your contract auto-renews."
+        },
+        {
+          "id": "e13",
+          "speaker": "narrator",
+          "text": "Your next check-in is a hundred years away. For once, you're making plans for tomorrow."
+        },
+        {
+          "id": "e14",
+          "speaker": "kid",
+          "text": "Best of three?"
+        },
+        {
+          "id": "e15",
+          "speaker": "you",
+          "text": "Sure. I've got time."
+        }
+      ],
+      "ending": "You accept another round. Finish on the shared game and resolve the music naturally. No pet-rock gag, title card or end card."
+    }
+  ],
+  "perspective": "Second person: the red-scarf lead represents the viewer.",
+  "rockSubplot": false
+}

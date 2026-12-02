@@ -1,0 +1,31 @@
+{
+  "provider": "OpenAI API",
+  "endpoint": "/v1/audio/speech",
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "coral",
+  "input": "I was born YESTERDAY! Am I really that bad?!",
+  "instructions": "You are performing Astra, the teenage anime heroine of a comedy short, as a girl doing a school livestream. Give her a clearly feminine, youthful speaking voice. Use bright, light head resonance, a clear high register, lively melodic inflections and an easy American accent. Her small quick consonants and playful pitch lifts should sound like unforced conversation. Keep this voice for the entire line, including its lowest notes. She bursts through a pile of posts. Blurt the first sentence in a playful, high, breathless protest, stress YESTERDAY, then immediately lift and soften into a genuinely insecure question. Fast, expressive anime-comedy delivery. About two and a half seconds. Say only the supplied line.",
+  "response_format": "wav",
+  "speed": 1,
+  "createdAt": "2026-11-18T15:50:33.276Z",
+  "requestId": "req_219916b8a8754c0b88d697a6cec88603",
+  "sourceFile": "public/episodes/astra-born-yesterday/voices/v2-yesterday-raw.wav",
+  "automaticRetries": 0,
+  "disclosure": "Narration generated with OpenAI's coral AI voice.",
+  "documentation": "https://developers.openai.com/api/docs/guides/text-to-speech",
+  "sourceSha256": "248462af75535a2db3d0a85f100b63dcccaca43f1a4bf57eafa4f619aad9b182",
+  "selectedFile": "public/episodes/astra-born-yesterday/voices/v2-yesterday.wav",
+  "selectedSha256": "25e726de0040e9f55899073e6e205bd10645ecc088352fbddc725bf6ba4d706c",
+  "processing": {
+    "method": "Praat pitch-synchronous overlap-add",
+    "praatCommand": "Change gender",
+    "pitchFloorHz": 90,
+    "pitchCeilingHz": 640,
+    "formantRatio": 1.09,
+    "targetMedianHz": 294,
+    "rangeFactor": 1.07,
+    "durationFactor": 1,
+    "measuredRawMedianHz": 267.3,
+    "measuredSelectedMedianHz": 297.3
+  }
+}

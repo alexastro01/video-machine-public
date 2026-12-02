@@ -1,0 +1,8 @@
+{
+  "originalFile": "public/episodes/restless-friend/openai-cedar-take-1.wav",
+  "editedFile": "public/episodes/restless-friend/variants/openai-cedar-1p1x/source-edited.wav",
+  "trimStart": 0,
+  "trimEnd": 33.96,
+  "reason": "Keep full onset and all internal pauses; trim only trailing silence. Rewrite streamed WAV header as a standard PCM file.",
+  "playbackRate": 1.1
+}

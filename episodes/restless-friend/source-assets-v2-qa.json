@@ -1,0 +1,27 @@
+{
+  "miko": {
+    "original": "public/episodes/restless-friend/art/miko-salad-four-2.png",
+    "fault": "Hair touches and is clipped by the top source border.",
+    "replacement": "public/episodes/restless-friend/art/miko-standing-complete-v2.png",
+    "generatedSource": "output/imagegen/restless-friend-v2/miko-standing-complete.png",
+    "opaqueBounds": [
+      265,
+      91,
+      833,
+      1349
+    ],
+    "outputCrop": [
+      253,
+      79,
+      845,
+      1361
+    ],
+    "padding": 12
+  },
+  "ada": {
+    "all12FramesUnclipped": true,
+    "minimumTopMargin": 37,
+    "minimumBottomMargin": 28,
+    "footBaselineRangePx": 1
+  }
+}

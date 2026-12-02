@@ -1,0 +1,32 @@
+[
+  {
+    "id": "miko-four",
+    "provider": "OpenAI Image API through bundled imagegen CLI",
+    "requestedModel": "gpt-image-2",
+    "quality": "high",
+    "source": "output/imagegen/paid-for-lying-v1/miko-four-magenta.png",
+    "sha256": "3977d15134adeb1547c6c8a64b27c3f6e5273c08de76dd7fd8fedff562e1242f",
+    "prompt": "episodes/paid-for-lying/asset-prompts/miko-four.txt",
+    "reportedCost": null
+  },
+  {
+    "id": "cashier-four",
+    "provider": "OpenAI Image API through bundled imagegen CLI",
+    "requestedModel": "gpt-image-2",
+    "quality": "high",
+    "source": "output/imagegen/paid-for-lying-v1/cashier-four-magenta.png",
+    "sha256": "e39ad69027037e4fd07e8078b8cb043d5d9344b1451f3d7e412bd835a61d74fa",
+    "prompt": "episodes/paid-for-lying/asset-prompts/cashier-four.txt",
+    "reportedCost": null
+  },
+  {
+    "id": "banknote",
+    "provider": "OpenAI Image API through bundled imagegen CLI",
+    "requestedModel": "gpt-image-2",
+    "quality": "high",
+    "source": "output/imagegen/paid-for-lying-v1/banknote-magenta.png",
+    "sha256": "ef04ed768cc6bdb7601316d06e5fecc2e5c22191b2a31345a257986a3a3bf77d",
+    "prompt": "episodes/paid-for-lying/asset-prompts/banknote.txt",
+    "reportedCost": null
+  }
+]

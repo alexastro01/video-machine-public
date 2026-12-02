@@ -1,0 +1,123 @@
+{
+  "model": "eleven_scribe_v1",
+  "generationId": "qRGfVhpxifvfp19nNzUf",
+  "sourceGenerationId": "loIukF8utkrGGJLihqxh",
+  "text": "[brisk, conversational] My first remote job came from a hackathon I won. [matter-of-fact] Turns out I’d built something the company was looking for.",
+  "words": [
+    {
+      "text": "[brisk,",
+      "start": 0,
+      "end": 0.036
+    },
+    {
+      "text": "conversational]",
+      "start": 0.044,
+      "end": 0.073
+    },
+    {
+      "text": "My",
+      "start": 0.08,
+      "end": 0.24
+    },
+    {
+      "text": "first",
+      "start": 0.36,
+      "end": 0.48
+    },
+    {
+      "text": "remote",
+      "start": 0.64,
+      "end": 0.8
+    },
+    {
+      "text": "job",
+      "start": 0.88,
+      "end": 1.12
+    },
+    {
+      "text": "came",
+      "start": 1.2,
+      "end": 1.36
+    },
+    {
+      "text": "from",
+      "start": 1.4,
+      "end": 1.44
+    },
+    {
+      "text": "a",
+      "start": 1.52,
+      "end": 1.6
+    },
+    {
+      "text": "hackathon",
+      "start": 1.72,
+      "end": 2.08
+    },
+    {
+      "text": "I",
+      "start": 2.16,
+      "end": 2.24
+    },
+    {
+      "text": "won.",
+      "start": 2.36,
+      "end": 2.68
+    },
+    {
+      "text": "[matter-of-fact]",
+      "start": 2.88,
+      "end": 2.949
+    },
+    {
+      "text": "Turns",
+      "start": 2.96,
+      "end": 3.2
+    },
+    {
+      "text": "out",
+      "start": 3.28,
+      "end": 3.44
+    },
+    {
+      "text": "I’d",
+      "start": 3.52,
+      "end": 3.68
+    },
+    {
+      "text": "built",
+      "start": 3.76,
+      "end": 3.84
+    },
+    {
+      "text": "something",
+      "start": 3.92,
+      "end": 4.16
+    },
+    {
+      "text": "the",
+      "start": 4.24,
+      "end": 4.32
+    },
+    {
+      "text": "company",
+      "start": 4.48,
+      "end": 4.64
+    },
+    {
+      "text": "was",
+      "start": 4.72,
+      "end": 4.8
+    },
+    {
+      "text": "looking",
+      "start": 4.96,
+      "end": 5.12
+    },
+    {
+      "text": "for.",
+      "start": 5.24,
+      "end": 5.68
+    }
+  ]
+}

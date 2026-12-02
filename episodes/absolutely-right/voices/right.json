@@ -1,0 +1,23 @@
+{
+  "source": "public/episodes/absolutely-right/voices/right.wav",
+  "sha256": "ec1c43bf303af6fa893557e222e58fa4022ddef7b6e29253746c3c2ef1d6dc40",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "YOU'RE ABSOLUTELY RIGHT",
+  "words": [
+    {
+      "text": "You’re",
+      "start": 0.1025,
+      "end": 0.3825
+    },
+    {
+      "text": "absolutely",
+      "start": 0.6425,
+      "end": 1.2625
+    },
+    {
+      "text": "right!",
+      "start": 1.3625,
+      "end": 1.7225
+    }
+  ]
+}

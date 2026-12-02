@@ -1,0 +1,351 @@
+{
+  "fps": 60,
+  "narrationSpeed": 1,
+  "voices": {},
+  "lineRecordings": {
+    "wait": {
+      "sourceFile": "public/episodes/inbox-dot-png/source-alex-take-1.mp3",
+      "sourceStart": 0.01,
+      "sourceEnd": 2.7,
+      "wordTimings": [
+        {
+          "text": "Eight",
+          "start": 0.095,
+          "end": 0.31
+        },
+        {
+          "text": "seconds",
+          "start": 0.395,
+          "end": 0.855
+        },
+        {
+          "text": "and",
+          "start": 0.855,
+          "end": 0.975
+        },
+        {
+          "text": "my",
+          "start": 0.975,
+          "end": 1.11
+        },
+        {
+          "text": "inbox",
+          "start": 1.175,
+          "end": 1.53
+        },
+        {
+          "text": "is",
+          "start": 1.595,
+          "end": 1.73
+        },
+        {
+          "text": "still",
+          "start": 1.775,
+          "end": 2.15
+        },
+        {
+          "text": "loading?",
+          "start": 2.175,
+          "end": 2.59
+        }
+      ],
+      "completeTake": false
+    },
+    "now": {
+      "sourceFile": "public/episodes/inbox-dot-png/source-opus-take-1.mp3",
+      "sourceStart": 0.005,
+      "sourceEnd": 0.91,
+      "wordTimings": [
+        {
+          "text": "Try",
+          "start": 0.075,
+          "end": 0.33
+        },
+        {
+          "text": "it",
+          "start": 0.335,
+          "end": 0.45
+        },
+        {
+          "text": "now.",
+          "start": 0.455,
+          "end": 0.69
+        }
+      ],
+      "completeTake": false
+    },
+    "delete": {
+      "sourceFile": "public/episodes/inbox-dot-png/source-alex-take-1.mp3",
+      "sourceStart": 3.02,
+      "sourceEnd": 5.61,
+      "wordTimings": [
+        {
+          "text": "Whoa.",
+          "start": 3.115,
+          "end": 3.47
+        },
+        {
+          "text": "Gemini,",
+          "start": 4.055,
+          "end": 4.45
+        },
+        {
+          "text": "delete",
+          "start": 4.695,
+          "end": 4.975
+        },
+        {
+          "text": "that",
+          "start": 4.975,
+          "end": 5.17
+        },
+        {
+          "text": "spam.",
+          "start": 5.175,
+          "end": 5.55
+        }
+      ],
+      "completeTake": false
+    },
+    "clicks": {
+      "sourceFile": "public/episodes/inbox-dot-png/source-gemini-take-1.mp3",
+      "sourceStart": 0.01,
+      "sourceEnd": 2.59,
+      "wordTimings": [
+        {
+          "text": "I've",
+          "start": 0.095,
+          "end": 0.31
+        },
+        {
+          "text": "clicked",
+          "start": 0.375,
+          "end": 0.695
+        },
+        {
+          "text": "the",
+          "start": 0.695,
+          "end": 0.85
+        },
+        {
+          "text": "trash",
+          "start": 0.855,
+          "end": 1.23
+        },
+        {
+          "text": "three",
+          "start": 1.335,
+          "end": 1.67
+        },
+        {
+          "text": "times.",
+          "start": 1.735,
+          "end": 2.39
+        }
+      ],
+      "completeTake": false
+    },
+    "drag": {
+      "sourceFile": "public/episodes/inbox-dot-png/source-alex-take-1.mp3",
+      "sourceStart": 6.01,
+      "sourceEnd": 8.06,
+      "wordTimings": [
+        {
+          "text": "Astra,",
+          "start": 6.115,
+          "end": 6.49
+        },
+        {
+          "text": "try",
+          "start": 6.755,
+          "end": 6.97
+        },
+        {
+          "text": "dragging",
+          "start": 7.055,
+          "end": 7.515
+        },
+        {
+          "text": "the",
+          "start": 7.515,
+          "end": 7.65
+        },
+        {
+          "text": "email.",
+          "start": 7.655,
+          "end": 7.97
+        }
+      ],
+      "completeTake": false
+    },
+    "bin": {
+      "sourceFile": "public/episodes/inbox-dot-png/source-astra-take-1.mp3",
+      "sourceStart": 0.01,
+      "sourceEnd": 2.07,
+      "wordTimings": [
+        {
+          "text": "Why",
+          "start": 0.155,
+          "end": 0.43
+        },
+        {
+          "text": "is",
+          "start": 0.455,
+          "end": 0.59
+        },
+        {
+          "text": "the",
+          "start": 0.595,
+          "end": 0.75
+        },
+        {
+          "text": "trash",
+          "start": 0.815,
+          "end": 1.25
+        },
+        {
+          "text": "coming",
+          "start": 1.275,
+          "end": 1.575
+        },
+        {
+          "text": "with",
+          "start": 1.575,
+          "end": 1.81
+        },
+        {
+          "text": "it?",
+          "start": 1.855,
+          "end": 2.05
+        }
+      ],
+      "completeTake": false
+    },
+    "file": {
+      "sourceFile": "public/episodes/inbox-dot-png/source-alex-take-1.mp3",
+      "sourceStart": 8.47,
+      "sourceEnd": 10.94,
+      "wordTimings": [
+        {
+          "text": "Opus.",
+          "start": 8.575,
+          "end": 8.93
+        },
+        {
+          "text": "Is",
+          "start": 9.375,
+          "end": 9.495
+        },
+        {
+          "text": "my",
+          "start": 9.495,
+          "end": 9.65
+        },
+        {
+          "text": "inbox",
+          "start": 9.695,
+          "end": 10.05
+        },
+        {
+          "text": "a",
+          "start": 10.115,
+          "end": 10.21
+        },
+        {
+          "text": "screenshot?",
+          "start": 10.235,
+          "end": 10.91
+        }
+      ],
+      "completeTake": false
+    },
+    "dark": {
+      "sourceFile": "public/episodes/inbox-dot-png/source-opus-take-1.mp3",
+      "sourceStart": 1.07,
+      "sourceEnd": 2.86,
+      "wordTimings": [
+        {
+          "text": "I",
+          "start": 1.315,
+          "end": 1.41
+        },
+        {
+          "text": "made",
+          "start": 1.435,
+          "end": 1.655
+        },
+        {
+          "text": "a",
+          "start": 1.655,
+          "end": 1.75
+        },
+        {
+          "text": "dark",
+          "start": 1.755,
+          "end": 2.07
+        },
+        {
+          "text": "one",
+          "start": 2.175,
+          "end": 2.33
+        },
+        {
+          "text": "too.",
+          "start": 2.375,
+          "end": 2.79
+        }
+      ],
+      "completeTake": false
+    }
+  },
+  "lines": [
+    {
+      "id": "wait",
+      "speaker": "alex",
+      "text": "Eight seconds and my inbox is still loading?",
+      "afterPause": 0.08
+    },
+    {
+      "id": "now",
+      "speaker": "opus",
+      "text": "Try it now.",
+      "afterPause": 0.13
+    },
+    {
+      "id": "delete",
+      "speaker": "alex",
+      "text": "Whoa. Gemini, delete that spam.",
+      "afterPause": 0.08
+    },
+    {
+      "id": "clicks",
+      "speaker": "gemini",
+      "text": "I've clicked the trash three times.",
+      "afterPause": 0.1
+    },
+    {
+      "id": "drag",
+      "speaker": "alex",
+      "text": "Astra, try dragging the email.",
+      "afterPause": 0.07
+    },
+    {
+      "id": "bin",
+      "speaker": "astra",
+      "text": "Why is the trash coming with it?",
+      "afterPause": 0.13
+    },
+    {
+      "id": "file",
+      "speaker": "alex",
+      "text": "Opus. Is my inbox a screenshot?",
+      "afterPause": 0.12
+    },
+    {
+      "id": "dark",
+      "speaker": "opus",
+      "text": "I made a dark one too.",
+      "afterPause": 0.25
+    }
+  ]
+}

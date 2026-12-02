@@ -1,0 +1,11 @@
+[
+  {
+    "source": "public/episodes/start-the-task/source-narrator-v3-take-2.mp3",
+    "sourceStart": 0.07054166666666667,
+    "sourceEnd": 19.6,
+    "outputStart": 0,
+    "outputEnd": 19.529458333333334,
+    "speed": 1,
+    "cutBasis": "Measured initial silence, with a quiet handle; full performance and complete final word tail retained."
+  }
+]

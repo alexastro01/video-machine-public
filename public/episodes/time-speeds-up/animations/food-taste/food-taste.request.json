@@ -1,0 +1,19 @@
+{
+  "nativeAnimation": true,
+  "endpoint": "/v1/images/edits",
+  "request": {
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Animate the exact supplied crisp pixel-art scene and preserve its original portrait composition and warm/cool lighting. Keep Norbert's identity, hair, costume and red scarf consistent. One eating action: he brings the dumpling from just in front of his lips to his mouth, takes a small bite, lowers hand a little, smiles in surprised approval. The bowl stays in the other hand and attached to it, vendor stays in place. Soft rising steam. FIXED CAMERA AND FIXED ENVIRONMENT, no pan, zoom, moving walls, morphing hands or extra utensils. No letters. No generic bouncing or infinite eating loop.\n",
+    "output_format": "gif",
+    "frame_count": 12,
+    "frame_duration_ms": 200,
+    "size": "576x1024",
+    "quality": "medium",
+    "n": 1,
+    "background": "opaque"
+  },
+  "reference": "output/imagegen/time-speeds-up-v1/food.png",
+  "referenceSHA256": "dcb8c1fa5738d14f0ecb088768135e121127740b680ff7fc91f788c6d77edb76",
+  "startedAt": "2026-11-12T13:01:07.097Z",
+  "automaticRetries": 0
+}

@@ -1,0 +1,125 @@
+{
+  "text": " Finally, your chat gets saved and open AI's PostgreSQL setup. All the rights went to one main database on Azure.",
+  "words": [
+    {
+      "word": " Finally,",
+      "start": 0.0,
+      "end": 1.2,
+      "probability": 0.9456101655960083
+    },
+    {
+      "word": " your",
+      "start": 1.3,
+      "end": 1.48,
+      "probability": 0.988646924495697
+    },
+    {
+      "word": " chat",
+      "start": 1.48,
+      "end": 1.72,
+      "probability": 0.7584680318832397
+    },
+    {
+      "word": " gets",
+      "start": 1.72,
+      "end": 1.96,
+      "probability": 0.9464455246925354
+    },
+    {
+      "word": " saved",
+      "start": 1.96,
+      "end": 2.34,
+      "probability": 0.9980387091636658
+    },
+    {
+      "word": " and",
+      "start": 2.34,
+      "end": 2.66,
+      "probability": 0.7424843907356262
+    },
+    {
+      "word": " open",
+      "start": 2.66,
+      "end": 2.96,
+      "probability": 0.4898112714290619
+    },
+    {
+      "word": " AI's",
+      "start": 2.96,
+      "end": 3.54,
+      "probability": 0.8730534613132477
+    },
+    {
+      "word": " PostgreSQL",
+      "start": 3.54,
+      "end": 3.96,
+      "probability": 0.7444601356983185
+    },
+    {
+      "word": " setup.",
+      "start": 3.96,
+      "end": 4.48,
+      "probability": 0.7848373055458069
+    },
+    {
+      "word": " All",
+      "start": 5.0,
+      "end": 5.18,
+      "probability": 0.996052622795105
+    },
+    {
+      "word": " the",
+      "start": 5.18,
+      "end": 5.34,
+      "probability": 0.9911550283432007
+    },
+    {
+      "word": " rights",
+      "start": 5.34,
+      "end": 5.54,
+      "probability": 0.7166512608528137
+    },
+    {
+      "word": " went",
+      "start": 5.54,
+      "end": 5.88,
+      "probability": 0.9935874938964844
+    },
+    {
+      "word": " to",
+      "start": 5.88,
+      "end": 6.08,
+      "probability": 0.9971838593482971
+    },
+    {
+      "word": " one",
+      "start": 6.08,
+      "end": 6.36,
+      "probability": 0.9868177175521851
+    },
+    {
+      "word": " main",
+      "start": 6.36,
+      "end": 6.68,
+      "probability": 0.9943332672119141
+    },
+    {
+      "word": " database",
+      "start": 6.68,
+      "end": 7.08,
+      "probability": 0.9898279905319214
+    },
+    {
+      "word": " on",
+      "start": 7.08,
+      "end": 7.48,
+      "probability": 0.9691344499588013
+    },
+    {
+      "word": " Azure.",
+      "start": 7.48,
+      "end": 7.86,
+      "probability": 0.992254376411438
+    }
+  ]
+}

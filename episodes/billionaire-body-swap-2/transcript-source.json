@@ -1,0 +1,581 @@
+{
+  "sourceTake": {
+    "narrator-original": 1,
+    "mum-original": 1,
+    "miko-original": 1,
+    "rich-original": 1,
+    "miko-extension": 1,
+    "mum-extension": 1
+  },
+  "performances": [
+    {
+      "id": "narrator-original",
+      "role": "narrator",
+      "sourceFile": "public/episodes/billionaire-body-swap-2/source-narrator-take-1.mp3",
+      "transcript": "voices/narrator-independent.json",
+      "alignmentTranscript": "voices/narrator-independent.json",
+      "lineIds": [
+        "hook",
+        "refuse"
+      ]
+    },
+    {
+      "id": "mum-original",
+      "role": "mum",
+      "sourceFile": "public/episodes/billionaire-body-swap-2/source-mum-take-1.mp3",
+      "transcript": "voices/mum-independent.json",
+      "alignmentTranscript": "voices/mum-scribe.json",
+      "lineIds": [
+        "finished",
+        "homework",
+        "dishes",
+        "bins",
+        "house"
+      ]
+    },
+    {
+      "id": "miko-original",
+      "role": "miko",
+      "sourceFile": "public/episodes/billionaire-body-swap-2/source-miko-take-1.mp3",
+      "transcript": "voices/miko-independent.json",
+      "alignmentTranscript": "voices/miko-independent.json",
+      "lineIds": [
+        "pay",
+        "trade"
+      ]
+    },
+    {
+      "id": "rich-original",
+      "role": "rich",
+      "sourceFile": "public/episodes/billionaire-body-swap-2/source-rich-take-1.mp3",
+      "transcript": "voices/rich-independent.json",
+      "alignmentTranscript": "voices/rich-independent.json",
+      "lineIds": [
+        "keep"
+      ]
+    },
+    {
+      "id": "miko-extension",
+      "role": "miko",
+      "sourceFile": "public/episodes/billionaire-body-swap-2/source-miko-extension-take-1.mp3",
+      "transcript": "voices/miko-extension-independent.json",
+      "alignmentTranscript": "voices/miko-extension-independent.json",
+      "lineIds": [
+        "staff",
+        "lawyer",
+        "coffee"
+      ]
+    },
+    {
+      "id": "mum-extension",
+      "role": "mum",
+      "sourceFile": "public/episodes/billionaire-body-swap-2/source-mum-extension-take-1.mp3",
+      "transcript": "voices/mum-extension-independent.json",
+      "alignmentTranscript": "voices/mum-extension-independent.json",
+      "lineIds": [
+        "plates",
+        "pocket",
+        "washing"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "You",
+      "start": 0.0,
+      "end": 0.42,
+      "line": "hook",
+      "speaker": "narrator"
+    },
+    {
+      "text": "swapped",
+      "start": 0.42,
+      "end": 0.72,
+      "line": "hook",
+      "speaker": "narrator"
+    },
+    {
+      "text": "bodies",
+      "start": 0.72,
+      "end": 1.2,
+      "line": "hook",
+      "speaker": "narrator"
+    },
+    {
+      "text": "with",
+      "start": 1.2,
+      "end": 1.46,
+      "line": "hook",
+      "speaker": "narrator"
+    },
+    {
+      "text": "a",
+      "start": 1.46,
+      "end": 1.76,
+      "line": "hook",
+      "speaker": "narrator"
+    },
+    {
+      "text": "billionaire.",
+      "start": 1.76,
+      "end": 2.2,
+      "line": "hook",
+      "speaker": "narrator"
+    },
+    {
+      "text": "He",
+      "start": 3.016905,
+      "end": 3.176905,
+      "line": "refuse",
+      "speaker": "narrator"
+    },
+    {
+      "text": "won't",
+      "start": 3.176905,
+      "end": 3.436905,
+      "line": "refuse",
+      "speaker": "narrator"
+    },
+    {
+      "text": "swap",
+      "start": 3.436905,
+      "end": 3.736905,
+      "line": "refuse",
+      "speaker": "narrator"
+    },
+    {
+      "text": "back.",
+      "start": 3.736905,
+      "end": 4.176905,
+      "line": "refuse",
+      "speaker": "narrator"
+    },
+    {
+      "text": "Pancakes",
+      "start": 4.646667,
+      "end": 5.086667,
+      "line": "finished",
+      "speaker": "mum"
+    },
+    {
+      "text": "finished?",
+      "start": 5.146667,
+      "end": 5.566667,
+      "line": "finished",
+      "speaker": "mum"
+    },
+    {
+      "text": "Great.",
+      "start": 5.886667,
+      "end": 6.266667,
+      "line": "finished",
+      "speaker": "mum"
+    },
+    {
+      "text": "Homework.",
+      "start": 6.808367,
+      "end": 7.228367,
+      "line": "homework",
+      "speaker": "mum"
+    },
+    {
+      "text": "Dishes.",
+      "start": 7.65034,
+      "end": 8.05034,
+      "line": "dishes",
+      "speaker": "mum"
+    },
+    {
+      "text": "Bins.",
+      "start": 8.588027,
+      "end": 9.028027,
+      "line": "bins",
+      "speaker": "mum"
+    },
+    {
+      "text": "I",
+      "start": 9.333333,
+      "end": 9.673333,
+      "line": "pay",
+      "speaker": "miko"
+    },
+    {
+      "text": "pay",
+      "start": 9.673333,
+      "end": 9.933333,
+      "line": "pay",
+      "speaker": "miko"
+    },
+    {
+      "text": "people",
+      "start": 9.933333,
+      "end": 10.273333,
+      "line": "pay",
+      "speaker": "miko"
+    },
+    {
+      "text": "for",
+      "start": 10.273333,
+      "end": 10.453333,
+      "line": "pay",
+      "speaker": "miko"
+    },
+    {
+      "text": "that.",
+      "start": 10.453333,
+      "end": 10.893333,
+      "line": "pay",
+      "speaker": "miko"
+    },
+    {
+      "text": "Not",
+      "start": 11.322449,
+      "end": 11.542449,
+      "line": "house",
+      "speaker": "mum"
+    },
+    {
+      "text": "in",
+      "start": 11.622449,
+      "end": 11.722449,
+      "line": "house",
+      "speaker": "mum"
+    },
+    {
+      "text": "this",
+      "start": 11.842449,
+      "end": 12.002449,
+      "line": "house",
+      "speaker": "mum"
+    },
+    {
+      "text": "house.",
+      "start": 12.042449,
+      "end": 12.422449,
+      "line": "house",
+      "speaker": "mum"
+    },
+    {
+      "text": "I",
+      "start": 13.033333,
+      "end": 13.433333,
+      "line": "staff",
+      "speaker": "miko"
+    },
+    {
+      "text": "employ",
+      "start": 13.433333,
+      "end": 13.793333,
+      "line": "staff",
+      "speaker": "miko"
+    },
+    {
+      "text": "five",
+      "start": 13.793333,
+      "end": 14.413333,
+      "line": "staff",
+      "speaker": "miko"
+    },
+    {
+      "text": "thousand",
+      "start": 14.413333,
+      "end": 14.833333,
+      "line": "staff",
+      "speaker": "miko"
+    },
+    {
+      "text": "people.",
+      "start": 14.833333,
+      "end": 15.353333,
+      "line": "staff",
+      "speaker": "miko"
+    },
+    {
+      "text": "Then",
+      "start": 15.9,
+      "end": 16.3,
+      "line": "plates",
+      "speaker": "mum"
+    },
+    {
+      "text": "five",
+      "start": 16.3,
+      "end": 16.8,
+      "line": "plates",
+      "speaker": "mum"
+    },
+    {
+      "text": "plates",
+      "start": 16.8,
+      "end": 17.08,
+      "line": "plates",
+      "speaker": "mum"
+    },
+    {
+      "text": "should",
+      "start": 17.08,
+      "end": 17.32,
+      "line": "plates",
+      "speaker": "mum"
+    },
+    {
+      "text": "be",
+      "start": 17.32,
+      "end": 17.5,
+      "line": "plates",
+      "speaker": "mum"
+    },
+    {
+      "text": "easy.",
+      "start": 17.5,
+      "end": 17.92,
+      "line": "plates",
+      "speaker": "mum"
+    },
+    {
+      "text": "I'm",
+      "start": 18.684172,
+      "end": 18.864172,
+      "line": "lawyer",
+      "speaker": "miko"
+    },
+    {
+      "text": "calling",
+      "start": 18.864172,
+      "end": 19.104172,
+      "line": "lawyer",
+      "speaker": "miko"
+    },
+    {
+      "text": "my",
+      "start": 19.104172,
+      "end": 19.524172,
+      "line": "lawyer",
+      "speaker": "miko"
+    },
+    {
+      "text": "lawyer.",
+      "start": 19.524172,
+      "end": 19.744172,
+      "line": "lawyer",
+      "speaker": "miko"
+    },
+    {
+      "text": "With",
+      "start": 20.552653,
+      "end": 20.652653,
+      "line": "pocket",
+      "speaker": "mum"
+    },
+    {
+      "text": "your",
+      "start": 20.652653,
+      "end": 20.952653,
+      "line": "pocket",
+      "speaker": "mum"
+    },
+    {
+      "text": "four",
+      "start": 20.952653,
+      "end": 21.252653,
+      "line": "pocket",
+      "speaker": "mum"
+    },
+    {
+      "text": "pounds",
+      "start": 21.252653,
+      "end": 21.492653,
+      "line": "pocket",
+      "speaker": "mum"
+    },
+    {
+      "text": "of",
+      "start": 21.492653,
+      "end": 21.752653,
+      "line": "pocket",
+      "speaker": "mum"
+    },
+    {
+      "text": "pocket",
+      "start": 21.752653,
+      "end": 22.012653,
+      "line": "pocket",
+      "speaker": "mum"
+    },
+    {
+      "text": "money?",
+      "start": 22.012653,
+      "end": 22.292654,
+      "line": "pocket",
+      "speaker": "mum"
+    },
+    {
+      "text": "Four",
+      "start": 23.117971,
+      "end": 23.39797,
+      "line": "coffee",
+      "speaker": "miko"
+    },
+    {
+      "text": "pounds?",
+      "start": 23.39797,
+      "end": 23.89797,
+      "line": "coffee",
+      "speaker": "miko"
+    },
+    {
+      "text": "My",
+      "start": 24.31797,
+      "end": 24.537971,
+      "line": "coffee",
+      "speaker": "miko"
+    },
+    {
+      "text": "coffee",
+      "start": 24.537971,
+      "end": 24.85797,
+      "line": "coffee",
+      "speaker": "miko"
+    },
+    {
+      "text": "costs",
+      "start": 24.85797,
+      "end": 25.21797,
+      "line": "coffee",
+      "speaker": "miko"
+    },
+    {
+      "text": "more",
+      "start": 25.21797,
+      "end": 25.457971,
+      "line": "coffee",
+      "speaker": "miko"
+    },
+    {
+      "text": "than",
+      "start": 25.457971,
+      "end": 25.637971,
+      "line": "coffee",
+      "speaker": "miko"
+    },
+    {
+      "text": "that.",
+      "start": 25.637971,
+      "end": 25.89797,
+      "line": "coffee",
+      "speaker": "miko"
+    },
+    {
+      "text": "Then",
+      "start": 26.53085,
+      "end": 26.75085,
+      "line": "washing",
+      "speaker": "mum"
+    },
+    {
+      "text": "you'd",
+      "start": 26.75085,
+      "end": 26.95085,
+      "line": "washing",
+      "speaker": "mum"
+    },
+    {
+      "text": "better",
+      "start": 26.95085,
+      "end": 27.15085,
+      "line": "washing",
+      "speaker": "mum"
+    },
+    {
+      "text": "get",
+      "start": 27.15085,
+      "end": 27.39085,
+      "line": "washing",
+      "speaker": "mum"
+    },
+    {
+      "text": "washing.",
+      "start": 27.39085,
+      "end": 27.63085,
+      "line": "washing",
+      "speaker": "mum"
+    },
+    {
+      "text": "Deal's",
+      "start": 28.459864,
+      "end": 28.819864,
+      "line": "trade",
+      "speaker": "miko"
+    },
+    {
+      "text": "off.",
+      "start": 28.819864,
+      "end": 29.159864,
+      "line": "trade",
+      "speaker": "miko"
+    },
+    {
+      "text": "Shake",
+      "start": 29.539864,
+      "end": 29.699864,
+      "line": "trade",
+      "speaker": "miko"
+    },
+    {
+      "text": "my",
+      "start": 29.699864,
+      "end": 29.919864,
+      "line": "trade",
+      "speaker": "miko"
+    },
+    {
+      "text": "hand.",
+      "start": 29.919864,
+      "end": 30.199864,
+      "line": "trade",
+      "speaker": "miko"
+    },
+    {
+      "text": "Keep",
+      "start": 30.666667,
+      "end": 31.026667,
+      "line": "keep",
+      "speaker": "rich"
+    },
+    {
+      "text": "it.",
+      "start": 31.026667,
+      "end": 31.266667,
+      "line": "keep",
+      "speaker": "rich"
+    },
+    {
+      "text": "You've",
+      "start": 31.546667,
+      "end": 31.866667,
+      "line": "keep",
+      "speaker": "rich"
+    },
+    {
+      "text": "got",
+      "start": 31.866667,
+      "end": 32.066667,
+      "line": "keep",
+      "speaker": "rich"
+    },
+    {
+      "text": "maths",
+      "start": 32.066667,
+      "end": 32.326667,
+      "line": "keep",
+      "speaker": "rich"
+    },
+    {
+      "text": "tomorrow.",
+      "start": 32.326667,
+      "end": 32.706667,
+      "line": "keep",
+      "speaker": "rich"
+    }
+  ]
+}

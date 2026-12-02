@@ -1,0 +1,17 @@
+{
+  "shot": "dna",
+  "duration": 10,
+  "fps": 30,
+  "frames": 300,
+  "worldResolution": [
+    960,
+    540
+  ],
+  "deliveryResolution": [
+    1920,
+    1080
+  ],
+  "blendFile": "blender/inventions-since-2000/dna/dna-v1.blend",
+  "framesFolder": "blender/inventions-since-2000/dna/frames-v1",
+  "animation": "Baked keyframes sampled from integer frame / 30; upright camera-facing Miko sprites."
+}

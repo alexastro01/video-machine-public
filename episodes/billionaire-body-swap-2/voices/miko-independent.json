@@ -1,0 +1,68 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 3.759999990463257,
+  "text": "I pay people for that. Deal's off. Shake my hand.",
+  "words": [
+    {
+      "word": "I",
+      "start": 0,
+      "end": 0.3400000035762787
+    },
+    {
+      "word": "pay",
+      "start": 0.3400000035762787,
+      "end": 0.6000000238418579
+    },
+    {
+      "word": "people",
+      "start": 0.6000000238418579,
+      "end": 0.9399999976158142
+    },
+    {
+      "word": "for",
+      "start": 0.9399999976158142,
+      "end": 1.1200000047683716
+    },
+    {
+      "word": "that",
+      "start": 1.1200000047683716,
+      "end": 1.559999942779541
+    },
+    {
+      "word": "Deal's",
+      "start": 1.840000033378601,
+      "end": 2.200000047683716
+    },
+    {
+      "word": "off",
+      "start": 2.200000047683716,
+      "end": 2.5399999618530273
+    },
+    {
+      "word": "Shake",
+      "start": 2.9200000762939453,
+      "end": 3.0799999237060547
+    },
+    {
+      "word": "my",
+      "start": 3.0799999237060547,
+      "end": 3.299999952316284
+    },
+    {
+      "word": "hand",
+      "start": 3.299999952316284,
+      "end": 3.5799999237060547
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 4
+  },
+  "sourceFile": "public/episodes/billionaire-body-swap-2/source-miko-take-1.mp3",
+  "sourceSha256": "b88ad3c281a40206593d755a50a3ba245523b6ed8d3b9f0d91cef0091d315baf",
+  "model": "whisper-1",
+  "requestId": "req_8c33d8b0e2ad45ee8a915eae4c101184",
+  "createdAt": "2026-11-15T16:36:39.766Z",
+  "automaticRetries": 0
+}

@@ -1,0 +1,122 @@
+{
+  "generation_id": "aeIv4MX3uciUIJ3mVYyx",
+  "text": "Can I send my lawyer? I was developing talent. I offered him exposure. Poor performance. Exactly. Standard procedure",
+  "model_id": "eleven_scribe_v1",
+  "word_count": 18,
+  "words": [
+    {
+      "text": "Can",
+      "type": "word",
+      "start": 0.14,
+      "end": 0.24
+    },
+    {
+      "text": "I",
+      "type": "word",
+      "start": 0.34,
+      "end": 0.4
+    },
+    {
+      "text": "send",
+      "type": "word",
+      "start": 0.44,
+      "end": 0.6
+    },
+    {
+      "text": "my",
+      "type": "word",
+      "start": 0.64,
+      "end": 0.78
+    },
+    {
+      "text": "lawyer?",
+      "type": "word",
+      "start": 0.86,
+      "end": 1.16
+    },
+    {
+      "text": "I",
+      "type": "word",
+      "start": 1.76,
+      "end": 1.8
+    },
+    {
+      "text": "was",
+      "type": "word",
+      "start": 1.84,
+      "end": 1.98
+    },
+    {
+      "text": "developing",
+      "type": "word",
+      "start": 2.02,
+      "end": 2.52
+    },
+    {
+      "text": "talent.",
+      "type": "word",
+      "start": 2.7,
+      "end": 3.1
+    },
+    {
+      "text": "I",
+      "type": "word",
+      "start": 3.62,
+      "end": 3.7
+    },
+    {
+      "text": "offered",
+      "type": "word",
+      "start": 3.74,
+      "end": 3.96
+    },
+    {
+      "text": "him",
+      "type": "word",
+      "start": 4,
+      "end": 4.1
+    },
+    {
+      "text": "exposure.",
+      "type": "word",
+      "start": 4.14,
+      "end": 4.76
+    },
+    {
+      "text": "Poor",
+      "type": "word",
+      "start": 5.3,
+      "end": 5.46
+    },
+    {
+      "text": "performance.",
+      "type": "word",
+      "start": 5.54,
+      "end": 6.12
+    },
+    {
+      "text": "Exactly.",
+      "type": "word",
+      "start": 6.58,
+      "end": 7.3
+    },
+    {
+      "text": "Standard",
+      "type": "word",
+      "start": 7.8,
+      "end": 8.1
+    },
+    {
+      "text": "procedure",
+      "type": "word",
+      "start": 8.18,
+      "end": 8.66
+    }
+  ],
+  "language_code": "eng",
+  "language_probability": 0.9797993898391724,
+  "spoken_duration_secs": 8.66,
+  "sourceFile": "public/episodes/billionaire-body-swap-4/source-young-take-1.mp3",
+  "sourceTake": 1,
+  "sourceSha256": "9779e193a0c5d4bd403870dbd5181946d0310934ed2a21db6444085258f453e9"
+}

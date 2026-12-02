@@ -1,0 +1,19 @@
+{
+  "nativeAnimation": true,
+  "endpoint": "/v1/images/edits",
+  "request": {
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Animate ONLY this supplied Miko character in exactly the same smooth flat cartoon drawing style. The entire shot has the same single perfectly solid magenta #FF00FF background as the reference. Fixed camera. Complete full-body view with generous margins for hair, scarf, arms, mug and shoes. Preserve his exact face, charcoal hair, teal jacket, ivory shirt, navy trousers and warm red scarf. Exactly two arms, two hands and one mug throughout.\nOne short finite action across twelve frames: from the reference standing pose, Miko looks at his mug, smoothly bends his RIGHT elbow while the right hand remains wrapped around the handle, brings the glass to his lips, tilts it slightly for one small sip, briefly closes his eyelids, then lowers the same mug back to chest level. End with a soft pleased smile and open eyes. His left arm stays relaxed beside his body. Both shoes stay planted at the same floor baseline. Torso remains steady; no camera move or whole-body sliding. Scarf makes a small delayed settle. Keep the amber liquid below the white foam and inside the glass. No pouring, spills, extra objects, text, effects, floor, scenery, shadows or colour changes. Do not loop or begin another sip. Each frame must be one complete coherent picture, with no grid or duplicated strips.\n",
+    "output_format": "gif",
+    "frame_count": 12,
+    "frame_duration_ms": 100,
+    "size": "768x768",
+    "quality": "high",
+    "n": 1,
+    "background": "opaque"
+  },
+  "reference": "public/episodes/beer-feels-good/art/miko-sip-key.png",
+  "referenceSHA256": "188809f9bf397ab2ea26d84e923c2b495d53725de84fb9465e3a1303c9f5b5b0",
+  "startedAt": "2026-11-17T18:09:10.992Z",
+  "automaticRetries": 0
+}

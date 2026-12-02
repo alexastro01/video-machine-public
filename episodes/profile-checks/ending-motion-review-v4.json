@@ -1,0 +1,12 @@
+{
+  "framesDecoded": 1458,
+  "endingStart": 23.05,
+  "endingReturnDuration": 0.95,
+  "settledHoldSeconds": 0.3,
+  "lastToFirstPictureMeanDifferenceExcludingCaptionBand": 0.0008035756585757462,
+  "endingMaximumAdjacentMeanDifference": 0.006448791656580327,
+  "v3EndingMaximumAdjacentMeanDifference": 0.010272169773259099,
+  "finalHoldMaximumAdjacentMeanDifference": 4.74562252884693e-05,
+  "prefixMeanDifferenceFromV3": 0.00019229561140927313,
+  "limits": "Pixel differences describe this fixed edit and codec; they do not establish storytelling quality or a universal smoothness threshold."
+}

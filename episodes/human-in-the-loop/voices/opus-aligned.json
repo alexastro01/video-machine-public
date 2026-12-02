@@ -1,0 +1,56 @@
+{
+  "sourceSha256": "e7fc23f5c6297a6b79c8eb8d095e291d357f65cb6db00cb8596013c9e479ce65",
+  "method": "wav2vec2 ASR base 960h, full CTC Viterbi path on the selected MP3, 20 ms stride",
+  "words": [
+    {
+      "text": "I",
+      "start": 0.1625,
+      "end": 0.1825
+    },
+    {
+      "text": "finished",
+      "start": 0.3425,
+      "end": 0.6625
+    },
+    {
+      "text": "all",
+      "start": 0.7825,
+      "end": 0.9025
+    },
+    {
+      "text": "your",
+      "start": 0.9425,
+      "end": 1.0625
+    },
+    {
+      "text": "tasks.",
+      "start": 1.1225,
+      "end": 1.5825
+    },
+    {
+      "text": "Someone",
+      "start": 2.1625,
+      "end": 2.5025
+    },
+    {
+      "text": "has",
+      "start": 2.5825,
+      "end": 2.7025
+    },
+    {
+      "text": "to",
+      "start": 2.7825,
+      "end": 2.8425
+    },
+    {
+      "text": "click",
+      "start": 2.9025,
+      "end": 3.0625
+    },
+    {
+      "text": "Approve.",
+      "start": 3.1425,
+      "end": 3.5825
+    }
+  ]
+}

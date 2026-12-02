@@ -1,0 +1,33 @@
+{
+  "source": "public/episodes/rip/voices/legal.wav",
+  "sha256": "af52158f6ee0e289b65a08fe3e05b11ae1186aeb09d2312e6f330e5399760015",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "IT WAS A BLOGUE POST",
+  "words": [
+    {
+      "text": "…It",
+      "start": 0.1825,
+      "end": 0.2425
+    },
+    {
+      "text": "was",
+      "start": 0.6425,
+      "end": 0.7825
+    },
+    {
+      "text": "a",
+      "start": 0.8625,
+      "end": 0.8825
+    },
+    {
+      "text": "blog",
+      "start": 0.9225,
+      "end": 1.2425
+    },
+    {
+      "text": "post.",
+      "start": 1.3825,
+      "end": 1.7025
+    }
+  ]
+}

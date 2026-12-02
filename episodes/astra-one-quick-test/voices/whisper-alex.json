@@ -1,0 +1,218 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 14.640000343322754,
+  "text": "One bug left. Oh, a new model dropped. Number one on a benchmark I've never heard of. One quick test. Make a cube do a backflip. This changes everything. Okay, now fix the pay button. Can it take a payment?",
+  "words": [
+    {
+      "word": "One",
+      "start": 0,
+      "end": 0.3199999928474426
+    },
+    {
+      "word": "bug",
+      "start": 0.3199999928474426,
+      "end": 0.5199999809265137
+    },
+    {
+      "word": "left",
+      "start": 0.5199999809265137,
+      "end": 0.9399999976158142
+    },
+    {
+      "word": "Oh",
+      "start": 1.5,
+      "end": 1.8200000524520874
+    },
+    {
+      "word": "a",
+      "start": 1.899999976158142,
+      "end": 2.1600000858306885
+    },
+    {
+      "word": "new",
+      "start": 2.1600000858306885,
+      "end": 2.2799999713897705
+    },
+    {
+      "word": "model",
+      "start": 2.2799999713897705,
+      "end": 2.559999942779541
+    },
+    {
+      "word": "dropped",
+      "start": 2.559999942779541,
+      "end": 2.940000057220459
+    },
+    {
+      "word": "Number",
+      "start": 3.5799999237060547,
+      "end": 3.6600000858306885
+    },
+    {
+      "word": "one",
+      "start": 3.6600000858306885,
+      "end": 4
+    },
+    {
+      "word": "on",
+      "start": 4,
+      "end": 4.139999866485596
+    },
+    {
+      "word": "a",
+      "start": 4.139999866485596,
+      "end": 4.420000076293945
+    },
+    {
+      "word": "benchmark",
+      "start": 4.420000076293945,
+      "end": 4.619999885559082
+    },
+    {
+      "word": "I've",
+      "start": 4.619999885559082,
+      "end": 5.039999961853027
+    },
+    {
+      "word": "never",
+      "start": 5.039999961853027,
+      "end": 5.340000152587891
+    },
+    {
+      "word": "heard",
+      "start": 5.340000152587891,
+      "end": 5.539999961853027
+    },
+    {
+      "word": "of",
+      "start": 5.539999961853027,
+      "end": 5.920000076293945
+    },
+    {
+      "word": "One",
+      "start": 6.340000152587891,
+      "end": 6.480000019073486
+    },
+    {
+      "word": "quick",
+      "start": 6.480000019073486,
+      "end": 6.679999828338623
+    },
+    {
+      "word": "test",
+      "start": 6.679999828338623,
+      "end": 7.039999961853027
+    },
+    {
+      "word": "Make",
+      "start": 7.519999980926514,
+      "end": 7.579999923706055
+    },
+    {
+      "word": "a",
+      "start": 7.579999923706055,
+      "end": 7.880000114440918
+    },
+    {
+      "word": "cube",
+      "start": 7.880000114440918,
+      "end": 7.980000019073486
+    },
+    {
+      "word": "do",
+      "start": 7.980000019073486,
+      "end": 8.15999984741211
+    },
+    {
+      "word": "a",
+      "start": 8.15999984741211,
+      "end": 8.380000114440918
+    },
+    {
+      "word": "backflip",
+      "start": 8.380000114440918,
+      "end": 8.779999732971191
+    },
+    {
+      "word": "This",
+      "start": 8.979999542236328,
+      "end": 9.520000457763672
+    },
+    {
+      "word": "changes",
+      "start": 9.520000457763672,
+      "end": 9.899999618530273
+    },
+    {
+      "word": "everything",
+      "start": 9.899999618530273,
+      "end": 10.699999809265137
+    },
+    {
+      "word": "Okay",
+      "start": 11.220000267028809,
+      "end": 11.520000457763672
+    },
+    {
+      "word": "now",
+      "start": 11.5600004196167,
+      "end": 11.899999618530273
+    },
+    {
+      "word": "fix",
+      "start": 11.899999618530273,
+      "end": 12.180000305175781
+    },
+    {
+      "word": "the",
+      "start": 12.180000305175781,
+      "end": 12.420000076293945
+    },
+    {
+      "word": "pay",
+      "start": 12.420000076293945,
+      "end": 12.619999885559082
+    },
+    {
+      "word": "button",
+      "start": 12.619999885559082,
+      "end": 12.880000114440918
+    },
+    {
+      "word": "Can",
+      "start": 13.359999656677246,
+      "end": 13.5
+    },
+    {
+      "word": "it",
+      "start": 13.5,
+      "end": 13.640000343322754
+    },
+    {
+      "word": "take",
+      "start": 13.640000343322754,
+      "end": 13.779999732971191
+    },
+    {
+      "word": "a",
+      "start": 13.779999732971191,
+      "end": 14
+    },
+    {
+      "word": "payment",
+      "start": 14,
+      "end": 14.199999809265137
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 15
+  },
+  "sourceFile": "public/episodes/astra-one-quick-test/source-alex-take-1.mp3",
+  "sourceSha256": "d02e40febc9e78d0df53910cb27b5576ebb3e22cb073c5860038b7f915215d49",
+  "model": "whisper-1",
+  "requestId": "req_927f673003dc47b19d3e97521e64ad88",
+  "createdAt": "2026-11-17T20:21:51.977Z",
+  "automaticRetries": 0
+}

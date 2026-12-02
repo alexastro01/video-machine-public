@@ -1,0 +1,33 @@
+{
+  "voices": {
+    "miko": {
+      "take": 1,
+      "name": "ElevenLabs Charlie",
+      "words": "miko-words.json"
+    },
+    "nerd": {
+      "take": 2,
+      "name": "ElevenLabs Chris",
+      "words": "nerd-words-take-2.json",
+      "preserveLeadingAudio": true
+    }
+  },
+  "playbackRate": 1.0,
+  "music": {
+    "file": "public/episodes/girlfriend-spy-test/source-tiktok-insomniac-v2.mp3",
+    "title": "Insomniac",
+    "artist": "Memo Boy & Chakra Efendi",
+    "sourceStartSeconds": 0.0,
+    "normalizedLufs": -25.5,
+    "fadeSeconds": 2.2,
+    "fadeCurve": "qsin",
+    "relaxDuck": {
+      "start": 17.514020833333333,
+      "end": 18.644021000000002,
+      "gain": 0.25,
+      "attackSeconds": 0.12,
+      "releaseSeconds": 0.25
+    }
+  },
+  "soundReview": "Measured and aligned; not auditioned."
+}

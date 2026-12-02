@@ -1,0 +1,33 @@
+{
+  "source": "public/episodes/rip/build-failed/voices/paper.wav",
+  "sha256": "453d54532acd2b03ef579f472ff25fccc826dfb3eca3bc44f4bd903b819303fc",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "FINE I'LL STICK TO PAPER WORK",
+  "words": [
+    {
+      "text": "Fine.",
+      "start": 2.1825,
+      "end": 2.4425
+    },
+    {
+      "text": "I’ll",
+      "start": 2.8025,
+      "end": 2.9025
+    },
+    {
+      "text": "stick",
+      "start": 2.9425,
+      "end": 3.1025
+    },
+    {
+      "text": "to",
+      "start": 3.1625,
+      "end": 3.2025
+    },
+    {
+      "text": "paperwork.",
+      "start": 3.2825,
+      "end": 3.7425
+    }
+  ]
+}

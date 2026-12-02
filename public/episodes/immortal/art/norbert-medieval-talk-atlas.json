@@ -1,0 +1,96 @@
+{
+  "id": "norbert-medieval-talk",
+  "width": 3072,
+  "height": 2304,
+  "cellWidth": 768,
+  "cellHeight": 768,
+  "columns": 4,
+  "rows": 3,
+  "frameCount": 12,
+  "frameDurationMs": 200,
+  "crop": {
+    "x": 178,
+    "y": 35,
+    "width": 343,
+    "height": 710
+  },
+  "cells": [
+    {
+      "left": 202,
+      "top": 40,
+      "right": 520,
+      "bottom": 744
+    },
+    {
+      "left": 203,
+      "top": 39,
+      "right": 520,
+      "bottom": 744
+    },
+    {
+      "left": 195,
+      "top": 39,
+      "right": 519,
+      "bottom": 744
+    },
+    {
+      "left": 179,
+      "top": 39,
+      "right": 520,
+      "bottom": 744
+    },
+    {
+      "left": 178,
+      "top": 38,
+      "right": 520,
+      "bottom": 741
+    },
+    {
+      "left": 193,
+      "top": 38,
+      "right": 520,
+      "bottom": 741
+    },
+    {
+      "left": 202,
+      "top": 38,
+      "right": 519,
+      "bottom": 741
+    },
+    {
+      "left": 203,
+      "top": 38,
+      "right": 520,
+      "bottom": 741
+    },
+    {
+      "left": 202,
+      "top": 35,
+      "right": 520,
+      "bottom": 739
+    },
+    {
+      "left": 203,
+      "top": 35,
+      "right": 520,
+      "bottom": 739
+    },
+    {
+      "left": 202,
+      "top": 35,
+      "right": 519,
+      "bottom": 739
+    },
+    {
+      "left": 203,
+      "top": 35,
+      "right": 520,
+      "bottom": 739
+    }
+  ],
+  "background": false,
+  "worldHeight": 2.8198581560283684,
+  "source": "output/imagegen/immortal-film-v2/norbert-medieval-talk/norbert-medieval-talk.gif",
+  "nativeAnimation": true,
+  "playback": "finite action then hold"
+}

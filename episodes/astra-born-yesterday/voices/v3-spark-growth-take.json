@@ -1,0 +1,37 @@
+{
+  "provider": "OpenAI",
+  "model": "gpt-live-1",
+  "voiceId": "voice_6afdd1643fa881918f7de7ec65518be3",
+  "voice": "Astra Spark",
+  "sessionId": "live_u0_Elcoep3oNBDLDi9lSeVNacnkkCslOzmB",
+  "modelReturned": "gpt-live-1",
+  "returnedVoice": {
+    "id": "voice_6afdd1643fa881918f7de7ec65518be3"
+  },
+  "input": "I improved… emotionally.",
+  "direction": "This is Astra's punchline. She tells a friend she improved, then proudly emphasizes the entire word emotionally out loud with a bright, assured little grin. It should ring out louder than improved. Clearly voice every syllable of emotionally at normal speaking volume, including the final ly. One quick pause after improved. It takes about two seconds.",
+  "instructions": "You perform one line of dialogue for a recorded short. You are Astra, a young adult anime heroine with a light soprano speaking register. Keep the high, animated placement of this designed voice on every phrase. A 21-year-old American woman performing the spirited heroine of an English-language anime dub. A distinctly high, light speaking soprano, clear and sweet. Her everyday dialogue sits around D4 to E4, with effortless little leaps above it when she gets worked up. Her sound is focused forward with a light bell-like ring, little chest weight, clear vowel shapes and feather-light consonants. She talks in fast, connected bursts. An objection tumbles out, then suddenly turns into an embarrassed little question. Even when she grows quiet her voice stays up in that airy head register. Expressive, funny, and close to the listener, like talking to a friend. A real actor's changing rhythm and breaths. Speak the supplied script word for word as a spontaneous remark. No introduction, acknowledgments, sound effects or commentary. End the take after this one line. This is Astra's punchline. She tells a friend she improved, then proudly emphasizes the entire word emotionally out loud with a bright, assured little grin. It should ring out louder than improved. Clearly voice every syllable of emotionally at normal speaking volume, including the final ly. One quick pause after improved. It takes about two seconds.",
+  "transcript": "I improved. Emotionally!",
+  "createdAt": "2026-11-18T16:29:02.595Z",
+  "secondsCaptured": 6.74,
+  "usage": {
+    "seconds": 6
+  },
+  "events": {
+    "session.started": 1,
+    "session.output_audio.delta": 68,
+    "session.output_transcript.delta": 4,
+    "session.instructions.appended": 1,
+    "session.closed": 1
+  },
+  "sourceFile": "public/episodes/astra-born-yesterday/voices/v3-spark-growth-raw.wav",
+  "sourceSha256": "c310bebef98fcb94c75ce53b6cd0aedbc3f2867d14845d8344cfe06f8a5e3276",
+  "selectedFile": "public/episodes/astra-born-yesterday/voices/v3-spark-growth.wav",
+  "selectedSha256": "700cddc2162b74d28ecba498ecbbd1acbf03c0fd6f992de8530790a938a26a91",
+  "sourceWindowSeconds": [
+    1.24,
+    3.16
+  ],
+  "processing": "Lossless PCM trim of leading and trailing silence.",
+  "disclosure": "Astra Spark is an AI-generated voice."
+}

@@ -1,0 +1,380 @@
+[
+  {
+    "text": "Let's design",
+    "startMs": 62,
+    "endMs": 642,
+    "timestampMs": 62,
+    "confidence": null
+  },
+  {
+    "text": "Claude Code.",
+    "startMs": 642,
+    "endMs": 1422,
+    "timestampMs": 642,
+    "confidence": null
+  },
+  {
+    "text": "At first",
+    "startMs": 1422,
+    "endMs": 1822,
+    "timestampMs": 1422,
+    "confidence": null
+  },
+  {
+    "text": "it sounds simple.",
+    "startMs": 1822,
+    "endMs": 2722,
+    "timestampMs": 1822,
+    "confidence": null
+  },
+  {
+    "text": "You type",
+    "startMs": 2722,
+    "endMs": 3302,
+    "timestampMs": 2722,
+    "confidence": null
+  },
+  {
+    "text": "'fix this bug'…",
+    "startMs": 3302,
+    "endMs": 4142,
+    "timestampMs": 3302,
+    "confidence": null
+  },
+  {
+    "text": "and it's fixed.",
+    "startMs": 4142,
+    "endMs": 5042,
+    "timestampMs": 4142,
+    "confidence": null
+  },
+  {
+    "text": "But the model",
+    "startMs": 5042,
+    "endMs": 5562,
+    "timestampMs": 5042,
+    "confidence": null
+  },
+  {
+    "text": "can't see your files.",
+    "startMs": 5562,
+    "endMs": 6802,
+    "timestampMs": 5562,
+    "confidence": null
+  },
+  {
+    "text": "It can't run anything.",
+    "startMs": 6802,
+    "endMs": 7782,
+    "timestampMs": 6802,
+    "confidence": null
+  },
+  {
+    "text": "It only writes text.",
+    "startMs": 7782,
+    "endMs": 9062,
+    "timestampMs": 7782,
+    "confidence": null
+  },
+  {
+    "text": "So how does",
+    "startMs": 9062,
+    "endMs": 9722,
+    "timestampMs": 9062,
+    "confidence": null
+  },
+  {
+    "text": "it find the bug?",
+    "startMs": 9722,
+    "endMs": 10902,
+    "timestampMs": 9722,
+    "confidence": null
+  },
+  {
+    "text": "No index.",
+    "startMs": 11122,
+    "endMs": 12022,
+    "timestampMs": 11122,
+    "confidence": null
+  },
+  {
+    "text": "It searches",
+    "startMs": 12282,
+    "endMs": 12782,
+    "timestampMs": 12282,
+    "confidence": null
+  },
+  {
+    "text": "like you do.",
+    "startMs": 12782,
+    "endMs": 13642,
+    "timestampMs": 12782,
+    "confidence": null
+  },
+  {
+    "text": "Search,",
+    "startMs": 13702,
+    "endMs": 14402,
+    "timestampMs": 13702,
+    "confidence": null
+  },
+  {
+    "text": "open the file,",
+    "startMs": 14422,
+    "endMs": 15462,
+    "timestampMs": 14422,
+    "confidence": null
+  },
+  {
+    "text": "read.",
+    "startMs": 15462,
+    "endMs": 16082,
+    "timestampMs": 15462,
+    "confidence": null
+  },
+  {
+    "text": "Then it asks",
+    "startMs": 16082,
+    "endMs": 16782,
+    "timestampMs": 16082,
+    "confidence": null
+  },
+  {
+    "text": "your computer to",
+    "startMs": 16782,
+    "endMs": 17602,
+    "timestampMs": 16782,
+    "confidence": null
+  },
+  {
+    "text": "run something.",
+    "startMs": 17602,
+    "endMs": 18643,
+    "timestampMs": 17602,
+    "confidence": null
+  },
+  {
+    "text": "Tests fail?",
+    "startMs": 18662,
+    "endMs": 19702,
+    "timestampMs": 18662,
+    "confidence": null
+  },
+  {
+    "text": "The error",
+    "startMs": 19782,
+    "endMs": 20262,
+    "timestampMs": 19782,
+    "confidence": null
+  },
+  {
+    "text": "goes back.",
+    "startMs": 20262,
+    "endMs": 21162,
+    "timestampMs": 20262,
+    "confidence": null
+  },
+  {
+    "text": "It tries again.",
+    "startMs": 21262,
+    "endMs": 22322,
+    "timestampMs": 21262,
+    "confidence": null
+  },
+  {
+    "text": "Until it's green.",
+    "startMs": 22422,
+    "endMs": 23763,
+    "timestampMs": 22422,
+    "confidence": null
+  },
+  {
+    "text": "But that's your machine.",
+    "startMs": 24082,
+    "endMs": 25502,
+    "timestampMs": 24082,
+    "confidence": null
+  },
+  {
+    "text": "So before",
+    "startMs": 25582,
+    "endMs": 26322,
+    "timestampMs": 25582,
+    "confidence": null
+  },
+  {
+    "text": "anything risky…",
+    "startMs": 26322,
+    "endMs": 27463,
+    "timestampMs": 26322,
+    "confidence": null
+  },
+  {
+    "text": "it asks.",
+    "startMs": 27502,
+    "endMs": 28562,
+    "timestampMs": 27502,
+    "confidence": null
+  },
+  {
+    "text": "Every session",
+    "startMs": 30062,
+    "endMs": 30822,
+    "timestampMs": 30062,
+    "confidence": null
+  },
+  {
+    "text": "starts fresh.",
+    "startMs": 30822,
+    "endMs": 31943,
+    "timestampMs": 30822,
+    "confidence": null
+  },
+  {
+    "text": "So you",
+    "startMs": 32022,
+    "endMs": 32522,
+    "timestampMs": 32022,
+    "confidence": null
+  },
+  {
+    "text": "leave it a note…",
+    "startMs": 32522,
+    "endMs": 33502,
+    "timestampMs": 32522,
+    "confidence": null
+  },
+  {
+    "text": "and it",
+    "startMs": 33502,
+    "endMs": 33802,
+    "timestampMs": 33502,
+    "confidence": null
+  },
+  {
+    "text": "leaves itself one too.",
+    "startMs": 33802,
+    "endMs": 35362,
+    "timestampMs": 33802,
+    "confidence": null
+  },
+  {
+    "text": "And when",
+    "startMs": 36062,
+    "endMs": 36282,
+    "timestampMs": 36062,
+    "confidence": null
+  },
+  {
+    "text": "the chat",
+    "startMs": 36282,
+    "endMs": 36662,
+    "timestampMs": 36282,
+    "confidence": null
+  },
+  {
+    "text": "gets too long,",
+    "startMs": 36662,
+    "endMs": 37682,
+    "timestampMs": 36662,
+    "confidence": null
+  },
+  {
+    "text": "it summarizes itself",
+    "startMs": 37682,
+    "endMs": 38922,
+    "timestampMs": 37682,
+    "confidence": null
+  },
+  {
+    "text": "and keeps going.",
+    "startMs": 38922,
+    "endMs": 40042,
+    "timestampMs": 38922,
+    "confidence": null
+  },
+  {
+    "text": "So, simplified:",
+    "startMs": 40062,
+    "endMs": 41022,
+    "timestampMs": 40062,
+    "confidence": null
+  },
+  {
+    "text": "Claude Code",
+    "startMs": 41022,
+    "endMs": 41642,
+    "timestampMs": 41022,
+    "confidence": null
+  },
+  {
+    "text": "is a loop.",
+    "startMs": 41642,
+    "endMs": 42262,
+    "timestampMs": 41642,
+    "confidence": null
+  },
+  {
+    "text": "Read, act,",
+    "startMs": 42262,
+    "endMs": 43022,
+    "timestampMs": 42262,
+    "confidence": null
+  },
+  {
+    "text": "check, repeat.",
+    "startMs": 43022,
+    "endMs": 44082,
+    "timestampMs": 43022,
+    "confidence": null
+  },
+  {
+    "text": "That's how",
+    "startMs": 44082,
+    "endMs": 44682,
+    "timestampMs": 44082,
+    "confidence": null
+  },
+  {
+    "text": "one sentence",
+    "startMs": 44682,
+    "endMs": 45362,
+    "timestampMs": 44682,
+    "confidence": null
+  },
+  {
+    "text": "becomes working code.",
+    "startMs": 45362,
+    "endMs": 46962,
+    "timestampMs": 45362,
+    "confidence": null
+  },
+  {
+    "text": "Send this to",
+    "startMs": 47062,
+    "endMs": 47562,
+    "timestampMs": 47062,
+    "confidence": null
+  },
+  {
+    "text": "the friend who",
+    "startMs": 47562,
+    "endMs": 48082,
+    "timestampMs": 47562,
+    "confidence": null
+  },
+  {
+    "text": "thinks it's",
+    "startMs": 48082,
+    "endMs": 48522,
+    "timestampMs": 48082,
+    "confidence": null
+  },
+  {
+    "text": "just autocomplete.",
+    "startMs": 48522,
+    "endMs": 50122,
+    "timestampMs": 48522,
+    "confidence": null
+  }
+]

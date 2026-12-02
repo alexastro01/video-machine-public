@@ -1,0 +1,48 @@
+{
+  "music": {
+    "file": "public/episodes/brain-upload/source-music.mp3",
+    "provenance": "episodes/brain-upload/music-source.json",
+    "provider": "ElevenLabs MCP",
+    "method": "Saved channel score, -28 LUFS before speech ducking"
+  },
+  "effects": {
+    "method": "Original deterministic synthesis, not recordings",
+    "seed": 89299,
+    "events": 101
+  },
+  "voice": {
+    "provider": "ElevenLabs MCP",
+    "voice": "Amara",
+    "take": 2,
+    "speed": 1.2,
+    "editMap": "audio-edit.json"
+  },
+  "master": {
+    "file": "public/episodes/restless-friend/delivery-mix.wav",
+    "duration": 31,
+    "samples": 1488000,
+    "sampleRate": 48000,
+    "channels": 2,
+    "targetLufs": -14,
+    "targetTruePeakDbfs": -2,
+    "analysis": {
+      "input_i": "-16.97",
+      "input_tp": "-1.32",
+      "input_lra": "2.10",
+      "input_thresh": "-26.99",
+      "output_i": "-15.20",
+      "output_tp": "-2.00",
+      "output_lra": "1.80",
+      "output_thresh": "-25.21",
+      "normalization_type": "dynamic",
+      "target_offset": "1.20"
+    },
+    "analysisScope": "First-pass loudnorm measurements; final encoded measurements are recorded separately.",
+    "encodedVerification": {
+      "file": "renders/restless-friend/restless-friend-v1.mp4",
+      "integratedLufs": -14.5,
+      "truePeakDbfs": -4.9,
+      "maxMuxOffsetMs": 0.0
+    }
+  }
+}

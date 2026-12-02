@@ -1,0 +1,177 @@
+[
+  {
+    "id": "contract-falling",
+    "sound": "swoosh",
+    "start": 0,
+    "duration": 0.22,
+    "peakGain": 0.045
+  },
+  {
+    "id": "contract-impact",
+    "sound": "folder",
+    "start": 0.22,
+    "duration": 0.25,
+    "peakGain": 0.11
+  },
+  {
+    "id": "exam-lands",
+    "sound": "folder",
+    "start": 2.3315420000000002,
+    "duration": 0.22,
+    "peakGain": 0.095
+  },
+  {
+    "id": "exam-hook-cut",
+    "sound": "swoosh",
+    "start": 2.111542,
+    "duration": 0.15,
+    "peakGain": 0.026
+  },
+  {
+    "id": "working-cut",
+    "sound": "swoosh",
+    "start": 3.9615416666666667,
+    "duration": 0.15,
+    "peakGain": 0.026
+  },
+  {
+    "id": "accountant-cut",
+    "sound": "swoosh",
+    "start": 5.45825,
+    "duration": 0.15,
+    "peakGain": 0.026
+  },
+  {
+    "id": "pencil-cut",
+    "sound": "swoosh",
+    "start": 6.90025,
+    "duration": 0.15,
+    "peakGain": 0.026
+  },
+  {
+    "id": "deal-cut",
+    "sound": "swoosh",
+    "start": 8.498604166666667,
+    "duration": 0.15,
+    "peakGain": 0.026
+  },
+  {
+    "id": "contract-cut",
+    "sound": "swoosh",
+    "start": 9.890187,
+    "duration": 0.15,
+    "peakGain": 0.026
+  },
+  {
+    "id": "pencil2-cut",
+    "sound": "swoosh",
+    "start": 12.041958333333334,
+    "duration": 0.15,
+    "peakGain": 0.026
+  },
+  {
+    "id": "lawyer-cut",
+    "sound": "swoosh",
+    "start": 13.938729166666667,
+    "duration": 0.15,
+    "peakGain": 0.026
+  },
+  {
+    "id": "helpCompany-cut",
+    "sound": "swoosh",
+    "start": 15.697083333333333,
+    "duration": 0.15,
+    "peakGain": 0.026
+  },
+  {
+    "id": "helpExam-cut",
+    "sound": "swoosh",
+    "start": 17.338208333333334,
+    "duration": 0.15,
+    "peakGain": 0.026
+  },
+  {
+    "id": "answers-cut",
+    "sound": "swoosh",
+    "start": 19.583770833333332,
+    "duration": 0.15,
+    "peakGain": 0.026
+  },
+  {
+    "id": "me-cut",
+    "sound": "swoosh",
+    "start": 21.424083333333332,
+    "duration": 0.15,
+    "peakGain": 0.026
+  },
+  {
+    "id": "reveal-cut",
+    "sound": "swoosh",
+    "start": 22.870021,
+    "duration": 0.15,
+    "peakGain": 0.026
+  },
+  {
+    "id": "reaction-cut",
+    "sound": "swoosh",
+    "start": 24.470021000000003,
+    "duration": 0.15,
+    "peakGain": 0.026
+  },
+  {
+    "id": "pencil-offered",
+    "sound": "tap",
+    "start": 7.551125000000001,
+    "duration": 0.13,
+    "peakGain": 0.065
+  },
+  {
+    "id": "pencil-slides-away",
+    "sound": "folder",
+    "start": 14.467082999999999,
+    "duration": 0.28,
+    "peakGain": 0.06
+  },
+  {
+    "id": "call-connects",
+    "sound": "tap",
+    "start": 15.727083333333333,
+    "duration": 0.12,
+    "peakGain": 0.045
+  },
+  {
+    "id": "contract-photo-sent",
+    "sound": "snap",
+    "start": 16.247083333333332,
+    "duration": 0.1,
+    "peakGain": 0.045
+  },
+  {
+    "id": "exam-photo-sent",
+    "sound": "snap",
+    "start": 17.888208333333335,
+    "duration": 0.1,
+    "peakGain": 0.045
+  },
+  {
+    "id": "phone-confiscated",
+    "sound": "folder",
+    "start": 19.403770833333333,
+    "duration": 0.26,
+    "peakGain": 0.08
+  },
+  {
+    "id": "phone-reveal",
+    "sound": "swoosh",
+    "start": 22.870021,
+    "duration": 0.2,
+    "peakGain": 0.045
+  },
+  {
+    "id": "small-guilty-wave",
+    "sound": "swoosh",
+    "start": 23.220021000000003,
+    "duration": 0.28,
+    "peakGain": 0.02
+  }
+]

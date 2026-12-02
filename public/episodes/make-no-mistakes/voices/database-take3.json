@@ -1,0 +1,27 @@
+{
+  "provider": "OpenAI",
+  "model": "gpt-live-1",
+  "voiceId": "voice_6afdd1643fa881918f7de7ec65518be3",
+  "voice": "Astra Spark",
+  "sessionId": "live_u0_EltThp3oMacbUuEmaQuYIX5xWrZQn1dX",
+  "modelReturned": "gpt-live-1",
+  "returnedVoice": {
+    "id": "voice_6afdd1643fa881918f7de7ec65518be3"
+  },
+  "input": "Finally, the database. ChatGPT's core PostgreSQL database has just one main server taking all the writes.",
+  "direction": "Calm, precise explanation. Say Chat G P T's and post-gres-Q-L, with a small emphasis on one main server. End on writes.",
+  "instructions": "Perform a line for a friendly vertical tech explainer. You are Astra Spark, the same young adult American anime narrator throughout this short. Her clear, light, warm bell-like soprano stays conversational, composed and close. Speak in flowing phrases at a brisk documentary pace, around 215 to 225 words per minute. Technical explanations are calm and precise. Dry asides are sotto voce. Keep pauses short, articulate whole words. Speak only the supplied line, word for word, once. Calm, precise explanation. Say Chat G P T's and post-gres-Q-L, with a small emphasis on one main server. End on writes.",
+  "transcript": "Finally, the database. Chat G P T's core post-gres-Q-L database has just one main server taking all the writes.",
+  "createdAt": "2026-11-19T10:16:36.113Z",
+  "secondsCaptured": 11.4,
+  "usage": {
+    "seconds": 11
+  },
+  "events": {
+    "session.started": 1,
+    "session.output_audio.delta": 114,
+    "session.output_transcript.delta": 21,
+    "session.instructions.appended": 1,
+    "session.closed": 1
+  }
+}

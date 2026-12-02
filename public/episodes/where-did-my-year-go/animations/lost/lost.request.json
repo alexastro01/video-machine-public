@@ -1,0 +1,19 @@
+{
+  "nativeAnimation": true,
+  "endpoint": "/v1/images/edits",
+  "request": {
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Animate the attached keyframe as ONE finite character action in exactly 12 coherent frames. Keep the camera/background perfectly registered and the exact same Miko identity, anatomy, hair, blue clothing, red scarf and controlled illustrated pixel-art texture. No cuts, text, labels, camera moves, flashes, loops, floating feet, duplicated hands, new objects or outfit changes. Miko looks down at the unfolded map, then up toward the wrong alley, raises one eyebrow and gives a tiny puzzled head tilt. Both hands keep holding the SAME map in the same place. Only a small face/head reaction, no large bounce or hand gestures, no unfolding warp. End puzzled but calm.\n",
+    "output_format": "gif",
+    "frame_count": 12,
+    "frame_duration_ms": 130,
+    "size": "512x912",
+    "quality": "medium",
+    "n": 1,
+    "background": "opaque"
+  },
+  "reference": "output/imagegen/where-did-my-year-go-v1/route-lost.png",
+  "referenceSHA256": "f6110db7d9394350686cc89f45410f67123541d42ec2314b3b97f2840baf6529",
+  "startedAt": "2026-11-12T17:04:16.075Z",
+  "automaticRetries": 0
+}

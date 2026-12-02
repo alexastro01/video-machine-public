@@ -1,0 +1,28 @@
+{
+  "source": "public/episodes/rip/voices/programming.wav",
+  "sha256": "e69101ef2915c4834915299472d0a55bc20f699d5b265e651995c37c96986923",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "I'M HERE FOR PROGRAMMING TOL  TOL",
+  "words": [
+    {
+      "text": "I'm",
+      "start": 0.4625,
+      "end": 0.5625
+    },
+    {
+      "text": "here",
+      "start": 0.6825,
+      "end": 0.9025
+    },
+    {
+      "text": "for…",
+      "start": 1.0025,
+      "end": 1.2225
+    },
+    {
+      "text": "programming.",
+      "start": 1.8825,
+      "end": 2.5425
+    }
+  ]
+}

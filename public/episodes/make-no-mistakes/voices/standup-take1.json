@@ -1,0 +1,27 @@
+{
+  "provider": "OpenAI",
+  "model": "gpt-live-1",
+  "voiceId": "voice_6afdd1643fa881918f7de7ec65518be3",
+  "voice": "Astra Spark",
+  "sessionId": "live_u2_ElscKp3oMcWDWllsVm9lPrmUOWPVlcqZ",
+  "modelReturned": "gpt-live-1",
+  "returnedVoice": {
+    "id": "voice_6afdd1643fa881918f7de7ec65518be3"
+  },
+  "input": "It doesn't know how its sentence ends either. Just like you in standup.",
+  "direction": "Gentle conspiratorial aside. Say standup as one word.",
+  "instructions": "Perform a line for a friendly vertical tech explainer. You are Astra Spark, the same young adult American anime narrator throughout this short. Her clear, light, warm bell-like soprano stays conversational, composed and close. Speak in flowing phrases at a brisk documentary pace, around 215 to 225 words per minute. Technical explanations are calm and precise. Dry asides are sotto voce. Keep pauses short, articulate whole words. Speak only the supplied line, word for word, once. Gentle conspiratorial aside. Say standup as one word.",
+  "transcript": "It doesn't know how its sentence ends either. Just like you in standup.",
+  "createdAt": "2026-11-19T09:21:24.478Z",
+  "secondsCaptured": 8.8,
+  "usage": {
+    "seconds": 8
+  },
+  "events": {
+    "session.started": 1,
+    "session.output_audio.delta": 88,
+    "session.instructions.appended": 1,
+    "session.output_transcript.delta": 13,
+    "session.closed": 1
+  }
+}

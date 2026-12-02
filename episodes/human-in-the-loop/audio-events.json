@@ -1,0 +1,306 @@
+[
+  {
+    "frame": 4,
+    "action": "notification",
+    "sound": "pop",
+    "source": "public/episodes/full-stack-subscriber/sfx/pop.mp3",
+    "sourceStart": 0.01,
+    "duration": 0.078
+  },
+  {
+    "frame": 141,
+    "action": "board",
+    "sound": "swipe",
+    "source": "public/episodes/full-stack-subscriber/sfx/swipe.wav",
+    "sourceStart": 0.17,
+    "duration": 0.25
+  },
+  {
+    "frame": 174,
+    "action": "jira-1",
+    "sound": "pop",
+    "source": "public/episodes/full-stack-subscriber/sfx/pop.mp3",
+    "sourceStart": 0.01,
+    "duration": 0.078
+  },
+  {
+    "frame": 180,
+    "action": "jira-2",
+    "sound": "pop",
+    "source": "public/episodes/full-stack-subscriber/sfx/pop.mp3",
+    "sourceStart": 0.01,
+    "duration": 0.078
+  },
+  {
+    "frame": 186,
+    "action": "jira-3",
+    "sound": "pop",
+    "source": "public/episodes/full-stack-subscriber/sfx/pop.mp3",
+    "sourceStart": 0.01,
+    "duration": 0.078
+  },
+  {
+    "frame": 198,
+    "action": "strikeSenior",
+    "sound": "swipe",
+    "source": "public/episodes/full-stack-subscriber/sfx/swipe.wav",
+    "sourceStart": 0.27,
+    "duration": 0.19
+  },
+  {
+    "frame": 296,
+    "action": "prompt",
+    "sound": "typing",
+    "source": "public/episodes/full-stack-subscriber/sfx/typing.mp3",
+    "sourceStart": 0.84,
+    "duration": 0.56
+  },
+  {
+    "frame": 416,
+    "action": "strikePrompt",
+    "sound": "swipe",
+    "source": "public/episodes/full-stack-subscriber/sfx/swipe.wav",
+    "sourceStart": 0.27,
+    "duration": 0.19
+  },
+  {
+    "frame": 492,
+    "action": "supervisor",
+    "sound": "typing",
+    "source": "public/episodes/full-stack-subscriber/sfx/typing.mp3",
+    "sourceStart": 3.11,
+    "duration": 0.52
+  },
+  {
+    "frame": 578,
+    "action": "diff",
+    "sound": "tap",
+    "source": "public/episodes/full-stack-subscriber/sfx/tap.wav",
+    "sourceStart": 0.0,
+    "duration": 0.075
+  },
+  {
+    "frame": 617,
+    "action": "strikeSupervisor",
+    "sound": "swipe",
+    "source": "public/episodes/full-stack-subscriber/sfx/swipe.wav",
+    "sourceStart": 0.27,
+    "duration": 0.19
+  },
+  {
+    "frame": 824,
+    "action": "button",
+    "sound": "pop",
+    "source": "public/episodes/full-stack-subscriber/sfx/pop.mp3",
+    "sourceStart": 0.01,
+    "duration": 0.078
+  },
+  {
+    "frame": 866,
+    "action": "approve",
+    "sound": "tap",
+    "source": "public/episodes/full-stack-subscriber/sfx/tap.wav",
+    "sourceStart": 0.001,
+    "duration": 0.102
+  },
+  {
+    "frame": 899,
+    "action": "approve",
+    "sound": "tap",
+    "source": "public/episodes/full-stack-subscriber/sfx/tap.wav",
+    "sourceStart": 0.001,
+    "duration": 0.102
+  },
+  {
+    "frame": 925,
+    "action": "approve",
+    "sound": "tap",
+    "source": "public/episodes/full-stack-subscriber/sfx/tap.wav",
+    "sourceStart": 0.001,
+    "duration": 0.102
+  },
+  {
+    "frame": 946,
+    "action": "approve",
+    "sound": "tap",
+    "source": "public/episodes/full-stack-subscriber/sfx/tap.wav",
+    "sourceStart": 0.001,
+    "duration": 0.102
+  },
+  {
+    "frame": 963,
+    "action": "approve",
+    "sound": "tap",
+    "source": "public/episodes/full-stack-subscriber/sfx/tap.wav",
+    "sourceStart": 0.001,
+    "duration": 0.062
+  },
+  {
+    "frame": 978,
+    "action": "approve",
+    "sound": "tap",
+    "source": "public/episodes/full-stack-subscriber/sfx/tap.wav",
+    "sourceStart": 0.001,
+    "duration": 0.062
+  },
+  {
+    "frame": 991,
+    "action": "approve",
+    "sound": "tap",
+    "source": "public/episodes/full-stack-subscriber/sfx/tap.wav",
+    "sourceStart": 0.001,
+    "duration": 0.062
+  },
+  {
+    "frame": 1003,
+    "action": "approve",
+    "sound": "tap",
+    "source": "public/episodes/full-stack-subscriber/sfx/tap.wav",
+    "sourceStart": 0.001,
+    "duration": 0.062
+  },
+  {
+    "frame": 1014,
+    "action": "approve",
+    "sound": "tap",
+    "source": "public/episodes/full-stack-subscriber/sfx/tap.wav",
+    "sourceStart": 0.001,
+    "duration": 0.062
+  },
+  {
+    "frame": 1024,
+    "action": "approve",
+    "sound": "tap",
+    "source": "public/episodes/full-stack-subscriber/sfx/tap.wav",
+    "sourceStart": 0.001,
+    "duration": 0.062
+  },
+  {
+    "frame": 1033,
+    "action": "approve",
+    "sound": "tap",
+    "source": "public/episodes/full-stack-subscriber/sfx/tap.wav",
+    "sourceStart": 0.001,
+    "duration": 0.062
+  },
+  {
+    "frame": 1035,
+    "action": "human",
+    "sound": "typing",
+    "source": "public/episodes/full-stack-subscriber/sfx/typing.mp3",
+    "sourceStart": 0.84,
+    "duration": 0.52
+  },
+  {
+    "frame": 1041,
+    "action": "approve",
+    "sound": "tap",
+    "source": "public/episodes/full-stack-subscriber/sfx/tap.wav",
+    "sourceStart": 0.001,
+    "duration": 0.062
+  },
+  {
+    "frame": 1048,
+    "action": "approve",
+    "sound": "tap",
+    "source": "public/episodes/full-stack-subscriber/sfx/tap.wav",
+    "sourceStart": 0.001,
+    "duration": 0.062
+  },
+  {
+    "frame": 1055,
+    "action": "approve",
+    "sound": "tap",
+    "source": "public/episodes/full-stack-subscriber/sfx/tap.wav",
+    "sourceStart": 0.001,
+    "duration": 0.062
+  },
+  {
+    "frame": 1061,
+    "action": "approve",
+    "sound": "tap",
+    "source": "public/episodes/full-stack-subscriber/sfx/tap.wav",
+    "sourceStart": 0.001,
+    "duration": 0.062
+  },
+  {
+    "frame": 1067,
+    "action": "approve",
+    "sound": "tap",
+    "source": "public/episodes/full-stack-subscriber/sfx/tap.wav",
+    "sourceStart": 0.001,
+    "duration": 0.062
+  },
+  {
+    "frame": 1073,
+    "action": "approve",
+    "sound": "tap",
+    "source": "public/episodes/full-stack-subscriber/sfx/tap.wav",
+    "sourceStart": 0.001,
+    "duration": 0.062
+  },
+  {
+    "frame": 1079,
+    "action": "approve",
+    "sound": "tap",
+    "source": "public/episodes/full-stack-subscriber/sfx/tap.wav",
+    "sourceStart": 0.001,
+    "duration": 0.062
+  },
+  {
+    "frame": 1085,
+    "action": "approve",
+    "sound": "tap",
+    "source": "public/episodes/full-stack-subscriber/sfx/tap.wav",
+    "sourceStart": 0.001,
+    "duration": 0.062
+  },
+  {
+    "frame": 1091,
+    "action": "approve",
+    "sound": "tap",
+    "source": "public/episodes/full-stack-subscriber/sfx/tap.wav",
+    "sourceStart": 0.001,
+    "duration": 0.062
+  },
+  {
+    "frame": 1097,
+    "action": "approve",
+    "sound": "tap",
+    "source": "public/episodes/full-stack-subscriber/sfx/tap.wav",
+    "sourceStart": 0.001,
+    "duration": 0.062
+  },
+  {
+    "frame": 1103,
+    "action": "approve",
+    "sound": "tap",
+    "source": "public/episodes/full-stack-subscriber/sfx/tap.wav",
+    "sourceStart": 0.001,
+    "duration": 0.062
+  },
+  {
+    "frame": 1109,
+    "action": "approve",
+    "sound": "tap",
+    "source": "public/episodes/full-stack-subscriber/sfx/tap.wav",
+    "sourceStart": 0.001,
+    "duration": 0.062
+  },
+  {
+    "frame": 1115,
+    "action": "approve",
+    "sound": "tap",
+    "source": "public/episodes/full-stack-subscriber/sfx/tap.wav",
+    "sourceStart": 0.001,
+    "duration": 0.062
+  },
+  {
+    "frame": 1120,
+    "action": "approve",
+    "sound": "tap",
+    "source": "public/episodes/full-stack-subscriber/sfx/tap.wav",
+    "sourceStart": 0.001,
+    "duration": 0.016666666666666666
+  }
+]

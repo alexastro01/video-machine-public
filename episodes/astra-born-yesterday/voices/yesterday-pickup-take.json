@@ -1,0 +1,16 @@
+{
+  "provider": "OpenAI API",
+  "endpoint": "/v1/audio/speech",
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "coral",
+  "input": "I was born YESTERDAY! Am I really that bad?!",
+  "instructions": "Give a quick instinctive anime-comedy retort as a young adult woman, in two short connected bursts. Blurt \"I was born YESTERDAY!\" as one fast distressed phrase, ending on a high pitch, then immediately ask \"Am I really that bad?!\" with a genuinely nervous squeak. Full line in about 2.5 seconds: a normal conversational sentence, no spaces between individual words, no scream, sigh or breathing sound afterwards. Do not add words.",
+  "response_format": "wav",
+  "speed": 1,
+  "createdAt": "2026-11-18T15:19:12.134Z",
+  "requestId": "req_e3017846c1b24992a95d2de8e62565af",
+  "sourceFile": "public/episodes/astra-born-yesterday/voices/yesterday-pickup.wav",
+  "automaticRetries": 0,
+  "disclosure": "Narration generated with OpenAI's coral AI voice.",
+  "documentation": "https://developers.openai.com/api/docs/guides/text-to-speech"
+}

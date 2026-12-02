@@ -1,0 +1,74 @@
+{
+  "model": "eleven_scribe_v1",
+  "generationId": "cvJBWW86o5aOl3w9Oq0N",
+  "sourceFile": "public/episodes/billionaire-body-swap-2/source-mum-take-1.mp3",
+  "words": [
+    {
+      "text": "Pancakes",
+      "type": "word",
+      "start": 0.08,
+      "end": 0.52
+    },
+    {
+      "text": "finished?",
+      "type": "word",
+      "start": 0.58,
+      "end": 1
+    },
+    {
+      "text": "Great.",
+      "type": "word",
+      "start": 1.32,
+      "end": 1.7
+    },
+    {
+      "text": "Homework,",
+      "type": "word",
+      "start": 2.12,
+      "end": 2.54
+    },
+    {
+      "text": "dishes,",
+      "type": "word",
+      "start": 2.82,
+      "end": 3.22
+    },
+    {
+      "text": "bins.",
+      "type": "word",
+      "start": 3.54,
+      "end": 3.98
+    },
+    {
+      "text": "Not",
+      "type": "word",
+      "start": 4.4,
+      "end": 4.62
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 4.7,
+      "end": 4.8
+    },
+    {
+      "text": "this",
+      "type": "word",
+      "start": 4.92,
+      "end": 5.08
+    },
+    {
+      "text": "house",
+      "type": "word",
+      "start": 5.12,
+      "end": 5.5
+    }
+  ],
+  "text": "Pancakes finished? Great. Homework, dishes, bins. Not in this house",
+  "price": {
+    "credits": 32.12,
+    "price_cents": 0.584,
+    "cost_fiat_currency": "usd"
+  },
+  "alignmentPurpose": "Exact-take word onsets and non-zero dishes/bins durations; independent recognition verifies the same wording."
+}

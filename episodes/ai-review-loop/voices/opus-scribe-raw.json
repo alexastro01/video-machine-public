@@ -1,0 +1,80 @@
+{
+  "generation_id": "8PF1aeGORzTBJb1m4AC5",
+  "model_id": "eleven_scribe_v1",
+  "text": "[confident] Too complicated. I'll simplify it.\n\n[upbeat] Let's simplify.\n\n[pleased] Much cleaner.",
+  "words": [
+    {
+      "text": "[confident]",
+      "type": "word",
+      "start": 0,
+      "end": 0.067
+    },
+    {
+      "text": "Too",
+      "type": "word",
+      "start": 0.08,
+      "end": 0.24
+    },
+    {
+      "text": "complicated.",
+      "type": "word",
+      "start": 0.32,
+      "end": 1.2
+    },
+    {
+      "text": "I'll",
+      "type": "word",
+      "start": 1.36,
+      "end": 1.52
+    },
+    {
+      "text": "simplify",
+      "type": "word",
+      "start": 1.6,
+      "end": 2.08
+    },
+    {
+      "text": "it.",
+      "type": "word",
+      "start": 2.16,
+      "end": 2.52
+    },
+    {
+      "text": "[upbeat]",
+      "type": "word",
+      "start": 2.72,
+      "end": 2.827
+    },
+    {
+      "text": "Let's",
+      "type": "word",
+      "start": 2.853,
+      "end": 2.96
+    },
+    {
+      "text": "simplify.",
+      "type": "word",
+      "start": 3.04,
+      "end": 3.88
+    },
+    {
+      "text": "[pleased]",
+      "type": "word",
+      "start": 4.08,
+      "end": 4.272
+    },
+    {
+      "text": "Much",
+      "type": "word",
+      "start": 4.32,
+      "end": 4.56
+    },
+    {
+      "text": "cleaner.",
+      "type": "word",
+      "start": 4.64,
+      "end": 5.52
+    }
+  ],
+  "sourceTake": 1
+}

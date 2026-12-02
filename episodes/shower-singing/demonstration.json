@@ -1,0 +1,17 @@
+{
+  "source": "public/episodes/shower-singing/source-vocal-take-1.mp3",
+  "sourceSha256": "3d5c3717aeb68dd3e265f6729d186b3c182de9f8ffb3d9d1e4f90e4d55d14c03",
+  "sourceStart": 0.06935416666666666,
+  "sourceEnd": 1.7822083333333334,
+  "samePerformance": true,
+  "pitchChanged": false,
+  "timingChanged": false,
+  "levels": "RMS-matched over the vocal interval",
+  "method": "Original deterministic room impulse response convolved with the source vocal",
+  "decaySettingSeconds": 0.9,
+  "tailKeptSeconds": 0.56,
+  "seed": 70419,
+  "dryFile": "episodes/shower-singing/vocal-dry.wav",
+  "wetFile": "episodes/shower-singing/vocal-wet.wav",
+  "note": "This is an illustrative acoustic treatment, not a measurement of every shower."
+}

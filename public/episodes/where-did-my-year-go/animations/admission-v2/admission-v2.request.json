@@ -1,0 +1,19 @@
+{
+  "nativeAnimation": true,
+  "endpoint": "/v1/images/edits",
+  "request": {
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Animate this exact single portrait scene as a finite, quiet emotional reaction. The entire room and camera stay locked. Miko remains seated holding the same phone securely in his two hands. One character only. Keep his hair, face, red scarf, jacket, two arms, hands and shoes consistent in every frame.\nHe realizes he can only remember working and feels his year has passed too fast: one brief natural blink, his gaze drops toward the phone, his chin lowers a little and his shoulders sink in a small discouraged exhale. His eyebrows and small downturned mouth keep the sadness clear. Then settle and hold. He is thinking; no repeated mouth-flapping, bouncing or loop reset. The phone stays in his hands for the next shot; do not place it on the bed.\nPreserve the exact background, window geometry and camera framing throughout. One coherent full-frame scene in every frame, with all edges clean. No panels inside a frame, repeated scenery strips, new props, duplicate phone, text, logos or borders. Maintain the original crisp illustrated pixel texture, amber lamp light and blue night shadows. Subtle movement only, a single preparation, reaction and settle.\n",
+    "output_format": "gif",
+    "frame_count": 12,
+    "frame_duration_ms": 250,
+    "size": "512x912",
+    "quality": "medium",
+    "n": 1,
+    "background": "opaque"
+  },
+  "reference": "output/imagegen/where-did-my-year-go-v2/realization.png",
+  "referenceSHA256": "a61ed0c43a262bbb501a6e5a3f5081e2d48ce7e68af22afe0c7f13b8a6601037",
+  "startedAt": "2026-11-12T18:05:52.312Z",
+  "automaticRetries": 0
+}

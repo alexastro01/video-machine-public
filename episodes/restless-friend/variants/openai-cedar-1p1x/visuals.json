@@ -1,0 +1,9 @@
+{
+  "worldFile": "world-cedar-v3.mp4",
+  "sourceWorld": "blender/restless-friend/frames-v3",
+  "worldResolution": [
+    1080,
+    1920
+  ],
+  "captionPosition": 0.72
+}

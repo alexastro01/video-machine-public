@@ -1,0 +1,13 @@
+{
+  "frames": [
+    296,
+    407
+  ],
+  "frameCount": 112,
+  "keyframe": "blender/restless-friend/stills-v1/chart-background-v1.png",
+  "sourceResolution": [
+    1080,
+    1920
+  ],
+  "method": "Held native Blender background under a fully opaque, animated full-frame SVG chart. No visible world motion depends on these covered frames."
+}

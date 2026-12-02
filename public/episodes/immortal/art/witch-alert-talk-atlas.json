@@ -1,0 +1,96 @@
+{
+  "id": "witch-alert-talk",
+  "width": 3072,
+  "height": 2304,
+  "cellWidth": 768,
+  "cellHeight": 768,
+  "columns": 4,
+  "rows": 3,
+  "frameCount": 12,
+  "frameDurationMs": 200,
+  "crop": {
+    "x": 155,
+    "y": 29,
+    "width": 458,
+    "height": 725
+  },
+  "cells": [
+    {
+      "left": 162,
+      "top": 29,
+      "right": 612,
+      "bottom": 753
+    },
+    {
+      "left": 159,
+      "top": 29,
+      "right": 610,
+      "bottom": 753
+    },
+    {
+      "left": 156,
+      "top": 29,
+      "right": 611,
+      "bottom": 753
+    },
+    {
+      "left": 155,
+      "top": 29,
+      "right": 610,
+      "bottom": 753
+    },
+    {
+      "left": 157,
+      "top": 34,
+      "right": 612,
+      "bottom": 752
+    },
+    {
+      "left": 156,
+      "top": 34,
+      "right": 610,
+      "bottom": 752
+    },
+    {
+      "left": 156,
+      "top": 33,
+      "right": 611,
+      "bottom": 752
+    },
+    {
+      "left": 155,
+      "top": 33,
+      "right": 610,
+      "bottom": 752
+    },
+    {
+      "left": 158,
+      "top": 32,
+      "right": 612,
+      "bottom": 752
+    },
+    {
+      "left": 170,
+      "top": 32,
+      "right": 610,
+      "bottom": 753
+    },
+    {
+      "left": 172,
+      "top": 32,
+      "right": 611,
+      "bottom": 752
+    },
+    {
+      "left": 182,
+      "top": 32,
+      "right": 610,
+      "bottom": 752
+    }
+  ],
+  "background": false,
+  "worldHeight": 3.15,
+  "source": "output/imagegen/immortal-film-v2/witch-alert-talk/witch-alert-talk.gif",
+  "nativeAnimation": true,
+  "playback": "finite action then hold"
+}

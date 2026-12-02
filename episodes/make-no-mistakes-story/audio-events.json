@@ -1,0 +1,392 @@
+[
+  {
+    "file": "logo-swell.wav",
+    "source": "Swishes/Reverse riser 01.wav",
+    "actionFrame": 53,
+    "startSample": 4800,
+    "gain": 0.04,
+    "playbackSpeed": 1.0,
+    "trimStart": 0.6166666666666666,
+    "duration": 0.8833333333333333
+  },
+  {
+    "file": "tick.wav",
+    "source": "Clicks/Click_09.wav",
+    "actionFrame": 53,
+    "startSample": 42400,
+    "gain": 0.038,
+    "playbackSpeed": 1.0,
+    "trimStart": 0.0,
+    "duration": 0.07
+  },
+  {
+    "file": "pop.mp3",
+    "source": "mix/floraphonic-ui-pop-up-5-197889.mp3",
+    "actionFrame": 256,
+    "startSample": 204224,
+    "gain": 0.067,
+    "playbackSpeed": 1.0,
+    "trimStart": 0.01,
+    "duration": 0.093
+  },
+  {
+    "file": "pop.mp3",
+    "source": "mix/floraphonic-ui-pop-up-5-197889.mp3",
+    "actionFrame": 300,
+    "startSample": 239424,
+    "gain": 0.045,
+    "playbackSpeed": 1.0,
+    "trimStart": 0.012,
+    "duration": 0.09
+  },
+  {
+    "file": "key.wav",
+    "source": "Clicks/Click_02.wav",
+    "actionFrame": 340,
+    "startSample": 272000,
+    "gain": 0.049,
+    "playbackSpeed": 1.0,
+    "trimStart": 0.0,
+    "duration": 0.083
+  },
+  {
+    "file": "key.wav",
+    "source": "Clicks/Click_02.wav",
+    "actionFrame": 346,
+    "startSample": 276800,
+    "gain": 0.049,
+    "playbackSpeed": 1.0,
+    "trimStart": 0.0,
+    "duration": 0.083
+  },
+  {
+    "file": "key.wav",
+    "source": "Clicks/Click_02.wav",
+    "actionFrame": 351,
+    "startSample": 280800,
+    "gain": 0.038,
+    "playbackSpeed": 1.0,
+    "trimStart": 0.0,
+    "duration": 0.083
+  },
+  {
+    "file": "key.wav",
+    "source": "Clicks/Click_02.wav",
+    "actionFrame": 357,
+    "startSample": 285600,
+    "gain": 0.038,
+    "playbackSpeed": 1.0,
+    "trimStart": 0.0,
+    "duration": 0.083
+  },
+  {
+    "file": "key.wav",
+    "source": "Clicks/Click_02.wav",
+    "actionFrame": 364,
+    "startSample": 291200,
+    "gain": 0.049,
+    "playbackSpeed": 1.0,
+    "trimStart": 0.0,
+    "duration": 0.083
+  },
+  {
+    "file": "key.wav",
+    "source": "Clicks/Click_02.wav",
+    "actionFrame": 374,
+    "startSample": 299200,
+    "gain": 0.049,
+    "playbackSpeed": 1.0,
+    "trimStart": 0.0,
+    "duration": 0.083
+  },
+  {
+    "file": "key.wav",
+    "source": "Clicks/Click_02.wav",
+    "actionFrame": 384,
+    "startSample": 307200,
+    "gain": 0.049,
+    "playbackSpeed": 1.0,
+    "trimStart": 0.0,
+    "duration": 0.083
+  },
+  {
+    "file": "enter.wav",
+    "source": "Buttons/Button_05.wav",
+    "actionFrame": 482,
+    "startSample": 385600,
+    "gain": 0.15,
+    "playbackSpeed": 1.0,
+    "trimStart": 0.0,
+    "duration": 0.22
+  },
+  {
+    "file": "swipe.wav",
+    "source": "Swishes/Sharp swoosh.wav",
+    "actionFrame": 494,
+    "startSample": 389440,
+    "gain": 0.071,
+    "playbackSpeed": 1.0,
+    "trimStart": 0.05,
+    "duration": 0.3
+  },
+  {
+    "file": "latch.wav",
+    "source": "Buttons/Button_02.wav",
+    "actionFrame": 808,
+    "startSample": 646400,
+    "gain": 0.115,
+    "playbackSpeed": 1.0,
+    "trimStart": 0.0,
+    "duration": 0.24
+  },
+  {
+    "file": "scan.wav",
+    "source": "Digital HUD Interface Sounds/Notification.wav",
+    "actionFrame": 890,
+    "startSample": 711040,
+    "gain": 0.072,
+    "playbackSpeed": 1.0,
+    "trimStart": 0,
+    "duration": 0.22
+  },
+  {
+    "file": "tick.wav",
+    "source": "Clicks/Click_09.wav",
+    "actionFrame": 965,
+    "startSample": 772000,
+    "gain": 0.055,
+    "playbackSpeed": 1.0,
+    "trimStart": 0.0,
+    "duration": 0.1
+  },
+  {
+    "file": "pop.mp3",
+    "source": "mix/floraphonic-ui-pop-up-5-197889.mp3",
+    "actionFrame": 1160,
+    "startSample": 927424,
+    "gain": 0.065,
+    "playbackSpeed": 1.0,
+    "trimStart": 0.012,
+    "duration": 0.075
+  },
+  {
+    "file": "pop.mp3",
+    "source": "mix/floraphonic-ui-pop-up-5-197889.mp3",
+    "actionFrame": 1165,
+    "startSample": 931424,
+    "gain": 0.065,
+    "playbackSpeed": 1.12,
+    "trimStart": 0.012,
+    "duration": 0.075
+  },
+  {
+    "file": "pop.mp3",
+    "source": "mix/floraphonic-ui-pop-up-5-197889.mp3",
+    "actionFrame": 1170,
+    "startSample": 935424,
+    "gain": 0.065,
+    "playbackSpeed": 1.24,
+    "trimStart": 0.012,
+    "duration": 0.075
+  },
+  {
+    "file": "tick.wav",
+    "source": "Clicks/Click_09.wav",
+    "actionFrame": 1364,
+    "startSample": 1091200,
+    "gain": 0.08,
+    "playbackSpeed": 1.0,
+    "trimStart": 0.0,
+    "duration": 0.09
+  },
+  {
+    "file": "latch.wav",
+    "source": "Buttons/Button_02.wav",
+    "actionFrame": 1586,
+    "startSample": 1268800,
+    "gain": 0.11,
+    "playbackSpeed": 1.0,
+    "trimStart": 0.0,
+    "duration": 0.16
+  },
+  {
+    "file": "swipe.wav",
+    "source": "Swishes/Sharp swoosh.wav",
+    "actionFrame": 1622,
+    "startSample": 1292800,
+    "gain": 0.045,
+    "playbackSpeed": 1.0,
+    "trimStart": 0.06,
+    "duration": 0.24
+  },
+  {
+    "file": "latch.wav",
+    "source": "Buttons/Button_02.wav",
+    "actionFrame": 1641,
+    "startSample": 1312800,
+    "gain": 0.067,
+    "playbackSpeed": 1.0,
+    "trimStart": 0.0,
+    "duration": 0.14
+  },
+  {
+    "file": "key.wav",
+    "source": "Clicks/Click_02.wav",
+    "actionFrame": 1992,
+    "startSample": 1593600,
+    "gain": 0.052,
+    "playbackSpeed": 1.0,
+    "trimStart": 0.0,
+    "duration": 0.08
+  },
+  {
+    "file": "key.wav",
+    "source": "Clicks/Click_02.wav",
+    "actionFrame": 2006,
+    "startSample": 1604800,
+    "gain": 0.052,
+    "playbackSpeed": 1.0,
+    "trimStart": 0.0,
+    "duration": 0.08
+  },
+  {
+    "file": "key.wav",
+    "source": "Clicks/Click_02.wav",
+    "actionFrame": 2021,
+    "startSample": 1616800,
+    "gain": 0.052,
+    "playbackSpeed": 1.0,
+    "trimStart": 0.0,
+    "duration": 0.08
+  },
+  {
+    "file": "latch.wav",
+    "source": "Buttons/Button_02.wav",
+    "actionFrame": 2265,
+    "startSample": 1812000,
+    "gain": 0.12,
+    "playbackSpeed": 1.0,
+    "trimStart": 0.0,
+    "duration": 0.22
+  },
+  {
+    "file": "thud.wav",
+    "source": "Buttons/Button_08.wav",
+    "actionFrame": 2702,
+    "startSample": 2157760,
+    "gain": 0.11,
+    "playbackSpeed": 0.9,
+    "trimStart": 0.02,
+    "duration": 0.19
+  },
+  {
+    "file": "enter.wav",
+    "source": "Buttons/Button_05.wav",
+    "actionFrame": 2778,
+    "startSample": 2222400,
+    "gain": 0.12,
+    "playbackSpeed": 1.0,
+    "trimStart": 0.0,
+    "duration": 0.15
+  },
+  {
+    "file": "fail.wav",
+    "source": "Digital HUD Interface Sounds/Wrong.wav",
+    "actionFrame": 2785,
+    "startSample": 2226320,
+    "gain": 0.22,
+    "playbackSpeed": 1.0,
+    "trimStart": 0,
+    "duration": 0.58
+  },
+  {
+    "file": "key.wav",
+    "source": "Clicks/Click_02.wav",
+    "actionFrame": 3195,
+    "startSample": 2556000,
+    "gain": 0.041,
+    "playbackSpeed": 1.0,
+    "trimStart": 0.0,
+    "duration": 0.075
+  },
+  {
+    "file": "key.wav",
+    "source": "Clicks/Click_02.wav",
+    "actionFrame": 3209,
+    "startSample": 2567200,
+    "gain": 0.041,
+    "playbackSpeed": 1.0,
+    "trimStart": 0.0,
+    "duration": 0.075
+  },
+  {
+    "file": "key.wav",
+    "source": "Clicks/Click_02.wav",
+    "actionFrame": 3220,
+    "startSample": 2576000,
+    "gain": 0.041,
+    "playbackSpeed": 1.0,
+    "trimStart": 0.0,
+    "duration": 0.075
+  },
+  {
+    "file": "key.wav",
+    "source": "Clicks/Click_02.wav",
+    "actionFrame": 3233,
+    "startSample": 2586400,
+    "gain": 0.041,
+    "playbackSpeed": 1.0,
+    "trimStart": 0.0,
+    "duration": 0.075
+  },
+  {
+    "file": "swipe.wav",
+    "source": "Swishes/Sharp swoosh.wav",
+    "actionFrame": 3282,
+    "startSample": 2618400,
+    "gain": 0.09,
+    "playbackSpeed": 1.0,
+    "trimStart": 0.025,
+    "duration": 0.36
+  },
+  {
+    "file": "enter.wav",
+    "source": "Buttons/Button_05.wav",
+    "actionFrame": 3372,
+    "startSample": 2697600,
+    "gain": 0.105,
+    "playbackSpeed": 1.0,
+    "trimStart": 0.0,
+    "duration": 0.17
+  },
+  {
+    "file": "ok.wav",
+    "source": "Digital HUD Interface Sounds/Right (bells).wav",
+    "actionFrame": 3378,
+    "startSample": 2700960,
+    "gain": 0.19,
+    "playbackSpeed": 1.0,
+    "trimStart": 0,
+    "duration": 0.76
+  },
+  {
+    "file": "thud.wav",
+    "source": "Buttons/Button_08.wav",
+    "actionFrame": 3416,
+    "startSample": 2728720,
+    "gain": 0.15,
+    "playbackSpeed": 0.8,
+    "trimStart": 0,
+    "duration": 0.22
+  },
+  {
+    "file": "desk-crack.mp3",
+    "source": "230 mixed sound effcts/Minecraft Fall Damage (Crack) - Sound Effect (HD) (320 kbps).mp3",
+    "actionFrame": 3416,
+    "startSample": 2731696,
+    "gain": 0.21,
+    "playbackSpeed": 1.0,
+    "trimStart": 0.497,
+    "duration": 0.23
+  }
+]

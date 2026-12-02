@@ -1,0 +1,103 @@
+{
+  "source": "public/episodes/make-no-mistakes/voices/hook-take4.wav",
+  "sha256": "a41f9637f8d4a39e1436d8c16d956567e684e2079272fc7b24acd1d2a558929b",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "TYPING MAKE NO MISTAKES IN CAPS LITERALLY COST DOUBLE AND IT DOESN'T EVEN WORK BUT FOUR OTHER WORDS CAN",
+  "words": [
+    {
+      "text": "Typing",
+      "start": 1.9825,
+      "end": 2.3225
+    },
+    {
+      "text": "'MAKE",
+      "start": 2.4025,
+      "end": 2.5625
+    },
+    {
+      "text": "NO",
+      "start": 2.6025,
+      "end": 2.6825
+    },
+    {
+      "text": "MISTAKES'",
+      "start": 2.7425,
+      "end": 3.0625
+    },
+    {
+      "text": "in",
+      "start": 3.1225,
+      "end": 3.1625
+    },
+    {
+      "text": "caps",
+      "start": 3.2225,
+      "end": 3.4825
+    },
+    {
+      "text": "literally",
+      "start": 3.6225,
+      "end": 4.0025
+    },
+    {
+      "text": "costs",
+      "start": 4.0625,
+      "end": 4.3025
+    },
+    {
+      "text": "double.",
+      "start": 4.3425,
+      "end": 4.6225
+    },
+    {
+      "text": "And",
+      "start": 5.0225,
+      "end": 5.0825
+    },
+    {
+      "text": "it",
+      "start": 5.1425,
+      "end": 5.1825
+    },
+    {
+      "text": "doesn't",
+      "start": 5.2625,
+      "end": 5.4825
+    },
+    {
+      "text": "even",
+      "start": 5.5225,
+      "end": 5.6625
+    },
+    {
+      "text": "work.",
+      "start": 5.7625,
+      "end": 5.9625
+    },
+    {
+      "text": "But",
+      "start": 6.3425,
+      "end": 6.4625
+    },
+    {
+      "text": "4",
+      "start": 6.6025,
+      "end": 6.8425
+    },
+    {
+      "text": "other",
+      "start": 6.9825,
+      "end": 7.1425
+    },
+    {
+      "text": "words",
+      "start": 7.2225,
+      "end": 7.4625
+    },
+    {
+      "text": "can.",
+      "start": 7.5225,
+      "end": 7.8025
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+[
+  {
+    "id": "cup-already-falling",
+    "start": 0,
+    "duration": 0.2,
+    "sound": "swipe",
+    "peakGain": 0.055
+  },
+  {
+    "id": "third-cup-contact",
+    "start": 0.46945833333333337,
+    "duration": 0.18,
+    "sound": "tap",
+    "peakGain": 0.1
+  },
+  {
+    "id": "zero-refuses-to-change",
+    "start": 1.9494583333333333,
+    "duration": 0.2,
+    "sound": "pop",
+    "peakGain": 0.055
+  },
+  {
+    "id": "reaction-hand-contact",
+    "start": 0.72,
+    "duration": 0.12,
+    "sound": "tap",
+    "peakGain": 0.025
+  },
+  {
+    "id": "reaction-recovers",
+    "start": 1.08,
+    "duration": 0.25,
+    "sound": "swipe",
+    "peakGain": 0.018
+  },
+  {
+    "id": "goal-travels-into-graphics",
+    "start": 3.009458333333333,
+    "duration": 0.5,
+    "sound": "swipe",
+    "peakGain": 0.055
+  },
+  {
+    "id": "goal-is-replaced",
+    "start": 3.749458333333333,
+    "duration": 0.3,
+    "sound": "typing",
+    "peakGain": 0.035
+  },
+  {
+    "id": "pointer-approaches",
+    "start": 5.1894583333333335,
+    "duration": 0.3,
+    "sound": "swipe",
+    "peakGain": 0.035
+  },
+  {
+    "id": "pointer-contacts",
+    "start": 5.489458333333333,
+    "duration": 0.12,
+    "sound": "tap",
+    "peakGain": 0.095
+  },
+  {
+    "id": "folder-opens-at-contact",
+    "start": 5.529458333333333,
+    "duration": 0.36,
+    "sound": "swipe",
+    "peakGain": 0.05
+  },
+  {
+    "id": "page-comes-forward",
+    "start": 6.009458333333334,
+    "duration": 0.45,
+    "sound": "swipe",
+    "peakGain": 0.045
+  },
+  {
+    "id": "first-sentence-key-0",
+    "start": 6.949458333333334,
+    "duration": 0.07,
+    "sound": "typing",
+    "peakGain": 0.028
+  },
+  {
+    "id": "first-sentence-key-1",
+    "start": 7.094458333333334,
+    "duration": 0.07,
+    "sound": "typing",
+    "peakGain": 0.028
+  },
+  {
+    "id": "first-sentence-key-2",
+    "start": 7.239458333333334,
+    "duration": 0.07,
+    "sound": "typing",
+    "peakGain": 0.028
+  },
+  {
+    "id": "first-sentence-key-3",
+    "start": 7.384458333333334,
+    "duration": 0.07,
+    "sound": "typing",
+    "peakGain": 0.028
+  },
+  {
+    "id": "first-sentence-key-4",
+    "start": 7.529458333333333,
+    "duration": 0.07,
+    "sound": "typing",
+    "peakGain": 0.028
+  },
+  {
+    "id": "first-sentence-key-5",
+    "start": 7.674458333333334,
+    "duration": 0.07,
+    "sound": "typing",
+    "peakGain": 0.028
+  },
+  {
+    "id": "first-sentence-key-6",
+    "start": 7.819458333333333,
+    "duration": 0.07,
+    "sound": "typing",
+    "peakGain": 0.028
+  },
+  {
+    "id": "first-sentence-key-7",
+    "start": 7.964458333333333,
+    "duration": 0.07,
+    "sound": "typing",
+    "peakGain": 0.028
+  },
+  {
+    "id": "first-sentence-key-8",
+    "start": 8.109458333333333,
+    "duration": 0.07,
+    "sound": "typing",
+    "peakGain": 0.028
+  },
+  {
+    "id": "first-sentence-key-9",
+    "start": 8.254458333333332,
+    "duration": 0.07,
+    "sound": "typing",
+    "peakGain": 0.028
+  },
+  {
+    "id": "first-sentence-key-10",
+    "start": 8.399458333333333,
+    "duration": 0.07,
+    "sound": "typing",
+    "peakGain": 0.028
+  },
+  {
+    "id": "first-sentence-key-11",
+    "start": 8.544458333333333,
+    "duration": 0.07,
+    "sound": "typing",
+    "peakGain": 0.028
+  },
+  {
+    "id": "actual-first-work",
+    "start": 8.689458333333333,
+    "duration": 0.25,
+    "sound": "pop",
+    "peakGain": 0.045
+  },
+  {
+    "id": "research-path-from-goal",
+    "start": 9.119458333333332,
+    "duration": 0.5,
+    "sound": "swipe",
+    "peakGain": 0.026
+  },
+  {
+    "id": "concrete-first-move",
+    "start": 10.849458333333333,
+    "duration": 0.4,
+    "sound": "swipe",
+    "peakGain": 0.03
+  },
+  {
+    "id": "path-reaches-existing-work",
+    "start": 12.689458333333334,
+    "duration": 0.35,
+    "sound": "pop",
+    "peakGain": 0.03
+  },
+  {
+    "id": "viewer-field-focus",
+    "start": 14.169458333333333,
+    "duration": 0.2,
+    "sound": "tap",
+    "peakGain": 0.05
+  },
+  {
+    "id": "same-page-returns",
+    "start": 15.858458333333335,
+    "duration": 0.55,
+    "sound": "swipe",
+    "peakGain": 0.045
+  },
+  {
+    "id": "you-started-check",
+    "start": 17.189458333333334,
+    "duration": 0.4,
+    "sound": "done",
+    "peakGain": 0.04
+  },
+  {
+    "id": "continuing-sentence-key-0",
+    "start": 17.369458333333334,
+    "duration": 0.07,
+    "sound": "typing",
+    "peakGain": 0.025
+  },
+  {
+    "id": "continuing-sentence-key-1",
+    "start": 17.52779166666667,
+    "duration": 0.07,
+    "sound": "typing",
+    "peakGain": 0.025
+  },
+  {
+    "id": "continuing-sentence-key-2",
+    "start": 17.686125,
+    "duration": 0.07,
+    "sound": "typing",
+    "peakGain": 0.025
+  },
+  {
+    "id": "continuing-sentence-key-3",
+    "start": 17.844458333333336,
+    "duration": 0.07,
+    "sound": "typing",
+    "peakGain": 0.025
+  },
+  {
+    "id": "continuing-sentence-key-4",
+    "start": 18.002791666666667,
+    "duration": 0.07,
+    "sound": "typing",
+    "peakGain": 0.025
+  },
+  {
+    "id": "continuing-sentence-key-5",
+    "start": 18.161125000000002,
+    "duration": 0.07,
+    "sound": "typing",
+    "peakGain": 0.025
+  },
+  {
+    "id": "coffee-callback-reframe",
+    "start": 18.249458333333333,
+    "duration": 0.35,
+    "sound": "swipe",
+    "peakGain": 0.025
+  }
+]

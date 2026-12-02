@@ -1,0 +1,51 @@
+{
+  "blend": "blender/nvidia-four-trillion/nvidia-sets-v3.blend",
+  "model": "episodes/nvidia-four-trillion/nvidia-sets-v3.glb",
+  "sets": [
+    "Stage_Diner",
+    "Stage_Workshop",
+    "Stage_Compute",
+    "Stage_Servers"
+  ],
+  "dynamicRoots": [
+    "Prop_EarlyChip",
+    "Prop_RivaChip",
+    "Prop_PhoneReceiver",
+    "Prop_Drawer",
+    "Prop_Contract",
+    "Prop_Shipping",
+    "Prop_ComputeChip",
+    "Prop_MarketValue",
+    "Prop_ServerChip",
+    "Prop_DinerCup",
+    "Prop_MarketLegend"
+  ],
+  "authoring": "Blender, original procedural geometry; animated in Remotion",
+  "userApproved": false,
+  "supports": [
+    "Support_DrawerCabinet",
+    "Support_JensenStool",
+    "Display_post",
+    "Terminal_arm",
+    "Test_mat"
+  ],
+  "dynamicChildren": [
+    "Prop_CartWheel_0",
+    "Prop_CartWheel_1",
+    "Prop_CartWheel_2",
+    "Prop_CartWheel_3",
+    "Prop_RivaCore",
+    "Prop_RivaMemory_0",
+    "Prop_RivaMemory_1",
+    "Prop_RivaMemory_2",
+    "Prop_RivaMemory_3",
+    "Prop_RivaMemory_4",
+    "Prop_RivaMemory_5",
+    "Prop_Shipping_0",
+    "Prop_Shipping_1",
+    "Prop_Shipping_2",
+    "Prop_Shipping_3",
+    "Prop_Shipping_4",
+    "Prop_Shipping_5"
+  ]
+}

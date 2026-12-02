@@ -1,0 +1,184 @@
+[
+  {
+    "event": "design",
+    "frame": 16,
+    "clip": "swipe",
+    "sourceAccent": 0.16,
+    "peakDbfs": -19
+  },
+  {
+    "event": "bug",
+    "frame": 224,
+    "clip": "key",
+    "sourceAccent": 0,
+    "peakDbfs": -14
+  },
+  {
+    "event": "fixed",
+    "frame": 267,
+    "clip": "right",
+    "sourceAccent": 0.012,
+    "peakDbfs": -20
+  },
+  {
+    "event": "files",
+    "frame": 376,
+    "clip": "pop",
+    "sourceAccent": 0.015,
+    "peakDbfs": -16
+  },
+  {
+    "event": "grep",
+    "frame": 746,
+    "clip": "key",
+    "sourceAccent": 0,
+    "peakDbfs": -14
+  },
+  {
+    "event": "glob",
+    "frame": 823,
+    "clip": "pop",
+    "sourceAccent": 0.015,
+    "peakDbfs": -16
+  },
+  {
+    "event": "open",
+    "frame": 866,
+    "clip": "key",
+    "sourceAccent": 0,
+    "peakDbfs": -14
+  },
+  {
+    "event": "read",
+    "frame": 928,
+    "clip": "pop",
+    "sourceAccent": 0.015,
+    "peakDbfs": -16
+  },
+  {
+    "event": "cmd",
+    "frame": 1057,
+    "clip": "key",
+    "sourceAccent": 0,
+    "peakDbfs": -14
+  },
+  {
+    "event": "red1",
+    "frame": 1142,
+    "clip": "wrong",
+    "sourceAccent": 0.015,
+    "peakDbfs": -18
+  },
+  {
+    "event": "back",
+    "frame": 1232,
+    "clip": "pop",
+    "sourceAccent": 0.015,
+    "peakDbfs": -16
+  },
+  {
+    "event": "red2",
+    "frame": 1282,
+    "clip": "wrong",
+    "sourceAccent": 0.015,
+    "peakDbfs": -18
+  },
+  {
+    "event": "green",
+    "frame": 1384,
+    "clip": "right",
+    "sourceAccent": 0.012,
+    "peakDbfs": -20
+  },
+  {
+    "event": "risky",
+    "frame": 1603,
+    "clip": "pop",
+    "sourceAccent": 0.015,
+    "peakDbfs": -16
+  },
+  {
+    "event": "no",
+    "frame": 1701,
+    "clip": "key",
+    "sourceAccent": 0,
+    "peakDbfs": -12
+  },
+  {
+    "event": "fresh",
+    "frame": 1874,
+    "clip": "swipe",
+    "sourceAccent": 0.16,
+    "peakDbfs": -19
+  },
+  {
+    "event": "yourNote",
+    "frame": 1975,
+    "clip": "key",
+    "sourceAccent": 0,
+    "peakDbfs": -14
+  },
+  {
+    "event": "itsNote",
+    "frame": 2044,
+    "clip": "pop",
+    "sourceAccent": 0.015,
+    "peakDbfs": -16
+  },
+  {
+    "event": "summarize",
+    "frame": 2270,
+    "clip": "swipe",
+    "sourceAccent": 0.16,
+    "peakDbfs": -19
+  },
+  {
+    "event": "keep",
+    "frame": 2344,
+    "clip": "pop",
+    "sourceAccent": 0.015,
+    "peakDbfs": -16
+  },
+  {
+    "event": "stepRead",
+    "frame": 2536,
+    "clip": "pop",
+    "sourceAccent": 0.015,
+    "peakDbfs": -18
+  },
+  {
+    "event": "stepAct",
+    "frame": 2563,
+    "clip": "pop",
+    "sourceAccent": 0.015,
+    "peakDbfs": -18
+  },
+  {
+    "event": "stepCheck",
+    "frame": 2582,
+    "clip": "pop",
+    "sourceAccent": 0.015,
+    "peakDbfs": -18
+  },
+  {
+    "event": "stepRepeat",
+    "frame": 2606,
+    "clip": "pop",
+    "sourceAccent": 0.015,
+    "peakDbfs": -18
+  },
+  {
+    "event": "working",
+    "frame": 2749,
+    "clip": "right",
+    "sourceAccent": 0.012,
+    "peakDbfs": -20
+  },
+  {
+    "event": "friend",
+    "frame": 2863,
+    "clip": "swipe",
+    "sourceAccent": 0.16,
+    "peakDbfs": -19
+  }
+]

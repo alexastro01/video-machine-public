@@ -1,0 +1,13 @@
+{
+  "source": "public/episodes/absolutely-right/voices/spaces.wav",
+  "sha256": "222cf53908ddc508dbb8b355ac7f93d1ad1f6d3b6f61519029a68341b75dcc06",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "SPACES",
+  "words": [
+    {
+      "text": "Spaces.",
+      "start": 0.1225,
+      "end": 0.7225
+    }
+  ]
+}

@@ -1,0 +1,329 @@
+{
+  "text": " because everything happens for a reason. You write the reason yourself afterwards. Your brain sees faces in clouds. It finds patterns even when there aren't any. Even people who don't believe in fate.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.66,
+      "text": " because everything happens for a reason.",
+      "tokens": [
+        50363,
+        780,
+        2279,
+        4325,
+        329,
+        257,
+        1738,
+        13,
+        50513
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.27976112739712583,
+      "compression_ratio": 1.3888888888888888,
+      "no_speech_prob": 0.009222103282809258,
+      "words": [
+        {
+          "word": " because",
+          "start": 0.0,
+          "end": 0.44,
+          "probability": 0.5691855549812317
+        },
+        {
+          "word": " everything",
+          "start": 0.44,
+          "end": 1.1,
+          "probability": 0.9903973340988159
+        },
+        {
+          "word": " happens",
+          "start": 1.1,
+          "end": 1.64,
+          "probability": 0.9985482096672058
+        },
+        {
+          "word": " for",
+          "start": 1.64,
+          "end": 2.08,
+          "probability": 0.9960677623748779
+        },
+        {
+          "word": " a",
+          "start": 2.08,
+          "end": 2.3,
+          "probability": 0.998846173286438
+        },
+        {
+          "word": " reason.",
+          "start": 2.3,
+          "end": 2.66,
+          "probability": 0.9979100823402405
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 4.52,
+      "end": 7.74,
+      "text": " You write the reason yourself afterwards.",
+      "tokens": [
+        50588,
+        921,
+        3551,
+        262,
+        1738,
+        3511,
+        12979,
+        13,
+        50763
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.27976112739712583,
+      "compression_ratio": 1.3888888888888888,
+      "no_speech_prob": 0.009222103282809258,
+      "words": [
+        {
+          "word": " You",
+          "start": 4.52,
+          "end": 4.84,
+          "probability": 0.9685056209564209
+        },
+        {
+          "word": " write",
+          "start": 4.84,
+          "end": 5.14,
+          "probability": 0.9504134058952332
+        },
+        {
+          "word": " the",
+          "start": 5.14,
+          "end": 5.38,
+          "probability": 0.9978440999984741
+        },
+        {
+          "word": " reason",
+          "start": 5.38,
+          "end": 5.76,
+          "probability": 0.9864316582679749
+        },
+        {
+          "word": " yourself",
+          "start": 5.76,
+          "end": 6.4,
+          "probability": 0.9927414655685425
+        },
+        {
+          "word": " afterwards.",
+          "start": 6.4,
+          "end": 7.74,
+          "probability": 0.5771254301071167
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 9.8,
+      "end": 12.2,
+      "text": " Your brain sees faces in clouds.",
+      "tokens": [
+        50848,
+        3406,
+        3632,
+        7224,
+        6698,
+        287,
+        15114,
+        13,
+        50988
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.27976112739712583,
+      "compression_ratio": 1.3888888888888888,
+      "no_speech_prob": 0.009222103282809258,
+      "words": [
+        {
+          "word": " Your",
+          "start": 9.8,
+          "end": 10.0,
+          "probability": 0.9839699864387512
+        },
+        {
+          "word": " brain",
+          "start": 10.0,
+          "end": 10.38,
+          "probability": 0.997258186340332
+        },
+        {
+          "word": " sees",
+          "start": 10.38,
+          "end": 10.78,
+          "probability": 0.9888046383857727
+        },
+        {
+          "word": " faces",
+          "start": 10.78,
+          "end": 11.24,
+          "probability": 0.9989907145500183
+        },
+        {
+          "word": " in",
+          "start": 11.24,
+          "end": 11.64,
+          "probability": 0.9992176294326782
+        },
+        {
+          "word": " clouds.",
+          "start": 11.64,
+          "end": 12.2,
+          "probability": 0.9959718585014343
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 13.12,
+      "end": 16.12,
+      "text": " It finds patterns even when there aren't any.",
+      "tokens": [
+        51013,
+        632,
+        7228,
+        7572,
+        772,
+        618,
+        612,
+        3588,
+        470,
+        597,
+        13,
+        51173
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.27976112739712583,
+      "compression_ratio": 1.3888888888888888,
+      "no_speech_prob": 0.009222103282809258,
+      "words": [
+        {
+          "word": " It",
+          "start": 13.12,
+          "end": 13.36,
+          "probability": 0.9916834831237793
+        },
+        {
+          "word": " finds",
+          "start": 13.36,
+          "end": 13.76,
+          "probability": 0.9971707463264465
+        },
+        {
+          "word": " patterns",
+          "start": 13.76,
+          "end": 14.36,
+          "probability": 0.9984229803085327
+        },
+        {
+          "word": " even",
+          "start": 14.36,
+          "end": 14.9,
+          "probability": 0.8457076549530029
+        },
+        {
+          "word": " when",
+          "start": 14.9,
+          "end": 15.24,
+          "probability": 0.9980236291885376
+        },
+        {
+          "word": " there",
+          "start": 15.24,
+          "end": 15.42,
+          "probability": 0.9933412671089172
+        },
+        {
+          "word": " aren't",
+          "start": 15.42,
+          "end": 15.68,
+          "probability": 0.9938741624355316
+        },
+        {
+          "word": " any.",
+          "start": 15.68,
+          "end": 16.12,
+          "probability": 0.9988184571266174
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 17.24,
+      "end": 19.46,
+      "text": " Even people who don't believe in fate.",
+      "tokens": [
+        51223,
+        3412,
+        661,
+        508,
+        836,
+        470,
+        1975,
+        287,
+        10030,
+        13,
+        51348
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.27976112739712583,
+      "compression_ratio": 1.3888888888888888,
+      "no_speech_prob": 0.009222103282809258,
+      "words": [
+        {
+          "word": " Even",
+          "start": 17.24,
+          "end": 17.58,
+          "probability": 0.9905485510826111
+        },
+        {
+          "word": " people",
+          "start": 17.58,
+          "end": 18.02,
+          "probability": 0.9991014003753662
+        },
+        {
+          "word": " who",
+          "start": 18.02,
+          "end": 18.28,
+          "probability": 0.9955397248268127
+        },
+        {
+          "word": " don't",
+          "start": 18.28,
+          "end": 18.6,
+          "probability": 0.999142199754715
+        },
+        {
+          "word": " believe",
+          "start": 18.6,
+          "end": 18.86,
+          "probability": 0.9977936744689941
+        },
+        {
+          "word": " in",
+          "start": 18.86,
+          "end": 19.12,
+          "probability": 0.9994577765464783
+        },
+        {
+          "word": " fate.",
+          "start": 19.12,
+          "end": 19.46,
+          "probability": 0.9828154444694519
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

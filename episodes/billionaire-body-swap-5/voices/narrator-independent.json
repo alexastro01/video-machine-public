@@ -1,0 +1,123 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 10.399999618530273,
+  "text": "Your new face opens his phone. Eight billion pounds. Then the bank asks this. Eight billion pounds. Protected by Mr. Nibbles.",
+  "words": [
+    {
+      "word": "Your",
+      "start": 0,
+      "end": 0.2800000011920929
+    },
+    {
+      "word": "new",
+      "start": 0.2800000011920929,
+      "end": 0.6800000071525574
+    },
+    {
+      "word": "face",
+      "start": 0.6800000071525574,
+      "end": 1
+    },
+    {
+      "word": "opens",
+      "start": 1,
+      "end": 1.3799999952316284
+    },
+    {
+      "word": "his",
+      "start": 1.3799999952316284,
+      "end": 1.6399999856948853
+    },
+    {
+      "word": "phone",
+      "start": 1.6399999856948853,
+      "end": 2
+    },
+    {
+      "word": "Eight",
+      "start": 2.680000066757202,
+      "end": 3.0399999618530273
+    },
+    {
+      "word": "billion",
+      "start": 3.0399999618530273,
+      "end": 3.5
+    },
+    {
+      "word": "pounds",
+      "start": 3.5,
+      "end": 4.199999809265137
+    },
+    {
+      "word": "Then",
+      "start": 4.840000152587891,
+      "end": 4.980000019073486
+    },
+    {
+      "word": "the",
+      "start": 4.980000019073486,
+      "end": 5.179999828338623
+    },
+    {
+      "word": "bank",
+      "start": 5.179999828338623,
+      "end": 5.400000095367432
+    },
+    {
+      "word": "asks",
+      "start": 5.400000095367432,
+      "end": 5.760000228881836
+    },
+    {
+      "word": "this",
+      "start": 5.760000228881836,
+      "end": 6.28000020980835
+    },
+    {
+      "word": "Eight",
+      "start": 6.820000171661377,
+      "end": 7.079999923706055
+    },
+    {
+      "word": "billion",
+      "start": 7.079999923706055,
+      "end": 7.5
+    },
+    {
+      "word": "pounds",
+      "start": 7.5,
+      "end": 8.079999923706055
+    },
+    {
+      "word": "Protected",
+      "start": 8.680000305175781,
+      "end": 9.140000343322754
+    },
+    {
+      "word": "by",
+      "start": 9.140000343322754,
+      "end": 9.380000114440918
+    },
+    {
+      "word": "Mr",
+      "start": 9.380000114440918,
+      "end": 9.760000228881836
+    },
+    {
+      "word": "Nibbles",
+      "start": 9.920000076293945,
+      "end": 10.100000381469727
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 11
+  },
+  "sourceFile": "public/episodes/billionaire-body-swap-5/source-narrator-take-1.mp3",
+  "sourceSha256": "4e71b6be0b64eed035349e7423d834b12ab909ff70bf5c05aa118d2a748b83d7",
+  "model": "whisper-1",
+  "requestId": "req_5ce9b4e5dd2546b486b0fa4171d67afb",
+  "createdAt": "2026-11-16T10:47:11.319Z",
+  "automaticRetries": 0
+}

@@ -1,0 +1,292 @@
+[
+  {
+    "start": 0,
+    "end": 1.72,
+    "text": "PUT THE PHONE DOWN.",
+    "visualText": "PUT THE|PHONE DOWN.",
+    "visualStart": 0,
+    "immediate": true,
+    "captionTop": null,
+    "speaker": "friend"
+  },
+  {
+    "start": 1.98,
+    "end": 2.52,
+    "text": "What?",
+    "visualText": "What?",
+    "visualStart": 1.98,
+    "immediate": false,
+    "captionTop": null,
+    "speaker": "miko"
+  },
+  {
+    "start": 2.87,
+    "end": 3.69,
+    "text": "Tell me one thing",
+    "visualText": "Tell me one thing",
+    "visualStart": 2.87,
+    "immediate": false,
+    "captionTop": null,
+    "speaker": "friend"
+  },
+  {
+    "start": 3.69,
+    "end": 4.55,
+    "text": "you did this year.",
+    "visualText": "you did this year.",
+    "visualStart": 3.69,
+    "immediate": false,
+    "captionTop": null,
+    "speaker": "friend"
+  },
+  {
+    "start": 5.12,
+    "end": 5.72,
+    "text": "I…",
+    "visualText": "I…",
+    "visualStart": 5.12,
+    "immediate": false,
+    "captionTop": null,
+    "speaker": "miko"
+  },
+  {
+    "start": 6.32,
+    "end": 6.92,
+    "text": "Worked.",
+    "visualText": "",
+    "visualStart": 6.32,
+    "immediate": false,
+    "captionTop": null,
+    "speaker": "miko"
+  },
+  {
+    "start": 7.6,
+    "end": 9.72,
+    "text": "All I do is work…",
+    "visualText": "All I do|is work…",
+    "visualStart": 7.6,
+    "immediate": false,
+    "captionTop": null,
+    "speaker": "miko"
+  },
+  {
+    "start": 9.72,
+    "end": 10.385,
+    "text": "I feel like",
+    "visualText": "I feel like",
+    "visualStart": 9.72,
+    "immediate": false,
+    "captionTop": null,
+    "speaker": "miko"
+  },
+  {
+    "start": 10.4,
+    "end": 11.2,
+    "text": "time is passing",
+    "visualText": "time is passing",
+    "visualStart": 10.4,
+    "immediate": false,
+    "captionTop": null,
+    "speaker": "miko"
+  },
+  {
+    "start": 11.2,
+    "end": 12.38,
+    "text": "by too fast.",
+    "visualText": "by too fast.",
+    "visualStart": 11.2,
+    "immediate": false,
+    "captionTop": null,
+    "speaker": "miko"
+  },
+  {
+    "start": 12.79,
+    "end": 14.23,
+    "text": "So I tried to make",
+    "visualText": "So I tried to make",
+    "visualStart": 12.79,
+    "immediate": false,
+    "captionTop": null,
+    "speaker": "miko"
+  },
+  {
+    "start": 14.23,
+    "end": 15.690000000000001,
+    "text": "one week feel longer.",
+    "visualText": "one week feel longer.",
+    "visualStart": 14.23,
+    "immediate": false,
+    "captionTop": null,
+    "speaker": "miko"
+  },
+  {
+    "start": 16.29,
+    "end": 16.99,
+    "text": "New route.",
+    "visualText": "New route.",
+    "visualStart": 16.29,
+    "immediate": false,
+    "captionTop": null,
+    "speaker": "miko"
+  },
+  {
+    "start": 17.31,
+    "end": 18.15,
+    "text": "New food.",
+    "visualText": "New food.",
+    "visualStart": 17.31,
+    "immediate": false,
+    "captionTop": 170,
+    "speaker": "miko"
+  },
+  {
+    "start": 18.57,
+    "end": 20.49,
+    "text": "Finally called Grandma.",
+    "visualText": "Finally called Grandma.",
+    "visualStart": 18.57,
+    "immediate": false,
+    "captionTop": null,
+    "speaker": "miko"
+  },
+  {
+    "start": 20.49,
+    "end": 22.735,
+    "text": "Sunday came just as fast.",
+    "visualText": "Sunday came|just as fast.",
+    "visualStart": 20.49,
+    "immediate": false,
+    "captionTop": null,
+    "speaker": "miko"
+  },
+  {
+    "start": 22.75,
+    "end": 24.029999999999998,
+    "text": "I thought it hadn’t worked.",
+    "visualText": "I thought it|hadn’t worked.",
+    "visualStart": 22.75,
+    "immediate": false,
+    "captionTop": null,
+    "speaker": "miko"
+  },
+  {
+    "start": 24.57,
+    "end": 25.89,
+    "text": "Then I thought back.",
+    "visualText": "Then I thought back.",
+    "visualStart": 24.57,
+    "immediate": false,
+    "captionTop": null,
+    "speaker": "miko"
+  },
+  {
+    "start": 26.39,
+    "end": 27.11,
+    "text": "Monday:",
+    "visualText": "Monday:",
+    "visualStart": 26.39,
+    "immediate": false,
+    "captionTop": null,
+    "speaker": "miko"
+  },
+  {
+    "start": 27.13,
+    "end": 28.25,
+    "text": "I got lost.",
+    "visualText": "I got lost.",
+    "visualStart": 27.13,
+    "immediate": false,
+    "captionTop": null,
+    "speaker": "miko"
+  },
+  {
+    "start": 28.55,
+    "end": 29.5,
+    "text": "Tuesday:",
+    "visualText": "Tuesday:",
+    "visualStart": 28.55,
+    "immediate": false,
+    "captionTop": 170,
+    "speaker": "miko"
+  },
+  {
+    "start": 29.55,
+    "end": 30.75,
+    "text": "terrible soup.",
+    "visualText": "terrible soup.",
+    "visualStart": 29.55,
+    "immediate": false,
+    "captionTop": 170,
+    "speaker": "miko"
+  },
+  {
+    "start": 30.93,
+    "end": 31.8,
+    "text": "Wednesday:",
+    "visualText": "Wednesday:",
+    "visualStart": 30.93,
+    "immediate": false,
+    "captionTop": null,
+    "speaker": "miko"
+  },
+  {
+    "start": 31.85,
+    "end": 32.55,
+    "text": "Grandma laughing",
+    "visualText": "Grandma laughing",
+    "visualStart": 31.85,
+    "immediate": false,
+    "captionTop": null,
+    "speaker": "miko"
+  },
+  {
+    "start": 32.55,
+    "end": 33.85,
+    "text": "at her own joke.",
+    "visualText": "at her own joke.",
+    "visualStart": 32.55,
+    "immediate": false,
+    "captionTop": null,
+    "speaker": "miko"
+  },
+  {
+    "start": 34.44,
+    "end": 36.28,
+    "text": "The week still flew.",
+    "visualText": "Still flew.",
+    "visualStart": 34.84,
+    "immediate": false,
+    "captionTop": null,
+    "speaker": "miko"
+  },
+  {
+    "start": 36.66,
+    "end": 37.64,
+    "text": "But this time,",
+    "visualText": "But this time,",
+    "visualStart": 36.66,
+    "immediate": false,
+    "captionTop": 1200,
+    "speaker": "miko"
+  },
+  {
+    "start": 37.82,
+    "end": 38.305,
+    "text": "I remembered",
+    "visualText": "I remembered",
+    "visualStart": 37.82,
+    "immediate": false,
+    "captionTop": 1200,
+    "speaker": "miko"
+  },
+  {
+    "start": 38.32,
+    "end": 39.6,
+    "text": "where it went.",
+    "visualText": "where it went.",
+    "visualStart": 38.32,
+    "immediate": false,
+    "captionTop": 1200,
+    "speaker": "miko"
+  }
+]

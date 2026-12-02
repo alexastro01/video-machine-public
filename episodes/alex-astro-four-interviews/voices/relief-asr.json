@@ -1,0 +1,11 @@
+{
+  "text": " Finally!",
+  "words": [
+    {
+      "word": "Finally!",
+      "start": 0.0,
+      "end": 1.44
+    }
+  ],
+  "model": "local small.en"
+}

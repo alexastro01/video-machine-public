@@ -1,0 +1,123 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 11.680000305175781,
+  "text": "Opus, review Astra's code. Gemini, check her fix.  Opus, one more review. Okay, what changed? We've been here for three hours.",
+  "words": [
+    {
+      "word": "Opus",
+      "start": 0,
+      "end": 0.41999998688697815
+    },
+    {
+      "word": "review",
+      "start": 1.0399999618530273,
+      "end": 1.0399999618530273
+    },
+    {
+      "word": "Astra's",
+      "start": 1.0399999618530273,
+      "end": 1.7999999523162842
+    },
+    {
+      "word": "code",
+      "start": 1.7999999523162842,
+      "end": 1.8600000143051147
+    },
+    {
+      "word": "Gemini",
+      "start": 2.4000000953674316,
+      "end": 2.6600000858306885
+    },
+    {
+      "word": "check",
+      "start": 3.0399999618530273,
+      "end": 3.1600000858306885
+    },
+    {
+      "word": "her",
+      "start": 3.1600000858306885,
+      "end": 3.3399999141693115
+    },
+    {
+      "word": "fix",
+      "start": 3.3399999141693115,
+      "end": 3.700000047683716
+    },
+    {
+      "word": "Opus",
+      "start": 5.21999979019165,
+      "end": 5.699999809265137
+    },
+    {
+      "word": "one",
+      "start": 6.239999771118164,
+      "end": 6.400000095367432
+    },
+    {
+      "word": "more",
+      "start": 6.400000095367432,
+      "end": 6.639999866485596
+    },
+    {
+      "word": "review",
+      "start": 6.639999866485596,
+      "end": 7
+    },
+    {
+      "word": "Okay",
+      "start": 7.639999866485596,
+      "end": 8.140000343322754
+    },
+    {
+      "word": "what",
+      "start": 8.260000228881836,
+      "end": 8.819999694824219
+    },
+    {
+      "word": "changed",
+      "start": 8.819999694824219,
+      "end": 9.319999694824219
+    },
+    {
+      "word": "We've",
+      "start": 9.680000305175781,
+      "end": 10
+    },
+    {
+      "word": "been",
+      "start": 10,
+      "end": 10.100000381469727
+    },
+    {
+      "word": "here",
+      "start": 10.100000381469727,
+      "end": 10.279999732971191
+    },
+    {
+      "word": "for",
+      "start": 10.279999732971191,
+      "end": 10.640000343322754
+    },
+    {
+      "word": "three",
+      "start": 10.640000343322754,
+      "end": 10.9399995803833
+    },
+    {
+      "word": "hours",
+      "start": 10.9399995803833,
+      "end": 11.279999732971191
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 12
+  },
+  "sourceFile": "public/episodes/ai-review-loop/source-alex-take-1.mp3",
+  "sourceSha256": "31ea361566d7c62d8f9976b272ab20385a04c6090ccd8ad7348979f050dcb572",
+  "model": "whisper-1",
+  "requestId": "req_b745124782434c369c3a5d42824c13a9",
+  "createdAt": "2026-11-17T11:25:53.883Z",
+  "automaticRetries": 0
+}

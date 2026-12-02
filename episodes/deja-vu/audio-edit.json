@@ -1,0 +1,80 @@
+{
+  "sourceDuration": 14.39,
+  "speed": 1.2,
+  "deliveryDuration": 12.0,
+  "method": "silence-only cuts between selected line takes; ffmpeg atempo (pitch preserved); loudnorm -16 LUFS",
+  "segments": [
+    {
+      "line": "01a",
+      "take": "01-miko-take-1.wav",
+      "sourceStart": 0.0,
+      "sourceEnd": 0.62,
+      "editStart": 0.0,
+      "editEnd": 0.62
+    },
+    {
+      "line": "01b",
+      "take": "01-miko-take-1.wav",
+      "sourceStart": 1.1,
+      "sourceEnd": 2.6,
+      "editStart": 0.8,
+      "editEnd": 2.3
+    },
+    {
+      "line": "02",
+      "take": "02-witch-take-1.wav",
+      "sourceStart": 0.06,
+      "sourceEnd": 1.3,
+      "editStart": 2.38,
+      "editEnd": 3.62
+    },
+    {
+      "line": "03",
+      "take": "03-witch-take-1.wav",
+      "sourceStart": 0.34,
+      "sourceEnd": 1.34,
+      "editStart": 3.72,
+      "editEnd": 4.72
+    },
+    {
+      "line": "04",
+      "take": "04-miko-take-1.wav",
+      "sourceStart": 0.46,
+      "sourceEnd": 0.98,
+      "editStart": 4.78,
+      "editEnd": 5.3
+    },
+    {
+      "line": "05",
+      "take": "05-witch-take-1.wav",
+      "sourceStart": 0.79,
+      "sourceEnd": 1.4,
+      "editStart": 5.4,
+      "editEnd": 6.01
+    },
+    {
+      "line": "06a",
+      "take": "06-witch-take-2.wav",
+      "sourceStart": 0.0,
+      "sourceEnd": 1.9,
+      "editStart": 6.13,
+      "editEnd": 8.03
+    },
+    {
+      "line": "06b",
+      "take": "06-witch-take-2.wav",
+      "sourceStart": 2.25,
+      "sourceEnd": 5.75,
+      "editStart": 8.25,
+      "editEnd": 11.75
+    },
+    {
+      "line": "07",
+      "take": "07-witch-take-1.wav",
+      "sourceStart": 0.07,
+      "sourceEnd": 2.45,
+      "editStart": 11.87,
+      "editEnd": 14.25
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "id": "alex-astro-ai-models-tier-list-2026",
+  "project": "alex-astro",
+  "renderer": "remotion",
+  "world": "tier-board",
+  "title": "AI Models Tier List 2026",
+  "premise": "Alex brings in a tier board. Opus has already put her name in S.",
+  "fiction": true,
+  "duration": 6,
+  "aspectRatio": "9:16",
+  "fps": 60,
+  "cast": ["alex", "opus"],
+  "scenes": [
+    {
+      "id": "roll-in",
+      "set": "tier-board-studio",
+      "action": "roll-tier-board",
+      "label": "Alex rolls in the board",
+      "anchor": "AI models tier list",
+      "start": 0,
+      "duration": 2.9166666666666665
+    },
+    {
+      "id": "opus-in-s",
+      "set": "tier-board-studio",
+      "action": "reveal-tier-board",
+      "label": "Opus has put her name in S",
+      "anchor": "I saved you some time",
+      "start": 2.9166666666666665,
+      "duration": 1.6166666666666667
+    },
+    {
+      "id": "erase",
+      "set": "tier-board-studio",
+      "action": "erase-tier-board",
+      "label": "Alex wipes out the signature",
+      "anchor": "time",
+      "start": 4.533333333333333,
+      "duration": 1.4666666666666666
+    }
+  ],
+  "tierBoardOpening": {
+    "rollEndFrame": 54,
+    "turnFrame": 162,
+    "wipePasses": [[282, 305], [312, 337]]
+  },
+  "audio": {
+    "narration": "episodes/alex-astro-ai-models-tier-list-2026/narration.wav",
+    "music": "episodes/alex-astro-ai-models-tier-list-2026/silence.wav",
+    "effects": "episodes/alex-astro-ai-models-tier-list-2026/effects.wav",
+    "narrationOffset": 0,
+    "narrationTail": 0
+  }
+}

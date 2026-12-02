@@ -1,0 +1,247 @@
+[
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/exit.mp3",
+    "start": 0,
+    "duration": 0.18,
+    "gain": 0.18,
+    "sourceOffset": 0
+  },
+  {
+    "file": "public/episodes/paid-for-lying/sfx/cash.mp3",
+    "start": 2.560909,
+    "duration": 0.85,
+    "gain": 0.78,
+    "sourceOffset": 0
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "start": 2.620909,
+    "duration": 0.25,
+    "gain": 0.22,
+    "sourceOffset": 0.55
+  },
+  {
+    "file": "public/episodes/paid-for-lying/sfx/cash.mp3",
+    "start": 4.238485000000001,
+    "duration": 0.85,
+    "gain": 0.78,
+    "sourceOffset": 0
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "start": 4.298485,
+    "duration": 0.25,
+    "gain": 0.22,
+    "sourceOffset": 0.55
+  },
+  {
+    "file": "public/episodes/paid-for-lying/sfx/cash.mp3",
+    "start": 5.96553,
+    "duration": 0.85,
+    "gain": 0.78,
+    "sourceOffset": 0
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "start": 6.02553,
+    "duration": 0.25,
+    "gain": 0.22,
+    "sourceOffset": 0.55
+  },
+  {
+    "file": "public/episodes/paid-for-lying/sfx/cash.mp3",
+    "start": 29.363332999999997,
+    "duration": 0.85,
+    "gain": 0.94,
+    "sourceOffset": 0
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "start": 29.423332999999996,
+    "duration": 0.25,
+    "gain": 0.22,
+    "sourceOffset": 0.55
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "start": 1.4,
+    "duration": 0.06,
+    "gain": 0.09,
+    "sourceOffset": 0.9
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "start": 2.933333333333333,
+    "duration": 0.06,
+    "gain": 0.09,
+    "sourceOffset": 0.9
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "start": 4.633333333333334,
+    "duration": 0.06,
+    "gain": 0.09,
+    "sourceOffset": 0.9
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "start": 7.0,
+    "duration": 0.06,
+    "gain": 0.09,
+    "sourceOffset": 0.9
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "start": 10.2,
+    "duration": 0.06,
+    "gain": 0.09,
+    "sourceOffset": 0.9
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "start": 13.866666666666667,
+    "duration": 0.06,
+    "gain": 0.09,
+    "sourceOffset": 0.9
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "start": 15.366666666666667,
+    "duration": 0.06,
+    "gain": 0.09,
+    "sourceOffset": 0.9
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "start": 17.133333333333333,
+    "duration": 0.06,
+    "gain": 0.09,
+    "sourceOffset": 0.9
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "start": 18.733333333333334,
+    "duration": 0.06,
+    "gain": 0.09,
+    "sourceOffset": 0.9
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "start": 20.166666666666668,
+    "duration": 0.06,
+    "gain": 0.09,
+    "sourceOffset": 0.9
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "start": 21.433333333333334,
+    "duration": 0.06,
+    "gain": 0.09,
+    "sourceOffset": 0.9
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "start": 23.8,
+    "duration": 0.06,
+    "gain": 0.09,
+    "sourceOffset": 0.9
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "start": 25.633333333333333,
+    "duration": 0.06,
+    "gain": 0.09,
+    "sourceOffset": 0.9
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "start": 27.1,
+    "duration": 0.06,
+    "gain": 0.09,
+    "sourceOffset": 0.9
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "start": 15.716666666666667,
+    "duration": 0.12,
+    "gain": 0.3,
+    "sourceOffset": 0.9
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "start": 17.133333333333333,
+    "duration": 0.065,
+    "gain": 0.22,
+    "sourceOffset": 0.85
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "start": 17.453333333333333,
+    "duration": 0.065,
+    "gain": 0.22,
+    "sourceOffset": 0.85
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "start": 17.773333333333333,
+    "duration": 0.065,
+    "gain": 0.22,
+    "sourceOffset": 0.85
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "start": 18.093333333333334,
+    "duration": 0.065,
+    "gain": 0.22,
+    "sourceOffset": 0.85
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "start": 18.413333333333334,
+    "duration": 0.065,
+    "gain": 0.22,
+    "sourceOffset": 0.85
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "start": 18.733333333333334,
+    "duration": 0.065,
+    "gain": 0.22,
+    "sourceOffset": 0.85
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "start": 22.223333,
+    "duration": 0.3,
+    "gain": 0.32,
+    "sourceOffset": 0.55
+  },
+  {
+    "file": "public/episodes/paid-for-lying/sfx/cash.mp3",
+    "start": 23.853333000000003,
+    "duration": 0.38,
+    "gain": 0.25,
+    "sourceOffset": 0
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "start": 29.623333,
+    "duration": 0.15,
+    "gain": 0.25,
+    "sourceOffset": 0.8
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/alarm.mp3",
+    "start": 30.143333,
+    "duration": 0.3,
+    "gain": 0.35,
+    "sourceOffset": 0.1
+  },
+  {
+    "file": "public/episodes/inventions-since-2000/sfx/phone.mp3",
+    "start": 30.693333,
+    "duration": 0.45,
+    "gain": 0.46,
+    "sourceOffset": 0
+  }
+]

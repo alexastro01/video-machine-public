@@ -1,0 +1,266 @@
+[
+  {
+    "row_id": 6927,
+    "caption": "old guitar pick",
+    "subject": "guitar pick",
+    "file": "public/pixel/guitar-pickup/atlas/6927.png",
+    "source": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m/resolve/main/data/train-000.parquet",
+    "nativeSize": [
+      16,
+      16
+    ]
+  },
+  {
+    "row_id": 20429,
+    "caption": "polished red guitar pick with musical notes floating",
+    "subject": "guitar pick",
+    "file": "public/pixel/guitar-pickup/atlas/20429.png",
+    "source": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m/resolve/main/data/train-000.parquet",
+    "nativeSize": [
+      16,
+      16
+    ]
+  },
+  {
+    "row_id": 21745,
+    "caption": "giant brown guitar pick with musical notes floating",
+    "subject": "guitar pick",
+    "file": "public/pixel/guitar-pickup/atlas/21745.png",
+    "source": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m/resolve/main/data/train-000.parquet",
+    "nativeSize": [
+      16,
+      16
+    ]
+  },
+  {
+    "row_id": 26747,
+    "caption": "shiny guitar pick with a red ribbon",
+    "subject": "guitar pick",
+    "file": "public/pixel/guitar-pickup/atlas/26747.png",
+    "source": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m/resolve/main/data/train-000.parquet",
+    "nativeSize": [
+      16,
+      16
+    ]
+  },
+  {
+    "row_id": 293,
+    "caption": "orange loudspeaker",
+    "subject": "loudspeaker",
+    "file": "public/pixel/guitar-pickup/atlas/293.png",
+    "source": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m/resolve/main/data/train-000.parquet",
+    "nativeSize": [
+      16,
+      16
+    ]
+  },
+  {
+    "row_id": 870,
+    "caption": "dusty red loudspeaker",
+    "subject": "loudspeaker",
+    "file": "public/pixel/guitar-pickup/atlas/870.png",
+    "source": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m/resolve/main/data/train-000.parquet",
+    "nativeSize": [
+      16,
+      16
+    ]
+  },
+  {
+    "row_id": 894,
+    "caption": "futuristic black computer speakers",
+    "subject": "computer speakers",
+    "file": "public/pixel/guitar-pickup/atlas/894.png",
+    "source": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m/resolve/main/data/train-000.parquet",
+    "nativeSize": [
+      16,
+      16
+    ]
+  },
+  {
+    "row_id": 1966,
+    "caption": "sleek computer speakers with a white stripe",
+    "subject": "computer speakers",
+    "file": "public/pixel/guitar-pickup/atlas/1966.png",
+    "source": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m/resolve/main/data/train-000.parquet",
+    "nativeSize": [
+      16,
+      16
+    ]
+  },
+  {
+    "row_id": 1723,
+    "caption": "wooden electric guitar with a sparkle",
+    "subject": "electric guitar",
+    "file": "public/pixel/guitar-pickup/atlas/1723.png",
+    "source": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m/resolve/main/data/train-000.parquet",
+    "nativeSize": [
+      16,
+      16
+    ]
+  },
+  {
+    "row_id": 3404,
+    "caption": "antique orange electric guitar",
+    "subject": "electric guitar",
+    "file": "public/pixel/guitar-pickup/atlas/3404.png",
+    "source": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m/resolve/main/data/train-000.parquet",
+    "nativeSize": [
+      16,
+      16
+    ]
+  },
+  {
+    "row_id": 13187,
+    "caption": "electric guitar",
+    "subject": "electric guitar",
+    "file": "public/pixel/guitar-pickup/atlas/13187.png",
+    "source": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m/resolve/main/data/train-000.parquet",
+    "nativeSize": [
+      16,
+      16
+    ]
+  },
+  {
+    "row_id": 15832,
+    "caption": "cracked wooden electric guitar",
+    "subject": "electric guitar",
+    "file": "public/pixel/guitar-pickup/atlas/15832.png",
+    "source": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m/resolve/main/data/train-000.parquet",
+    "nativeSize": [
+      16,
+      16
+    ]
+  },
+  {
+    "row_id": 545,
+    "caption": "jumper cables",
+    "subject": "jumper cables",
+    "file": "public/pixel/guitar-pickup/atlas/545.png",
+    "source": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m/resolve/main/data/train-000.parquet",
+    "nativeSize": [
+      16,
+      16
+    ]
+  },
+  {
+    "row_id": 1261,
+    "caption": "blue jumper cables with a yellow stripe",
+    "subject": "jumper cables",
+    "file": "public/pixel/guitar-pickup/atlas/1261.png",
+    "source": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m/resolve/main/data/train-000.parquet",
+    "nativeSize": [
+      16,
+      16
+    ]
+  },
+  {
+    "row_id": 5540,
+    "caption": "heavy-duty silver jumper cables with a red stripe",
+    "subject": "jumper cables",
+    "file": "public/pixel/guitar-pickup/atlas/5540.png",
+    "source": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m/resolve/main/data/train-000.parquet",
+    "nativeSize": [
+      16,
+      16
+    ]
+  },
+  {
+    "row_id": 6569,
+    "caption": "cable car",
+    "subject": "cable car",
+    "file": "public/pixel/guitar-pickup/atlas/6569.png",
+    "source": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m/resolve/main/data/train-000.parquet",
+    "nativeSize": [
+      16,
+      16
+    ]
+  },
+  {
+    "row_id": 172,
+    "caption": "giant brown headphones",
+    "subject": "headphones",
+    "file": "public/pixel/guitar-pickup/atlas/172.png",
+    "source": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m/resolve/main/data/train-000.parquet",
+    "nativeSize": [
+      16,
+      16
+    ]
+  },
+  {
+    "row_id": 5416,
+    "caption": "old headphones with a black trim",
+    "subject": "headphones",
+    "file": "public/pixel/guitar-pickup/atlas/5416.png",
+    "source": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m/resolve/main/data/train-000.parquet",
+    "nativeSize": [
+      16,
+      16
+    ]
+  },
+  {
+    "row_id": 6133,
+    "caption": "giant green headphones",
+    "subject": "headphones",
+    "file": "public/pixel/guitar-pickup/atlas/6133.png",
+    "source": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m/resolve/main/data/train-000.parquet",
+    "nativeSize": [
+      16,
+      16
+    ]
+  },
+  {
+    "row_id": 7764,
+    "caption": "scratched red headphones",
+    "subject": "headphones",
+    "file": "public/pixel/guitar-pickup/atlas/7764.png",
+    "source": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m/resolve/main/data/train-000.parquet",
+    "nativeSize": [
+      16,
+      16
+    ]
+  },
+  {
+    "row_id": 1410,
+    "caption": "heavy spark plug with oil stains",
+    "subject": "spark plug",
+    "file": "public/pixel/guitar-pickup/atlas/1410.png",
+    "source": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m/resolve/main/data/train-000.parquet",
+    "nativeSize": [
+      16,
+      16
+    ]
+  },
+  {
+    "row_id": 3384,
+    "caption": "heavy copper spark plug with oil stains",
+    "subject": "spark plug",
+    "file": "public/pixel/guitar-pickup/atlas/3384.png",
+    "source": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m/resolve/main/data/train-000.parquet",
+    "nativeSize": [
+      16,
+      16
+    ]
+  },
+  {
+    "row_id": 3699,
+    "caption": "broken electric plug with a yellow stripe",
+    "subject": "electric plug",
+    "file": "public/pixel/guitar-pickup/atlas/3699.png",
+    "source": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m/resolve/main/data/train-000.parquet",
+    "nativeSize": [
+      16,
+      16
+    ]
+  },
+  {
+    "row_id": 4827,
+    "caption": "broken red electric plug",
+    "subject": "electric plug",
+    "file": "public/pixel/guitar-pickup/atlas/4827.png",
+    "source": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m/resolve/main/data/train-000.parquet",
+    "nativeSize": [
+      16,
+      16
+    ]
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "generation_id": "bGZW1qtBv9rpbrghHbG9",
+  "text": "You're still a billionaire. He's at your parents' evening",
+  "model_id": "eleven_scribe_v1",
+  "word_count": 9,
+  "words": [
+    {
+      "text": "You're",
+      "type": "word",
+      "start": 0.1,
+      "end": 0.3
+    },
+    {
+      "text": "still",
+      "type": "word",
+      "start": 0.44,
+      "end": 0.64
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 0.7,
+      "end": 0.72
+    },
+    {
+      "text": "billionaire.",
+      "type": "word",
+      "start": 0.88,
+      "end": 1.54
+    },
+    {
+      "text": "He's",
+      "type": "word",
+      "start": 1.94,
+      "end": 2.1
+    },
+    {
+      "text": "at",
+      "type": "word",
+      "start": 2.14,
+      "end": 2.26
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 2.3,
+      "end": 2.42
+    },
+    {
+      "text": "parents'",
+      "type": "word",
+      "start": 2.46,
+      "end": 2.82
+    },
+    {
+      "text": "evening",
+      "type": "word",
+      "start": 2.9,
+      "end": 3.28
+    }
+  ],
+  "language_code": "eng",
+  "language_probability": 0.9156704545021057,
+  "spoken_duration_secs": 3.28,
+  "sourceFile": "public/episodes/billionaire-body-swap-4/source-narrator-take-1.mp3",
+  "sourceTake": 1,
+  "sourceSha256": "21059313ba4135476777cbba9bc0b11f3d2e2d7e23453fa1647c0c52c4a189e1"
+}

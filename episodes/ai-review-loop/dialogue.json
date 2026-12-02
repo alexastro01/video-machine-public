@@ -1,0 +1,463 @@
+{
+  "fps": 60,
+  "narrationSpeed": 1,
+  "voices": {},
+  "captionReplacements": {
+    "three": "3"
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "speaker": "alex",
+      "text": "Opus, can you help me review Astra's code?",
+      "afterPause": 0.1
+    },
+    {
+      "id": "opus_first",
+      "speaker": "opus",
+      "text": "Too complicated. I'll simplify it.",
+      "afterPause": 0.1
+    },
+    {
+      "id": "gemini_request",
+      "speaker": "alex",
+      "text": "Gemini, check her fix.",
+      "afterPause": 0.1
+    },
+    {
+      "id": "gemini_first",
+      "speaker": "gemini",
+      "text": "Too simple. It needs a proper architecture.",
+      "afterPause": 0.1
+    },
+    {
+      "id": "astra_request",
+      "speaker": "alex",
+      "text": "Astra?",
+      "afterPause": 0.1
+    },
+    {
+      "id": "astra_first",
+      "speaker": "astra",
+      "text": "Overengineered. I'll clean it up.",
+      "afterPause": 0.17
+    },
+    {
+      "id": "again",
+      "speaker": "alex",
+      "text": "Opus. One more review.",
+      "afterPause": 0.1
+    },
+    {
+      "id": "simplify",
+      "speaker": "opus",
+      "text": "Let's simplify.",
+      "afterPause": 0.1
+    },
+    {
+      "id": "rebuild",
+      "speaker": "gemini",
+      "text": "Rebuild.",
+      "afterPause": 0.1
+    },
+    {
+      "id": "restart",
+      "speaker": "astra",
+      "text": "Start over.",
+      "afterPause": 0.31
+    },
+    {
+      "id": "compare",
+      "speaker": "alex",
+      "text": "Any change?",
+      "afterPause": 0.56
+    },
+    {
+      "id": "hours",
+      "speaker": "alex",
+      "text": "We've been here for three hours.",
+      "afterPause": 0.16
+    },
+    {
+      "id": "cleaner",
+      "speaker": "opus",
+      "text": "Much cleaner.",
+      "afterPause": 0.32
+    }
+  ],
+  "lineRecordings": {
+    "hook": {
+      "sourceFile": "public/episodes/ai-review-loop/source-v5-alex-take-2.mp3",
+      "sourceStart": 0.022,
+      "sourceEnd": 2.772,
+      "alignmentSource": "voices/v5-alex-scribe-raw.json",
+      "independentTranscript": "voices/v5-alex-take-2-independent.json",
+      "wordTimings": [
+        {
+          "text": "Opus,",
+          "start": 0.054,
+          "end": 0.555
+        },
+        {
+          "text": "can",
+          "start": 0.796,
+          "end": 0.965
+        },
+        {
+          "text": "you",
+          "start": 0.975,
+          "end": 1.105
+        },
+        {
+          "text": "help",
+          "start": 1.115,
+          "end": 1.293
+        },
+        {
+          "text": "me",
+          "start": 1.3,
+          "end": 1.481
+        },
+        {
+          "text": "review",
+          "start": 1.488,
+          "end": 1.836
+        },
+        {
+          "text": "Astra's",
+          "start": 1.842,
+          "end": 2.32
+        },
+        {
+          "text": "code?",
+          "start": 2.34,
+          "end": 2.72
+        }
+      ],
+      "completeTake": true
+    },
+    "opus_first": {
+      "sourceFile": "public/episodes/ai-review-loop/source-opus-take-1.mp3",
+      "sourceStart": 0.06441666666666666,
+      "sourceEnd": 2.595,
+      "alignmentSource": "versions/v3/episodes/ai-review-loop/dialogue-timeline.json",
+      "wordTimings": [
+        {
+          "text": "Too",
+          "start": 0.08,
+          "end": 0.24
+        },
+        {
+          "text": "complicated.",
+          "start": 0.32,
+          "end": 1.2
+        },
+        {
+          "text": "I'll",
+          "start": 1.36,
+          "end": 1.52
+        },
+        {
+          "text": "simplify",
+          "start": 1.6,
+          "end": 2.08
+        },
+        {
+          "text": "it.",
+          "start": 2.16,
+          "end": 2.52
+        }
+      ],
+      "completeTake": false,
+      "speed": 1.12
+    },
+    "gemini_request": {
+      "sourceFile": "public/episodes/ai-review-loop/source-alex-take-1.mp3",
+      "sourceStart": 2.284395833333333,
+      "sourceEnd": 3.7633541666666663,
+      "alignmentSource": "versions/v3/episodes/ai-review-loop/dialogue-timeline.json",
+      "wordTimings": [
+        {
+          "text": "Gemini,",
+          "start": 2.32,
+          "end": 2.84
+        },
+        {
+          "text": "check",
+          "start": 2.96,
+          "end": 3.12
+        },
+        {
+          "text": "her",
+          "start": 3.2,
+          "end": 3.28
+        },
+        {
+          "text": "fix.",
+          "start": 3.36,
+          "end": 3.763354
+        }
+      ],
+      "completeTake": false,
+      "speed": 1.12
+    },
+    "gemini_first": {
+      "sourceFile": "public/episodes/ai-review-loop/source-gemini-take-1.mp3",
+      "sourceStart": 0.09327083333333333,
+      "sourceEnd": 3.3763125,
+      "alignmentSource": "versions/v3/episodes/ai-review-loop/dialogue-timeline.json",
+      "wordTimings": [
+        {
+          "text": "Too",
+          "start": 0.093271,
+          "end": 0.32
+        },
+        {
+          "text": "simple.",
+          "start": 0.480001,
+          "end": 1.16
+        },
+        {
+          "text": "It",
+          "start": 1.36,
+          "end": 1.439999
+        },
+        {
+          "text": "needs",
+          "start": 1.519999,
+          "end": 1.679999
+        },
+        {
+          "text": "a",
+          "start": 1.760001,
+          "end": 1.840001
+        },
+        {
+          "text": "proper",
+          "start": 1.920001,
+          "end": 2.24
+        },
+        {
+          "text": "architecture.",
+          "start": 2.48,
+          "end": 3.376312
+        }
+      ],
+      "completeTake": false,
+      "speed": 1.12
+    },
+    "astra_request": {
+      "sourceFile": "public/episodes/ai-review-loop/source-alex-take-1.mp3",
+      "sourceStart": 4.129770833333333,
+      "sourceEnd": 4.7357499999999995,
+      "alignmentSource": "versions/v3/episodes/ai-review-loop/dialogue-timeline.json",
+      "wordTimings": [
+        {
+          "text": "Astra?",
+          "start": 4.16,
+          "end": 4.7357499999999995
+        }
+      ],
+      "completeTake": false,
+      "speed": 1.12
+    },
+    "astra_first": {
+      "sourceFile": "public/episodes/ai-review-loop/source-astra-take-1.mp3",
+      "sourceStart": 0.07839583333333333,
+      "sourceEnd": 2.4382083333333333,
+      "alignmentSource": "versions/v3/episodes/ai-review-loop/dialogue-timeline.json",
+      "wordTimings": [
+        {
+          "text": "Overengineered.",
+          "start": 0.32,
+          "end": 1.12
+        },
+        {
+          "text": "I'll",
+          "start": 1.52,
+          "end": 1.68
+        },
+        {
+          "text": "clean",
+          "start": 1.8,
+          "end": 1.92
+        },
+        {
+          "text": "it",
+          "start": 1.96,
+          "end": 2.0
+        },
+        {
+          "text": "up.",
+          "start": 2.08,
+          "end": 2.32
+        }
+      ],
+      "completeTake": false,
+      "speed": 1.12
+    },
+    "again": {
+      "sourceFile": "public/episodes/ai-review-loop/source-alex-take-1.mp3",
+      "sourceStart": 5.1297291666666665,
+      "sourceEnd": 7.219083333333334,
+      "alignmentSource": "versions/v3/episodes/ai-review-loop/dialogue-timeline.json",
+      "wordTimings": [
+        {
+          "text": "Opus.",
+          "start": 5.2,
+          "end": 6.0
+        },
+        {
+          "text": "One",
+          "start": 6.240001,
+          "end": 6.32
+        },
+        {
+          "text": "more",
+          "start": 6.4,
+          "end": 6.56
+        },
+        {
+          "text": "review.",
+          "start": 6.64,
+          "end": 7.219083
+        }
+      ],
+      "completeTake": false,
+      "speed": 1.12
+    },
+    "simplify": {
+      "sourceFile": "public/episodes/ai-review-loop/source-opus-take-1.mp3",
+      "sourceStart": 2.6865,
+      "sourceEnd": 3.985,
+      "alignmentSource": "versions/v3/episodes/ai-review-loop/dialogue-timeline.json",
+      "wordTimings": [
+        {
+          "text": "Let's",
+          "start": 2.853,
+          "end": 2.96
+        },
+        {
+          "text": "simplify.",
+          "start": 3.04,
+          "end": 3.88
+        }
+      ],
+      "completeTake": false,
+      "speed": 1.12
+    },
+    "rebuild": {
+      "sourceFile": "public/episodes/ai-review-loop/source-gemini-take-1.mp3",
+      "sourceStart": 3.6999374999999994,
+      "sourceEnd": 4.507333333333333,
+      "alignmentSource": "versions/v3/episodes/ai-review-loop/dialogue-timeline.json",
+      "wordTimings": [
+        {
+          "text": "Rebuild.",
+          "start": 3.76,
+          "end": 4.507333333333333
+        }
+      ],
+      "completeTake": false,
+      "speed": 1.12
+    },
+    "restart": {
+      "sourceFile": "public/episodes/ai-review-loop/source-astra-take-1.mp3",
+      "sourceStart": 2.702208333333333,
+      "sourceEnd": 3.5744999999999996,
+      "alignmentSource": "versions/v3/episodes/ai-review-loop/dialogue-timeline.json",
+      "wordTimings": [
+        {
+          "text": "Start",
+          "start": 2.8,
+          "end": 3.04
+        },
+        {
+          "text": "over.",
+          "start": 3.2,
+          "end": 3.5744999999999996
+        }
+      ],
+      "completeTake": false,
+      "speed": 1.12
+    },
+    "compare": {
+      "sourceFile": "public/episodes/ai-review-loop/source-v4-alex-take-1.mp3",
+      "sourceStart": 2.364,
+      "sourceEnd": 3.13,
+      "alignmentSource": "voices/v4-alex-scribe-raw.json",
+      "independentTranscript": "voices/v4-alex-independent.json",
+      "wordTimings": [
+        {
+          "text": "Any",
+          "start": 2.422,
+          "end": 2.61
+        },
+        {
+          "text": "change?",
+          "start": 2.623,
+          "end": 3.056
+        }
+      ],
+      "completeTake": false
+    },
+    "hours": {
+      "sourceFile": "public/episodes/ai-review-loop/source-alex-take-1.mp3",
+      "sourceStart": 9.699833333333332,
+      "sourceEnd": 11.614708333333333,
+      "alignmentSource": "versions/v3/episodes/ai-review-loop/dialogue-timeline.json",
+      "wordTimings": [
+        {
+          "text": "We've",
+          "start": 9.749,
+          "end": 9.92
+        },
+        {
+          "text": "been",
+          "start": 10.0,
+          "end": 10.08
+        },
+        {
+          "text": "here",
+          "start": 10.16,
+          "end": 10.24
+        },
+        {
+          "text": "for",
+          "start": 10.32,
+          "end": 10.56
+        },
+        {
+          "text": "three",
+          "start": 10.72,
+          "end": 10.88
+        },
+        {
+          "text": "hours.",
+          "start": 11.04,
+          "end": 11.614708
+        }
+      ],
+      "completeTake": false
+    },
+    "cleaner": {
+      "sourceFile": "public/episodes/ai-review-loop/source-opus-take-1.mp3",
+      "sourceStart": 4.1,
+      "sourceEnd": 5.2948125,
+      "alignmentSource": "versions/v3/episodes/ai-review-loop/dialogue-timeline.json",
+      "wordTimings": [
+        {
+          "text": "Much",
+          "start": 4.32,
+          "end": 4.56
+        },
+        {
+          "text": "cleaner.",
+          "start": 4.64,
+          "end": 5.2948125
+        }
+      ],
+      "completeTake": false
+    }
+  }
+}

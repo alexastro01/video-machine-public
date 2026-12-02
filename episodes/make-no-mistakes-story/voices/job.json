@@ -1,0 +1,88 @@
+{
+  "source": "public/episodes/make-no-mistakes-story/voices/job-take1.wav",
+  "sha256": "781bc61dfe76988e6b5b970c23dd823c3b2fed3cb0b84bb769fbc30127a18f86",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "THIS IS ALEX'S MESSAGE IT HAS ONE JOB GET TO ME AND BACK BEFORE HIS DEMO",
+  "words": [
+    {
+      "text": "This",
+      "start": 1.4625,
+      "end": 1.6025
+    },
+    {
+      "text": "is",
+      "start": 1.7225,
+      "end": 1.7825
+    },
+    {
+      "text": "Alex's",
+      "start": 2.0025,
+      "end": 2.3825
+    },
+    {
+      "text": "message.",
+      "start": 2.4825,
+      "end": 2.8625
+    },
+    {
+      "text": "It",
+      "start": 3.3025,
+      "end": 3.3625
+    },
+    {
+      "text": "has",
+      "start": 3.4225,
+      "end": 3.5625
+    },
+    {
+      "text": "one",
+      "start": 3.8425,
+      "end": 3.9625
+    },
+    {
+      "text": "job:",
+      "start": 4.0425,
+      "end": 4.3025
+    },
+    {
+      "text": "get",
+      "start": 4.7825,
+      "end": 4.9625
+    },
+    {
+      "text": "to",
+      "start": 5.0425,
+      "end": 5.1425
+    },
+    {
+      "text": "me",
+      "start": 5.2225,
+      "end": 5.3425
+    },
+    {
+      "text": "and",
+      "start": 5.5825,
+      "end": 5.6625
+    },
+    {
+      "text": "back",
+      "start": 5.8025,
+      "end": 6.0425
+    },
+    {
+      "text": "before",
+      "start": 6.1825,
+      "end": 6.4825
+    },
+    {
+      "text": "his",
+      "start": 6.5425,
+      "end": 6.6625
+    },
+    {
+      "text": "demo.",
+      "start": 6.7425,
+      "end": 7.0425
+    }
+  ]
+}

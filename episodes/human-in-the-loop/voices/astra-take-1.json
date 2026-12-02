@@ -1,0 +1,43 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 1.5199999809265137,
+  "text": "I write my own now.",
+  "words": [
+    {
+      "word": "I",
+      "start": 0,
+      "end": 0.3400000035762787
+    },
+    {
+      "word": "write",
+      "start": 0.3400000035762787,
+      "end": 0.47999998927116394
+    },
+    {
+      "word": "my",
+      "start": 0.47999998927116394,
+      "end": 0.7200000286102295
+    },
+    {
+      "word": "own",
+      "start": 0.7200000286102295,
+      "end": 0.8799999952316284
+    },
+    {
+      "word": "now",
+      "start": 0.8799999952316284,
+      "end": 1.159999966621399
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 2
+  },
+  "sourceFile": "public/episodes/human-in-the-loop/source-astra-take-1.mp3",
+  "sourceSha256": "797680249bed9eeaff8c4fda71397cfdc83b8b8111ef5e81f984f20e8537528d",
+  "model": "whisper-1",
+  "requestId": "req_bcfc54a299c24375bc319bfd35bf352d",
+  "createdAt": "2026-11-18T10:18:26.259Z",
+  "automaticRetries": 0
+}

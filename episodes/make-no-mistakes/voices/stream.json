@@ -1,0 +1,98 @@
+{
+  "source": "public/episodes/make-no-mistakes/voices/stream-take1.wav",
+  "sha256": "0cb4abbd11ca722ae6d29b8a17014dcfbe4b30e65d9e7a7d62aa5a4f7c6933e7",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "THEN STREAMING PIECES OF THE ANSWER ARE SENT AS THEY'RE READY THAT'S WHY THE ANSWER TYPES ITSELF OUT",
+  "words": [
+    {
+      "text": "Then,",
+      "start": 1.4025,
+      "end": 1.5425
+    },
+    {
+      "text": "streaming.",
+      "start": 1.8425,
+      "end": 2.2225
+    },
+    {
+      "text": "Pieces",
+      "start": 2.5425,
+      "end": 2.8625
+    },
+    {
+      "text": "of",
+      "start": 3.0025,
+      "end": 3.0425
+    },
+    {
+      "text": "the",
+      "start": 3.0825,
+      "end": 3.1825
+    },
+    {
+      "text": "answer",
+      "start": 3.3025,
+      "end": 3.5825
+    },
+    {
+      "text": "are",
+      "start": 3.6825,
+      "end": 3.7825
+    },
+    {
+      "text": "sent",
+      "start": 3.8625,
+      "end": 4.0825
+    },
+    {
+      "text": "as",
+      "start": 4.3025,
+      "end": 4.3825
+    },
+    {
+      "text": "they're",
+      "start": 4.4425,
+      "end": 4.6225
+    },
+    {
+      "text": "ready.",
+      "start": 4.6625,
+      "end": 4.8625
+    },
+    {
+      "text": "That's",
+      "start": 4.9825,
+      "end": 5.2225
+    },
+    {
+      "text": "why",
+      "start": 5.2625,
+      "end": 5.3625
+    },
+    {
+      "text": "the",
+      "start": 5.4625,
+      "end": 5.5625
+    },
+    {
+      "text": "answer",
+      "start": 5.8025,
+      "end": 6.1225
+    },
+    {
+      "text": "types",
+      "start": 6.3825,
+      "end": 6.6625
+    },
+    {
+      "text": "itself",
+      "start": 6.7625,
+      "end": 7.0825
+    },
+    {
+      "text": "out.",
+      "start": 7.2225,
+      "end": 7.3025
+    }
+  ]
+}

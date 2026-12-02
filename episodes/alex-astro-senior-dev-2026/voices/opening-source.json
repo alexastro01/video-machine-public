@@ -1,0 +1,67 @@
+{
+  "source": "public/episodes/alex-astro-senior-dev-2026/source-alex-opening-take-2.mp3",
+  "sha256": "a86cc8fd621a9f26d50381d92bc967aa940d17e47754fbe4accf451878693af3",
+  "method": "Whisper small.en forced alignment checked against independent transcription and the source waveform. The three isolated Approve words use measured voice onsets.",
+  "words": [
+    {
+      "text": "I'm",
+      "start": 0.103,
+      "end": 0.28
+    },
+    {
+      "text": "a",
+      "start": 0.28,
+      "end": 0.42
+    },
+    {
+      "text": "senior",
+      "start": 0.42,
+      "end": 0.62
+    },
+    {
+      "text": "developer.",
+      "start": 0.62,
+      "end": 1.12
+    },
+    {
+      "text": "This",
+      "start": 1.932,
+      "end": 2.04
+    },
+    {
+      "text": "is",
+      "start": 2.08,
+      "end": 2.18
+    },
+    {
+      "text": "my",
+      "start": 2.18,
+      "end": 2.36
+    },
+    {
+      "text": "whole",
+      "start": 2.36,
+      "end": 2.68
+    },
+    {
+      "text": "job.",
+      "start": 2.68,
+      "end": 3.13
+    },
+    {
+      "text": "Approve.",
+      "start": 3.832,
+      "end": 4.31
+    },
+    {
+      "text": "Approve.",
+      "start": 4.839,
+      "end": 5.34
+    },
+    {
+      "text": "Approve.",
+      "start": 5.928,
+      "end": 6.428
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "source": "public/episodes/make-no-mistakes/voices/standup-take1.wav",
+  "sha256": "c6e2fcf7cfa0ce9915c600956f17b50c9c7af444db2027cbed79939c3a44204d",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "IT DOESN'T KNOW HOW ITS SENTENCE ENDS EITHER JUST LIKE YOU IN STAND UP",
+  "words": [
+    {
+      "text": "It",
+      "start": 1.6625,
+      "end": 1.7225
+    },
+    {
+      "text": "doesn't",
+      "start": 1.8025,
+      "end": 2.1425
+    },
+    {
+      "text": "know",
+      "start": 2.2025,
+      "end": 2.3825
+    },
+    {
+      "text": "how",
+      "start": 2.5225,
+      "end": 2.7225
+    },
+    {
+      "text": "its",
+      "start": 2.9225,
+      "end": 3.0225
+    },
+    {
+      "text": "sentence",
+      "start": 3.0825,
+      "end": 3.5025
+    },
+    {
+      "text": "ends",
+      "start": 3.6625,
+      "end": 3.8025
+    },
+    {
+      "text": "either.",
+      "start": 3.9825,
+      "end": 4.2425
+    },
+    {
+      "text": "Just",
+      "start": 4.9025,
+      "end": 5.1025
+    },
+    {
+      "text": "like",
+      "start": 5.1825,
+      "end": 5.3425
+    },
+    {
+      "text": "you",
+      "start": 5.4425,
+      "end": 5.6025
+    },
+    {
+      "text": "in",
+      "start": 5.7825,
+      "end": 5.8225
+    },
+    {
+      "text": "standup.",
+      "start": 5.9025,
+      "end": 6.3425
+    }
+  ]
+}

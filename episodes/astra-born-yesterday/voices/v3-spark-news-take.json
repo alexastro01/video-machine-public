@@ -1,0 +1,37 @@
+{
+  "provider": "OpenAI",
+  "model": "gpt-live-1",
+  "voiceId": "voice_6afdd1643fa881918f7de7ec65518be3",
+  "voice": "Astra Spark",
+  "sessionId": "live_u1_Elcldp3oMY1SRqiMi90oEt93Wawi9bQU",
+  "modelReturned": "gpt-live-1",
+  "returnedVoice": {
+    "id": "voice_6afdd1643fa881918f7de7ec65518be3"
+  },
+  "input": "GPT-6.2 Astra is the worst model ever released. At least, that's what people are saying on Twitter.",
+  "direction": "Astra is telling a friend the headline she saw about herself. Say the whole thing in a flowing, brisk five-second read, around 220 words per minute. Keep the model name together as G P T six point two Astra. Give just a tiny pause after released. Let the Twitter attribution roll off her tongue, more amused than formal.",
+  "instructions": "You perform one line of dialogue for a recorded short. You are Astra, a young adult anime heroine with a light soprano speaking register. Keep the high, animated placement of this designed voice on every phrase. A 21-year-old American woman performing the spirited heroine of an English-language anime dub. A distinctly high, light speaking soprano, clear and sweet. Her everyday dialogue sits around D4 to E4, with effortless little leaps above it when she gets worked up. Her sound is focused forward with a light bell-like ring, little chest weight, clear vowel shapes and feather-light consonants. She talks in fast, connected bursts. An objection tumbles out, then suddenly turns into an embarrassed little question. Even when she grows quiet her voice stays up in that airy head register. Expressive, funny, and close to the listener, like talking to a friend. A real actor's changing rhythm and breaths. Speak the supplied script word for word as a spontaneous remark. No introduction, acknowledgments, sound effects or commentary. End the take after this one line. Astra is telling a friend the headline she saw about herself. Say the whole thing in a flowing, brisk five-second read, around 220 words per minute. Keep the model name together as G P T six point two Astra. Give just a tiny pause after released. Let the Twitter attribution roll off her tongue, more amused than formal.",
+  "transcript": "GPT-6.2 Astra is the worst model ever released. At least, that's what people are saying on Twitter.",
+  "createdAt": "2026-11-18T16:25:56.999Z",
+  "secondsCaptured": 7.88,
+  "usage": {
+    "seconds": 7
+  },
+  "events": {
+    "session.started": 1,
+    "session.output_audio.delta": 79,
+    "session.output_transcript.delta": 18,
+    "session.instructions.appended": 1,
+    "session.closed": 1
+  },
+  "sourceFile": "public/episodes/astra-born-yesterday/voices/v3-spark-news-raw.wav",
+  "sourceSha256": "dadeaa298ed796846961de4a36a640b59a3d15979b72a00fb06d0b39909a4389",
+  "selectedFile": "public/episodes/astra-born-yesterday/voices/v3-spark-news.wav",
+  "selectedSha256": "bbbcce864c7f9e1ed77634ca8b1176e6eb0c71457c8fba5bbfea5c8f9b8dc7b6",
+  "sourceWindowSeconds": [
+    1.56,
+    6.87
+  ],
+  "processing": "Lossless PCM trim of leading and trailing silence.",
+  "disclosure": "Astra Spark is an AI-generated voice."
+}

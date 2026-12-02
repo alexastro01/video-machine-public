@@ -1,0 +1,73 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 4.239999771118164,
+  "text": "You swapped bodies with a billionaire! He's at your parents' evening!",
+  "words": [
+    {
+      "word": "You",
+      "start": 0,
+      "end": 0.3400000035762787
+    },
+    {
+      "word": "swapped",
+      "start": 0.3400000035762787,
+      "end": 0.699999988079071
+    },
+    {
+      "word": "bodies",
+      "start": 0.699999988079071,
+      "end": 1.1799999475479126
+    },
+    {
+      "word": "with",
+      "start": 1.1799999475479126,
+      "end": 1.4199999570846558
+    },
+    {
+      "word": "a",
+      "start": 1.4199999570846558,
+      "end": 1.7200000286102295
+    },
+    {
+      "word": "billionaire",
+      "start": 1.7200000286102295,
+      "end": 2.1600000858306885
+    },
+    {
+      "word": "He's",
+      "start": 2.680000066757202,
+      "end": 2.9000000953674316
+    },
+    {
+      "word": "at",
+      "start": 2.9000000953674316,
+      "end": 3
+    },
+    {
+      "word": "your",
+      "start": 3,
+      "end": 3.180000066757202
+    },
+    {
+      "word": "parents",
+      "start": 3.180000066757202,
+      "end": 3.5799999237060547
+    },
+    {
+      "word": "evening",
+      "start": 3.7799999713897705,
+      "end": 3.940000057220459
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 5
+  },
+  "sourceFile": "public/episodes/billionaire-body-swap-4/source-narrator-v2-take-1.mp3",
+  "sourceSha256": "2ba61c678e6e45a1d1c5b8e121e1f6f3c34846e839afceb141a433f42dcdd916",
+  "model": "whisper-1",
+  "requestId": "req_7e9d5ab6050a4b45a130f0847d958bf2",
+  "createdAt": "2026-11-16T16:20:52.601Z",
+  "automaticRetries": 0
+}

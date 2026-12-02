@@ -1,0 +1,31 @@
+{
+  "provider": "OpenAI API",
+  "endpoint": "/v1/audio/speech",
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "coral",
+  "input": "I'm not the worst. I'm just… not for everyone.",
+  "instructions": "Perform a bright, high-voiced teenage anime heroine. Keep her buoyant, distinctly girlish American speaking register throughout, even while shy. A quick relieved smile on the first sentence, then a half beat after 'just' as she looks aside. It is a playful private admission. Speak the exact words in three seconds.",
+  "response_format": "wav",
+  "speed": 1,
+  "createdAt": "2026-11-18T15:55:48.503Z",
+  "requestId": "req_8d0ff410f4db483fb67fca1bfda2b5ca",
+  "sourceFile": "public/episodes/astra-born-yesterday/voices/v2-everyone-raw.wav",
+  "automaticRetries": 0,
+  "disclosure": "Narration generated with OpenAI's coral AI voice.",
+  "documentation": "https://developers.openai.com/api/docs/guides/text-to-speech",
+  "sourceSha256": "aff77e69dc68afb05f953f4422c44e77f4dab94347385c70ae79559ea607c749",
+  "selectedFile": "public/episodes/astra-born-yesterday/voices/v2-everyone.wav",
+  "selectedSha256": "a5c083e52f09448b63f49b3b69f741d4b63401734bfd012f6c7133ba963d2949",
+  "processing": {
+    "method": "Praat pitch-synchronous overlap-add",
+    "praatCommand": "Change gender",
+    "pitchFloorHz": 90,
+    "pitchCeilingHz": 640,
+    "formantRatio": 1.1,
+    "targetMedianHz": 263,
+    "rangeFactor": 1.04,
+    "durationFactor": 1,
+    "measuredRawMedianHz": 177.6,
+    "measuredSelectedMedianHz": 263.2
+  }
+}

@@ -1,0 +1,14 @@
+Are we all just meat proxies now?
+
+Your teammate asks, “Can we ship on Friday?”
+You paste the question into an AI. It says, “Friday works.” You send that back.
+
+Then your teammate opens the release calendar. Friday’s frozen.
+
+That’s a meat proxy. The answer went through a person and came out unchanged. Your teammate still had to do the checking.
+
+Run it again. Let AI draft the reply. This time, open the calendar.
+
+Now the message says, “Friday’s frozen. Monday is clear.”
+
+Same question. Same AI. This time, the answer got better on the way through you.

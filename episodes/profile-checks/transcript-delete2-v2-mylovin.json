@@ -1,0 +1,23 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 0.8999999761581421,
+  "text": "Delete",
+  "words": [
+    {
+      "word": "Delete",
+      "start": 0,
+      "end": 0.47999998927116394
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 1
+  },
+  "sourceFile": "renders/profile-checks/checks/delete2-v2-mylovin.wav",
+  "sourceSha256": "df6ecd12da9f47b4b9ad8f7cd8903b2048b55485e572e7c50aa97e8ea79f3a9b",
+  "model": "whisper-1",
+  "requestId": "req_0c864bfefabe4508b25e04c5f9e081da",
+  "createdAt": "2026-11-15T13:44:16.923Z",
+  "automaticRetries": 0
+}

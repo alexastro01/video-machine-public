@@ -1,0 +1,96 @@
+{
+  "id": "viewer-1650-talk",
+  "width": 3072,
+  "height": 2304,
+  "cellWidth": 768,
+  "cellHeight": 768,
+  "columns": 4,
+  "rows": 3,
+  "frameCount": 12,
+  "frameDurationMs": 200,
+  "crop": {
+    "x": 177,
+    "y": 23,
+    "width": 347,
+    "height": 723
+  },
+  "cells": [
+    {
+      "left": 233,
+      "top": 27,
+      "right": 523,
+      "bottom": 745
+    },
+    {
+      "left": 211,
+      "top": 27,
+      "right": 521,
+      "bottom": 745
+    },
+    {
+      "left": 191,
+      "top": 27,
+      "right": 521,
+      "bottom": 745
+    },
+    {
+      "left": 177,
+      "top": 26,
+      "right": 522,
+      "bottom": 745
+    },
+    {
+      "left": 178,
+      "top": 25,
+      "right": 523,
+      "bottom": 742
+    },
+    {
+      "left": 178,
+      "top": 24,
+      "right": 521,
+      "bottom": 742
+    },
+    {
+      "left": 178,
+      "top": 24,
+      "right": 521,
+      "bottom": 742
+    },
+    {
+      "left": 177,
+      "top": 24,
+      "right": 522,
+      "bottom": 742
+    },
+    {
+      "left": 178,
+      "top": 23,
+      "right": 522,
+      "bottom": 742
+    },
+    {
+      "left": 194,
+      "top": 23,
+      "right": 521,
+      "bottom": 742
+    },
+    {
+      "left": 232,
+      "top": 23,
+      "right": 521,
+      "bottom": 742
+    },
+    {
+      "left": 261,
+      "top": 23,
+      "right": 522,
+      "bottom": 742
+    }
+  ],
+  "background": false,
+  "worldHeight": 2.81557719054242,
+  "source": "output/imagegen/immortal-viewer-v2/viewer-1650-talk/viewer-1650-talk.gif",
+  "nativeAnimation": true,
+  "playback": "finite action then hold"
+}

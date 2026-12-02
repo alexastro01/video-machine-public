@@ -1,0 +1,219 @@
+[
+  {
+    "id": "opening-hand-movement",
+    "source": "swoosh",
+    "start": 0,
+    "duration": 0.28,
+    "peakGain": 0.065
+  },
+  {
+    "id": "withheld-hand-cut",
+    "source": "plate",
+    "start": 2.7333333333333334,
+    "duration": 0.27,
+    "peakGain": 0.045
+  },
+  {
+    "id": "mum-approach",
+    "source": "swoosh",
+    "start": 4.566666666666666,
+    "duration": 0.24,
+    "peakGain": 0.035
+  },
+  {
+    "id": "book-impact",
+    "source": "folder",
+    "start": 7.008367,
+    "duration": 0.35,
+    "peakGain": 0.09
+  },
+  {
+    "id": "plates-impact",
+    "source": "plate",
+    "start": 7.87034,
+    "duration": 0.36,
+    "peakGain": 0.075
+  },
+  {
+    "id": "bin-impact",
+    "source": "door",
+    "start": 8.908027,
+    "duration": 0.26,
+    "peakGain": 0.065
+  },
+  {
+    "id": "homework-cut",
+    "source": "swoosh",
+    "start": 6.633333333333334,
+    "duration": 0.18,
+    "peakGain": 0.024
+  },
+  {
+    "id": "dishes-cut",
+    "source": "swoosh",
+    "start": 7.533333333333333,
+    "duration": 0.18,
+    "peakGain": 0.024
+  },
+  {
+    "id": "bins-cut",
+    "source": "swoosh",
+    "start": 8.433333333333334,
+    "duration": 0.18,
+    "peakGain": 0.024
+  },
+  {
+    "id": "pay-cut",
+    "source": "swoosh",
+    "start": 9.333333333333334,
+    "duration": 0.18,
+    "peakGain": 0.024
+  },
+  {
+    "id": "house-cut",
+    "source": "swoosh",
+    "start": 11.066666666666666,
+    "duration": 0.18,
+    "peakGain": 0.024
+  },
+  {
+    "id": "staff-cut",
+    "source": "swoosh",
+    "start": 13.033333333333333,
+    "duration": 0.18,
+    "peakGain": 0.024
+  },
+  {
+    "id": "plates_reply-cut",
+    "source": "swoosh",
+    "start": 15.9,
+    "duration": 0.18,
+    "peakGain": 0.024
+  },
+  {
+    "id": "lawyer-cut",
+    "source": "swoosh",
+    "start": 18.433333333333334,
+    "duration": 0.18,
+    "peakGain": 0.024
+  },
+  {
+    "id": "pocket_setup-cut",
+    "source": "swoosh",
+    "start": 20.233333333333334,
+    "duration": 0.18,
+    "peakGain": 0.024
+  },
+  {
+    "id": "pocket-cut",
+    "source": "swoosh",
+    "start": 20.8,
+    "duration": 0.18,
+    "peakGain": 0.024
+  },
+  {
+    "id": "coffee-cut",
+    "source": "swoosh",
+    "start": 22.8,
+    "duration": 0.18,
+    "peakGain": 0.024
+  },
+  {
+    "id": "coffee_detail-cut",
+    "source": "swoosh",
+    "start": 24.233333333333334,
+    "duration": 0.18,
+    "peakGain": 0.024
+  },
+  {
+    "id": "washing-cut",
+    "source": "swoosh",
+    "start": 26.333333333333332,
+    "duration": 0.18,
+    "peakGain": 0.024
+  },
+  {
+    "id": "offer-cut",
+    "source": "swoosh",
+    "start": 28.233333333333334,
+    "duration": 0.18,
+    "peakGain": 0.024
+  },
+  {
+    "id": "exam-cut",
+    "source": "swoosh",
+    "start": 32.06666666666667,
+    "duration": 0.18,
+    "peakGain": 0.024
+  },
+  {
+    "id": "reaction-cut",
+    "source": "swoosh",
+    "start": 32.8,
+    "duration": 0.18,
+    "peakGain": 0.024
+  },
+  {
+    "id": "firm-point",
+    "source": "tap",
+    "start": 11.266666666666666,
+    "duration": 0.12,
+    "peakGain": 0.045
+  },
+  {
+    "id": "empty-hand-offer",
+    "source": "swoosh",
+    "start": 29.419864,
+    "duration": 0.3,
+    "peakGain": 0.04
+  },
+  {
+    "id": "refusal-step",
+    "source": "swoosh",
+    "start": 30.666666666666668,
+    "duration": 0.22,
+    "peakGain": 0.035
+  },
+  {
+    "id": "maths-paper",
+    "source": "folder",
+    "start": 32.146667,
+    "duration": 0.32,
+    "peakGain": 0.055
+  },
+  {
+    "id": "pound-1-impact",
+    "source": "tap",
+    "start": 21.032653,
+    "duration": 0.12,
+    "peakGain": 0.055
+  },
+  {
+    "id": "pound-2-impact",
+    "source": "tap",
+    "start": 21.102653,
+    "duration": 0.12,
+    "peakGain": 0.055
+  },
+  {
+    "id": "pound-3-impact",
+    "source": "tap",
+    "start": 21.172653,
+    "duration": 0.12,
+    "peakGain": 0.055
+  },
+  {
+    "id": "pound-4-impact",
+    "source": "tap",
+    "start": 21.242653,
+    "duration": 0.12,
+    "peakGain": 0.055
+  },
+  {
+    "id": "pocket-money-chime",
+    "source": "money",
+    "start": 21.242653,
+    "duration": 0.35,
+    "peakGain": 0.04
+  }
+]

@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "fps": 30,
+  "targetDuration": 30,
+  "narrationSpeed": 1.1,
+  "revision": 3,
+  "voices": {
+    "miko": {
+      "take": 1,
+      "name": "ElevenLabs Charlie",
+      "words": "miko-words.json"
+    },
+    "witch": {
+      "take": 5,
+      "name": "ElevenLabs Jessica",
+      "words": "witch-words-take-5.json"
+    }
+  },
+  "musicFadeSeconds": 2.2,
+  "lines": [
+    {
+      "id": "missed-bus",
+      "speaker": "miko",
+      "text": "Why does this ALWAYS happen to ME?!",
+      "afterPause": 0.25
+    },
+    {
+      "id": "fate",
+      "speaker": "witch",
+      "text": "Because everything happens for a reason\u2026",
+      "afterPause": 0.15
+    },
+    {
+      "id": "hope",
+      "speaker": "miko",
+      "text": "Really?! So what's the reason?",
+      "afterPause": 1.35
+    },
+    {
+      "id": "empty",
+      "speaker": "miko",
+      "text": "Excuse me?",
+      "afterPause": 0.3
+    },
+    {
+      "id": "afterwards",
+      "speaker": "witch",
+      "text": "You write the reason yourself.",
+      "afterPause": 0.06
+    },
+    {
+      "id": "patterns",
+      "speaker": "witch",
+      "text": "After all, your brain sees faces in clouds. It finds patterns even when there aren't any.",
+      "afterPause": 0.25
+    },
+    {
+      "id": "even-me",
+      "speaker": "miko",
+      "text": "Even me?",
+      "afterPause": 0.15
+    },
+    {
+      "id": "everyone",
+      "speaker": "witch",
+      "text": "Even people who don't believe in fate.",
+      "afterPause": 0.95
+    },
+    {
+      "id": "girl",
+      "speaker": "miko",
+      "text": "Okay\u2026 so THAT was the reason.",
+      "afterPause": 0.24
+    },
+    {
+      "id": "tag",
+      "speaker": "miko",
+      "text": "Tag someone who always says this.",
+      "afterPause": 0.65
+    }
+  ],
+  "musicStartSeconds": 2,
+  "openingQuestion": false
+}

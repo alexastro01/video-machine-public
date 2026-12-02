@@ -1,0 +1,19 @@
+{
+  "nativeAnimation": true,
+  "endpoint": "/v1/images/edits",
+  "request": {
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Animate the exact supplied crisp pixel-art scene and preserve its original portrait composition and warm/cool lighting. Keep Norbert's identity, hair, costume and red scarf consistent. One complete gentle candle-blowing action in place. Start leaning forward, cheeks puff subtly, exhale, candle flame bends then goes out with a small grey smoke curl, he relaxes a little. Keep candle dark through final frames; do not reignite it. Keep both hands on the table. No numbers or writing on the cake. FIXED ROOM AND FIXED CAMERA, absolutely no panning, zoom, drifting walls, crop changes, frame border or lighting pulse. Keep all objects and room geometry registered to the reference. Do not stretch the face.\n",
+    "output_format": "gif",
+    "frame_count": 12,
+    "frame_duration_ms": 100,
+    "size": "576x1024",
+    "quality": "medium",
+    "n": 1,
+    "background": "opaque"
+  },
+  "reference": "output/imagegen/time-speeds-up-v1/birthday.png",
+  "referenceSHA256": "8c30f4761e40554f4346b553e3480d99344a5132372ca94e023beb73ea90f9bb",
+  "startedAt": "2026-11-12T12:59:54.889Z",
+  "automaticRetries": 0
+}

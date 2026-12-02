@@ -1,0 +1,139 @@
+[
+  {
+    "id": "rich-before",
+    "file": "public/episodes/billionaire-body-swap-2/art/rich-before.png",
+    "copiedFrom": "public/episodes/billionaire-body-swap/art/rich-before.png",
+    "sha256": "513e48737beeacb106e83fabc0fd5d1cfb33aa7729977cede49d17d7bb9dc092"
+  },
+  {
+    "id": "rich-wow",
+    "file": "public/episodes/billionaire-body-swap-2/art/rich-wow.png",
+    "copiedFrom": "public/episodes/billionaire-body-swap/art/rich-wow.png",
+    "sha256": "b9d7f2d56de6be29a8c48cf1f01df7c49d615728095285361f4b1d241c6309c6"
+  },
+  {
+    "id": "rich-talk",
+    "file": "public/episodes/billionaire-body-swap-2/art/rich-talk.png",
+    "copiedFrom": "public/episodes/billionaire-body-swap/art/rich-talk.png",
+    "sha256": "5e90426748dfa9508de3dbc613eb5633ac62c8abe5bfe21a66a4832c175dcc8c"
+  },
+  {
+    "id": "rich-reach",
+    "file": "public/episodes/billionaire-body-swap-2/art/rich-reach.png",
+    "copiedFrom": "public/episodes/billionaire-body-swap/art/rich-reach.png",
+    "sha256": "bab2e2b65e466557f6a7a1b6cc8ea6cb84a754e57d3b85513b5e3cb5b17619ef"
+  },
+  {
+    "id": "miko-bare",
+    "file": "public/episodes/billionaire-body-swap-2/art/miko-bare.png",
+    "copiedFrom": "public/episodes/billionaire-body-swap/art/miko-bare.png",
+    "sha256": "68996d3a5a66b1351b6cb027460bc576c844118001aa3232d76b238aa6156180"
+  },
+  {
+    "id": "miko-seated",
+    "file": "public/episodes/billionaire-body-swap-2/art/miko-seated.png",
+    "copiedFrom": "public/episodes/billionaire-body-swap/art/miko-seated.png",
+    "sha256": "94950355afd727e0055888b912662c6a295450a2cf2621ba52f0a658fc8412fc"
+  },
+  {
+    "id": "miko-talk",
+    "file": "public/episodes/billionaire-body-swap-2/art/miko-talk.png",
+    "copiedFrom": "public/episodes/billionaire-body-swap/art/miko-talk.png",
+    "sha256": "4c01cb7f9e0be8c14add9ecef7efb3bfd0b2f02ed5bbe5d8c7c1dd86438b122f"
+  },
+  {
+    "id": "miko-bite",
+    "file": "public/episodes/billionaire-body-swap-2/art/miko-bite.png",
+    "copiedFrom": "public/episodes/billionaire-body-swap/art/miko-bite.png",
+    "sha256": "984e90b20d5dd94f66dc30cc1acc91effcf404a58f062639681a0dfa0febebb8"
+  },
+  {
+    "id": "mum-door",
+    "file": "public/episodes/billionaire-body-swap-2/art/mum-door.png",
+    "copiedFrom": "public/episodes/billionaire-body-swap/art/mum-door.png",
+    "sha256": "2a0cdba267cd8a97a65db164610951835fa695590745b10c765d957d05623f5a"
+  },
+  {
+    "id": "mum-question",
+    "file": "public/episodes/billionaire-body-swap-2/art/mum-question.png",
+    "copiedFrom": "public/episodes/billionaire-body-swap/art/mum-question.png",
+    "sha256": "0b6102628c2d8d8368ddfe054bdedd442f640d05452d39b181d00c2db97dcea5"
+  },
+  {
+    "id": "mum-point",
+    "file": "public/episodes/billionaire-body-swap-2/art/mum-point.png",
+    "copiedFrom": "public/episodes/billionaire-body-swap/art/mum-point.png",
+    "sha256": "073f9409854da72c2fc492c5fd0afdf00b99ca83fb2e828412e6ffcfe681adfb"
+  },
+  {
+    "id": "mum-serve",
+    "file": "public/episodes/billionaire-body-swap-2/art/mum-serve.png",
+    "copiedFrom": "public/episodes/billionaire-body-swap/art/mum-serve.png",
+    "sha256": "30074df66b9797fb0e99aa438976e5ef77496b81b4b76199f6c5c9eaa8999a06"
+  },
+  {
+    "id": "handshake-pair",
+    "file": "public/episodes/billionaire-body-swap-2/art/handshake-pair.png",
+    "copiedFrom": "public/episodes/billionaire-body-swap/art/handshake-pair.png",
+    "sha256": "974ea3c3d4109f2ef0d11437a3addc3ca0ed66335110f85cda22e6a99b7b9493"
+  },
+  {
+    "id": "handshake",
+    "file": "public/episodes/billionaire-body-swap-2/art/handshake-atlas.png",
+    "copiedFrom": "public/episodes/billionaire-body-swap/art/handshake-atlas.png",
+    "sha256": "5729b563e47ab9de8149df8471315d6f572c7ecdc84ef4c6c8dfd328cde19764"
+  },
+  {
+    "id": "scarf-transfer",
+    "file": "public/episodes/billionaire-body-swap-2/art/scarf-transfer-atlas.png",
+    "copiedFrom": "public/episodes/billionaire-body-swap/art/scarf-transfer-atlas.png",
+    "sha256": "713126e1052e571ab8844e8424acf6ee3b8695c676a93801ff0bbe61be0c58ae"
+  },
+  {
+    "id": "rich-talk",
+    "file": "public/episodes/billionaire-body-swap-2/art/rich-talk-atlas.png",
+    "copiedFrom": "public/episodes/billionaire-body-swap/art/rich-talk-atlas.png",
+    "sha256": "3fdeb434f4ba705d7bbdc0afce099f2c35b707025eccaf6fe8a45788a0ec7ced"
+  },
+  {
+    "id": "rich-reach",
+    "file": "public/episodes/billionaire-body-swap-2/art/rich-reach-atlas.png",
+    "copiedFrom": "public/episodes/billionaire-body-swap/art/rich-reach-atlas.png",
+    "sha256": "6484d9d3912e3686d3e3eeffdf05539bfb31b34532a12e267192f4f21e32bdad"
+  },
+  {
+    "id": "miko-pancakes",
+    "file": "public/episodes/billionaire-body-swap-2/art/miko-pancakes-atlas.png",
+    "copiedFrom": "public/episodes/billionaire-body-swap/art/miko-pancakes-atlas.png",
+    "sha256": "8c96b2e412c37ceb54ccdf11b44128a78407c24494f37551c98abd58234a0c15"
+  },
+  {
+    "id": "mum-question",
+    "file": "public/episodes/billionaire-body-swap-2/art/mum-question-atlas.png",
+    "copiedFrom": "public/episodes/billionaire-body-swap/art/mum-question-atlas.png",
+    "sha256": "ca902e5b378ceff67bf36c7c5adab73d2c6ae613c7007478b84af6403bd0ba60"
+  },
+  {
+    "id": "mum-point",
+    "file": "public/episodes/billionaire-body-swap-2/art/mum-point-atlas.png",
+    "copiedFrom": "public/episodes/billionaire-body-swap/art/mum-point-atlas.png",
+    "sha256": "f19b2094e3fbd6ca5d14ad3891a8fadaadcd719211ef1b5be0f263935965ef66"
+  },
+  {
+    "id": "young-reactions",
+    "source": "output/imagegen/billionaire-swap-2/young-reactions.png",
+    "sourceSha256": "49fd37875e808df0b10f78b0a94ce558f79fff011f278ad309b897bbd11b04d0",
+    "reference": "public/episodes/billionaire-body-swap/art/miko-bare.png",
+    "prompt": "episodes/billionaire-body-swap-2/asset-prompts/young-reactions.txt",
+    "provider": "OpenAI API through the bundled imagegen CLI",
+    "model": "gpt-image-2",
+    "quality": "high",
+    "size": [
+      2048,
+      2048
+    ],
+    "images": 1,
+    "poses": 4,
+    "reportedCost": null
+  }
+]

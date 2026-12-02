@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "skills": {
+    "anidoodle": {
+      "source": "alexgreensh/anidoodle",
+      "ref": "4ae27d2c281fcfd01bce87ab13dc5ad4df81a795",
+      "sourceType": "github",
+      "skillPath": "skills/anidoodle/SKILL.md",
+      "computedHash": "6b9b72339faa70256c79f4c60fda05d8ef8233bd0b5164d309c3137a379b9783",
+      "installMode": "copy"
+    },
+    "animation": {
+      "source": "arjun988/blender-skills",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/animation/SKILL.md",
+      "computedHash": "e7c9dbd78b4cec074150ade74b587c07c81f1a53ca2bd1abb673329e921abd44",
+      "installMode": "copy"
+    },
+    "blender-motion-state-inspection": {
+      "source": "affaan-m/ecc",
+      "sourceType": "github",
+      "skillPath": "skills/blender-motion-state-inspection/SKILL.md",
+      "computedHash": "dd620dca99aedd7079553f49ba97f4d24d26672195cc4aa5f4ebf2bb8bf9bc1c",
+      "installMode": "copy"
+    },
+    "camera-cinematography": {
+      "source": "arjun988/blender-skills",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/camera-cinematography/SKILL.md",
+      "computedHash": "f43876aed1803212727c0c2d83dfd3c92cf407f3ceaafe972e8d604d51fb63dc",
+      "installMode": "copy"
+    },
+    "huashu-art-motion": {
+      "source": "alchaincyf/huashu-art-motion",
+      "ref": "a97c45018d46e950d56d61981138e08f4e092909",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "9de47c8853ae297da72a33006cc0dbf03e2f38883387ba842269517da2e46de3",
+      "installMode": "copy"
+    },
+    "hyperframes": {
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github",
+      "skillPath": "skills/hyperframes/SKILL.md",
+      "computedHash": "5a9536420b4e7cdeafba0e69a14a60b26c1d6f074759c3947ed4286b9e07abe6"
+    },
+    "hyperframes-cli": {
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github",
+      "skillPath": "skills/hyperframes-cli/SKILL.md",
+      "computedHash": "39668f78104f58abb1e2d0b8aafc2f51b7723779527a03b3b0e60666aca3d176"
+    },
+    "hyperframes-registry": {
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github",
+      "skillPath": "skills/hyperframes-registry/SKILL.md",
+      "computedHash": "bbbb2bcb11fb43c9dd7e7f927a5617affee0458864fe4b3582e644d70aa1e10f"
+    },
+    "lighting": {
+      "source": "arjun988/blender-skills",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/lighting/SKILL.md",
+      "computedHash": "07e869ee40acb71beaf703899937103a8cb258e9e48bd6f3b278c893e15deb51",
+      "installMode": "copy"
+    },
+    "media-use": {
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github",
+      "skillPath": "skills/media-use/SKILL.md",
+      "computedHash": "21a106fab9589a7df99fe9b6d1564a0552f8f8cb00b69dbd21e1133a78c1b5cc"
+    },
+    "motion-design": {
+      "source": "LottieFiles/motion-design-skill",
+      "ref": "d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb",
+      "sourceType": "github",
+      "skillPath": "skills/motion-design/SKILL.md",
+      "computedHash": "6dd150df5c1e67eb78134cd8de747401d74ece8cd1c048cff2d736c74d910ae5",
+      "installMode": "copy"
+    },
+    "papercraft": {
+      "source": "xikhar/papercraft",
+      "ref": "5eea4eb004727f03492cfb40309224e150475002",
+      "sourceType": "github",
+      "skillPath": "skills/papercraft/SKILL.md",
+      "computedHash": "8ad945c2860ed88438f25c2f96ef80581b2b442ca6f5cd987a48f9083294403e",
+      "installMode": "copy"
+    },
+    "qa-review": {
+      "source": "arjun988/blender-skills",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/qa-review/SKILL.md",
+      "computedHash": "c1f64e024fd8fff74bde944fe9ab5c05675196fb1846e098240a7f219c4022e9",
+      "installMode": "copy"
+    },
+    "reanimate": {
+      "source": "NiazMorshed2007/reanimate",
+      "ref": "3f7a55a2986a84ca2173e86ee9127eefe31d046d",
+      "sourceType": "github",
+      "skillPath": "skills/reanimate/SKILL.md",
+      "computedHash": "f6ce1596a7c3117af0ddf94546ab3948f864986a8f1c97184576413e14bd3135",
+      "installMode": "copy"
+    },
+    "remotion-to-hyperframes": {
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github",
+      "skillPath": "skills/remotion-to-hyperframes/SKILL.md",
+      "computedHash": "5651c249d1567f51c24ad5ed98729be4050ec0609e57e7a6a79606614082935e"
+    },
+    "threejs-camera-direction": {
+      "source": "scottstts/Threejs-Awesome-Graphics-Agent-Skills",
+      "sourceType": "github",
+      "skillPath": "skills/threejs-camera-direction/SKILL.md",
+      "computedHash": "22a48411250cce9b4fbef643df2128dcb818877f7ae9baa7d3a6bfc57c5cc3da"
+    },
+    "threejs-procedural-animation": {
+      "source": "scottstts/Threejs-Awesome-Graphics-Agent-Skills",
+      "sourceType": "github",
+      "skillPath": "skills/threejs-procedural-animation/SKILL.md",
+      "computedHash": "68f35f5a5ada6b746b8403cee8ff23118b0075c24be787583359eeaaaeb723fc"
+    },
+    "threejs-procedural-geometry": {
+      "source": "scottstts/Threejs-Awesome-Graphics-Agent-Skills",
+      "sourceType": "github",
+      "skillPath": "skills/threejs-procedural-geometry/SKILL.md",
+      "computedHash": "3f3822efd82962e90482f0fc837b11cb5dbb4c588fd962f7d1a0cb8dabf8b7e9"
+    },
+    "threejs-skill-router": {
+      "source": "scottstts/Threejs-Awesome-Graphics-Agent-Skills",
+      "sourceType": "github",
+      "skillPath": "skills/threejs-skill-router/SKILL.md",
+      "computedHash": "3f9bed3e8cf9e2067a7ca0f4b04676b685c3fa42e723f2f4a4c3eb1f92fcc151"
+    },
+    "threejs-visual-validation": {
+      "source": "scottstts/Threejs-Awesome-Graphics-Agent-Skills",
+      "sourceType": "github",
+      "skillPath": "skills/threejs-visual-validation/SKILL.md",
+      "computedHash": "d2640dfa1a54c5ee2986cc5f663a7774391201ed9bb171ff1813906522c8ae36"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "generation_id": "KCyywgKpU6xbaumsDe9C",
+  "model_id": "eleven_scribe_v1",
+  "text": "Too simple. It needs a proper architecture. Rebuild.",
+  "words": [
+    {
+      "text": "Too",
+      "type": "word",
+      "start": 0.08,
+      "end": 0.32
+    },
+    {
+      "text": "simple.",
+      "type": "word",
+      "start": 0.48,
+      "end": 1.16
+    },
+    {
+      "text": "It",
+      "type": "word",
+      "start": 1.36,
+      "end": 1.44
+    },
+    {
+      "text": "needs",
+      "type": "word",
+      "start": 1.52,
+      "end": 1.68
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 1.76,
+      "end": 1.84
+    },
+    {
+      "text": "proper",
+      "type": "word",
+      "start": 1.92,
+      "end": 2.24
+    },
+    {
+      "text": "architecture.",
+      "type": "word",
+      "start": 2.48,
+      "end": 3.44
+    },
+    {
+      "text": "Rebuild.",
+      "type": "word",
+      "start": 3.76,
+      "end": 4.64
+    }
+  ],
+  "sourceTake": 1,
+  "removedNonSpokenDirectionTags": [
+    "[confident]",
+    "[bright]"
+  ]
+}

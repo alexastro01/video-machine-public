@@ -1,0 +1,127 @@
+{
+  "sourceFile": "public/episodes/inbox-dot-png/source-alex-take-1.mp3",
+  "sourceSha256": "28c1089b446b7d6c27b33f2cdcd52de954176b650d1d4e7839f607bc132eb21c",
+  "method": "wav2vec2 ASR base 960h English CTC Viterbi alignment of verified script; 20 ms emission frames",
+  "words": [
+    {
+      "text": "Eight",
+      "start": 0.095,
+      "end": 0.31
+    },
+    {
+      "text": "seconds",
+      "start": 0.395,
+      "end": 0.855
+    },
+    {
+      "text": "and",
+      "start": 0.855,
+      "end": 0.975
+    },
+    {
+      "text": "my",
+      "start": 0.975,
+      "end": 1.11
+    },
+    {
+      "text": "inbox",
+      "start": 1.175,
+      "end": 1.53
+    },
+    {
+      "text": "is",
+      "start": 1.595,
+      "end": 1.73
+    },
+    {
+      "text": "still",
+      "start": 1.775,
+      "end": 2.15
+    },
+    {
+      "text": "loading?",
+      "start": 2.175,
+      "end": 2.59
+    },
+    {
+      "text": "Whoa.",
+      "start": 3.115,
+      "end": 3.47
+    },
+    {
+      "text": "Gemini,",
+      "start": 4.055,
+      "end": 4.45
+    },
+    {
+      "text": "delete",
+      "start": 4.695,
+      "end": 4.975
+    },
+    {
+      "text": "that",
+      "start": 4.975,
+      "end": 5.17
+    },
+    {
+      "text": "spam.",
+      "start": 5.175,
+      "end": 5.55
+    },
+    {
+      "text": "Astra,",
+      "start": 6.115,
+      "end": 6.49
+    },
+    {
+      "text": "try",
+      "start": 6.755,
+      "end": 6.97
+    },
+    {
+      "text": "dragging",
+      "start": 7.055,
+      "end": 7.515
+    },
+    {
+      "text": "the",
+      "start": 7.515,
+      "end": 7.65
+    },
+    {
+      "text": "email.",
+      "start": 7.655,
+      "end": 7.97
+    },
+    {
+      "text": "Opus.",
+      "start": 8.575,
+      "end": 8.93
+    },
+    {
+      "text": "Is",
+      "start": 9.375,
+      "end": 9.495
+    },
+    {
+      "text": "my",
+      "start": 9.495,
+      "end": 9.65
+    },
+    {
+      "text": "inbox",
+      "start": 9.695,
+      "end": 10.05
+    },
+    {
+      "text": "a",
+      "start": 10.115,
+      "end": 10.21
+    },
+    {
+      "text": "screenshot?",
+      "start": 10.235,
+      "end": 10.91
+    }
+  ]
+}

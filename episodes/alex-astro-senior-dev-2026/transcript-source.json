@@ -1,0 +1,205 @@
+{
+  "sources": [
+    "public/episodes/alex-astro-senior-dev-2026/source-alex-opening-take-2.mp3",
+    "public/episodes/alex-astro-senior-dev-2026/source-alex-ending-take-2.mp3",
+    "public/episodes/alex-astro-senior-dev-2026/source-alex-backup-take-2.mp3"
+  ],
+  "sha256": "c73fa5d98c1dea007f9b8aadc1dcf2b3f2aaffbc40a2e58c8846a435e0b690f9",
+  "words": [
+    {
+      "text": "I'm",
+      "start": 0.089667,
+      "end": 0.266667
+    },
+    {
+      "text": "a",
+      "start": 0.266667,
+      "end": 0.406667
+    },
+    {
+      "text": "senior",
+      "start": 0.406667,
+      "end": 0.606667
+    },
+    {
+      "text": "developer.",
+      "start": 0.606667,
+      "end": 1.106667
+    },
+    {
+      "text": "This",
+      "start": 1.728667,
+      "end": 1.836667
+    },
+    {
+      "text": "is",
+      "start": 1.876667,
+      "end": 1.976667
+    },
+    {
+      "text": "my",
+      "start": 1.976667,
+      "end": 2.156667
+    },
+    {
+      "text": "whole",
+      "start": 2.156667,
+      "end": 2.476667
+    },
+    {
+      "text": "job.",
+      "start": 2.476667,
+      "end": 2.926667
+    },
+    {
+      "text": "Approve.",
+      "start": 3.215333,
+      "end": 3.693333
+    },
+    {
+      "text": "Approve.",
+      "start": 4.389,
+      "end": 4.89
+    },
+    {
+      "text": "Approve.",
+      "start": 5.751667,
+      "end": 6.251667
+    },
+    {
+      "text": "I",
+      "start": 7.051667,
+      "end": 7.274667
+    },
+    {
+      "text": "haven't",
+      "start": 7.274667,
+      "end": 7.634667
+    },
+    {
+      "text": "read",
+      "start": 7.634667,
+      "end": 7.734667
+    },
+    {
+      "text": "a",
+      "start": 7.734667,
+      "end": 7.914667
+    },
+    {
+      "text": "diff",
+      "start": 7.974667,
+      "end": 8.094667
+    },
+    {
+      "text": "since",
+      "start": 8.094667,
+      "end": 8.414667
+    },
+    {
+      "text": "March.",
+      "start": 8.414667,
+      "end": 9.104667
+    },
+    {
+      "text": "…Wait.",
+      "start": 10.653667,
+      "end": 10.901667
+    },
+    {
+      "text": "We",
+      "start": 12.225333,
+      "end": 12.431333
+    },
+    {
+      "text": "have",
+      "start": 12.431333,
+      "end": 12.631333
+    },
+    {
+      "text": "a",
+      "start": 12.631333,
+      "end": 12.771333
+    },
+    {
+      "text": "backup,",
+      "start": 12.899333,
+      "end": 13.311333
+    },
+    {
+      "text": "right?",
+      "start": 13.463333,
+      "end": 14.064333
+    },
+    {
+      "text": "…I'd",
+      "start": 15.376333,
+      "end": 15.728333
+    },
+    {
+      "text": "like",
+      "start": 15.728333,
+      "end": 15.828333
+    },
+    {
+      "text": "to",
+      "start": 15.828333,
+      "end": 15.968333
+    },
+    {
+      "text": "go",
+      "start": 15.988333,
+      "end": 16.108333
+    },
+    {
+      "text": "home.",
+      "start": 16.108333,
+      "end": 16.533333
+    },
+    {
+      "text": "Be",
+      "start": 18.169333,
+      "end": 18.353333
+    },
+    {
+      "text": "honest.",
+      "start": 18.353333,
+      "end": 18.797333
+    },
+    {
+      "text": "When",
+      "start": 18.925333,
+      "end": 19.033333
+    },
+    {
+      "text": "did",
+      "start": 19.033333,
+      "end": 19.193333
+    },
+    {
+      "text": "YOU",
+      "start": 19.193333,
+      "end": 19.493333
+    },
+    {
+      "text": "last",
+      "start": 19.493333,
+      "end": 19.793333
+    },
+    {
+      "text": "read",
+      "start": 19.793333,
+      "end": 20.033333
+    },
+    {
+      "text": "the",
+      "start": 20.033333,
+      "end": 20.193333
+    },
+    {
+      "text": "diff?",
+      "start": 20.193333,
+      "end": 20.538333
+    }
+  ]
+}

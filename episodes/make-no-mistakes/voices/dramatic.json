@@ -1,0 +1,73 @@
+{
+  "source": "public/episodes/make-no-mistakes/voices/dramatic-take1.wav",
+  "sha256": "66d5ddc78f0495c9f433483f96d93097634478d557ad6521655fa1014d5b3898",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "IT'S NOT BEING DRAMATIC IT JUST HASN'T THOUGHT OF THE NEXT WORD YET",
+  "words": [
+    {
+      "text": "It's",
+      "start": 1.8825,
+      "end": 2.0225
+    },
+    {
+      "text": "not",
+      "start": 2.1025,
+      "end": 2.2625
+    },
+    {
+      "text": "being",
+      "start": 2.3425,
+      "end": 2.5625
+    },
+    {
+      "text": "dramatic.",
+      "start": 2.6225,
+      "end": 3.1225
+    },
+    {
+      "text": "It",
+      "start": 3.4025,
+      "end": 3.4425
+    },
+    {
+      "text": "just",
+      "start": 3.5025,
+      "end": 3.6425
+    },
+    {
+      "text": "hasn't",
+      "start": 3.6625,
+      "end": 3.9025
+    },
+    {
+      "text": "thought",
+      "start": 3.9425,
+      "end": 4.1625
+    },
+    {
+      "text": "of",
+      "start": 4.2025,
+      "end": 4.2425
+    },
+    {
+      "text": "the",
+      "start": 4.2825,
+      "end": 4.3425
+    },
+    {
+      "text": "next",
+      "start": 4.4025,
+      "end": 4.5825
+    },
+    {
+      "text": "word",
+      "start": 4.6625,
+      "end": 4.8425
+    },
+    {
+      "text": "yet.",
+      "start": 4.9225,
+      "end": 5.1425
+    }
+  ]
+}

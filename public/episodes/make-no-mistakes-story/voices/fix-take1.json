@@ -1,0 +1,27 @@
+{
+  "provider": "OpenAI",
+  "model": "gpt-live-1",
+  "voiceId": "voice_6afdd1643fa881918f7de7ec65518be3",
+  "voice": "Astra Spark",
+  "sessionId": "live_u0_EluMTp3oNAg7TE8N2E4i8A4VyNIb0UVj",
+  "modelReturned": "gpt-live-1",
+  "returnedVoice": {
+    "id": "voice_6afdd1643fa881918f7de7ec65518be3"
+  },
+  "input": "OpenAI's GPT-5 launch post says that can route you to a thinking model.",
+  "direction": "Read GPT five clearly. Give that a little emphasis, then a confident but understated finish.",
+  "instructions": "Perform a line for a friendly vertical tech explainer. You are Astra Spark, the same young adult American anime narrator throughout this short. Her clear, light, warm bell-like soprano stays conversational, composed and close. Speak in flowing phrases at a natural, unhurried storytelling pace with clear sentence endings, about 170 words per minute. Technical explanations are calm and precise. Dry asides are sotto voce. Leave natural breathing room and articulate whole words. Speak only the supplied line, word for word, once. Read GPT five clearly. Give that a little emphasis, then a confident but understated finish.",
+  "transcript": "OpenAI's GPT five launch post says that can route you to a thinking model.",
+  "createdAt": "2026-11-19T11:13:09.086Z",
+  "secondsCaptured": 8.2,
+  "usage": {
+    "seconds": 7
+  },
+  "events": {
+    "session.started": 1,
+    "session.output_audio.delta": 82,
+    "session.instructions.appended": 1,
+    "session.output_transcript.delta": 13,
+    "session.closed": 1
+  }
+}

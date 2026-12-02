@@ -1,0 +1,16 @@
+{
+  "provider": "OpenAI API",
+  "endpoint": "/v1/audio/speech",
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "marin",
+  "input": "Same layout as a room you forgot. Familiar, plus no memory, equals déjà vu.",
+  "instructions": "Dry, clever witch explaining briskly and clearly, like revealing a neat trick. Brisk pace with no long pauses. Light emphasis on 'layout', 'familiar', 'no memory' and 'déjà vu'. Pronounce déjà vu the French way: day-zhah voo.",
+  "response_format": "wav",
+  "speed": 1,
+  "createdAt": "2026-11-11T11:12:26.451Z",
+  "requestId": "req_6dda2651f3534c8682d9c29512db59fb",
+  "sourceFile": "public/episodes/deja-vu/lines/06-witch-take-1.wav",
+  "automaticRetries": 0,
+  "disclosure": "Narration generated with OpenAI's marin AI voice.",
+  "documentation": "https://developers.openai.com/api/docs/guides/text-to-speech"
+}

@@ -1,0 +1,19 @@
+{
+  "nativeAnimation": true,
+  "endpoint": "/v1/images/edits",
+  "request": {
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Animate the attached keyframe as ONE finite character action in exactly 12 coherent frames. Keep the camera/background perfectly registered and the exact same Miko identity, anatomy, hair, blue clothing, red scarf and controlled illustrated pixel-art texture. No cuts, text, labels, camera moves, flashes, loops, floating feet, duplicated hands, new objects or outfit changes. Miko shifts his weight and takes two small grounded steps LEFT into the visible side lane. His torso and gaze follow the turn; the scarf follows subtly. He remains fully in frame and his feet follow the cobbled street plane. End pausing just inside the left lane. This is only the start of an unfamiliar route; no lost reaction or map appears.\n",
+    "output_format": "gif",
+    "frame_count": 12,
+    "frame_duration_ms": 170,
+    "size": "512x912",
+    "quality": "medium",
+    "n": 1,
+    "background": "opaque"
+  },
+  "reference": "output/imagegen/where-did-my-year-go-v1/route-choice.png",
+  "referenceSHA256": "a4628af7034858c5cb325f4a4429c77fed3dbd750da77ec855bb2d735a479215",
+  "startedAt": "2026-11-12T17:01:43.623Z",
+  "automaticRetries": 0
+}

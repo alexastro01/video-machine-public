@@ -1,0 +1,28 @@
+{
+  "provider": "OpenAI",
+  "model": "gpt-live-1",
+  "voiceId": "voice_6afdd1643fa881918f7de7ec65518be3",
+  "voice": "Astra Spark",
+  "sessionId": "live_u2_EltThp3oMUbpJQxc9TElqJH7M9mztMiO",
+  "modelReturned": "gpt-live-1",
+  "returnedVoice": {
+    "id": "voice_6afdd1643fa881918f7de7ec65518be3"
+  },
+  "input": "In a whole year, that database had only one top-level emergency: when image generation launched, over 100 million people signed up in a week, and writes jumped more than ten times.",
+  "direction": "Steady gravity. Say top-level emergency and a hundred million very clearly. Underplay the big number.",
+  "instructions": "Perform a line for a friendly vertical tech explainer. You are Astra Spark, the same young adult American anime narrator throughout this short. Her clear, light, warm bell-like soprano stays conversational, composed and close. Speak in flowing phrases at a brisk documentary pace, around 215 to 225 words per minute. Technical explanations are calm and precise. Dry asides are sotto voce. Keep pauses short, articulate whole words. Speak only the supplied line, word for word, once. Steady gravity. Say top-level emergency and a hundred million very clearly. Underplay the big number.",
+  "transcript": " In a whole year, that database had only one top-level emergency: when image generation launched, over a hundred million people signed up in a week, and writes jumped more than ten times.",
+  "createdAt": "2026-11-19T10:16:40.207Z",
+  "secondsCaptured": 15.3,
+  "usage": {
+    "seconds": 15
+  },
+  "events": {
+    "session.started": 1,
+    "session.output_audio.delta": 153,
+    "session.output_transcript.delta": 30,
+    "session.instructions.appended": 1,
+    "session.usage.updated": 1,
+    "session.closed": 1
+  }
+}

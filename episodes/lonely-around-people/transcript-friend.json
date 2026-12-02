@@ -1,0 +1,53 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 2.9600000381469727,
+  "text": "Same. I only came for the snacks.",
+  "words": [
+    {
+      "word": "Same",
+      "start": 0,
+      "end": 0.8199999928474426
+    },
+    {
+      "word": "I",
+      "start": 1.0199999809265137,
+      "end": 1.4600000381469727
+    },
+    {
+      "word": "only",
+      "start": 1.4600000381469727,
+      "end": 1.7000000476837158
+    },
+    {
+      "word": "came",
+      "start": 1.7000000476837158,
+      "end": 1.8799999952316284
+    },
+    {
+      "word": "for",
+      "start": 1.8799999952316284,
+      "end": 2.0399999618530273
+    },
+    {
+      "word": "the",
+      "start": 2.0399999618530273,
+      "end": 2.259999990463257
+    },
+    {
+      "word": "snacks",
+      "start": 2.259999990463257,
+      "end": 2.619999885559082
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 3
+  },
+  "sourceFile": "public/episodes/lonely-around-people/source-friend-take-1.mp3",
+  "sourceSha256": "b628eb4a7af1ebb61e795e620590de8f80f0886038761e04a8e0a64866f9de2a",
+  "model": "whisper-1",
+  "requestId": "req_bacd9c2632674423ac7d3e01af16ea70",
+  "createdAt": "2026-11-14T22:07:12.782Z",
+  "automaticRetries": 0
+}

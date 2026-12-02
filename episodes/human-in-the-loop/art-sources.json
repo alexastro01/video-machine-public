@@ -1,0 +1,52 @@
+{
+  "background": {
+    "file": "output/imagegen/human-in-the-loop/lava-v2/charcoal-lava-loop.gif",
+    "sha256": "6093b9f7332716ccd7efc44b8e9e22090c70c78a0de4a714a319c78fa70d79c9",
+    "nativeSource": "output/imagegen/human-in-the-loop/lava-v2/native-wax.gif",
+    "nativeSourceSha256": "58791d65fb14146b701986907ff90d2a92dd6db7d6ea2e69955a7a73a856f894",
+    "nativeRequest": "output/imagegen/human-in-the-loop/lava-v2/native-wax.request.json",
+    "nativeProvenance": "output/imagegen/human-in-the-loop/lava-v2/native-wax.provenance.json",
+    "model": "gpt-image-2.6-sunburst",
+    "requestId": "req_d7a2275354604e789969063b2c501a4e",
+    "sourceSize": "432x768",
+    "nativePoses": 12,
+    "nativeFrameMs": 2000,
+    "renderFile": "public/episodes/human-in-the-loop/art/charcoal-lava-v2.mp4",
+    "renderFileSha256": "946f6883c5f5868b0dfc99f1c49ff8ef152052de4ba93a2622b437d38f3cea88",
+    "renderFps": 60,
+    "gifFps": 25,
+    "cycleSeconds": 48,
+    "recipe": "scripts/human-loop-background.py",
+    "settings": "episodes/human-in-the-loop/background-v2.json",
+    "treatment": "Extract the generated wax silhouettes. Interpolate their signed distances with a cubic spline, then ease through the ascent and return over 48 seconds. Feather the edges and grade the wax and background in neutral charcoal."
+  },
+  "desk": {
+    "file": "output/imagegen/human-in-the-loop/alex-click.gif",
+    "request": "output/imagegen/human-in-the-loop/alex-click.request.json",
+    "provenance": "output/imagegen/human-in-the-loop/alex-click.provenance.json",
+    "model": "gpt-image-2.6-sunburst",
+    "requestId": "req_f41ab0331d114e7f8d12711fa58f2adf",
+    "sha256": "80967c67f27fc3da690c4e590dd0cafce20ae1180ff22304ef4618b73728f1b2",
+    "size": "640x640",
+    "frames": 8,
+    "frameMs": 100,
+    "renderFrames": "public/episodes/human-in-the-loop/art/alex-click-0.png through alex-click-7.png",
+    "treatment": "Remove the green matte, reduce green edge spill and register both rows on the same foot line. Each press uses the original contact drawings at the edit’s click times."
+  },
+  "cast": "episodes/ai-review-loop/assets/actors.json",
+  "avatars": "Face crops of the returning Alex coffee and Opus proud cutouts.",
+  "callback": {
+    "source": "renders/ai-review-loop/ai-review-loop-v5.mp4",
+    "seconds": 19.04,
+    "crop": {
+      "x": 80,
+      "y": 139,
+      "width": 916,
+      "height": 544
+    },
+    "file": "public/episodes/human-in-the-loop/art/review-loop-diff.png",
+    "treatment": "Map the paper and ink to dark-mode colors and show the Original, Final and 0 changes portion of the frame."
+  },
+  "sfx": "episodes/full-stack-subscriber/assets/sfx-ledger.json",
+  "font": "public/episodes/ai-review-loop/fonts/InterVariable.woff2"
+}

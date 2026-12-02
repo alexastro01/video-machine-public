@@ -1,0 +1,233 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 19.280000686645508,
+  "text": "Three coffees. Still zero words? Change finish the project to open the file. Write one bad sentence. In experiments, people delay tasks less when they thought about them concretely. Now pick one action you can do. There! You started! The coffee was optional.",
+  "words": [
+    {
+      "word": "Three",
+      "start": 0,
+      "end": 0.47999998927116394
+    },
+    {
+      "word": "coffees",
+      "start": 0.47999998927116394,
+      "end": 1.159999966621399
+    },
+    {
+      "word": "Still",
+      "start": 1.7599999904632568,
+      "end": 1.9800000190734863
+    },
+    {
+      "word": "zero",
+      "start": 1.9800000190734863,
+      "end": 2.2799999713897705
+    },
+    {
+      "word": "words",
+      "start": 2.2799999713897705,
+      "end": 2.759999990463257
+    },
+    {
+      "word": "Change",
+      "start": 3.380000114440918,
+      "end": 3.799999952316284
+    },
+    {
+      "word": "finish",
+      "start": 3.799999952316284,
+      "end": 4.28000020980835
+    },
+    {
+      "word": "the",
+      "start": 4.28000020980835,
+      "end": 4.539999961853027
+    },
+    {
+      "word": "project",
+      "start": 4.539999961853027,
+      "end": 5.019999980926514
+    },
+    {
+      "word": "to",
+      "start": 5.019999980926514,
+      "end": 5.539999961853027
+    },
+    {
+      "word": "open",
+      "start": 5.539999961853027,
+      "end": 5.980000019073486
+    },
+    {
+      "word": "the",
+      "start": 5.980000019073486,
+      "end": 6.599999904632568
+    },
+    {
+      "word": "file",
+      "start": 6.599999904632568,
+      "end": 6.599999904632568
+    },
+    {
+      "word": "Write",
+      "start": 7.199999809265137,
+      "end": 7.239999771118164
+    },
+    {
+      "word": "one",
+      "start": 7.239999771118164,
+      "end": 7.71999979019165
+    },
+    {
+      "word": "bad",
+      "start": 7.71999979019165,
+      "end": 8.079999923706055
+    },
+    {
+      "word": "sentence",
+      "start": 8.079999923706055,
+      "end": 8.520000457763672
+    },
+    {
+      "word": "In",
+      "start": 9.119999885559082,
+      "end": 9.119999885559082
+    },
+    {
+      "word": "experiments",
+      "start": 9.119999885559082,
+      "end": 9.800000190734863
+    },
+    {
+      "word": "people",
+      "start": 10.199999809265137,
+      "end": 10.34000015258789
+    },
+    {
+      "word": "delay",
+      "start": 10.34000015258789,
+      "end": 10.739999771118164
+    },
+    {
+      "word": "tasks",
+      "start": 10.739999771118164,
+      "end": 11.180000305175781
+    },
+    {
+      "word": "less",
+      "start": 11.180000305175781,
+      "end": 11.600000381469727
+    },
+    {
+      "word": "when",
+      "start": 11.600000381469727,
+      "end": 11.84000015258789
+    },
+    {
+      "word": "they",
+      "start": 11.84000015258789,
+      "end": 12.0600004196167
+    },
+    {
+      "word": "thought",
+      "start": 12.0600004196167,
+      "end": 12.260000228881836
+    },
+    {
+      "word": "about",
+      "start": 12.260000228881836,
+      "end": 12.539999961853027
+    },
+    {
+      "word": "them",
+      "start": 12.539999961853027,
+      "end": 12.760000228881836
+    },
+    {
+      "word": "concretely",
+      "start": 12.760000228881836,
+      "end": 13.380000114440918
+    },
+    {
+      "word": "Now",
+      "start": 13.640000343322754,
+      "end": 14.0600004196167
+    },
+    {
+      "word": "pick",
+      "start": 14.0600004196167,
+      "end": 14.279999732971191
+    },
+    {
+      "word": "one",
+      "start": 14.279999732971191,
+      "end": 14.739999771118164
+    },
+    {
+      "word": "action",
+      "start": 14.739999771118164,
+      "end": 15.079999923706055
+    },
+    {
+      "word": "you",
+      "start": 15.079999923706055,
+      "end": 15.319999694824219
+    },
+    {
+      "word": "can",
+      "start": 15.319999694824219,
+      "end": 15.520000457763672
+    },
+    {
+      "word": "do",
+      "start": 15.520000457763672,
+      "end": 15.800000190734863
+    },
+    {
+      "word": "There",
+      "start": 16.15999984741211,
+      "end": 16.559999465942383
+    },
+    {
+      "word": "You",
+      "start": 16.739999771118164,
+      "end": 17.040000915527344
+    },
+    {
+      "word": "started",
+      "start": 17.040000915527344,
+      "end": 17.3799991607666
+    },
+    {
+      "word": "The",
+      "start": 17.81999969482422,
+      "end": 18.219999313354492
+    },
+    {
+      "word": "coffee",
+      "start": 18.219999313354492,
+      "end": 18.34000015258789
+    },
+    {
+      "word": "was",
+      "start": 18.34000015258789,
+      "end": 18.68000030517578
+    },
+    {
+      "word": "optional",
+      "start": 18.68000030517578,
+      "end": 19
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 20
+  },
+  "sourceFile": "public/episodes/start-the-task/source-narrator-v3-take-1.mp3",
+  "sourceSha256": "6d5a2a875864d8f1698128503456e12199f3a00d87c7750f5b231a05e93104bd",
+  "model": "whisper-1",
+  "requestId": "req_bd39377dcc9244dda8857fa428ea28e5",
+  "createdAt": "2026-11-15T21:00:36.872Z",
+  "automaticRetries": 0
+}

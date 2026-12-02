@@ -1,0 +1,57 @@
+[
+  {
+    "id": "pop",
+    "start": 0,
+    "duration": 0.12
+  },
+  {
+    "id": "tap",
+    "start": 2.333333333333333,
+    "duration": 0.08
+  },
+  {
+    "id": "swipe",
+    "start": 5.75,
+    "duration": 0.22
+  },
+  {
+    "id": "swipe",
+    "start": 7.6,
+    "duration": 0.22
+  },
+  {
+    "id": "swipe",
+    "start": 11.3,
+    "duration": 0.22
+  },
+  {
+    "id": "swipe",
+    "start": 18.366666666666667,
+    "duration": 0.22
+  },
+  {
+    "id": "swipe",
+    "start": 24.06666666666667,
+    "duration": 0.22
+  },
+  {
+    "id": "tap",
+    "start": 9.404806666666667,
+    "duration": 0.09
+  },
+  {
+    "id": "pop",
+    "start": 14.814829666666666,
+    "duration": 0.12
+  },
+  {
+    "id": "tap",
+    "start": 21.53129366666667,
+    "duration": 0.09
+  },
+  {
+    "id": "pop",
+    "start": 26.480839666666668,
+    "duration": 0.12
+  }
+]

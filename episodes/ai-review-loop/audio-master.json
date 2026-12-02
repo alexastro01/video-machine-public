@@ -1,0 +1,36 @@
+{
+  "premixMeasurement": {
+    "input_i": "-17.57",
+    "input_tp": "-4.08",
+    "input_lra": "1.80",
+    "input_thresh": "-28.06",
+    "output_i": "-17.08",
+    "output_tp": "-3.50",
+    "output_lra": "1.60",
+    "output_thresh": "-27.52",
+    "normalization_type": "dynamic",
+    "target_offset": "0.08"
+  },
+  "mixGainDb": 0.5700000000000003,
+  "rawNarrationHeadroomGain": 0.5289920823342008,
+  "maximumLinearWaveformError": 3.0516730208027254e-05,
+  "quantizationTolerance": 3.0617578125e-05,
+  "master": "public/episodes/ai-review-loop/mix.wav",
+  "constantMusicGain": true,
+  "speechSpeedByLine": {
+    "hook": 1,
+    "opus_first": 1.12,
+    "gemini_request": 1.12,
+    "gemini_first": 1.12,
+    "astra_request": 1.12,
+    "astra_first": 1.12,
+    "again": 1.12,
+    "simplify": 1.12,
+    "rebuild": 1.12,
+    "restart": 1.12,
+    "compare": 1,
+    "hours": 1,
+    "cleaner": 1
+  },
+  "sha256": "d8e4ca7587586ce0f8be7c5d6f29c75dd8db43566879c3c063c43d10ac2201fe"
+}

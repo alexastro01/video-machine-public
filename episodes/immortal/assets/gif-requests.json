@@ -1,0 +1,100 @@
+[
+  {
+    "id": "norbert-talk",
+    "pose": "norbert-modern-talk",
+    "reference": "norbert-modern-talk-reference.png",
+    "motion": "He speaks one short hopeful excuse: a few distinct natural mouth openings, a small raised eyebrow, then a hopeful closed-mouth smile. His open hand makes one small questioning gesture and settles. Feet and torso stay planted, no bobbing or repeated waves. Finish the action once.",
+    "output": "output/imagegen/immortal-sample-v1/norbert-talk/norbert-talk.gif"
+  },
+  {
+    "id": "officer-talk",
+    "pose": "officer-talk",
+    "reference": "officer-talk-reference.png",
+    "motion": "The officer gives a short dry professional answer. Her mouth moves naturally, one eyebrow lifts briefly, and the indicated hand settles. Her cap and hair do not change. Feet and torso remain steady. One finite speaking action then a closed-mouth hold, no repeated gestures.",
+    "output": "output/imagegen/immortal-sample-v1/officer-talk/officer-talk.gif"
+  },
+  {
+    "id": "norbert-harvest",
+    "pose": "norbert-476-harvest",
+    "reference": "norbert-476-harvest-reference.png",
+    "motion": "One purposeful harvest action: his hands grip the leaves of one small purple-and-ivory turnip below his knees, he braces once, pulls upward, the turnip comes free, and he settles holding the harvested root. Keep his feet planted and pelvis steady. No rhythmic up-and-down bouncing. Draw the recognisable turnip and a few loose dirt crumbs, but no ground or other scenery.",
+    "output": "output/imagegen/immortal-sample-v1/norbert-harvest/norbert-harvest.gif"
+  },
+  {
+    "id": "marcus-basket",
+    "pose": "marcus-basket",
+    "reference": "marcus-basket-reference.png",
+    "motion": "He holds one believable wicker basket at waist height with both hands. One purple-and-white turnip drops a short distance into it; he absorbs its weight with a small forearm movement, looks up toward a messenger on his right and reacts with raised eyebrows and a short speaking mouth. Torso and feet planted. One action, then settle. No repeated bouncing.",
+    "output": "output/imagegen/immortal-sample-v1/marcus-basket/marcus-basket.gif"
+  },
+  {
+    "id": "norbert-run",
+    "pose": "norbert-476-run",
+    "reference": "norbert-run-padded-reference.png",
+    "frameMs": 100,
+    "playback": "A short run cycle used only while travelling toward the door, then stop.",
+    "motion": "A clean running cycle in place toward the right. Coordinated feet and opposite arms, slight forward lean, anxious eyes, the red scarf follows the running motion. Keep his head size and facial identity fixed. No travelling within the image and no camera move. End in a pose that joins the first running pose so this can be used for a brief continuous run.",
+    "output": "output/imagegen/immortal-sample-v1/norbert-run-v2/norbert-run.gif",
+    "rejectedSource": "output/imagegen/immortal-sample-v1/norbert-run/norbert-run.gif",
+    "reason": "Original frame 9 clips the moving silhouette."
+  },
+  {
+    "id": "witch-contract",
+    "pose": "witch-present",
+    "reference": "witch-present-reference.png",
+    "motion": "The familiar witch offers one rolled parchment scroll forward from her waist, begins speaking with a playful knowing face, opens her empty hand in explanation and settles. Keep the parchment roll shape stable and hands in natural contact with it. One gesture, not repeated, feet steady. Do not draw a table or readable writing.",
+    "output": "output/imagegen/immortal-sample-v1/witch-contract/witch-contract.gif"
+  },
+  {
+    "id": "norbert-sign",
+    "pose": "norbert-476-seated",
+    "reference": "norbert-476-seated-reference.png",
+    "motion": "Seated upright on an invisible chair, he brings a small quill pen to the height of an invisible table in front of his waist, makes one brief confident signature with his writing hand, lifts the quill and looks up with a pleased smile. Keep the torso and feet steady and writing wrist at the same table height. No bouncing, no loop, no table, paper or scenery drawn.",
+    "output": "output/imagegen/immortal-sample-v1/norbert-sign/norbert-sign.gif"
+  },
+  {
+    "id": "rock-handoff-pair",
+    "reference": "rock-handoff-pair-reference.png",
+    "worldHeight": 3.15,
+    "size": "1024x576",
+    "motion": "Preserve BOTH exact characters and outfits: the witch on the left and the red-scarf late-antique traveller on the right. One clear rock handoff. The witch initially holds one small ordinary featureless grey stone, extends her hand toward his waiting palm, places it into his hand, releases her fingers and withdraws her hand. He looks down at the stone, surprised, and she gives a small knowing smile. Their hands make visible physical contact with the same stone. Their feet stay planted and body sizes remain stable. The stone has no face, eyes, mouth or glow. One finite action followed by a settled hold. No other objects, ground, shadows, text or background scenery.",
+    "output": "output/imagegen/immortal-sample-v1/rock-handoff-pair/rock-handoff-pair.gif"
+  },
+  {
+    "id": "hut-camera-arc",
+    "background": true,
+    "reference": "witch-hut-empty-v2.png",
+    "size": "1024x576",
+    "worldHeight": 6.8,
+    "motion": null,
+    "output": "output/imagegen/immortal-sample-v1/hut-camera-empty-v2/hut-camera-arc.gif",
+    "rejectedSource": "output/imagegen/immortal-sample-v1/hut-camera-arc/hut-camera-arc.gif",
+    "reason": "Old table baked into the background doubled the native table."
+  },
+  {
+    "id": "healing-closeup",
+    "background": true,
+    "reference": "healing-hand-closeup-v1.png",
+    "worldHeight": 6.8,
+    "size": "1024x576",
+    "output": "output/imagegen/immortal-sample-v1/healing-closeup/healing-closeup.gif"
+  },
+  {
+    "id": "witch-empty-talk",
+    "pose": "witch-present",
+    "reference": "witch-present-reference.png",
+    "motion": "One finite empty-handed speaking gesture, for the question after the scroll is opened.",
+    "frameMs": 300,
+    "output": "output/imagegen/immortal-sample-v1/witch-empty-talk/witch-empty-talk.gif"
+  },
+  {
+    "id": "signing-scene",
+    "background": true,
+    "reference": "signing-scene-contact-v1.png",
+    "worldHeight": 6.8,
+    "frameMs": 400,
+    "size": "1280x720",
+    "motion": "First five frames write once with nib contact; final three lift the same paper to read.",
+    "output": "output/imagegen/immortal-sample-v1/signing-scene/signing-scene.gif"
+  }
+]

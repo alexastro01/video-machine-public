@@ -1,0 +1,50 @@
+[
+  {
+    "take": 1,
+    "id": "RdPLSR7Gdi6egddmaz4s",
+    "duration": 16.32,
+    "price": {
+      "credits": 320.9679,
+      "price_cents": 5.83578,
+      "cost_fiat_currency": "usd"
+    },
+    "file": "public/episodes/ai-typo/source-ai-young-take-1.mp3",
+    "sha256": "5f761771fcda3287f965135d6caf3a996ae0d22fcf7e32056c612d4b182c4d58"
+  },
+  {
+    "take": 2,
+    "id": "yolvrylKGhJ9bXeil7Ie",
+    "duration": 16.32,
+    "price": {
+      "credits": 320.9679,
+      "price_cents": 5.83578,
+      "cost_fiat_currency": "usd"
+    },
+    "file": "public/episodes/ai-typo/source-ai-young-take-2.mp3",
+    "sha256": "ba7df4a765ddff23302b47d551456c4e4eee79b38b44ff384e3be37850180cb1"
+  },
+  {
+    "take": 3,
+    "id": "OtZUblTL10rt34GRdvj3",
+    "duration": 16.64,
+    "price": {
+      "credits": 320.9679,
+      "price_cents": 5.83578,
+      "cost_fiat_currency": "usd"
+    },
+    "file": "public/episodes/ai-typo/source-ai-young-take-3.mp3",
+    "sha256": "543bc9179c91a71f88bd29aee89bfaf909e788fb9e7c644a06b8dd584bf4d499"
+  },
+  {
+    "take": 4,
+    "id": "ePzx3MUSiVt6jNuOfYSQ",
+    "duration": 16.72,
+    "price": {
+      "credits": 320.9679,
+      "price_cents": 5.83578,
+      "cost_fiat_currency": "usd"
+    },
+    "file": "public/episodes/ai-typo/source-ai-young-take-4.mp3",
+    "sha256": "7345320c1c204bf0556717e1fd058c5c456ed35582b0397b415c6622cbeea591"
+  }
+]

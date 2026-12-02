@@ -1,0 +1,36 @@
+{
+  "revision": 2,
+  "brandAliases": {
+    "wiki": "wikipedia",
+    "car": "uber",
+    "map": "maps",
+    "video": "youtube",
+    "music": "tiktok",
+    "phone": "apple",
+    "chat": "chatgpt"
+  },
+  "ride-phone": {
+    "button": "Request ride",
+    "logo": "uber-wordmark"
+  },
+  "fare": {
+    "button": "Upfront fare",
+    "logo": "uber-wordmark"
+  },
+  "uploads": {
+    "quantity": "500+",
+    "unit": "hours every minute"
+  },
+  "fact-check": {
+    "equation": "6 × 7 =",
+    "wrongAnswer": "43",
+    "crossAt": 1.25
+  },
+  "wiki-check": {
+    "checkedEquation": "6 × 7 = 42",
+    "revealAt": 0.4
+  },
+  "dailyLogoVariants": {
+    "wiki": "black"
+  }
+}

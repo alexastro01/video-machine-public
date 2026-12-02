@@ -1,0 +1,78 @@
+{
+  "script": "All I do is work… I feel like time is passing by too fast.",
+  "independentText": "All I do is work. I feel like time is passing by too fast.",
+  "independentMatchesScript": true,
+  "words": [
+    {
+      "text": "All",
+      "start": 0.26,
+      "end": 0.42
+    },
+    {
+      "text": "I",
+      "start": 0.42,
+      "end": 0.62
+    },
+    {
+      "text": "do",
+      "start": 0.62,
+      "end": 0.86
+    },
+    {
+      "text": "is",
+      "start": 0.86,
+      "end": 1.06
+    },
+    {
+      "text": "work…",
+      "start": 1.06,
+      "end": 2.38
+    },
+    {
+      "text": "I",
+      "start": 2.38,
+      "end": 2.56
+    },
+    {
+      "text": "feel",
+      "start": 2.7,
+      "end": 2.8
+    },
+    {
+      "text": "like",
+      "start": 2.8,
+      "end": 3.0
+    },
+    {
+      "text": "time",
+      "start": 3.06,
+      "end": 3.3
+    },
+    {
+      "text": "is",
+      "start": 3.3,
+      "end": 3.52
+    },
+    {
+      "text": "passing",
+      "start": 3.52,
+      "end": 3.86
+    },
+    {
+      "text": "by",
+      "start": 3.86,
+      "end": 4.16
+    },
+    {
+      "text": "too",
+      "start": 4.16,
+      "end": 4.38
+    },
+    {
+      "text": "fast.",
+      "start": 4.38,
+      "end": 4.82
+    }
+  ],
+  "alignment": "Independent unprompted Whisper small.en and exact-script selected-take alignment"
+}

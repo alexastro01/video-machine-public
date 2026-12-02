@@ -1,0 +1,142 @@
+[
+  {
+    "line": "swap",
+    "source": "public/episodes/billionaire-body-swap/source-narrator-take-1.mp3",
+    "sourceStart": 0,
+    "sourceEnd": 3.240000009536743,
+    "outputStart": 0.0,
+    "outputEnd": 3.083625,
+    "playbackRate": 1.0533333333333335,
+    "trimBasis": "independent transcript word boundaries with surrounding handles"
+  },
+  {
+    "line": "cars",
+    "source": "public/episodes/billionaire-body-swap/source-narrator-take-1.mp3",
+    "sourceStart": 3.240000009536743,
+    "sourceEnd": 4.1600000858306885,
+    "outputStart": 3.1333333333333333,
+    "outputEnd": 4.016229166666666,
+    "playbackRate": 1.0533333333333335,
+    "trimBasis": "independent transcript word boundaries with surrounding handles"
+  },
+  {
+    "line": "jet",
+    "source": "public/episodes/billionaire-body-swap/source-narrator-take-1.mp3",
+    "sourceStart": 4.1600000858306885,
+    "sourceEnd": 4.860000133514404,
+    "outputStart": 4.066666666666666,
+    "outputEnd": 4.740916666666666,
+    "playbackRate": 1.0533333333333335,
+    "trimBasis": "independent transcript word boundaries with surrounding handles"
+  },
+  {
+    "line": "money",
+    "source": "public/episodes/billionaire-body-swap/source-narrator-take-1.mp3",
+    "sourceStart": 4.860000133514404,
+    "sourceEnd": 5.769999980926514,
+    "outputStart": 4.766666666666667,
+    "outputEnd": 5.632770833333334,
+    "playbackRate": 1.0533333333333335,
+    "trimBasis": "independent transcript word boundaries with surrounding handles"
+  },
+  {
+    "line": "yours",
+    "source": "public/episodes/billionaire-body-swap/source-narrator-take-1.mp3",
+    "sourceStart": 5.769999980926514,
+    "sourceEnd": 7.109999895095825,
+    "outputStart": 5.666666666666667,
+    "outputEnd": 6.941041666666667,
+    "playbackRate": 1.0533333333333335,
+    "trimBasis": "independent transcript word boundaries with surrounding handles"
+  },
+  {
+    "line": "schedule",
+    "source": "public/episodes/billionaire-body-swap/source-assistant-take-1.mp3",
+    "sourceStart": 0,
+    "sourceEnd": 2.8299999237060547,
+    "outputStart": 7.0,
+    "outputEnd": 9.83,
+    "playbackRate": 1,
+    "trimBasis": "independent transcript word boundaries with surrounding handles"
+  },
+  {
+    "line": "boss",
+    "source": "public/episodes/billionaire-body-swap/source-rich-take-1.mp3",
+    "sourceStart": 0,
+    "sourceEnd": 1.9499999284744263,
+    "outputStart": 10.066666666666666,
+    "outputEnd": 12.016666666666666,
+    "playbackRate": 1,
+    "trimBasis": "independent transcript word boundaries with surrounding handles"
+  },
+  {
+    "line": "waiting",
+    "source": "public/episodes/billionaire-body-swap/source-assistant-take-1.mp3",
+    "sourceStart": 2.8299999237060547,
+    "sourceEnd": 5.36,
+    "outputStart": 12.266666666666667,
+    "outputEnd": 14.796666666666667,
+    "playbackRate": 1,
+    "trimBasis": "independent transcript word boundaries with surrounding handles"
+  },
+  {
+    "line": "home",
+    "source": "public/episodes/billionaire-body-swap/source-narrator-take-1.mp3",
+    "sourceStart": 7.109999895095825,
+    "sourceEnd": 9.52,
+    "outputStart": 15.2,
+    "outputEnd": 17.61,
+    "playbackRate": 1,
+    "trimBasis": "independent transcript word boundaries with surrounding handles"
+  },
+  {
+    "line": "help",
+    "source": "public/episodes/billionaire-body-swap/source-mum-take-1.mp3",
+    "sourceStart": 0,
+    "sourceEnd": 1.6699999570846558,
+    "outputStart": 18.033333333333335,
+    "outputEnd": 19.703333333333333,
+    "playbackRate": 1,
+    "trimBasis": "independent transcript word boundaries with surrounding handles"
+  },
+  {
+    "line": "its-me",
+    "source": "public/episodes/billionaire-body-swap/source-rich-take-1.mp3",
+    "sourceStart": 1.9499999284744263,
+    "sourceEnd": 3.6600000858306885,
+    "outputStart": 19.933333333333334,
+    "outputEnd": 21.643333333333334,
+    "playbackRate": 1,
+    "trimBasis": "independent transcript word boundaries with surrounding handles"
+  },
+  {
+    "line": "inside",
+    "source": "public/episodes/billionaire-body-swap/source-mum-take-1.mp3",
+    "sourceStart": 1.6699999570846558,
+    "sourceEnd": 3.76,
+    "outputStart": 21.933333333333334,
+    "outputEnd": 24.023333333333333,
+    "playbackRate": 1,
+    "trimBasis": "independent transcript word boundaries with surrounding handles"
+  },
+  {
+    "line": "hand",
+    "source": "public/episodes/billionaire-body-swap/source-rich-take-1.mp3",
+    "sourceStart": 3.6600000858306885,
+    "sourceEnd": 5.6,
+    "outputStart": 24.766666666666666,
+    "outputEnd": 26.706666666666667,
+    "playbackRate": 1,
+    "trimBasis": "independent transcript word boundaries with surrounding handles"
+  },
+  {
+    "line": "pancakes",
+    "source": "public/episodes/billionaire-body-swap/source-miko-take-1.mp3",
+    "sourceStart": 0,
+    "sourceEnd": 2.4,
+    "outputStart": 27.166666666666668,
+    "outputEnd": 29.566666666666666,
+    "playbackRate": 1,
+    "trimBasis": "independent transcript word boundaries with surrounding handles"
+  }
+]

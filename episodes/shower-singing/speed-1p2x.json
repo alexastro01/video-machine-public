@@ -1,0 +1,22 @@
+{
+  "source": "renders/shower-singing/shower-singing-v3-source.mp4",
+  "sourceSha256": "4bf0be2010923a1af1dd32fd19e7cc1005f0eeb811e38f4a536a56523fa3ac65",
+  "output": "renders/shower-singing/shower-singing-v3-1p2x.mp4",
+  "outputSha256": "4ad28c815d768b76011f68717a630051c6c75819c03841dad442d0d05a98cbd8",
+  "playbackRate": 1.2,
+  "pitchPreserved": true,
+  "method": "Complete rendered picture setpts/1.2 with full-mix atempo=1.2; burned captions share the picture timebase.",
+  "sourceFrames": 1778,
+  "sourceDuration": 29.633333333333333,
+  "frames": 1482,
+  "duration": 24.7,
+  "fps": 60,
+  "framePaddingSeconds": 0.005555555555552871,
+  "captionFile": "episodes/shower-singing/captions-1p2x.json",
+  "subtitleFile": "episodes/shower-singing/captions-1p2x.srt",
+  "transcriptFile": "episodes/shower-singing/transcript-1p2x.json",
+  "captionChunks": 36,
+  "allCaptionChunksHaveOutputFrames": true,
+  "userRequested": true,
+  "userApprovedExport": false
+}

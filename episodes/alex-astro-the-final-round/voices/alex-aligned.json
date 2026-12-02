@@ -1,0 +1,88 @@
+{
+  "source": "public/episodes/alex-astro-the-final-round/source-alex-take-1.mp3",
+  "sha256": "f33dfc15db5afa10f4b5869575c37d74495005cf4b6e6c9b238ec4a4fb8f6d24",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "SHE'S RUNNING THE DEMO I'LL TAKE THE QUESTIONS IT USED TO SAY BY I ADDED NOW",
+  "words": [
+    {
+      "text": "She’s",
+      "start": 0.0625,
+      "end": 0.2625
+    },
+    {
+      "text": "running",
+      "start": 0.3225,
+      "end": 0.5025
+    },
+    {
+      "text": "the",
+      "start": 0.5625,
+      "end": 0.6225
+    },
+    {
+      "text": "demo.",
+      "start": 0.6625,
+      "end": 0.9025
+    },
+    {
+      "text": "I’ll",
+      "start": 1.3625,
+      "end": 1.5225
+    },
+    {
+      "text": "take",
+      "start": 1.5625,
+      "end": 1.6825
+    },
+    {
+      "text": "the",
+      "start": 1.7225,
+      "end": 1.7825
+    },
+    {
+      "text": "questions.",
+      "start": 1.8225,
+      "end": 2.2425
+    },
+    {
+      "text": "It",
+      "start": 2.8425,
+      "end": 2.9025
+    },
+    {
+      "text": "used",
+      "start": 3.0425,
+      "end": 3.2025
+    },
+    {
+      "text": "to",
+      "start": 3.2625,
+      "end": 3.3225
+    },
+    {
+      "text": "say",
+      "start": 3.3825,
+      "end": 3.5225
+    },
+    {
+      "text": "‘Buy.’",
+      "start": 3.7025,
+      "end": 4.0025
+    },
+    {
+      "text": "I",
+      "start": 4.6825,
+      "end": 4.7025
+    },
+    {
+      "text": "added",
+      "start": 4.8625,
+      "end": 5.0625
+    },
+    {
+      "text": "‘now.’",
+      "start": 5.3025,
+      "end": 5.5425
+    }
+  ]
+}

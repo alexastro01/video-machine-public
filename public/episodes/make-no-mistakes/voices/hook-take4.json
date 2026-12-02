@@ -1,0 +1,27 @@
+{
+  "provider": "OpenAI",
+  "model": "gpt-live-1",
+  "voiceId": "voice_6afdd1643fa881918f7de7ec65518be3",
+  "voice": "Astra Spark",
+  "sessionId": "live_u0_EltV7p3oMqNzYGIhcpBBwmRpn1Stb3mH",
+  "modelReturned": "gpt-live-1",
+  "returnedVoice": {
+    "id": "voice_6afdd1643fa881918f7de7ec65518be3"
+  },
+  "input": "Typing 'MAKE NO MISTAKES' in caps literally costs double. And it doesn't even work. But 4 other words can.",
+  "direction": "This entire hook fits into a three-second cold open. Give this special line an exceptionally quick, connected, excited but precise pace, like a rapid commercial tag in one breath. Make EVERY word audible. Read 4 as four. No gaps at the punctuation. No additions.",
+  "instructions": "Perform a line for a friendly vertical tech explainer. You are Astra Spark, the same young adult American anime narrator throughout this short. Her clear, light, warm bell-like soprano stays conversational, composed and close. Speak in flowing phrases at a brisk documentary pace, around 215 to 225 words per minute. Technical explanations are calm and precise. Dry asides are sotto voce. Keep pauses short, articulate whole words. Speak only the supplied line, word for word, once. This entire hook fits into a three-second cold open. Give this special line an exceptionally quick, connected, excited but precise pace, like a rapid commercial tag in one breath. Make EVERY word audible. Read 4 as four. No gaps at the punctuation. No additions.",
+  "transcript": "Typing 'MAKE NO MISTAKES' in caps literally costs double. And it doesn't even work. But four other words can.",
+  "createdAt": "2026-11-19T10:18:03.053Z",
+  "secondsCaptured": 10.32,
+  "usage": {
+    "seconds": 9
+  },
+  "events": {
+    "session.started": 1,
+    "session.output_audio.delta": 104,
+    "session.instructions.appended": 1,
+    "session.output_transcript.delta": 19,
+    "session.closed": 1
+  }
+}

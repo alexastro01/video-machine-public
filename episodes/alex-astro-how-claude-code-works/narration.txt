@@ -1,0 +1,19 @@
+Let's design Claude Code. At first it sounds simple. You type 'fix this bug'… and it's fixed.
+
+But the model can't see your files. It can't run anything. It only writes text.
+
+So how does it find the bug? No index. It searches like you do. Search, open the file, read.
+
+Then it asks your computer to run something. Tests fail? The error goes back. It tries again. Until it's green.
+
+But that's your machine. So before anything risky… it asks.
+
+Every session starts fresh. So you leave it a note… and it leaves itself one too.
+
+And when the chat gets too long, it summarizes itself and keeps going.
+
+So, simplified: Claude Code is a loop. Read, act, check, repeat.
+
+That's how one sentence becomes working code.
+
+Send this to the friend who thinks it's just autocomplete.

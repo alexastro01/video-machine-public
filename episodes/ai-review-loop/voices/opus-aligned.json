@@ -1,0 +1,67 @@
+{
+  "generation_id": "8PF1aeGORzTBJb1m4AC5",
+  "model_id": "eleven_scribe_v1",
+  "text": "Too complicated. I'll simplify it. Let's simplify. Much cleaner.",
+  "words": [
+    {
+      "text": "Too",
+      "type": "word",
+      "start": 0.08,
+      "end": 0.24
+    },
+    {
+      "text": "complicated.",
+      "type": "word",
+      "start": 0.32,
+      "end": 1.2
+    },
+    {
+      "text": "I'll",
+      "type": "word",
+      "start": 1.36,
+      "end": 1.52
+    },
+    {
+      "text": "simplify",
+      "type": "word",
+      "start": 1.6,
+      "end": 2.08
+    },
+    {
+      "text": "it.",
+      "type": "word",
+      "start": 2.16,
+      "end": 2.52
+    },
+    {
+      "text": "Let's",
+      "type": "word",
+      "start": 2.853,
+      "end": 2.96
+    },
+    {
+      "text": "simplify.",
+      "type": "word",
+      "start": 3.04,
+      "end": 3.88
+    },
+    {
+      "text": "Much",
+      "type": "word",
+      "start": 4.32,
+      "end": 4.56
+    },
+    {
+      "text": "cleaner.",
+      "type": "word",
+      "start": 4.64,
+      "end": 5.52
+    }
+  ],
+  "sourceTake": 1,
+  "removedNonSpokenDirectionTags": [
+    "[confident]",
+    "[upbeat]",
+    "[pleased]"
+  ]
+}

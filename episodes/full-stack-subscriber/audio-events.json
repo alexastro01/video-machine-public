@@ -1,0 +1,324 @@
+[
+  {
+    "id": "first-contact",
+    "sound": "tap",
+    "start": 0,
+    "duration": 0.15,
+    "peakGain": 0.075
+  },
+  {
+    "id": "ask_astra-switch",
+    "sound": "tap",
+    "start": 2.793166666666667,
+    "duration": 0.16,
+    "peakGain": 0.06
+  },
+  {
+    "id": "ask_gemini-switch",
+    "sound": "tap",
+    "start": 4.391333333333334,
+    "duration": 0.16,
+    "peakGain": 0.06
+  },
+  {
+    "id": "limit_opus-contact",
+    "sound": "pop",
+    "start": 1.5088958333333335,
+    "duration": 0.2,
+    "peakGain": 0.055
+  },
+  {
+    "id": "limit_astra-contact",
+    "sound": "pop",
+    "start": 3.490541666666667,
+    "duration": 0.2,
+    "peakGain": 0.055
+  },
+  {
+    "id": "limit_gemini-contact",
+    "sound": "pop",
+    "start": 5.090333333333334,
+    "duration": 0.2,
+    "peakGain": 0.055
+  },
+  {
+    "id": "clock_reply-contact",
+    "sound": "pop",
+    "start": 7.890708333333333,
+    "duration": 0.2,
+    "peakGain": 0.055
+  },
+  {
+    "id": "recognize-contact",
+    "sound": "pop",
+    "start": 12.2291875,
+    "duration": 0.2,
+    "peakGain": 0.055
+  },
+  {
+    "id": "limit_again-contact",
+    "sound": "pop",
+    "start": 20.016916666666663,
+    "duration": 0.2,
+    "peakGain": 0.055
+  },
+  {
+    "id": "broken-contact",
+    "sound": "pop",
+    "start": 29.983874999999994,
+    "duration": 0.2,
+    "peakGain": 0.055
+  },
+  {
+    "id": "clock-move",
+    "sound": "swipe",
+    "start": 5.941416666666667,
+    "duration": 0.28,
+    "peakGain": 0.04
+  },
+  {
+    "id": "trial-move",
+    "sound": "swipe",
+    "start": 10.169791666666667,
+    "duration": 0.28,
+    "peakGain": 0.04
+  },
+  {
+    "id": "upgrade-move",
+    "sound": "swipe",
+    "start": 14.182708333333332,
+    "duration": 0.28,
+    "peakGain": 0.04
+  },
+  {
+    "id": "compare-move",
+    "sound": "swipe",
+    "start": 17.750708333333332,
+    "duration": 0.28,
+    "peakGain": 0.04
+  },
+  {
+    "id": "inventory-move",
+    "sound": "swipe",
+    "start": 22.666729166666663,
+    "duration": 0.28,
+    "peakGain": 0.04
+  },
+  {
+    "id": "app_check-move",
+    "sound": "swipe",
+    "start": 28.830562499999996,
+    "duration": 0.28,
+    "peakGain": 0.04
+  },
+  {
+    "id": "cv_question-move",
+    "sound": "swipe",
+    "start": 31.296874999999996,
+    "duration": 0.28,
+    "peakGain": 0.04
+  },
+  {
+    "id": "clock-toggle",
+    "sound": "tap",
+    "start": 7.060021000000001,
+    "duration": 0.12,
+    "peakGain": 0.05
+  },
+  {
+    "id": "clock-fast-forward",
+    "sound": "clock",
+    "start": 7.120021,
+    "duration": 0.65,
+    "peakGain": 0.027
+  },
+  {
+    "id": "trial-email",
+    "sound": "typing",
+    "start": 10.349791666666667,
+    "duration": 0.8,
+    "peakGain": 0.027
+  },
+  {
+    "id": "trial-submit",
+    "sound": "tap",
+    "start": 11.379187,
+    "duration": 0.12,
+    "peakGain": 0.06
+  },
+  {
+    "id": "payment-0",
+    "sound": "cash",
+    "start": 15.162708,
+    "duration": 0.3,
+    "peakGain": 0.042
+  },
+  {
+    "id": "payment-1",
+    "sound": "cash",
+    "start": 15.342708,
+    "duration": 0.3,
+    "peakGain": 0.042
+  },
+  {
+    "id": "payment-2",
+    "sound": "cash",
+    "start": 15.522708,
+    "duration": 0.3,
+    "peakGain": 0.042
+  },
+  {
+    "id": "payment-ready",
+    "sound": "pop",
+    "start": 16.56070833333333,
+    "duration": 0.2,
+    "peakGain": 0.04
+  },
+  {
+    "id": "comparison-column-0",
+    "sound": "tap",
+    "start": 18.052708000000003,
+    "duration": 0.12,
+    "peakGain": 0.025
+  },
+  {
+    "id": "comparison-column-1",
+    "sound": "tap",
+    "start": 18.172708000000004,
+    "duration": 0.12,
+    "peakGain": 0.025
+  },
+  {
+    "id": "comparison-column-2",
+    "sound": "tap",
+    "start": 18.292708,
+    "duration": 0.12,
+    "peakGain": 0.025
+  },
+  {
+    "id": "subCount-number",
+    "sound": "pop",
+    "start": 23.343417,
+    "duration": 0.16,
+    "peakGain": 0.05
+  },
+  {
+    "id": "timerCount-number",
+    "sound": "pop",
+    "start": 24.583417,
+    "duration": 0.16,
+    "peakGain": 0.05
+  },
+  {
+    "id": "dashboardCount-number",
+    "sound": "pop",
+    "start": 25.903417,
+    "duration": 0.16,
+    "peakGain": 0.05
+  },
+  {
+    "id": "timer-card-0",
+    "sound": "tap",
+    "start": 24.583417,
+    "duration": 0.09,
+    "peakGain": 0.017
+  },
+  {
+    "id": "timer-card-1",
+    "sound": "tap",
+    "start": 24.658417,
+    "duration": 0.09,
+    "peakGain": 0.017
+  },
+  {
+    "id": "timer-card-2",
+    "sound": "tap",
+    "start": 24.733417,
+    "duration": 0.09,
+    "peakGain": 0.017
+  },
+  {
+    "id": "timer-card-3",
+    "sound": "tap",
+    "start": 24.808417000000002,
+    "duration": 0.09,
+    "peakGain": 0.017
+  },
+  {
+    "id": "timer-card-4",
+    "sound": "tap",
+    "start": 24.883417,
+    "duration": 0.09,
+    "peakGain": 0.017
+  },
+  {
+    "id": "timer-card-5",
+    "sound": "tap",
+    "start": 24.958417,
+    "duration": 0.09,
+    "peakGain": 0.017
+  },
+  {
+    "id": "dashboard-card-0",
+    "sound": "tap",
+    "start": 25.903417,
+    "duration": 0.09,
+    "peakGain": 0.017
+  },
+  {
+    "id": "dashboard-card-1",
+    "sound": "tap",
+    "start": 25.978417,
+    "duration": 0.09,
+    "peakGain": 0.017
+  },
+  {
+    "id": "dashboard-card-2",
+    "sound": "tap",
+    "start": 26.053417,
+    "duration": 0.09,
+    "peakGain": 0.017
+  },
+  {
+    "id": "dashboard-card-3",
+    "sound": "tap",
+    "start": 26.128417000000002,
+    "duration": 0.09,
+    "peakGain": 0.017
+  },
+  {
+    "id": "dashboard-card-4",
+    "sound": "tap",
+    "start": 26.203417,
+    "duration": 0.09,
+    "peakGain": 0.017
+  },
+  {
+    "id": "cv-prefix",
+    "sound": "tap",
+    "start": 33.850229,
+    "duration": 0.12,
+    "peakGain": 0.025
+  },
+  {
+    "id": "cv-developer",
+    "sound": "tap",
+    "start": 34.298229,
+    "duration": 0.12,
+    "peakGain": 0.035
+  },
+  {
+    "id": "title-morph",
+    "sound": "swipe",
+    "start": 35.165729,
+    "duration": 0.42,
+    "peakGain": 0.06
+  },
+  {
+    "id": "nod-cloth",
+    "sound": "swipe",
+    "start": 36.085729,
+    "duration": 0.1,
+    "peakGain": 0.012
+  }
+]

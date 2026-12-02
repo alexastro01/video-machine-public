@@ -1,0 +1,76 @@
+{
+  "status": "concept_pending_user_review",
+  "file": "output/imagegen/alex-astro/character-concept-v1.png",
+  "width": 1254,
+  "height": 1254,
+  "mode": "RGBA",
+  "sha256": "34a4a66192fa8df61d072f6a752ca682376aa061dc35f4798aa9c6b3455ea689",
+  "source": "Built-in image generation tool",
+  "referenceRole": "Loose hair, stubble and coffee mug reference from Alex Astro channel screenshot.",
+  "poses": [
+    "neutral",
+    "coffee",
+    "explain",
+    "facepalm"
+  ],
+  "cells": [
+    {
+      "cell": [
+        0,
+        0
+      ],
+      "alphaBoundsWithinCell": [
+        21,
+        0,
+        627,
+        613
+      ]
+    },
+    {
+      "cell": [
+        1,
+        0
+      ],
+      "alphaBoundsWithinCell": [
+        1,
+        1,
+        613,
+        618
+      ]
+    },
+    {
+      "cell": [
+        0,
+        1
+      ],
+      "alphaBoundsWithinCell": [
+        23,
+        1,
+        627,
+        615
+      ]
+    },
+    {
+      "cell": [
+        1,
+        1
+      ],
+      "alphaBoundsWithinCell": [
+        1,
+        15,
+        597,
+        613
+      ]
+    }
+  ],
+  "productionNote": "Concept sheet only. Generate selected production poses separately with larger margins and inspect outlines, hands and facial consistency before animation.",
+  "requestedResolution": [
+    2048,
+    2048
+  ],
+  "actualResolution": [
+    1254,
+    1254
+  ],
+  "visualReview": "Four complete, separated poses inspected on transparent and off-white backgrounds. Concept design only; production pose and animation review pending."
+}

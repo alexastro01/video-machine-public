@@ -1,0 +1,11 @@
+{
+  "frameTime": 21.6,
+  "bluePixelsBeyondOldClippingEdge": 352,
+  "rightmostBluePixel": 421,
+  "oldClippingEdge": 414,
+  "viewportWidthAtPair": 182,
+  "oldViewportWidth": 104,
+  "audioStreamMatchesV4": true,
+  "audioStreamSha256": "fc7a87e2e2f88317ca6b067dd21adba2e9a0205a9638ed423b462a6b195357f9",
+  "previousExportPreserved": true
+}

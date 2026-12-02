@@ -1,0 +1,109 @@
+{
+  "fps": 60,
+  "narrationSpeed": 1,
+  "voices": {
+    "alex": {
+      "take": 1,
+      "sourceFile": "public/episodes/ai-review-loop/source-alex-take-1.mp3",
+      "words": "voices/alex-aligned.json"
+    },
+    "opus": {
+      "take": 1,
+      "sourceFile": "public/episodes/ai-review-loop/source-opus-take-1.mp3",
+      "words": "voices/opus-aligned.json"
+    },
+    "astra": {
+      "take": 1,
+      "sourceFile": "public/episodes/ai-review-loop/source-astra-take-1.mp3",
+      "words": "voices/astra-aligned.json"
+    },
+    "gemini": {
+      "take": 1,
+      "sourceFile": "public/episodes/ai-review-loop/source-gemini-take-1.mp3",
+      "words": "voices/gemini-aligned.json"
+    }
+  },
+  "captionReplacements": {
+    "three": "3"
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "speaker": "alex",
+      "text": "Opus, review Astra's code.",
+      "afterPause": 0.12
+    },
+    {
+      "id": "opus_first",
+      "speaker": "opus",
+      "text": "Too complicated. I'll simplify it.",
+      "afterPause": 0.14
+    },
+    {
+      "id": "gemini_request",
+      "speaker": "alex",
+      "text": "Gemini, check her fix.",
+      "afterPause": 0.12
+    },
+    {
+      "id": "gemini_first",
+      "speaker": "gemini",
+      "text": "Too simple. It needs a proper architecture.",
+      "afterPause": 0.14
+    },
+    {
+      "id": "astra_request",
+      "speaker": "alex",
+      "text": "Astra?",
+      "afterPause": 0.12
+    },
+    {
+      "id": "astra_first",
+      "speaker": "astra",
+      "text": "Overengineered. I'll clean it up.",
+      "afterPause": 0.15
+    },
+    {
+      "id": "again",
+      "speaker": "alex",
+      "text": "Opus. One more review.",
+      "afterPause": 0.12
+    },
+    {
+      "id": "simplify",
+      "speaker": "opus",
+      "text": "Let's simplify.",
+      "afterPause": 0.1
+    },
+    {
+      "id": "rebuild",
+      "speaker": "gemini",
+      "text": "Rebuild.",
+      "afterPause": 0.1
+    },
+    {
+      "id": "restart",
+      "speaker": "astra",
+      "text": "Start over.",
+      "afterPause": 2.25
+    },
+    {
+      "id": "compare",
+      "speaker": "alex",
+      "text": "Okay. What changed?",
+      "afterPause": 1
+    },
+    {
+      "id": "hours",
+      "speaker": "alex",
+      "text": "We've been here for three hours.",
+      "afterPause": 0.4
+    },
+    {
+      "id": "cleaner",
+      "speaker": "opus",
+      "text": "Much cleaner.",
+      "afterPause": 0.32
+    }
+  ]
+}

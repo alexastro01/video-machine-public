@@ -1,0 +1,281 @@
+{
+  "episode": "girlfriend-spy-test",
+  "createdOn": "2026-11-11",
+  "userApproved": false,
+  "generation": {
+    "mode": "OpenAI Image API with the bundled imagegen CLI, plus the existing native GIF workflow",
+    "characterModel": "gpt-image-2",
+    "characterSheetSize": "2048x2048",
+    "quality": "high",
+    "posesPerSheet": 4,
+    "sourceBackground": "#FF00FF",
+    "renderBackground": "transparent",
+    "styleReference": "public/episodes/restless-friend/art/miko-standing-complete-v2.png",
+    "prompts": "episodes/girlfriend-spy-test/prompts",
+    "generatedPointingPose": "output/imagegen/girlfriend-spy-test-v1/miko-point-magenta.png",
+    "nativeGifModel": "gpt-image-2.6-sunburst",
+    "nativeGifResolution": [
+      768,
+      768
+    ],
+    "rejectedRequests": [
+      "output/imagegen/girlfriend-spy-test-v1/miko-talk-rejected-16",
+      "output/imagegen/girlfriend-spy-test-v1/miko-lower-rejected-16"
+    ]
+  },
+  "poses": {
+    "miko-clipboard-talk": {
+      "file": "episodes/girlfriend-spy-test/art/miko-clipboard-talk-v1.png",
+      "width": 461,
+      "height": 917,
+      "pivotX": 211.5,
+      "footY": 913,
+      "rawBox": [
+        297,
+        37,
+        758,
+        954
+      ],
+      "source": "output/imagegen/girlfriend-spy-test-v1/miko-clipboard-four-magenta.png"
+    },
+    "miko-clipboard-check": {
+      "file": "episodes/girlfriend-spy-test/art/miko-clipboard-check-v1.png",
+      "width": 470,
+      "height": 917,
+      "pivotX": 200.0,
+      "footY": 913,
+      "rawBox": [
+        242,
+        37,
+        712,
+        954
+      ],
+      "source": "output/imagegen/girlfriend-spy-test-v1/miko-clipboard-four-magenta.png"
+    },
+    "miko-clipboard-asset": {
+      "file": "episodes/girlfriend-spy-test/art/miko-clipboard-asset-v1.png",
+      "width": 455,
+      "height": 922,
+      "pivotX": 203.5,
+      "footY": 918,
+      "rawBox": [
+        304,
+        34,
+        759,
+        956
+      ],
+      "source": "output/imagegen/girlfriend-spy-test-v1/miko-clipboard-four-magenta.png"
+    },
+    "miko-clipboard-complete": {
+      "file": "episodes/girlfriend-spy-test/art/miko-clipboard-complete-v1.png",
+      "width": 458,
+      "height": 926,
+      "pivotX": 203.5,
+      "footY": 922,
+      "rawBox": [
+        239,
+        32,
+        697,
+        958
+      ],
+      "source": "output/imagegen/girlfriend-spy-test-v1/miko-clipboard-four-magenta.png"
+    },
+    "nerd-leather": {
+      "file": "episodes/girlfriend-spy-test/art/nerd-leather-v1.png",
+      "width": 334,
+      "height": 929,
+      "pivotX": 149.0,
+      "footY": 925,
+      "rawBox": [
+        386,
+        24,
+        720,
+        953
+      ],
+      "source": "output/imagegen/girlfriend-spy-test-v1/nerd-four-magenta.png"
+    },
+    "nerd-hoodie": {
+      "file": "episodes/girlfriend-spy-test/art/nerd-hoodie-v1.png",
+      "width": 383,
+      "height": 921,
+      "pivotX": 160.0,
+      "footY": 917,
+      "rawBox": [
+        260,
+        25,
+        643,
+        946
+      ],
+      "source": "output/imagegen/girlfriend-spy-test-v1/nerd-four-magenta.png"
+    },
+    "nerd-relieved": {
+      "file": "episodes/girlfriend-spy-test/art/nerd-relieved-v1.png",
+      "width": 389,
+      "height": 931,
+      "pivotX": 166.0,
+      "footY": 927,
+      "rawBox": [
+        410,
+        18,
+        799,
+        949
+      ],
+      "source": "output/imagegen/girlfriend-spy-test-v1/nerd-four-magenta.png"
+    },
+    "nerd-surprised": {
+      "file": "episodes/girlfriend-spy-test/art/nerd-surprised-v1.png",
+      "width": 408,
+      "height": 935,
+      "pivotX": 198.0,
+      "footY": 931,
+      "rawBox": [
+        196,
+        14,
+        604,
+        949
+      ],
+      "source": "output/imagegen/girlfriend-spy-test-v1/nerd-four-magenta.png"
+    },
+    "girlfriend-smile": {
+      "file": "episodes/girlfriend-spy-test/art/girlfriend-smile-v1.png",
+      "width": 349,
+      "height": 834,
+      "pivotX": 188.5,
+      "footY": 830,
+      "rawBox": [
+        349,
+        55,
+        698,
+        889
+      ],
+      "source": "output/imagegen/girlfriend-spy-test-v1/girlfriend-four-magenta.png"
+    },
+    "girlfriend-gpu-love": {
+      "file": "episodes/girlfriend-spy-test/art/girlfriend-gpu-love-v1.png",
+      "width": 337,
+      "height": 837,
+      "pivotX": 176.5,
+      "footY": 833,
+      "rawBox": [
+        292,
+        55,
+        629,
+        892
+      ],
+      "source": "output/imagegen/girlfriend-spy-test-v1/girlfriend-four-magenta.png"
+    },
+    "girlfriend-bar": {
+      "file": "episodes/girlfriend-spy-test/art/girlfriend-bar-v1.png",
+      "width": 444,
+      "height": 833,
+      "pivotX": 288.0,
+      "footY": 829,
+      "rawBox": [
+        271,
+        53,
+        715,
+        886
+      ],
+      "source": "output/imagegen/girlfriend-spy-test-v1/girlfriend-four-magenta.png"
+    },
+    "girlfriend-exit": {
+      "file": "episodes/girlfriend-spy-test/art/girlfriend-exit-v1.png",
+      "width": 460,
+      "height": 820,
+      "pivotX": 216.0,
+      "footY": 816,
+      "rawBox": [
+        228,
+        44,
+        688,
+        864
+      ],
+      "source": "output/imagegen/girlfriend-spy-test-v1/girlfriend-four-magenta.png"
+    },
+    "miko-point": {
+      "file": "episodes/girlfriend-spy-test/art/miko-point-v1.png",
+      "width": 623,
+      "height": 1422,
+      "pivotX": 307.5,
+      "footY": 1418,
+      "source": "output/imagegen/girlfriend-spy-test-v1/miko-point-magenta.png"
+    }
+  },
+  "animations": {
+    "miko-talk": {
+      "atlas": "episodes/girlfriend-spy-test/art/miko-talk-atlas.png",
+      "metadata": "episodes/girlfriend-spy-test/art/miko-talk-atlas.json",
+      "sourceGif": "output/imagegen/girlfriend-spy-test-v1/miko-talk/miko-talk.gif",
+      "provenance": "output/imagegen/girlfriend-spy-test-v1/miko-talk/miko-talk.provenance.json",
+      "frameCount": 12,
+      "frameDurationMs": 200,
+      "nativeAnimation": true
+    },
+    "miko-lower": {
+      "atlas": "episodes/girlfriend-spy-test/art/miko-lower-atlas.png",
+      "metadata": "episodes/girlfriend-spy-test/art/miko-lower-atlas.json",
+      "sourceGif": "output/imagegen/girlfriend-spy-test-v1/miko-lower/miko-lower.gif",
+      "provenance": "output/imagegen/girlfriend-spy-test-v1/miko-lower/miko-lower.provenance.json",
+      "frameCount": 12,
+      "frameDurationMs": 250,
+      "nativeAnimation": true
+    },
+    "miko-complete": {
+      "atlas": "episodes/girlfriend-spy-test/art/miko-complete-atlas.png",
+      "metadata": "episodes/girlfriend-spy-test/art/miko-complete-atlas.json",
+      "sourceGif": "output/imagegen/girlfriend-spy-test-v1/miko-complete-v2/miko-complete.gif",
+      "provenance": "output/imagegen/girlfriend-spy-test-v1/miko-complete-v2/miko-complete.provenance.json",
+      "frameCount": 12,
+      "frameDurationMs": 80,
+      "nativeAnimation": true
+    },
+    "nerd-talk": {
+      "atlas": "episodes/girlfriend-spy-test/art/nerd-talk-atlas.png",
+      "metadata": "episodes/girlfriend-spy-test/art/nerd-talk-atlas.json",
+      "sourceGif": "output/imagegen/girlfriend-spy-test-v2/nerd-talk/nerd-talk.gif",
+      "provenance": "output/imagegen/girlfriend-spy-test-v2/nerd-talk/nerd-talk.provenance.json",
+      "frameCount": 12,
+      "frameDurationMs": 200,
+      "nativeAnimation": true
+    },
+    "girlfriend-love": {
+      "atlas": "episodes/girlfriend-spy-test/art/girlfriend-love-atlas.png",
+      "metadata": "episodes/girlfriend-spy-test/art/girlfriend-love-atlas.json",
+      "sourceGif": "output/imagegen/girlfriend-spy-test-v1/girlfriend-love/girlfriend-love.gif",
+      "provenance": "output/imagegen/girlfriend-spy-test-v1/girlfriend-love/girlfriend-love.provenance.json",
+      "frameCount": 12,
+      "frameDurationMs": 100,
+      "nativeAnimation": true
+    },
+    "girlfriend-exit": {
+      "atlas": "episodes/girlfriend-spy-test/art/girlfriend-exit-atlas.png",
+      "metadata": "episodes/girlfriend-spy-test/art/girlfriend-exit-atlas.json",
+      "sourceGif": "output/imagegen/girlfriend-spy-test-v1/girlfriend-exit/girlfriend-exit.gif",
+      "provenance": "output/imagegen/girlfriend-spy-test-v1/girlfriend-exit/girlfriend-exit.provenance.json",
+      "frameCount": 12,
+      "frameDurationMs": 100,
+      "nativeAnimation": true
+    },
+    "nerd-type": {
+      "atlas": "episodes/girlfriend-spy-test/art/nerd-type-atlas.png",
+      "metadata": "episodes/girlfriend-spy-test/art/nerd-type-atlas.json",
+      "sourceGif": "output/imagegen/girlfriend-spy-test-v2/nerd-type/nerd-type.gif",
+      "provenance": "output/imagegen/girlfriend-spy-test-v2/nerd-type/nerd-type.provenance.json",
+      "frameCount": 12,
+      "frameDurationMs": 100,
+      "nativeAnimation": true
+    }
+  },
+  "preparation": {
+    "key": "#FF00FF",
+    "softMatte": true,
+    "spillCleanup": true,
+    "protectedInteriorRgb": true,
+    "renderInterpolation": "nearest",
+    "nativeFrameTiming": true,
+    "fullSilhouetteMarginsChecked": true,
+    "nativeMotionPlayback": "finite action then hold; no generic whole-body loop"
+  },
+  "revision": 2,
+  "previousRevision": "episodes/girlfriend-spy-test/versions/v1-final/assets/characters-v1.json"
+}

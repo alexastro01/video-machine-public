@@ -1,0 +1,86 @@
+{
+  "id": "start-the-task",
+  "title": "How to Start the Thing You Keep Avoiding",
+  "fiction": false,
+  "fps": 60,
+  "aspectRatio": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "style": "Blender set and task prop, crisp pixel-art Miko, supporting Apple-style morphing graphics.",
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Three coffees. Still zero words?"
+    },
+    {
+      "id": "change",
+      "text": "Change 'finish the project' to 'open the file.'"
+    },
+    {
+      "id": "write",
+      "text": "Write one bad sentence."
+    },
+    {
+      "id": "research",
+      "text": "In experiments, people delayed tasks less when they thought about them concretely."
+    },
+    {
+      "id": "next",
+      "text": "Now pick one action you can do."
+    },
+    {
+      "id": "done",
+      "text": "There. You started."
+    },
+    {
+      "id": "coffee",
+      "text": "The coffee was optional."
+    }
+  ],
+  "voice": {
+    "provider": "ElevenLabs Creative Studio",
+    "reference": "channel/profile.json",
+    "modelId": "eleven_v4"
+  },
+  "targetDurationSeconds": [
+    19,
+    25
+  ],
+  "playbackRate": 1,
+  "endingHold": 0.8,
+  "research": "sources.md",
+  "retentionPlan": "retention-plan.md",
+  "approval": {
+    "styleConfirmedByUser": true,
+    "finishedVideo": "pending",
+    "revisionRequestedByUser": 3
+  },
+  "selectedNarrationTake": 2,
+  "musicSelection": {
+    "sourceFile": "public/episodes/start-the-task/music-v2-takes/take-1.mp3",
+    "provenance": "episodes/start-the-task/assets/music-v2.json",
+    "workingTitle": "One More Coffee",
+    "revision": 2,
+    "selectedTake": 1,
+    "selectedGenerationId": "omJjW28nUWaWzMRbHqLP",
+    "targetRms": 0.024,
+    "preserveStereo": true,
+    "selectionBasis": "A fresh breakbeat/pizzicato prompt after Robert requested another song. Take 1 has immediate music, no measured near-silent half-second windows and the lowest measured 600\u20134000Hz energy fraction among these takes."
+  },
+  "measuredDurationSeconds": 20.333333333333332,
+  "revision": 3,
+  "narrationRevision": 3,
+  "hookResearch": "hook-research-v3.md",
+  "ui": {
+    "sentence": "My first day at work was weird.",
+    "firstMovePlaceholder": "Your first move\u2026",
+    "zeroLabel": "0 words",
+    "continuation": "Then I met the team.",
+    "goalLine1": "FINISH",
+    "goalLine2": "PROJECT",
+    "actionLine1": "OPEN",
+    "actionLine2": "THE FILE",
+    "goalLabel": "Finish project",
+    "actionLabel": "Open the file"
+  }
+}

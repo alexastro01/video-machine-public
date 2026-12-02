@@ -1,0 +1,469 @@
+[
+  {
+    "id": "alex",
+    "mode": "edit",
+    "reference": "public/episodes/ai-typo/art/alex-explain.png",
+    "promptFile": "episodes/alex-astro-instagram-algorithm-rpg/art-direction/alex.txt",
+    "size": "1536x1024",
+    "quality": "high",
+    "output": "output/imagegen/instagram-ranking-rpg/alex.png",
+    "cells": [
+      3,
+      2
+    ],
+    "names": [
+      "front",
+      "act",
+      "side",
+      "back",
+      "walk-l",
+      "walk-r"
+    ]
+  },
+  {
+    "id": "opus",
+    "mode": "edit",
+    "reference": "public/episodes/ai-review-loop/cast/opus-present.png",
+    "promptFile": "episodes/alex-astro-instagram-algorithm-rpg/art-direction/opus.txt",
+    "size": "1536x1024",
+    "quality": "high",
+    "output": "output/imagegen/instagram-ranking-rpg/opus.png",
+    "cells": [
+      3,
+      2
+    ],
+    "names": [
+      "front",
+      "act",
+      "side",
+      "back",
+      "walk-l",
+      "walk-r"
+    ]
+  },
+  {
+    "id": "astra",
+    "mode": "edit",
+    "reference": "public/developer/cast/astra-6/present-v1.png",
+    "promptFile": "episodes/alex-astro-instagram-algorithm-rpg/art-direction/astra.txt",
+    "size": "1536x1024",
+    "quality": "high",
+    "output": "output/imagegen/instagram-ranking-rpg/astra.png",
+    "cells": [
+      3,
+      2
+    ],
+    "names": [
+      "front",
+      "act",
+      "side",
+      "back",
+      "walk-l",
+      "walk-r"
+    ]
+  },
+  {
+    "id": "gemini",
+    "mode": "edit",
+    "reference": "public/developer/cast/gemini/present-v1.png",
+    "promptFile": "episodes/alex-astro-instagram-algorithm-rpg/art-direction/gemini.txt",
+    "size": "1536x1024",
+    "quality": "high",
+    "output": "output/imagegen/instagram-ranking-rpg/gemini.png",
+    "cells": [
+      3,
+      2
+    ],
+    "names": [
+      "front",
+      "act",
+      "side",
+      "back",
+      "walk-l",
+      "walk-r"
+    ]
+  },
+  {
+    "id": "road",
+    "mode": "edit",
+    "reference": "/Users/robert/Downloads/images (35).jpeg",
+    "promptFile": "episodes/alex-astro-instagram-algorithm-rpg/art-direction/road.txt",
+    "size": "1024x2560",
+    "quality": "high",
+    "output": "output/imagegen/instagram-ranking-rpg/road.png"
+  },
+  {
+    "id": "crossroads",
+    "mode": "generate",
+    "promptFile": "episodes/alex-astro-instagram-algorithm-rpg/art-direction/crossroads.txt",
+    "size": "1024x1536",
+    "quality": "high",
+    "output": "output/imagegen/instagram-ranking-rpg/crossroads.png"
+  },
+  {
+    "id": "gates",
+    "mode": "generate",
+    "promptFile": "episodes/alex-astro-instagram-algorithm-rpg/art-direction/gates.txt",
+    "size": "1536x1024",
+    "quality": "high",
+    "output": "output/imagegen/instagram-ranking-rpg/gates.png",
+    "cells": [
+      3,
+      2
+    ],
+    "names": [
+      "hourglass-closed",
+      "heart-quiet",
+      "portal-quiet",
+      "hourglass-open",
+      "heart-awake",
+      "portal-open"
+    ]
+  },
+  {
+    "id": "monsters",
+    "mode": "generate",
+    "promptFile": "episodes/alex-astro-instagram-algorithm-rpg/art-direction/monsters.txt",
+    "size": "1536x1024",
+    "quality": "high",
+    "output": "output/imagegen/instagram-ranking-rpg/monsters.png",
+    "cells": [
+      3,
+      2
+    ],
+    "names": [
+      "algorithm",
+      "feed",
+      "stories",
+      "explore",
+      "reels",
+      "search"
+    ]
+  },
+  {
+    "id": "props",
+    "mode": "generate",
+    "promptFile": "episodes/alex-astro-instagram-algorithm-rpg/art-direction/props.txt",
+    "size": "1536x1152",
+    "quality": "high",
+    "output": "output/imagegen/instagram-ranking-rpg/props.png",
+    "cells": [
+      4,
+      3
+    ],
+    "names": [
+      "phone",
+      "plane",
+      "sandglass",
+      "heart",
+      "follower-coral",
+      "follower-teal",
+      "village-dark",
+      "village-lit",
+      "signpost",
+      "poof",
+      "spark",
+      "ripple"
+    ]
+  },
+  {
+    "id": "hud",
+    "mode": "generate",
+    "promptFile": "episodes/alex-astro-instagram-algorithm-rpg/art-direction/hud.txt",
+    "size": "1536x1536",
+    "quality": "high",
+    "output": "output/imagegen/instagram-ranking-rpg/hud.png",
+    "cells": [
+      2,
+      3
+    ],
+    "names": [
+      "title-banner",
+      "health-frame",
+      "map-frame",
+      "counter-frame",
+      "road-label",
+      "follower-badge"
+    ]
+  },
+  {
+    "id": "map",
+    "mode": "generate",
+    "promptFile": "episodes/alex-astro-instagram-algorithm-rpg/art-direction/map.txt",
+    "size": "1024x1024",
+    "quality": "high",
+    "output": "output/imagegen/instagram-ranking-rpg/map.png"
+  },
+  {
+    "id": "alex-portrait",
+    "mode": "edit",
+    "reference": "public/episodes/ai-typo/art/alex-explain.png",
+    "promptFile": "episodes/alex-astro-instagram-algorithm-rpg/art-direction/alex-portrait.txt",
+    "size": "1536x1024",
+    "quality": "high",
+    "output": "output/imagegen/instagram-ranking-rpg/alex-portrait.png",
+    "cells": [
+      2,
+      1
+    ],
+    "names": [
+      "first",
+      "second"
+    ]
+  },
+  {
+    "id": "opus-portrait",
+    "mode": "edit",
+    "reference": "public/episodes/ai-review-loop/cast/opus-present.png",
+    "promptFile": "episodes/alex-astro-instagram-algorithm-rpg/art-direction/opus-portrait.txt",
+    "size": "1536x1024",
+    "quality": "high",
+    "output": "output/imagegen/instagram-ranking-rpg/opus-portrait.png",
+    "cells": [
+      2,
+      1
+    ],
+    "names": [
+      "first",
+      "second"
+    ]
+  },
+  {
+    "id": "astra-portrait",
+    "mode": "edit",
+    "reference": "public/developer/cast/astra-6/present-v1.png",
+    "promptFile": "episodes/alex-astro-instagram-algorithm-rpg/art-direction/astra-portrait.txt",
+    "size": "1536x1024",
+    "quality": "high",
+    "output": "output/imagegen/instagram-ranking-rpg/astra-portrait.png",
+    "cells": [
+      2,
+      1
+    ],
+    "names": [
+      "first",
+      "second"
+    ]
+  },
+  {
+    "id": "gemini-portrait",
+    "mode": "edit",
+    "reference": "public/developer/cast/gemini/present-v1.png",
+    "promptFile": "episodes/alex-astro-instagram-algorithm-rpg/art-direction/gemini-portrait.txt",
+    "size": "1536x1024",
+    "quality": "high",
+    "output": "output/imagegen/instagram-ranking-rpg/gemini-portrait.png",
+    "cells": [
+      2,
+      1
+    ],
+    "names": [
+      "first",
+      "second"
+    ]
+  },
+  {
+    "id": "dialogue-band",
+    "mode": "edit",
+    "reference": ".cache/instagram-rpg/dialogue-reference.png",
+    "promptFile": "episodes/alex-astro-instagram-algorithm-rpg/art-direction/dialogue-band.txt",
+    "size": "1792x768",
+    "quality": "high",
+    "output": "output/imagegen/instagram-ranking-rpg/studies/dialogue-band.png",
+    "cells": [
+      1,
+      1
+    ],
+    "names": [
+      "plate"
+    ],
+    "selected": false
+  },
+  {
+    "id": "boss-acting",
+    "mode": "edit",
+    "reference": ".cache/instagram-rpg/boss-reference.png",
+    "promptFile": "episodes/alex-astro-instagram-algorithm-rpg/art-direction/boss-acting.txt",
+    "size": "2304x768",
+    "quality": "high",
+    "output": "output/imagegen/instagram-ranking-rpg/boss-acting.png",
+    "cells": [
+      3,
+      1
+    ],
+    "names": [
+      "idle",
+      "cackle",
+      "cracked"
+    ]
+  },
+  {
+    "id": "alex-quest",
+    "mode": "edit",
+    "reference": "output/imagegen/instagram-ranking-rpg/alex.png",
+    "promptFile": "episodes/alex-astro-instagram-algorithm-rpg/art-direction/alex-quest.txt",
+    "size": "1536x1024",
+    "quality": "high",
+    "output": "output/imagegen/instagram-ranking-rpg/alex-quest.png",
+    "cells": [
+      4,
+      2
+    ],
+    "names": [
+      "rear-left",
+      "rear-right",
+      "left",
+      "right",
+      "recoil",
+      "study",
+      "toss",
+      "send"
+    ]
+  },
+  {
+    "id": "opus-quest",
+    "mode": "edit",
+    "reference": "output/imagegen/instagram-ranking-rpg/opus.png",
+    "promptFile": "episodes/alex-astro-instagram-algorithm-rpg/art-direction/opus-quest.txt",
+    "size": "1536x1024",
+    "quality": "high",
+    "output": "output/imagegen/instagram-ranking-rpg/opus-quest.png",
+    "cells": [
+      4,
+      2
+    ],
+    "names": [
+      "rear-left",
+      "rear-right",
+      "left",
+      "right",
+      "interrupt",
+      "point-north",
+      "count",
+      "turn-camera"
+    ]
+  },
+  {
+    "id": "astra-quest",
+    "mode": "edit",
+    "reference": "output/imagegen/instagram-ranking-rpg/astra.png",
+    "promptFile": "episodes/alex-astro-instagram-algorithm-rpg/art-direction/astra-quest.txt",
+    "size": "1536x1024",
+    "quality": "high",
+    "output": "output/imagegen/instagram-ranking-rpg/astra-quest.png",
+    "cells": [
+      4,
+      2
+    ],
+    "names": [
+      "rear-left",
+      "rear-right",
+      "left",
+      "right",
+      "guard",
+      "invert",
+      "yield",
+      "cheer"
+    ]
+  },
+  {
+    "id": "gemini-quest",
+    "mode": "edit",
+    "reference": "output/imagegen/instagram-ranking-rpg/gemini.png",
+    "promptFile": "episodes/alex-astro-instagram-algorithm-rpg/art-direction/gemini-quest.txt",
+    "size": "1536x1024",
+    "quality": "high",
+    "output": "output/imagegen/instagram-ranking-rpg/gemini-quest.png",
+    "cells": [
+      4,
+      2
+    ],
+    "names": [
+      "rear-left",
+      "rear-right",
+      "left",
+      "right",
+      "guard",
+      "heart",
+      "offer",
+      "cheer"
+    ]
+  },
+  {
+    "id": "avenue",
+    "mode": "edit",
+    "reference": "output/imagegen/instagram-ranking-rpg/road.png",
+    "promptFile": "episodes/alex-astro-instagram-algorithm-rpg/art-direction/avenue.txt",
+    "size": "1024x1536",
+    "quality": "high",
+    "output": "output/imagegen/instagram-ranking-rpg/avenue.png"
+  },
+  {
+    "id": "junction",
+    "mode": "edit",
+    "reference": "output/imagegen/instagram-ranking-rpg/crossroads.png",
+    "promptFile": "episodes/alex-astro-instagram-algorithm-rpg/art-direction/junction.txt",
+    "size": "1024x1536",
+    "quality": "high",
+    "output": "output/imagegen/instagram-ranking-rpg/junction.png"
+  },
+  {
+    "id": "clock-court",
+    "mode": "edit",
+    "reference": "output/imagegen/instagram-ranking-rpg/road.png",
+    "promptFile": "episodes/alex-astro-instagram-algorithm-rpg/art-direction/clock-court.txt",
+    "size": "1024x1536",
+    "quality": "high",
+    "output": "output/imagegen/instagram-ranking-rpg/clock-court.png"
+  },
+  {
+    "id": "heart-court",
+    "mode": "edit",
+    "reference": "output/imagegen/instagram-ranking-rpg/road.png",
+    "promptFile": "episodes/alex-astro-instagram-algorithm-rpg/art-direction/heart-court.txt",
+    "size": "1024x1536",
+    "quality": "high",
+    "output": "output/imagegen/instagram-ranking-rpg/heart-court.png"
+  },
+  {
+    "id": "portal-court",
+    "mode": "edit",
+    "reference": "output/imagegen/instagram-ranking-rpg/road.png",
+    "promptFile": "episodes/alex-astro-instagram-algorithm-rpg/art-direction/portal-court.txt",
+    "size": "1024x1536",
+    "quality": "high",
+    "output": "output/imagegen/instagram-ranking-rpg/portal-court.png"
+  },
+  {
+    "id": "alex-payoff-portrait",
+    "mode": "edit",
+    "reference": "public/episodes/alex-astro-instagram-algorithm-rpg/art/alex-portrait-first.png",
+    "promptFile": "episodes/alex-astro-instagram-algorithm-rpg/art-direction/alex-payoff-portrait.txt",
+    "size": "1024x1536",
+    "quality": "high",
+    "output": "output/imagegen/instagram-ranking-rpg/alex-payoff-portrait.png",
+    "cells": [
+      1,
+      1
+    ],
+    "names": [
+      "talk"
+    ]
+  },
+  {
+    "id": "opus-payoff-portrait",
+    "mode": "edit",
+    "reference": "public/episodes/alex-astro-instagram-algorithm-rpg/art/opus-portrait-first.png",
+    "promptFile": "episodes/alex-astro-instagram-algorithm-rpg/art-direction/opus-payoff-portrait.txt",
+    "size": "1024x1536",
+    "quality": "high",
+    "output": "output/imagegen/instagram-ranking-rpg/opus-payoff-portrait.png",
+    "cells": [
+      1,
+      1
+    ],
+    "names": [
+      "talk"
+    ]
+  }
+]

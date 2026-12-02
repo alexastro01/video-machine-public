@@ -1,0 +1,144 @@
+{
+  "flow_id": "MfkgRb8QdlW8B1nzwQBC",
+  "session_ids": [
+    "wQ0MBgD6by9kbj1XaEt9",
+    "W9bxBXTQHpuMUt5k9o9v",
+    "LpO3YCYxxMNA08KeSN7n",
+    "jiTTqfOdh3cKpe5yZ4c8",
+    "rdrOXvj1ZfmV3uvjJpGp",
+    "oniT46awXEFF7K2COXDQ",
+    "56DzJGCKigWLMGVPfJBa",
+    "BOKXpIHsDqMS7CCMmOct",
+    "AnOD59ThGkk3D4IEsM7i",
+    "o5ErLwGCkdT1nIzb5F15",
+    "4UaRcf5KxYvPkf5vZnxP",
+    "yK00rffoVlAK61wKZWeY",
+    "Tv9osuvIXtaelAno3S9Y"
+  ],
+  "results": [
+    {
+      "success": true,
+      "node_id": "SK72XxR5RGzqeDcS4xVM",
+      "session_id": "wQ0MBgD6by9kbj1XaEt9",
+      "credit_costs": {
+        "Qu4Cs5m51wteHN8brAdR": 740
+      }
+    },
+    {
+      "success": true,
+      "node_id": "CQaqdngwDdJIym6ZU8qR",
+      "session_id": "W9bxBXTQHpuMUt5k9o9v",
+      "credit_costs": {
+        "IWJM0rGwg8lfqeDmvxQh": 3209
+      }
+    },
+    {
+      "success": true,
+      "node_id": "2MYysBbAVPxiqOig3EwP",
+      "session_id": "LpO3YCYxxMNA08KeSN7n",
+      "credit_costs": {
+        "leVByb84iKzbiTm8oEn1": 40
+      }
+    },
+    {
+      "success": true,
+      "node_id": "gSk3rmPzcuqQK7MqlvwY",
+      "session_id": "jiTTqfOdh3cKpe5yZ4c8",
+      "credit_costs": {
+        "PcfVwG9OQftjXS39DReN": 36
+      }
+    },
+    {
+      "success": true,
+      "node_id": "8FCOex56e1yFPvD1TYwg",
+      "session_id": "rdrOXvj1ZfmV3uvjJpGp",
+      "credit_costs": {
+        "Wr4ypcQ9KQnYEe27GtN4": 134
+      }
+    },
+    {
+      "success": true,
+      "node_id": "Bw4uU26lYnkc0j4CvP9a",
+      "session_id": "oniT46awXEFF7K2COXDQ",
+      "credit_costs": {
+        "5suWPTMxdV340H3hoIxP": 62
+      }
+    },
+    {
+      "success": true,
+      "node_id": "R9hELAV5Y7ZKpddxRdPo",
+      "session_id": "56DzJGCKigWLMGVPfJBa",
+      "credit_costs": {
+        "Q82VbqophV7UafvnSwQn": 64
+      }
+    },
+    {
+      "success": true,
+      "node_id": "pIrMzMTrhjx82BKoCJMu",
+      "session_id": "BOKXpIHsDqMS7CCMmOct",
+      "credit_costs": {
+        "vryT5gZJ0MuHJnfmgVVs": 119
+      }
+    },
+    {
+      "success": true,
+      "node_id": "ae4I02qWr9mQJs8xL7fd",
+      "session_id": "AnOD59ThGkk3D4IEsM7i",
+      "credit_costs": {
+        "2ycNHgF4JTdQCxntzvVJ": 17
+      }
+    },
+    {
+      "success": true,
+      "node_id": "MqkNGgC8NaWFTytKq9fB",
+      "session_id": "o5ErLwGCkdT1nIzb5F15",
+      "credit_costs": {
+        "vb2HCbLQhCi3tWc3wUs9": 41
+      }
+    },
+    {
+      "success": true,
+      "node_id": "joSHGrKsWzBoekO8UeMl",
+      "session_id": "4UaRcf5KxYvPkf5vZnxP",
+      "credit_costs": {
+        "P3rLOwsovxeIKp8zytjP": 23
+      }
+    },
+    {
+      "success": true,
+      "node_id": "VuJAm3QSpIhNE9h3tTsS",
+      "session_id": "yK00rffoVlAK61wKZWeY",
+      "credit_costs": {
+        "d5KppJe7klFsYhrvzX39": 23
+      }
+    },
+    {
+      "success": true,
+      "node_id": "peGXsLwwDQH6sNnJSuHO",
+      "session_id": "Tv9osuvIXtaelAno3S9Y",
+      "credit_costs": {
+        "yE474UqTgI8I0gdsgyIM": 87
+      }
+    }
+  ],
+  "summary": {
+    "nodes_run": 13,
+    "generations_started": 13,
+    "failed": 0,
+    "generations_by_node": {
+      "SK72XxR5RGzqeDcS4xVM": 1,
+      "CQaqdngwDdJIym6ZU8qR": 1,
+      "2MYysBbAVPxiqOig3EwP": 1,
+      "gSk3rmPzcuqQK7MqlvwY": 1,
+      "8FCOex56e1yFPvD1TYwg": 1,
+      "Bw4uU26lYnkc0j4CvP9a": 1,
+      "R9hELAV5Y7ZKpddxRdPo": 1,
+      "pIrMzMTrhjx82BKoCJMu": 1,
+      "ae4I02qWr9mQJs8xL7fd": 1,
+      "MqkNGgC8NaWFTytKq9fB": 1,
+      "joSHGrKsWzBoekO8UeMl": 1,
+      "VuJAm3QSpIhNE9h3tTsS": 1,
+      "peGXsLwwDQH6sNnJSuHO": 1
+    }
+  }
+}

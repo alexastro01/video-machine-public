@@ -1,0 +1,11 @@
+[
+  {
+    "source": "public/episodes/beer-feels-good/source-take-1.mp3",
+    "sourceStart": 0,
+    "sourceEnd": 39.68,
+    "outputStart": 0,
+    "outputEnd": 39.68,
+    "speed": 1,
+    "basis": "Only measured leading silence, with a 40ms handle and a 120ms maximum trim. Entire continuous performance and source tail retained."
+  }
+]

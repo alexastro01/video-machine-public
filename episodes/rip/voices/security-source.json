@@ -1,0 +1,10 @@
+{
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "coral",
+  "input": "I said it could help!",
+  "response_format": "wav",
+  "instructions": "English, American. Opus is a bright young adult woman with a light warm clear voice in a dry anime office comedy. She is speaking to someone nearby. Use the supplied words exactly and stop. No introductory noises or other voices. She's protesting, flustered, as if quoting the fine print. Hit the word COULD, then let 'help' fall away. A short, quick spontaneous protest.",
+  "requestId": "req_f6d1ba91d5764342b8113c04002ee35c",
+  "sha256": "c97a40e3d80770cfeebebd78dfe58d2293b8b1f9e1ff6582536b3b7edac13ef1",
+  "file": "public/episodes/rip/voices/security.wav"
+}

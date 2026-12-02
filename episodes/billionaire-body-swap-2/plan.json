@@ -1,0 +1,234 @@
+{
+  "id": "billionaire-body-swap-2",
+  "title": "The Billionaire Wants His Body Back",
+  "fiction": true,
+  "aspectRatio": "9:16",
+  "fps": 30,
+  "style": "blender-pixel",
+  "styleConfirmedByUser": true,
+  "sequelTo": "billionaire-body-swap",
+  "bodyContinuity": {
+    "viewer": "Adult billionaire body wearing the red scarf.",
+    "formerBillionaire": "Original young body with no scarf.",
+    "voices": "Body voices stay Chris and Charlie; Kai narrates outside the action.",
+    "swapRule": "A mutual handshake is required. No handshake or second swap takes place in this sequel."
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "speaker": "narrator",
+      "text": "You swapped bodies with a billionaire."
+    },
+    {
+      "id": "refuse",
+      "speaker": "narrator",
+      "text": "He won't swap back."
+    },
+    {
+      "id": "finished",
+      "speaker": "mum",
+      "text": "Pancakes finished? Great."
+    },
+    {
+      "id": "homework",
+      "speaker": "mum",
+      "text": "Homework."
+    },
+    {
+      "id": "dishes",
+      "speaker": "mum",
+      "text": "Dishes."
+    },
+    {
+      "id": "bins",
+      "speaker": "mum",
+      "text": "Bins."
+    },
+    {
+      "id": "pay",
+      "speaker": "miko",
+      "text": "I pay people for that."
+    },
+    {
+      "id": "house",
+      "speaker": "mum",
+      "text": "Not in this house."
+    },
+    {
+      "id": "staff",
+      "speaker": "miko",
+      "text": "I employ five thousand people."
+    },
+    {
+      "id": "plates",
+      "speaker": "mum",
+      "text": "Then five plates should be easy."
+    },
+    {
+      "id": "lawyer",
+      "speaker": "miko",
+      "text": "I'm calling my lawyer."
+    },
+    {
+      "id": "pocket",
+      "speaker": "mum",
+      "text": "With your four pounds of pocket money?"
+    },
+    {
+      "id": "coffee",
+      "speaker": "miko",
+      "text": "Four pounds? My coffee costs more than that."
+    },
+    {
+      "id": "washing",
+      "speaker": "mum",
+      "text": "Then you'd better get washing."
+    },
+    {
+      "id": "trade",
+      "speaker": "miko",
+      "text": "Deal's off. Shake my hand."
+    },
+    {
+      "id": "keep",
+      "speaker": "rich",
+      "text": "Keep it. You've got maths tomorrow."
+    }
+  ],
+  "voices": {
+    "narrator": {
+      "name": "Kai - Energetic Anime Hero",
+      "voiceId": "S0ypc51SmsvcKXTWvjqJ",
+      "modelId": "eleven_v4",
+      "prompt": "[animated] You swapped bodies with a billionaire. [dry] He won't swap back.",
+      "nodeId": "pBJvB503DQ2pBb0c63VM"
+    },
+    "mum": {
+      "name": "Jessica - Playful, Bright, Warm",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "modelId": "eleven_v4",
+      "prompt": "[cheerful] Pancakes finished? Great. [brisk] Homework. Dishes. Bins. [firm] Not in this house.",
+      "nodeId": "HfaMWO3J3TxeV2z1rbpe"
+    },
+    "miko": {
+      "name": "Charlie - Deep, Confident, Energetic",
+      "voiceId": "IKne3meq5aSn9XLyUdCD",
+      "modelId": "eleven_v4",
+      "prompt": "[confident] I pay people for that. [frustrated] Deal's off. Shake my hand.",
+      "nodeId": "rwACCh3aNFmExrpAmgUa"
+    },
+    "rich": {
+      "name": "Chris - Charming, Down-to-Earth",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "modelId": "eleven_v4",
+      "prompt": "[dry] Keep it. You've got maths tomorrow.",
+      "nodeId": "3EJEyHPwGnYivzQsfpzP"
+    }
+  },
+  "music": {
+    "source": "public/episodes/billionaire-body-swap-2/source-mosquito-long.wav",
+    "provenance": "episodes/billionaire-body-swap-2/assets/music-source-v2.json",
+    "targetLufs": -26,
+    "gainAutomation": "none",
+    "wholeVideo": true,
+    "gainDb": -11.85
+  },
+  "visualPlan": [
+    "Open on the adult red-scarf viewer already offering a hand while the young body enjoys pancakes. Establish both identities immediately.",
+    "Close on the young body withholding the handshake. Mum approaches through the kitchen at the next beat.",
+    "Her commands trigger a real book landing on the table, used dishes settling beside the sink, and a wheeled bin rolling into place. Each noun gets its own angle and sound.",
+    "The young body tries to invoke money; Mum points firmly and a low kitchen shot emphasizes her house rules.",
+    "Extend the failed escape attempts: five thousand employees versus five dirty plates, a lawyer versus four pounds in pocket money, then a defeated washing-up reaction. Show four physical coins landing on the table, without exposing the final homework deadline.",
+    "Now he offers his empty hand toward the adult viewer. Keep both hands apart and visible.",
+    "The adult refuses, smiling. Cut to tomorrow's maths paper and the young body's defeated reaction; hold the final reaction without adding a second joke."
+  ],
+  "sound": {
+    "sourceLibrary": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX",
+    "onEveryAuthoredImpact": true,
+    "continuousMusic": true
+  },
+  "ending": {
+    "reactionHold": 1.1,
+    "forcedReset": false
+  },
+  "approval": {
+    "finishedVideo": "pending"
+  },
+  "revision": "v2-longer",
+  "targetDurationSeconds": [
+    35,
+    40
+  ],
+  "performances": [
+    {
+      "id": "narrator-original",
+      "role": "narrator",
+      "sourceFile": "public/episodes/billionaire-body-swap-2/source-narrator-take-1.mp3",
+      "transcript": "voices/narrator-independent.json",
+      "alignmentTranscript": "voices/narrator-independent.json",
+      "lineIds": [
+        "hook",
+        "refuse"
+      ]
+    },
+    {
+      "id": "mum-original",
+      "role": "mum",
+      "sourceFile": "public/episodes/billionaire-body-swap-2/source-mum-take-1.mp3",
+      "transcript": "voices/mum-independent.json",
+      "alignmentTranscript": "voices/mum-scribe.json",
+      "lineIds": [
+        "finished",
+        "homework",
+        "dishes",
+        "bins",
+        "house"
+      ]
+    },
+    {
+      "id": "miko-original",
+      "role": "miko",
+      "sourceFile": "public/episodes/billionaire-body-swap-2/source-miko-take-1.mp3",
+      "transcript": "voices/miko-independent.json",
+      "alignmentTranscript": "voices/miko-independent.json",
+      "lineIds": [
+        "pay",
+        "trade"
+      ]
+    },
+    {
+      "id": "rich-original",
+      "role": "rich",
+      "sourceFile": "public/episodes/billionaire-body-swap-2/source-rich-take-1.mp3",
+      "transcript": "voices/rich-independent.json",
+      "alignmentTranscript": "voices/rich-independent.json",
+      "lineIds": [
+        "keep"
+      ]
+    },
+    {
+      "id": "miko-extension",
+      "role": "miko",
+      "sourceFile": "public/episodes/billionaire-body-swap-2/source-miko-extension-take-1.mp3",
+      "transcript": "voices/miko-extension-independent.json",
+      "alignmentTranscript": "voices/miko-extension-independent.json",
+      "lineIds": [
+        "staff",
+        "lawyer",
+        "coffee"
+      ]
+    },
+    {
+      "id": "mum-extension",
+      "role": "mum",
+      "sourceFile": "public/episodes/billionaire-body-swap-2/source-mum-extension-take-1.mp3",
+      "transcript": "voices/mum-extension-independent.json",
+      "alignmentTranscript": "voices/mum-extension-independent.json",
+      "lineIds": [
+        "plates",
+        "pocket",
+        "washing"
+      ]
+    }
+  ]
+}

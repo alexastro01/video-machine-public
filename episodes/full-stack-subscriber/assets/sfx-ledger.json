@@ -1,0 +1,38 @@
+[
+  {
+    "id": "pop",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/mix/floraphonic-ui-pop-up-5-197889.mp3",
+    "file": "public/episodes/full-stack-subscriber/sfx/pop.mp3",
+    "sha256": "eb83c3604f6501b4f16b9af9dfae04873e6c3ef38ba7e6bf963505f47ef190a3"
+  },
+  {
+    "id": "swipe",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/mix/Fast whip.wav",
+    "file": "public/episodes/full-stack-subscriber/sfx/swipe.wav",
+    "sha256": "0db450b4b4da9cfa51bb8042a3cc2a8be736baeb3225cff83cd0ed69a17977af"
+  },
+  {
+    "id": "tap",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/Clicks/Click_02.wav",
+    "file": "public/episodes/full-stack-subscriber/sfx/tap.wav",
+    "sha256": "74de383e54b0a830327b8870560efa288e4f0c1133f3c63417e9c4465552ea4f"
+  },
+  {
+    "id": "typing",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/336 SFX/MIX/typing_keyboard.mp3",
+    "file": "public/episodes/full-stack-subscriber/sfx/typing.mp3",
+    "sha256": "e4530ddd5f37de522a922a5d60ffce2964933063651cbd013875d939111ed80b"
+  },
+  {
+    "id": "cash",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/mix/dragon-studio-cash-register-kaching-376867.mp3",
+    "file": "public/episodes/full-stack-subscriber/sfx/cash.mp3",
+    "sha256": "0e2867b340680619862fbdbd21c00b552a0a40a438b32bbabad8467d4e374723"
+  },
+  {
+    "id": "clock",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/mix/dragon-studio-clock-ticking-down-376897.mp3",
+    "file": "public/episodes/full-stack-subscriber/sfx/clock.mp3",
+    "sha256": "2099679b3e66f984ba21183dd0d9779809006406e8b3e4392e529569305969fc"
+  }
+]

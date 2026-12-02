@@ -1,0 +1,112 @@
+{
+  "checkedOn": "2026-11-11",
+  "status": "estimates-only-no-media-generated",
+  "speech": {
+    "provider": "ElevenLabs MCP",
+    "quotes": [
+      {
+        "role": "narrator",
+        "estimateOnly": true,
+        "estimate": {
+          "credits": 3448.6551,
+          "price_cents": 62.702819999999996,
+          "generations_count": 1,
+          "currency": "usd",
+          "estimated_runtime_seconds": 5
+        },
+        "flowId": "zYeM4BRiElNIxikPCh9W",
+        "nodeId": "dfzwC8QYSRc5ETc8njZn"
+      },
+      {
+        "role": "norbert",
+        "estimateOnly": true,
+        "estimate": {
+          "credits": 822.9177,
+          "price_cents": 14.96214,
+          "generations_count": 1,
+          "currency": "usd",
+          "estimated_runtime_seconds": 5
+        },
+        "flowId": "bf7ZnFgeNcULT9d4zWQm",
+        "nodeId": "NUV8xna1JJdNZYzYKMnY"
+      },
+      {
+        "role": "witch",
+        "estimateOnly": true,
+        "estimate": {
+          "credits": 318.9681,
+          "price_cents": 5.79942,
+          "generations_count": 1,
+          "currency": "usd",
+          "estimated_runtime_seconds": 5
+        },
+        "flowId": "XDwKZ9eTEDdxDU13Lizt",
+        "nodeId": "F2GpqgSwFGLnlqt2eRMp"
+      },
+      {
+        "role": "supporting-role-character-count-baseline",
+        "estimateOnly": true,
+        "estimate": {
+          "credits": 615.9384,
+          "price_cents": 11.198879999999999,
+          "generations_count": 1,
+          "currency": "usd",
+          "estimated_runtime_seconds": 5
+        },
+        "flowId": "p58LZt8U7UpX5bKGI3ra",
+        "nodeId": "AOaCnWccS9GnmUZNRpfv"
+      },
+      {
+        "role": "two-candidate-comic-and-emotional-audition-pool",
+        "estimateOnly": true,
+        "estimate": {
+          "credits": 469.953,
+          "price_cents": 8.544599999999999,
+          "generations_count": 2,
+          "currency": "usd",
+          "estimated_runtime_seconds": 5
+        },
+        "flowId": "HVJ53iRKJaeUggD4r2to",
+        "nodeId": "VSvQpdjDUwFP2VfjbPnO"
+      }
+    ],
+    "firstPassUsdEquivalent": 0.9466325999999999,
+    "auditionPoolUsdEquivalent": 0.085446,
+    "notes": [
+      "Tool-reported USD equivalent; actual billing depends on workspace plan and credits.",
+      "Supporting dialogue is priced as an aggregate character-count baseline, not final casting.",
+      "Quotes are for one complete speech pass plus two male candidates reading both passages.",
+      "Provider URLs and temporary authentication parameters are intentionally excluded."
+    ]
+  },
+  "openai": {
+    "source": "https://developers.openai.com/api/docs/pricing",
+    "guide": "https://developers.openai.com/api/docs/guides/image-generation",
+    "ratesPerMillionTokensUsd": {
+      "gpt-image-2": {
+        "imageInput": 4,
+        "imageOutput": 15,
+        "textInput": 2.5
+      },
+      "gpt-image-2.6-sunburst": {
+        "imageInput": 8,
+        "imageOutput": 30,
+        "textInput": 5
+      }
+    },
+    "nativeGifLocalAnalogue": {
+      "model": "gpt-image-2.6-sunburst",
+      "size": "768x768",
+      "quality": "high",
+      "frames": 12,
+      "source": "output/imagegen/girlfriend-spy-test-v2/nerd-talk/nerd-talk.provenance.json",
+      "imageInputTokens": 448,
+      "textInputTokens": 218,
+      "imageOutputTokens": 3922,
+      "calculatedUsdAtPublishedRates": 0.122334,
+      "notes": "Historical local usage, repriced at the checked rates. Not a quote for a new asset."
+    }
+  },
+  "currentEpisodePaidMediaSpendUsd": 0,
+  "spendingCapUsd": null
+}

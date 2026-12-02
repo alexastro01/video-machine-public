@@ -1,0 +1,12 @@
+{
+  "mode": "constant-gain",
+  "gainDb": -11.85,
+  "sourceIntegratedLufs": -14.15,
+  "sourceTruePeakDbfs": 0.05,
+  "targetIntegratedLufs": -26,
+  "ducking": false,
+  "edgeTaperSeconds": {
+    "in": 0.005,
+    "out": 0.005
+  }
+}

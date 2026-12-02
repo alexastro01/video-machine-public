@@ -1,0 +1,445 @@
+{
+  "flow_id": "21Ukwp0O7j3Ik1UIfFff",
+  "transcripts": [
+    {
+      "generation_id": "7NztGBAM9owk6eyyf6Uj",
+      "model_id": "eleven_scribe_v1",
+      "text": "[frustrated] Why does this ALWAYS happen to ME?!\n\n[excited] Really?! So what's the reason?\n\n[confused] Excuse me?\n\n[curious] Even me?\n\n[pleased] Okay… so THAT was the reason.\n\n[playful] Tag someone who always says this.",
+      "words": [
+        {
+          "text": "[frustrated]",
+          "type": "word",
+          "start": 0,
+          "end": 0.272
+        },
+        {
+          "text": "Why",
+          "type": "word",
+          "start": 0.284,
+          "end": 0.32
+        },
+        {
+          "text": "does",
+          "type": "word",
+          "start": 0.368,
+          "end": 0.56
+        },
+        {
+          "text": "this",
+          "type": "word",
+          "start": 0.608,
+          "end": 0.8
+        },
+        {
+          "text": "ALWAYS",
+          "type": "word",
+          "start": 0.891,
+          "end": 1.44
+        },
+        {
+          "text": "happen",
+          "type": "word",
+          "start": 1.486,
+          "end": 1.76
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 1.84,
+          "end": 2
+        },
+        {
+          "text": "ME?!",
+          "type": "word",
+          "start": 2.187,
+          "end": 2.64
+        },
+        {
+          "text": "[excited]",
+          "type": "word",
+          "start": 3.16,
+          "end": 3.98
+        },
+        {
+          "text": "Really?!",
+          "type": "word",
+          "start": 3.994,
+          "end": 4.16
+        },
+        {
+          "text": "So",
+          "type": "word",
+          "start": 4.347,
+          "end": 4.72
+        },
+        {
+          "text": "what's",
+          "type": "word",
+          "start": 4.768,
+          "end": 5.04
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 5.06,
+          "end": 5.12
+        },
+        {
+          "text": "reason?",
+          "type": "word",
+          "start": 5.2,
+          "end": 6.12
+        },
+        {
+          "text": "[confused]",
+          "type": "word",
+          "start": 6.34,
+          "end": 6.8
+        },
+        {
+          "text": "Excuse",
+          "type": "word",
+          "start": 6.82,
+          "end": 7.04
+        },
+        {
+          "text": "me?",
+          "type": "word",
+          "start": 7.093,
+          "end": 7.28
+        },
+        {
+          "text": "[curious]",
+          "type": "word",
+          "start": 7.56,
+          "end": 8.02
+        },
+        {
+          "text": "Even",
+          "type": "word",
+          "start": 8.032,
+          "end": 8.08
+        },
+        {
+          "text": "me?",
+          "type": "word",
+          "start": 8.213,
+          "end": 9.08
+        },
+        {
+          "text": "[pleased]",
+          "type": "word",
+          "start": 9.38,
+          "end": 9.688
+        },
+        {
+          "text": "Okay…",
+          "type": "word",
+          "start": 9.783,
+          "end": 10.487
+        },
+        {
+          "text": "so",
+          "type": "word",
+          "start": 10.567,
+          "end": 10.727
+        },
+        {
+          "text": "THAT",
+          "type": "word",
+          "start": 10.823,
+          "end": 11.207
+        },
+        {
+          "text": "was",
+          "type": "word",
+          "start": 11.287,
+          "end": 11.527
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 11.547,
+          "end": 11.607
+        },
+        {
+          "text": "reason.",
+          "type": "word",
+          "start": 11.676,
+          "end": 12.607
+        },
+        {
+          "text": "[playful]",
+          "type": "word",
+          "start": 12.867,
+          "end": 13.252
+        },
+        {
+          "text": "Tag",
+          "type": "word",
+          "start": 13.282,
+          "end": 13.372
+        },
+        {
+          "text": "someone",
+          "type": "word",
+          "start": 13.412,
+          "end": 13.692
+        },
+        {
+          "text": "who",
+          "type": "word",
+          "start": 13.752,
+          "end": 13.932
+        },
+        {
+          "text": "always",
+          "type": "word",
+          "start": 13.989,
+          "end": 14.332
+        },
+        {
+          "text": "says",
+          "type": "word",
+          "start": 14.396,
+          "end": 14.652
+        },
+        {
+          "text": "this.",
+          "type": "word",
+          "start": 14.732,
+          "end": 15.212
+        }
+      ]
+    },
+    {
+      "generation_id": "xMBTNoloz1PObp8zicfU",
+      "model_id": "eleven_scribe_v1",
+      "text": "[mischievously] Because everything happens for a reason…\n\n[dryly] You write the reason yourself. Afterwards.\n\n[warmly] Your brain sees faces in clouds. It finds patterns even when there aren't any.\n\n[deadpan] Even people who don't believe in fate.",
+      "words": [
+        {
+          "text": "[mischievously]",
+          "type": "word",
+          "start": 0,
+          "end": 0.343
+        },
+        {
+          "text": "Because",
+          "type": "word",
+          "start": 0.35,
+          "end": 0.4
+        },
+        {
+          "text": "everything",
+          "type": "word",
+          "start": 0.473,
+          "end": 1.2
+        },
+        {
+          "text": "happens",
+          "type": "word",
+          "start": 1.28,
+          "end": 1.84
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 1.92,
+          "end": 2.16
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 2.24,
+          "end": 2.32
+        },
+        {
+          "text": "reason…",
+          "type": "word",
+          "start": 2.411,
+          "end": 3.6
+        },
+        {
+          "text": "[dryly]",
+          "type": "word",
+          "start": 3.68,
+          "end": 3.94
+        },
+        {
+          "text": "You",
+          "type": "word",
+          "start": 3.955,
+          "end": 4
+        },
+        {
+          "text": "write",
+          "type": "word",
+          "start": 4.067,
+          "end": 4.4
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 4.42,
+          "end": 4.48
+        },
+        {
+          "text": "reason",
+          "type": "word",
+          "start": 4.549,
+          "end": 4.96
+        },
+        {
+          "text": "yourself.",
+          "type": "word",
+          "start": 5.031,
+          "end": 6.2
+        },
+        {
+          "text": "Afterwards.",
+          "type": "word",
+          "start": 6.255,
+          "end": 7.08
+        },
+        {
+          "text": "[warmly]",
+          "type": "word",
+          "start": 7.22,
+          "end": 7.469
+        },
+        {
+          "text": "Your",
+          "type": "word",
+          "start": 7.479,
+          "end": 7.522
+        },
+        {
+          "text": "brain",
+          "type": "word",
+          "start": 7.589,
+          "end": 7.922
+        },
+        {
+          "text": "sees",
+          "type": "word",
+          "start": 8.002,
+          "end": 8.322
+        },
+        {
+          "text": "faces",
+          "type": "word",
+          "start": 8.429,
+          "end": 8.962
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 9.042,
+          "end": 9.202
+        },
+        {
+          "text": "clouds.",
+          "type": "word",
+          "start": 9.282,
+          "end": 9.763
+        },
+        {
+          "text": "It",
+          "type": "word",
+          "start": 9.922,
+          "end": 10.242
+        },
+        {
+          "text": "finds",
+          "type": "word",
+          "start": 10.309,
+          "end": 10.642
+        },
+        {
+          "text": "patterns",
+          "type": "word",
+          "start": 10.722,
+          "end": 11.362
+        },
+        {
+          "text": "even",
+          "type": "word",
+          "start": 11.49,
+          "end": 12.002
+        },
+        {
+          "text": "when",
+          "type": "word",
+          "start": 12.066,
+          "end": 12.322
+        },
+        {
+          "text": "there",
+          "type": "word",
+          "start": 12.375,
+          "end": 12.642
+        },
+        {
+          "text": "aren't",
+          "type": "word",
+          "start": 12.69,
+          "end": 12.962
+        },
+        {
+          "text": "any.",
+          "type": "word",
+          "start": 13.042,
+          "end": 13.842
+        },
+        {
+          "text": "[deadpan]",
+          "type": "word",
+          "start": 14.122,
+          "end": 14.642
+        },
+        {
+          "text": "Even",
+          "type": "word",
+          "start": 14.658,
+          "end": 14.722
+        },
+        {
+          "text": "people",
+          "type": "word",
+          "start": 14.779,
+          "end": 15.122
+        },
+        {
+          "text": "who",
+          "type": "word",
+          "start": 15.162,
+          "end": 15.282
+        },
+        {
+          "text": "don't",
+          "type": "word",
+          "start": 15.362,
+          "end": 15.682
+        },
+        {
+          "text": "believe",
+          "type": "word",
+          "start": 15.732,
+          "end": 16.082
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 16.135,
+          "end": 16.242
+        },
+        {
+          "text": "fate.",
+          "type": "word",
+          "start": 16.354,
+          "end": 16.882
+        }
+      ]
+    }
+  ]
+}

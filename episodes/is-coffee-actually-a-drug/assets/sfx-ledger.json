@@ -1,0 +1,49 @@
+[
+  {
+    "id": "pop",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/mix/floraphonic-ui-pop-up-5-197889.mp3",
+    "file": "public/episodes/is-coffee-actually-a-drug/sfx/pop.mp3",
+    "sha256": "eb83c3604f6501b4f16b9af9dfae04873e6c3ef38ba7e6bf963505f47ef190a3",
+    "provider": "Robert local SFX library",
+    "licenseDocument": null,
+    "copiedFrom": "public/episodes/beer-feels-good/sfx/pop.mp3"
+  },
+  {
+    "id": "swipe",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/mix/Fast whip.wav",
+    "file": "public/episodes/is-coffee-actually-a-drug/sfx/swipe.wav",
+    "sha256": "0db450b4b4da9cfa51bb8042a3cc2a8be736baeb3225cff83cd0ed69a17977af",
+    "provider": "Robert local SFX library",
+    "licenseDocument": null,
+    "copiedFrom": "public/episodes/beer-feels-good/sfx/swipe.wav"
+  },
+  {
+    "id": "tap",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/Clicks/Click_02.wav",
+    "file": "public/episodes/is-coffee-actually-a-drug/sfx/tap.wav",
+    "sha256": "74de383e54b0a830327b8870560efa288e4f0c1133f3c63417e9c4465552ea4f",
+    "provider": "Robert local SFX library",
+    "licenseDocument": null,
+    "copiedFrom": "public/episodes/beer-feels-good/sfx/tap.wav"
+  },
+  {
+    "id": "glass",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/336 SFX/MIX/Glittering Clink 02.wav",
+    "provider": "Robert local SFX library",
+    "licenseDocument": null,
+    "file": "public/episodes/is-coffee-actually-a-drug/sfx/glass.wav",
+    "sha256": "ff0a59cd59bd9098e5c5e40bd43094f25c600798ecc23293ef595bb4cc952fdf",
+    "copiedFrom": "public/episodes/beer-feels-good/sfx/glass.wav"
+  },
+  {
+    "kind": "sfx",
+    "id": "book",
+    "nodeId": "dOMFnERAbKCOceeyA7wd",
+    "generationId": "jjTod68yVROB9AnX7Dyi",
+    "duration": 4,
+    "file": "public/episodes/is-coffee-actually-a-drug/sfx/book.mp3",
+    "provider": "ElevenLabs MCP",
+    "sha256": "ccd78bcdf1d8948b4d436a3ba18c9dd0bc472a986ecbfefff287bb42aea049ec",
+    "copiedFrom": "public/episodes/inventions-since-2000/sfx/book.mp3"
+  }
+]

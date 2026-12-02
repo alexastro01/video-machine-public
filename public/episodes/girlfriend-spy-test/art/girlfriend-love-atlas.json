@@ -1,0 +1,92 @@
+{
+  "width": 3072,
+  "height": 2304,
+  "cellWidth": 768,
+  "cellHeight": 768,
+  "columns": 4,
+  "rows": 3,
+  "frameCount": 12,
+  "frameDurationMs": 100,
+  "crop": {
+    "x": 216,
+    "y": 22,
+    "width": 319,
+    "height": 729
+  },
+  "cells": [
+    {
+      "left": 237,
+      "top": 27,
+      "right": 527,
+      "bottom": 746
+    },
+    {
+      "left": 237,
+      "top": 27,
+      "right": 528,
+      "bottom": 746
+    },
+    {
+      "left": 237,
+      "top": 27,
+      "right": 529,
+      "bottom": 746
+    },
+    {
+      "left": 238,
+      "top": 27,
+      "right": 529,
+      "bottom": 746
+    },
+    {
+      "left": 236,
+      "top": 26,
+      "right": 530,
+      "bottom": 745
+    },
+    {
+      "left": 230,
+      "top": 26,
+      "right": 529,
+      "bottom": 745
+    },
+    {
+      "left": 220,
+      "top": 37,
+      "right": 529,
+      "bottom": 745
+    },
+    {
+      "left": 229,
+      "top": 39,
+      "right": 529,
+      "bottom": 745
+    },
+    {
+      "left": 232,
+      "top": 38,
+      "right": 529,
+      "bottom": 746
+    },
+    {
+      "left": 237,
+      "top": 38,
+      "right": 529,
+      "bottom": 746
+    },
+    {
+      "left": 238,
+      "top": 38,
+      "right": 529,
+      "bottom": 746
+    },
+    {
+      "left": 238,
+      "top": 37,
+      "right": 529,
+      "bottom": 746
+    }
+  ],
+  "nativeAnimation": true,
+  "playback": "finite action, then hold; speech-mouth cues follow selected take"
+}

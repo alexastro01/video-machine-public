@@ -1,0 +1,101 @@
+{
+  "fps": 60,
+  "narrationSpeed": 1,
+  "voices": {
+    "alex": {
+      "take": 1,
+      "sourceFile": "public/episodes/ai-typo/source-alex-take-1.mp3",
+      "words": "voices/alex-scribe.json"
+    },
+    "ai": {
+      "take": 1,
+      "sourceFile": "public/episodes/ai-typo/source-ai-young-take-1.mp3",
+      "words": "voices/ai-young-aligned.json"
+    }
+  },
+  "captionReplacements": {
+    "one": "1",
+    "Twelve": "12",
+    "two": "2"
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "speaker": "alex",
+      "text": "I asked AI to fix one typo.",
+      "afterPause": 0.12
+    },
+    {
+      "id": "working",
+      "speaker": "ai",
+      "text": "Of course. Small change.",
+      "afterPause": 0.18
+    },
+    {
+      "id": "files",
+      "speaker": "alex",
+      "text": "Twelve files? It's one button.",
+      "afterPause": 0.16
+    },
+    {
+      "id": "components",
+      "speaker": "ai",
+      "text": "I noticed your components could be cleaner.",
+      "afterPause": 0.18
+    },
+    {
+      "id": "framework",
+      "speaker": "alex",
+      "text": "Fine. Why is there a new framework?",
+      "afterPause": 0.16
+    },
+    {
+      "id": "architecture",
+      "speaker": "ai",
+      "text": "The previous architecture was holding us back.",
+      "afterPause": 0.16
+    },
+    {
+      "id": "us",
+      "speaker": "alex",
+      "text": "Us? It's a login screen.",
+      "afterPause": 0.28
+    },
+    {
+      "id": "auth",
+      "speaker": "ai",
+      "text": "I also replaced authentication and updated your dependencies.",
+      "afterPause": 0.2
+    },
+    {
+      "id": "letters",
+      "speaker": "alex",
+      "text": "You changed the login system to swap two letters?",
+      "afterPause": 0.2
+    },
+    {
+      "id": "complete",
+      "speaker": "ai",
+      "text": "All done. Your app is now future-proof.",
+      "afterPause": 0.28
+    },
+    {
+      "id": "verify",
+      "speaker": "alex",
+      "text": "Great. Did you fix the typo?",
+      "afterPause": 0.22
+    },
+    {
+      "id": "reveal",
+      "speaker": "ai",
+      "text": "Here's your improved login screen.",
+      "afterPause": 0.3
+    },
+    {
+      "id": "payoff",
+      "speaker": "alex",
+      "text": "It still says sing in.",
+      "afterPause": 1.65
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "nativeModelMotion": true,
+  "processing": "Decoded native GIF; soft #ff00ff matte and despill; source RGB restored inside the 2px-eroded silhouette; no interpolation or motion synthesis.",
+  "source": "witch-tease.gif",
+  "width": 2048,
+  "height": 1536,
+  "columns": 4,
+  "rows": 3,
+  "cellWidth": 512,
+  "cellHeight": 512,
+  "frameCount": 12,
+  "frameDurationMs": 100,
+  "durationSeconds": 1.2,
+  "crop": {
+    "x": 126,
+    "y": 16,
+    "width": 263,
+    "height": 491
+  },
+  "cells": [
+    {
+      "frame": 0,
+      "originX": 0,
+      "originY": 0,
+      "left": 130,
+      "top": 21,
+      "right": 379,
+      "bottom": 501,
+      "pixels": 69383,
+      "durationMs": 100
+    },
+    {
+      "frame": 1,
+      "originX": 512,
+      "originY": 0,
+      "left": 130,
+      "top": 22,
+      "right": 379,
+      "bottom": 501,
+      "pixels": 71589,
+      "durationMs": 100
+    },
+    {
+      "frame": 2,
+      "originX": 1024,
+      "originY": 0,
+      "left": 130,
+      "top": 29,
+      "right": 381,
+      "bottom": 502,
+      "pixels": 72514,
+      "durationMs": 100
+    },
+    {
+      "frame": 3,
+      "originX": 1536,
+      "originY": 0,
+      "left": 130,
+      "top": 32,
+      "right": 384,
+      "bottom": 502,
+      "pixels": 74358,
+      "durationMs": 100
+    },
+    {
+      "frame": 4,
+      "originX": 0,
+      "originY": 512,
+      "left": 130,
+      "top": 34,
+      "right": 379,
+      "bottom": 501,
+      "pixels": 73647,
+      "durationMs": 100
+    },
+    {
+      "frame": 5,
+      "originX": 512,
+      "originY": 512,
+      "left": 130,
+      "top": 29,
+      "right": 382,
+      "bottom": 502,
+      "pixels": 72623,
+      "durationMs": 100
+    },
+    {
+      "frame": 6,
+      "originX": 1024,
+      "originY": 512,
+      "left": 130,
+      "top": 21,
+      "right": 382,
+      "bottom": 502,
+      "pixels": 72028,
+      "durationMs": 100
+    },
+    {
+      "frame": 7,
+      "originX": 1536,
+      "originY": 512,
+      "left": 130,
+      "top": 20,
+      "right": 381,
+      "bottom": 501,
+      "pixels": 71244,
+      "durationMs": 100
+    },
+    {
+      "frame": 8,
+      "originX": 0,
+      "originY": 1024,
+      "left": 130,
+      "top": 20,
+      "right": 382,
+      "bottom": 502,
+      "pixels": 73092,
+      "durationMs": 100
+    },
+    {
+      "frame": 9,
+      "originX": 512,
+      "originY": 1024,
+      "left": 130,
+      "top": 20,
+      "right": 382,
+      "bottom": 502,
+      "pixels": 72371,
+      "durationMs": 100
+    },
+    {
+      "frame": 10,
+      "originX": 1024,
+      "originY": 1024,
+      "left": 130,
+      "top": 20,
+      "right": 381,
+      "bottom": 502,
+      "pixels": 72256,
+      "durationMs": 100
+    },
+    {
+      "frame": 11,
+      "originX": 1536,
+      "originY": 1024,
+      "left": 130,
+      "top": 20,
+      "right": 381,
+      "bottom": 502,
+      "pixels": 72224,
+      "durationMs": 100
+    }
+  ],
+  "clipping": [],
+  "minimumTopMargin": 20,
+  "minimumBottomMargin": 9
+}

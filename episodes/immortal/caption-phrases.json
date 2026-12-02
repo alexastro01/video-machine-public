@@ -1,0 +1,8129 @@
+[
+  {
+    "id": "caption-0",
+    "start": 0.28,
+    "end": 3.16,
+    "text": "Sir... your face matches",
+    "words": [
+      {
+        "text": "Sir...",
+        "start": 0.28,
+        "end": 1.52,
+        "speaker": "officer",
+        "line": "a01"
+      },
+      {
+        "text": "your",
+        "start": 1.568,
+        "end": 1.76,
+        "speaker": "officer",
+        "line": "a01"
+      },
+      {
+        "text": "face",
+        "start": 1.856,
+        "end": 2.24,
+        "speaker": "officer",
+        "line": "a01"
+      },
+      {
+        "text": "matches",
+        "start": 2.35,
+        "end": 3.12,
+        "speaker": "officer",
+        "line": "a01"
+      }
+    ]
+  },
+  {
+    "id": "caption-1",
+    "start": 3.16,
+    "end": 6.112916666666667,
+    "text": "a painting. From 1650.",
+    "words": [
+      {
+        "text": "a",
+        "start": 3.16,
+        "end": 3.2,
+        "speaker": "officer",
+        "line": "a01"
+      },
+      {
+        "text": "painting.",
+        "start": 3.253,
+        "end": 3.76,
+        "speaker": "officer",
+        "line": "a01"
+      },
+      {
+        "text": "From",
+        "start": 3.968,
+        "end": 4.8,
+        "speaker": "officer",
+        "line": "a01"
+      },
+      {
+        "text": "1650.",
+        "start": 4.88,
+        "end": 6.082917,
+        "speaker": "officer",
+        "line": "a01"
+      }
+    ]
+  },
+  {
+    "id": "caption-2",
+    "start": 6.342917,
+    "end": 7.462917,
+    "text": "Would you believe I",
+    "words": [
+      {
+        "text": "Would",
+        "start": 6.342917,
+        "end": 6.662917,
+        "speaker": "you",
+        "line": "a02"
+      },
+      {
+        "text": "you",
+        "start": 6.662917,
+        "end": 6.902917,
+        "speaker": "you",
+        "line": "a02"
+      },
+      {
+        "text": "believe",
+        "start": 6.902917,
+        "end": 7.222917,
+        "speaker": "you",
+        "line": "a02"
+      },
+      {
+        "text": "I",
+        "start": 7.222917,
+        "end": 7.462917,
+        "speaker": "you",
+        "line": "a02"
+      }
+    ]
+  },
+  {
+    "id": "caption-3",
+    "start": 7.462917,
+    "end": 8.222917,
+    "text": "have a twin?",
+    "words": [
+      {
+        "text": "have",
+        "start": 7.462917,
+        "end": 7.642917,
+        "speaker": "you",
+        "line": "a02"
+      },
+      {
+        "text": "a",
+        "start": 7.642917,
+        "end": 7.942917,
+        "speaker": "you",
+        "line": "a02"
+      },
+      {
+        "text": "twin?",
+        "start": 7.942917,
+        "end": 8.162917,
+        "speaker": "you",
+        "line": "a02"
+      }
+    ]
+  },
+  {
+    "id": "caption-4",
+    "start": 8.782917,
+    "end": 10.082917,
+    "text": "The painting is in a museum.",
+    "words": [
+      {
+        "text": "The",
+        "start": 8.782917,
+        "end": 9.002917,
+        "speaker": "officer",
+        "line": "a03"
+      },
+      {
+        "text": "painting",
+        "start": 9.002917,
+        "end": 9.322917,
+        "speaker": "officer",
+        "line": "a03"
+      },
+      {
+        "text": "is",
+        "start": 9.322917,
+        "end": 9.482917,
+        "speaker": "officer",
+        "line": "a03"
+      },
+      {
+        "text": "in",
+        "start": 9.482917,
+        "end": 9.582917,
+        "speaker": "officer",
+        "line": "a03"
+      },
+      {
+        "text": "a",
+        "start": 9.582917,
+        "end": 9.702917,
+        "speaker": "officer",
+        "line": "a03"
+      },
+      {
+        "text": "museum.",
+        "start": 9.702917,
+        "end": 10.022917,
+        "speaker": "officer",
+        "line": "a03"
+      }
+    ]
+  },
+  {
+    "id": "caption-5",
+    "start": 10.702917,
+    "end": 13.482917,
+    "text": "You've survived fifteen hundred and fifty",
+    "words": [
+      {
+        "text": "You've",
+        "start": 10.702917,
+        "end": 11.010609,
+        "speaker": "narrator",
+        "line": "a04"
+      },
+      {
+        "text": "survived",
+        "start": 11.010609,
+        "end": 11.502917,
+        "speaker": "narrator",
+        "line": "a04"
+      },
+      {
+        "text": "fifteen",
+        "start": 11.502917,
+        "end": 12.132917,
+        "speaker": "narrator",
+        "line": "a04"
+      },
+      {
+        "text": "hundred",
+        "start": 12.132917,
+        "end": 12.762917,
+        "speaker": "narrator",
+        "line": "a04"
+      },
+      {
+        "text": "and",
+        "start": 12.762917,
+        "end": 13.032917,
+        "speaker": "narrator",
+        "line": "a04"
+      },
+      {
+        "text": "fifty",
+        "start": 13.032917,
+        "end": 13.482917,
+        "speaker": "narrator",
+        "line": "a04"
+      }
+    ]
+  },
+  {
+    "id": "caption-6",
+    "start": 13.482917,
+    "end": 16.722917,
+    "text": "years. Airport security might finally be",
+    "words": [
+      {
+        "text": "years.",
+        "start": 13.482917,
+        "end": 14.202917,
+        "speaker": "narrator",
+        "line": "a04"
+      },
+      {
+        "text": "Airport",
+        "start": 14.982917,
+        "end": 15.142917,
+        "speaker": "narrator",
+        "line": "a04"
+      },
+      {
+        "text": "security",
+        "start": 15.142917,
+        "end": 15.622917,
+        "speaker": "narrator",
+        "line": "a04"
+      },
+      {
+        "text": "might",
+        "start": 15.622917,
+        "end": 15.942916,
+        "speaker": "narrator",
+        "line": "a04"
+      },
+      {
+        "text": "finally",
+        "start": 15.942916,
+        "end": 16.502917,
+        "speaker": "narrator",
+        "line": "a04"
+      },
+      {
+        "text": "be",
+        "start": 16.502917,
+        "end": 16.722917,
+        "speaker": "narrator",
+        "line": "a04"
+      }
+    ]
+  },
+  {
+    "id": "caption-7",
+    "start": 16.722917,
+    "end": 17.882917,
+    "text": "the thing that gets you.",
+    "words": [
+      {
+        "text": "the",
+        "start": 16.722917,
+        "end": 16.922916,
+        "speaker": "narrator",
+        "line": "a04"
+      },
+      {
+        "text": "thing",
+        "start": 16.922916,
+        "end": 17.062917,
+        "speaker": "narrator",
+        "line": "a04"
+      },
+      {
+        "text": "that",
+        "start": 17.062917,
+        "end": 17.342917,
+        "speaker": "narrator",
+        "line": "a04"
+      },
+      {
+        "text": "gets",
+        "start": 17.342917,
+        "end": 17.542917,
+        "speaker": "narrator",
+        "line": "a04"
+      },
+      {
+        "text": "you.",
+        "start": 17.542917,
+        "end": 17.822917,
+        "speaker": "narrator",
+        "line": "a04"
+      }
+    ]
+  },
+  {
+    "id": "caption-8",
+    "start": 18.322917,
+    "end": 20.262916999999998,
+    "text": "Okay. Let me explain.",
+    "words": [
+      {
+        "text": "Okay.",
+        "start": 18.322917,
+        "end": 18.722917,
+        "speaker": "you",
+        "line": "a05"
+      },
+      {
+        "text": "Let",
+        "start": 18.842917,
+        "end": 19.202917,
+        "speaker": "you",
+        "line": "a05"
+      },
+      {
+        "text": "me",
+        "start": 19.229917,
+        "end": 19.282917,
+        "speaker": "you",
+        "line": "a05"
+      },
+      {
+        "text": "explain.",
+        "start": 19.352917,
+        "end": 20.202917,
+        "speaker": "you",
+        "line": "a05"
+      }
+    ]
+  },
+  {
+    "id": "caption-9",
+    "start": 20.322917,
+    "end": 22.062917,
+    "text": "It started a long time ago.",
+    "words": [
+      {
+        "text": "It",
+        "start": 20.322917,
+        "end": 20.562917,
+        "speaker": "you",
+        "line": "a05"
+      },
+      {
+        "text": "started",
+        "start": 20.602917,
+        "end": 20.882917,
+        "speaker": "you",
+        "line": "a05"
+      },
+      {
+        "text": "a",
+        "start": 20.922917,
+        "end": 20.962917,
+        "speaker": "you",
+        "line": "a05"
+      },
+      {
+        "text": "long",
+        "start": 21.026917,
+        "end": 21.282917,
+        "speaker": "you",
+        "line": "a05"
+      },
+      {
+        "text": "time",
+        "start": 21.330917,
+        "end": 21.522917,
+        "speaker": "you",
+        "line": "a05"
+      },
+      {
+        "text": "ago.",
+        "start": 21.602917,
+        "end": 22.002917,
+        "speaker": "you",
+        "line": "a05"
+      }
+    ]
+  },
+  {
+    "id": "caption-10",
+    "start": 22.312917,
+    "end": 25.792917,
+    "text": "Italy. The year is 476.",
+    "words": [
+      {
+        "text": "Italy.",
+        "start": 22.312917,
+        "end": 22.912917,
+        "speaker": "narrator",
+        "line": "d01"
+      },
+      {
+        "text": "The",
+        "start": 23.572917,
+        "end": 23.612917,
+        "speaker": "narrator",
+        "line": "d01"
+      },
+      {
+        "text": "year",
+        "start": 23.612917,
+        "end": 23.952917,
+        "speaker": "narrator",
+        "line": "d01"
+      },
+      {
+        "text": "is",
+        "start": 23.952917,
+        "end": 24.372917,
+        "speaker": "narrator",
+        "line": "d01"
+      },
+      {
+        "text": "476.",
+        "start": 24.372917,
+        "end": 25.732917,
+        "speaker": "narrator",
+        "line": "d01"
+      }
+    ]
+  },
+  {
+    "id": "caption-11",
+    "start": 26.372917,
+    "end": 28.992916,
+    "text": "You're 22, farming with your best",
+    "words": [
+      {
+        "text": "You're",
+        "start": 26.372917,
+        "end": 26.572917,
+        "speaker": "narrator",
+        "line": "d01"
+      },
+      {
+        "text": "22,",
+        "start": 26.572917,
+        "end": 26.910695,
+        "speaker": "narrator",
+        "line": "d01"
+      },
+      {
+        "text": "farming",
+        "start": 26.910695,
+        "end": 28.092917,
+        "speaker": "narrator",
+        "line": "d01"
+      },
+      {
+        "text": "with",
+        "start": 28.092917,
+        "end": 28.372917,
+        "speaker": "narrator",
+        "line": "d01"
+      },
+      {
+        "text": "your",
+        "start": 28.372917,
+        "end": 28.612917,
+        "speaker": "narrator",
+        "line": "d01"
+      },
+      {
+        "text": "best",
+        "start": 28.612917,
+        "end": 28.992916,
+        "speaker": "narrator",
+        "line": "d01"
+      }
+    ]
+  },
+  {
+    "id": "caption-12",
+    "start": 28.992916,
+    "end": 30.672916,
+    "text": "friend Marcus, when a",
+    "words": [
+      {
+        "text": "friend",
+        "start": 28.992916,
+        "end": 29.232917,
+        "speaker": "narrator",
+        "line": "d01"
+      },
+      {
+        "text": "Marcus,",
+        "start": 29.232917,
+        "end": 29.812917,
+        "speaker": "narrator",
+        "line": "d01"
+      },
+      {
+        "text": "when",
+        "start": 29.812917,
+        "end": 30.352917,
+        "speaker": "narrator",
+        "line": "d01"
+      },
+      {
+        "text": "a",
+        "start": 30.352917,
+        "end": 30.672916,
+        "speaker": "narrator",
+        "line": "d01"
+      }
+    ]
+  },
+  {
+    "id": "caption-13",
+    "start": 30.672916,
+    "end": 31.992917,
+    "text": "messenger brings news.",
+    "words": [
+      {
+        "text": "messenger",
+        "start": 30.672916,
+        "end": 30.972917,
+        "speaker": "narrator",
+        "line": "d01"
+      },
+      {
+        "text": "brings",
+        "start": 30.972917,
+        "end": 31.432917,
+        "speaker": "narrator",
+        "line": "d01"
+      },
+      {
+        "text": "news.",
+        "start": 31.432917,
+        "end": 31.932917,
+        "speaker": "narrator",
+        "line": "d01"
+      }
+    ]
+  },
+  {
+    "id": "caption-14",
+    "start": 32.432917,
+    "end": 34.312917,
+    "text": "They've overthrown the emperor in Ravenna!",
+    "words": [
+      {
+        "text": "They've",
+        "start": 32.432917,
+        "end": 32.812917,
+        "speaker": "messenger",
+        "line": "d02"
+      },
+      {
+        "text": "overthrown",
+        "start": 32.812917,
+        "end": 33.232917,
+        "speaker": "messenger",
+        "line": "d02"
+      },
+      {
+        "text": "the",
+        "start": 33.232917,
+        "end": 33.472917,
+        "speaker": "messenger",
+        "line": "d02"
+      },
+      {
+        "text": "emperor",
+        "start": 33.472917,
+        "end": 33.652917,
+        "speaker": "messenger",
+        "line": "d02"
+      },
+      {
+        "text": "in",
+        "start": 33.652917,
+        "end": 34.012917,
+        "speaker": "messenger",
+        "line": "d02"
+      },
+      {
+        "text": "Ravenna!",
+        "start": 34.012917,
+        "end": 34.252917,
+        "speaker": "messenger",
+        "line": "d02"
+      }
+    ]
+  },
+  {
+    "id": "caption-15",
+    "start": 34.752917,
+    "end": 35.512917,
+    "text": "Is that bad?",
+    "words": [
+      {
+        "text": "Is",
+        "start": 34.752917,
+        "end": 34.952917,
+        "speaker": "marcus",
+        "line": "d03"
+      },
+      {
+        "text": "that",
+        "start": 34.952917,
+        "end": 35.132917,
+        "speaker": "marcus",
+        "line": "d03"
+      },
+      {
+        "text": "bad?",
+        "start": 35.132917,
+        "end": 35.452917,
+        "speaker": "marcus",
+        "line": "d03"
+      }
+    ]
+  },
+  {
+    "id": "caption-16",
+    "start": 35.992917,
+    "end": 38.399,
+    "text": "For us? Probably.",
+    "words": [
+      {
+        "text": "For",
+        "start": 35.992917,
+        "end": 36.099,
+        "speaker": "you",
+        "line": "d04"
+      },
+      {
+        "text": "us?",
+        "start": 36.259,
+        "end": 37.259,
+        "speaker": "you",
+        "line": "d04"
+      },
+      {
+        "text": "Probably.",
+        "start": 37.335,
+        "end": 38.339,
+        "speaker": "you",
+        "line": "d04"
+      }
+    ]
+  },
+  {
+    "id": "caption-17",
+    "start": 38.75525,
+    "end": 40.575250000000004,
+    "text": "The empire is falling.",
+    "words": [
+      {
+        "text": "The",
+        "start": 38.75525,
+        "end": 39.07525,
+        "speaker": "narrator",
+        "line": "d05"
+      },
+      {
+        "text": "empire",
+        "start": 39.07525,
+        "end": 39.59525,
+        "speaker": "narrator",
+        "line": "d05"
+      },
+      {
+        "text": "is",
+        "start": 39.59525,
+        "end": 40.07525,
+        "speaker": "narrator",
+        "line": "d05"
+      },
+      {
+        "text": "falling.",
+        "start": 40.07525,
+        "end": 40.51525,
+        "speaker": "narrator",
+        "line": "d05"
+      }
+    ]
+  },
+  {
+    "id": "caption-18",
+    "start": 41.25525,
+    "end": 43.13525,
+    "text": "But you have a more immediate",
+    "words": [
+      {
+        "text": "But",
+        "start": 41.25525,
+        "end": 41.43525,
+        "speaker": "narrator",
+        "line": "d05"
+      },
+      {
+        "text": "you",
+        "start": 41.43525,
+        "end": 41.77525,
+        "speaker": "narrator",
+        "line": "d05"
+      },
+      {
+        "text": "have",
+        "start": 41.77525,
+        "end": 42.07525,
+        "speaker": "narrator",
+        "line": "d05"
+      },
+      {
+        "text": "a",
+        "start": 42.07525,
+        "end": 42.27525,
+        "speaker": "narrator",
+        "line": "d05"
+      },
+      {
+        "text": "more",
+        "start": 42.27525,
+        "end": 42.71525,
+        "speaker": "narrator",
+        "line": "d05"
+      },
+      {
+        "text": "immediate",
+        "start": 42.71525,
+        "end": 43.13525,
+        "speaker": "narrator",
+        "line": "d05"
+      }
+    ]
+  },
+  {
+    "id": "caption-19",
+    "start": 43.13525,
+    "end": 46.39525,
+    "text": "problem. That night, a wolf chases",
+    "words": [
+      {
+        "text": "problem.",
+        "start": 43.13525,
+        "end": 43.67525,
+        "speaker": "narrator",
+        "line": "d05"
+      },
+      {
+        "text": "That",
+        "start": 44.41525,
+        "end": 44.63525,
+        "speaker": "narrator",
+        "line": "d05"
+      },
+      {
+        "text": "night,",
+        "start": 44.63525,
+        "end": 45.03525,
+        "speaker": "narrator",
+        "line": "d05"
+      },
+      {
+        "text": "a",
+        "start": 45.39525,
+        "end": 45.49925,
+        "speaker": "narrator",
+        "line": "d05"
+      },
+      {
+        "text": "wolf",
+        "start": 45.49925,
+        "end": 45.91525,
+        "speaker": "narrator",
+        "line": "d05"
+      },
+      {
+        "text": "chases",
+        "start": 45.91525,
+        "end": 46.39525,
+        "speaker": "narrator",
+        "line": "d05"
+      }
+    ]
+  },
+  {
+    "id": "caption-20",
+    "start": 46.39525,
+    "end": 48.535250000000005,
+    "text": "you straight into a witch's kitchen.",
+    "words": [
+      {
+        "text": "you",
+        "start": 46.39525,
+        "end": 46.87525,
+        "speaker": "narrator",
+        "line": "d05"
+      },
+      {
+        "text": "straight",
+        "start": 46.87525,
+        "end": 47.29525,
+        "speaker": "narrator",
+        "line": "d05"
+      },
+      {
+        "text": "into",
+        "start": 47.29525,
+        "end": 47.59525,
+        "speaker": "narrator",
+        "line": "d05"
+      },
+      {
+        "text": "a",
+        "start": 47.59525,
+        "end": 47.99525,
+        "speaker": "narrator",
+        "line": "d05"
+      },
+      {
+        "text": "witch's",
+        "start": 47.99525,
+        "end": 48.33525,
+        "speaker": "narrator",
+        "line": "d05"
+      },
+      {
+        "text": "kitchen.",
+        "start": 48.33525,
+        "end": 48.47525,
+        "speaker": "narrator",
+        "line": "d05"
+      }
+    ]
+  },
+  {
+    "id": "caption-21",
+    "start": 49.15525,
+    "end": 50.61525,
+    "text": "You're terrified of dying.",
+    "words": [
+      {
+        "text": "You're",
+        "start": 49.15525,
+        "end": 49.49525,
+        "speaker": "witch",
+        "line": "d06"
+      },
+      {
+        "text": "terrified",
+        "start": 49.49525,
+        "end": 49.99525,
+        "speaker": "witch",
+        "line": "d06"
+      },
+      {
+        "text": "of",
+        "start": 49.99525,
+        "end": 50.37525,
+        "speaker": "witch",
+        "line": "d06"
+      },
+      {
+        "text": "dying.",
+        "start": 50.37525,
+        "end": 50.55525,
+        "speaker": "witch",
+        "line": "d06"
+      }
+    ]
+  },
+  {
+    "id": "caption-22",
+    "start": 51.19525,
+    "end": 53.185813,
+    "text": "I'm 22. Around here",
+    "words": [
+      {
+        "text": "I'm",
+        "start": 51.19525,
+        "end": 51.497813,
+        "speaker": "you",
+        "line": "d07"
+      },
+      {
+        "text": "22.",
+        "start": 51.526813,
+        "end": 52.097813,
+        "speaker": "you",
+        "line": "d07"
+      },
+      {
+        "text": "Around",
+        "start": 52.188813,
+        "end": 52.737813,
+        "speaker": "you",
+        "line": "d07"
+      },
+      {
+        "text": "here",
+        "start": 52.817813,
+        "end": 53.137813,
+        "speaker": "you",
+        "line": "d07"
+      }
+    ]
+  },
+  {
+    "id": "caption-23",
+    "start": 53.185813,
+    "end": 55.014874999999996,
+    "text": "that's basically retired.",
+    "words": [
+      {
+        "text": "that's",
+        "start": 53.185813,
+        "end": 53.457813,
+        "speaker": "you",
+        "line": "d07"
+      },
+      {
+        "text": "basically",
+        "start": 53.505813,
+        "end": 53.937813,
+        "speaker": "you",
+        "line": "d07"
+      },
+      {
+        "text": "retired.",
+        "start": 54.007813,
+        "end": 54.977813,
+        "speaker": "you",
+        "line": "d07"
+      }
+    ]
+  },
+  {
+    "id": "caption-24",
+    "start": 55.244875,
+    "end": 57.144875,
+    "text": "You're not actually old.",
+    "words": [
+      {
+        "text": "You're",
+        "start": 55.244875,
+        "end": 55.524875,
+        "speaker": "narrator",
+        "line": "d08"
+      },
+      {
+        "text": "not",
+        "start": 55.524875,
+        "end": 55.824875,
+        "speaker": "narrator",
+        "line": "d08"
+      },
+      {
+        "text": "actually",
+        "start": 55.824875,
+        "end": 56.524875,
+        "speaker": "narrator",
+        "line": "d08"
+      },
+      {
+        "text": "old.",
+        "start": 56.524875,
+        "end": 57.084875,
+        "speaker": "narrator",
+        "line": "d08"
+      }
+    ]
+  },
+  {
+    "id": "caption-25",
+    "start": 57.804875,
+    "end": 60.222875,
+    "text": "High childhood mortality drags down the",
+    "words": [
+      {
+        "text": "High",
+        "start": 57.804875,
+        "end": 57.984875,
+        "speaker": "narrator",
+        "line": "d08"
+      },
+      {
+        "text": "childhood",
+        "start": 57.984875,
+        "end": 58.384875,
+        "speaker": "narrator",
+        "line": "d08"
+      },
+      {
+        "text": "mortality",
+        "start": 58.384875,
+        "end": 59.104875,
+        "speaker": "narrator",
+        "line": "d08"
+      },
+      {
+        "text": "drags",
+        "start": 59.104875,
+        "end": 59.804875,
+        "speaker": "narrator",
+        "line": "d08"
+      },
+      {
+        "text": "down",
+        "start": 59.804875,
+        "end": 60.024875,
+        "speaker": "narrator",
+        "line": "d08"
+      },
+      {
+        "text": "the",
+        "start": 60.024875,
+        "end": 60.222875,
+        "speaker": "narrator",
+        "line": "d08"
+      }
+    ]
+  },
+  {
+    "id": "caption-26",
+    "start": 60.222875,
+    "end": 62.044875,
+    "text": "average. But the wolf",
+    "words": [
+      {
+        "text": "average.",
+        "start": 60.222875,
+        "end": 60.684875,
+        "speaker": "narrator",
+        "line": "d08"
+      },
+      {
+        "text": "But",
+        "start": 61.384875,
+        "end": 61.524875,
+        "speaker": "narrator",
+        "line": "d08"
+      },
+      {
+        "text": "the",
+        "start": 61.524875,
+        "end": 61.744875,
+        "speaker": "narrator",
+        "line": "d08"
+      },
+      {
+        "text": "wolf",
+        "start": 61.744875,
+        "end": 62.044875,
+        "speaker": "narrator",
+        "line": "d08"
+      }
+    ]
+  },
+  {
+    "id": "caption-27",
+    "start": 62.044875,
+    "end": 63.864875000000005,
+    "text": "hasn't read the statistics.",
+    "words": [
+      {
+        "text": "hasn't",
+        "start": 62.044875,
+        "end": 62.544875,
+        "speaker": "narrator",
+        "line": "d08"
+      },
+      {
+        "text": "read",
+        "start": 62.544875,
+        "end": 62.864875,
+        "speaker": "narrator",
+        "line": "d08"
+      },
+      {
+        "text": "the",
+        "start": 62.864875,
+        "end": 63.081798,
+        "speaker": "narrator",
+        "line": "d08"
+      },
+      {
+        "text": "statistics.",
+        "start": 63.081798,
+        "end": 63.804875,
+        "speaker": "narrator",
+        "line": "d08"
+      }
+    ]
+  },
+  {
+    "id": "caption-28",
+    "start": 64.365063,
+    "end": 65.625063,
+    "text": "I can fix that.",
+    "words": [
+      {
+        "text": "I",
+        "start": 64.365063,
+        "end": 64.765063,
+        "speaker": "witch",
+        "line": "d09"
+      },
+      {
+        "text": "can",
+        "start": 64.805063,
+        "end": 64.925063,
+        "speaker": "witch",
+        "line": "d09"
+      },
+      {
+        "text": "fix",
+        "start": 65.005063,
+        "end": 65.245063,
+        "speaker": "witch",
+        "line": "d09"
+      },
+      {
+        "text": "that.",
+        "start": 65.293063,
+        "end": 65.565063,
+        "speaker": "witch",
+        "line": "d09"
+      }
+    ]
+  },
+  {
+    "id": "caption-29",
+    "start": 65.685063,
+    "end": 68.825063,
+    "text": "Forever. Every century or so, when",
+    "words": [
+      {
+        "text": "Forever.",
+        "start": 65.685063,
+        "end": 67.125063,
+        "speaker": "witch",
+        "line": "d09"
+      },
+      {
+        "text": "Every",
+        "start": 67.225063,
+        "end": 67.725063,
+        "speaker": "witch",
+        "line": "d09"
+      },
+      {
+        "text": "century",
+        "start": 67.785063,
+        "end": 68.205063,
+        "speaker": "witch",
+        "line": "d09"
+      },
+      {
+        "text": "or",
+        "start": 68.258063,
+        "end": 68.365063,
+        "speaker": "witch",
+        "line": "d09"
+      },
+      {
+        "text": "so,",
+        "start": 68.445063,
+        "end": 68.685063,
+        "speaker": "witch",
+        "line": "d09"
+      },
+      {
+        "text": "when",
+        "start": 68.701063,
+        "end": 68.765063,
+        "speaker": "witch",
+        "line": "d09"
+      }
+    ]
+  },
+  {
+    "id": "caption-30",
+    "start": 68.825063,
+    "end": 70.905063,
+    "text": "you least expect me, I'll ask",
+    "words": [
+      {
+        "text": "you",
+        "start": 68.825063,
+        "end": 69.005063,
+        "speaker": "witch",
+        "line": "d09"
+      },
+      {
+        "text": "least",
+        "start": 69.045063,
+        "end": 69.245063,
+        "speaker": "witch",
+        "line": "d09"
+      },
+      {
+        "text": "expect",
+        "start": 69.302063,
+        "end": 69.645063,
+        "speaker": "witch",
+        "line": "d09"
+      },
+      {
+        "text": "me,",
+        "start": 69.725063,
+        "end": 70.285063,
+        "speaker": "witch",
+        "line": "d09"
+      },
+      {
+        "text": "I'll",
+        "start": 70.365063,
+        "end": 70.525063,
+        "speaker": "witch",
+        "line": "d09"
+      },
+      {
+        "text": "ask",
+        "start": 70.605063,
+        "end": 70.845063,
+        "speaker": "witch",
+        "line": "d09"
+      }
+    ]
+  },
+  {
+    "id": "caption-31",
+    "start": 70.945063,
+    "end": 73.945063,
+    "text": "one question. Had enough?",
+    "words": [
+      {
+        "text": "one",
+        "start": 70.945063,
+        "end": 71.245063,
+        "speaker": "witch",
+        "line": "d09"
+      },
+      {
+        "text": "question.",
+        "start": 71.307063,
+        "end": 71.885063,
+        "speaker": "witch",
+        "line": "d09"
+      },
+      {
+        "text": "Had",
+        "start": 72.145063,
+        "end": 72.925063,
+        "speaker": "witch",
+        "line": "d09"
+      },
+      {
+        "text": "enough?",
+        "start": 72.994063,
+        "end": 73.885063,
+        "speaker": "witch",
+        "line": "d09"
+      }
+    ]
+  },
+  {
+    "id": "caption-32",
+    "start": 74.005063,
+    "end": 75.78506300000001,
+    "text": "Say yes, and it ends.",
+    "words": [
+      {
+        "text": "Say",
+        "start": 74.005063,
+        "end": 74.365063,
+        "speaker": "witch",
+        "line": "d09"
+      },
+      {
+        "text": "yes,",
+        "start": 74.465063,
+        "end": 74.765063,
+        "speaker": "witch",
+        "line": "d09"
+      },
+      {
+        "text": "and",
+        "start": 74.845063,
+        "end": 75.085063,
+        "speaker": "witch",
+        "line": "d09"
+      },
+      {
+        "text": "it",
+        "start": 75.138063,
+        "end": 75.245063,
+        "speaker": "witch",
+        "line": "d09"
+      },
+      {
+        "text": "ends.",
+        "start": 75.325063,
+        "end": 75.725063,
+        "speaker": "witch",
+        "line": "d09"
+      }
+    ]
+  },
+  {
+    "id": "caption-33",
+    "start": 76.044542,
+    "end": 77.79816666666666,
+    "text": "I will never say yes.",
+    "words": [
+      {
+        "text": "I",
+        "start": 76.044542,
+        "end": 76.084542,
+        "speaker": "you",
+        "line": "d10"
+      },
+      {
+        "text": "will",
+        "start": 76.132542,
+        "end": 76.324542,
+        "speaker": "you",
+        "line": "d10"
+      },
+      {
+        "text": "never",
+        "start": 76.391542,
+        "end": 76.724542,
+        "speaker": "you",
+        "line": "d10"
+      },
+      {
+        "text": "say",
+        "start": 76.804542,
+        "end": 77.044542,
+        "speaker": "you",
+        "line": "d10"
+      },
+      {
+        "text": "yes.",
+        "start": 77.184542,
+        "end": 77.768167,
+        "speaker": "you",
+        "line": "d10"
+      }
+    ]
+  },
+  {
+    "id": "caption-34",
+    "start": 78.028167,
+    "end": 80.408167,
+    "text": "Without that pact, you would have",
+    "words": [
+      {
+        "text": "Without",
+        "start": 78.028167,
+        "end": 78.468167,
+        "speaker": "narrator",
+        "line": "d11"
+      },
+      {
+        "text": "that",
+        "start": 78.468167,
+        "end": 78.848167,
+        "speaker": "narrator",
+        "line": "d11"
+      },
+      {
+        "text": "pact,",
+        "start": 78.848167,
+        "end": 79.268167,
+        "speaker": "narrator",
+        "line": "d11"
+      },
+      {
+        "text": "you",
+        "start": 79.608167,
+        "end": 79.668167,
+        "speaker": "narrator",
+        "line": "d11"
+      },
+      {
+        "text": "would",
+        "start": 79.668167,
+        "end": 79.848167,
+        "speaker": "narrator",
+        "line": "d11"
+      },
+      {
+        "text": "have",
+        "start": 79.848167,
+        "end": 80.408167,
+        "speaker": "narrator",
+        "line": "d11"
+      }
+    ]
+  },
+  {
+    "id": "caption-35",
+    "start": 80.408167,
+    "end": 81.628167,
+    "text": "died centuries ago.",
+    "words": [
+      {
+        "text": "died",
+        "start": 80.408167,
+        "end": 80.428167,
+        "speaker": "narrator",
+        "line": "d11"
+      },
+      {
+        "text": "centuries",
+        "start": 80.428167,
+        "end": 81.148167,
+        "speaker": "narrator",
+        "line": "d11"
+      },
+      {
+        "text": "ago.",
+        "start": 81.148167,
+        "end": 81.568167,
+        "speaker": "narrator",
+        "line": "d11"
+      }
+    ]
+  },
+  {
+    "id": "caption-36",
+    "start": 82.368167,
+    "end": 83.628167,
+    "text": "Now you stop aging.",
+    "words": [
+      {
+        "text": "Now",
+        "start": 82.368167,
+        "end": 82.448167,
+        "speaker": "narrator",
+        "line": "d11"
+      },
+      {
+        "text": "you",
+        "start": 82.448167,
+        "end": 82.768166,
+        "speaker": "narrator",
+        "line": "d11"
+      },
+      {
+        "text": "stop",
+        "start": 82.768166,
+        "end": 83.088167,
+        "speaker": "narrator",
+        "line": "d11"
+      },
+      {
+        "text": "aging.",
+        "start": 83.088167,
+        "end": 83.568167,
+        "speaker": "narrator",
+        "line": "d11"
+      }
+    ]
+  },
+  {
+    "id": "caption-37",
+    "start": 84.348167,
+    "end": 85.728167,
+    "text": "Illness can't kill you.",
+    "words": [
+      {
+        "text": "Illness",
+        "start": 84.348167,
+        "end": 84.468167,
+        "speaker": "narrator",
+        "line": "d11"
+      },
+      {
+        "text": "can't",
+        "start": 84.468167,
+        "end": 85.008167,
+        "speaker": "narrator",
+        "line": "d11"
+      },
+      {
+        "text": "kill",
+        "start": 85.008167,
+        "end": 85.288167,
+        "speaker": "narrator",
+        "line": "d11"
+      },
+      {
+        "text": "you.",
+        "start": 85.288167,
+        "end": 85.668167,
+        "speaker": "narrator",
+        "line": "d11"
+      }
+    ]
+  },
+  {
+    "id": "caption-38",
+    "start": 86.008167,
+    "end": 87.228167,
+    "text": "And wounds heal.",
+    "words": [
+      {
+        "text": "And",
+        "start": 86.008167,
+        "end": 86.408167,
+        "speaker": "narrator",
+        "line": "d11"
+      },
+      {
+        "text": "wounds",
+        "start": 86.408167,
+        "end": 86.588167,
+        "speaker": "narrator",
+        "line": "d11"
+      },
+      {
+        "text": "heal.",
+        "start": 86.588167,
+        "end": 87.168167,
+        "speaker": "narrator",
+        "line": "d11"
+      }
+    ]
+  },
+  {
+    "id": "caption-39",
+    "start": 87.688167,
+    "end": 89.188167,
+    "text": "You check for hidden fees.",
+    "words": [
+      {
+        "text": "You",
+        "start": 87.688167,
+        "end": 87.888166,
+        "speaker": "narrator",
+        "line": "d11"
+      },
+      {
+        "text": "check",
+        "start": 87.888166,
+        "end": 88.088167,
+        "speaker": "narrator",
+        "line": "d11"
+      },
+      {
+        "text": "for",
+        "start": 88.088167,
+        "end": 88.448167,
+        "speaker": "narrator",
+        "line": "d11"
+      },
+      {
+        "text": "hidden",
+        "start": 88.448167,
+        "end": 88.588167,
+        "speaker": "narrator",
+        "line": "d11"
+      },
+      {
+        "text": "fees.",
+        "start": 88.588167,
+        "end": 89.128167,
+        "speaker": "narrator",
+        "line": "d11"
+      }
+    ]
+  },
+  {
+    "id": "caption-40",
+    "start": 89.768166,
+    "end": 90.888167,
+    "text": "None that you understand.",
+    "words": [
+      {
+        "text": "None",
+        "start": 89.768166,
+        "end": 89.788167,
+        "speaker": "narrator",
+        "line": "d11"
+      },
+      {
+        "text": "that",
+        "start": 89.788167,
+        "end": 90.048167,
+        "speaker": "narrator",
+        "line": "d11"
+      },
+      {
+        "text": "you",
+        "start": 90.048167,
+        "end": 90.268166,
+        "speaker": "narrator",
+        "line": "d11"
+      },
+      {
+        "text": "understand.",
+        "start": 90.268166,
+        "end": 90.828167,
+        "speaker": "narrator",
+        "line": "d11"
+      }
+    ]
+  },
+  {
+    "id": "caption-41",
+    "start": 91.328167,
+    "end": 92.628167,
+    "text": "The healing doesn't stop",
+    "words": [
+      {
+        "text": "The",
+        "start": 91.328167,
+        "end": 91.548167,
+        "speaker": "witch",
+        "line": "d12"
+      },
+      {
+        "text": "healing",
+        "start": 91.548167,
+        "end": 91.908167,
+        "speaker": "witch",
+        "line": "d12"
+      },
+      {
+        "text": "doesn't",
+        "start": 91.908167,
+        "end": 92.388167,
+        "speaker": "witch",
+        "line": "d12"
+      },
+      {
+        "text": "stop",
+        "start": 92.388167,
+        "end": 92.628167,
+        "speaker": "witch",
+        "line": "d12"
+      }
+    ]
+  },
+  {
+    "id": "caption-42",
+    "start": 92.628167,
+    "end": 93.368167,
+    "text": "it from hurting.",
+    "words": [
+      {
+        "text": "it",
+        "start": 92.628167,
+        "end": 92.808167,
+        "speaker": "witch",
+        "line": "d12"
+      },
+      {
+        "text": "from",
+        "start": 92.808167,
+        "end": 93.048167,
+        "speaker": "witch",
+        "line": "d12"
+      },
+      {
+        "text": "hurting.",
+        "start": 93.048167,
+        "end": 93.308167,
+        "speaker": "witch",
+        "line": "d12"
+      }
+    ]
+  },
+  {
+    "id": "caption-43",
+    "start": 93.968167,
+    "end": 95.128167,
+    "text": "You could have led with that.",
+    "words": [
+      {
+        "text": "You",
+        "start": 93.968167,
+        "end": 94.208167,
+        "speaker": "you",
+        "line": "d13"
+      },
+      {
+        "text": "could",
+        "start": 94.208167,
+        "end": 94.308167,
+        "speaker": "you",
+        "line": "d13"
+      },
+      {
+        "text": "have",
+        "start": 94.308167,
+        "end": 94.428167,
+        "speaker": "you",
+        "line": "d13"
+      },
+      {
+        "text": "led",
+        "start": 94.428167,
+        "end": 94.568167,
+        "speaker": "you",
+        "line": "d13"
+      },
+      {
+        "text": "with",
+        "start": 94.568167,
+        "end": 94.748167,
+        "speaker": "you",
+        "line": "d13"
+      },
+      {
+        "text": "that.",
+        "start": 94.748167,
+        "end": 95.068167,
+        "speaker": "you",
+        "line": "d13"
+      }
+    ]
+  },
+  {
+    "id": "caption-44",
+    "start": 95.528167,
+    "end": 97.408167,
+    "text": "You were running from a wolf.",
+    "words": [
+      {
+        "text": "You",
+        "start": 95.528167,
+        "end": 95.708167,
+        "speaker": "witch",
+        "line": "d14"
+      },
+      {
+        "text": "were",
+        "start": 95.708167,
+        "end": 95.948167,
+        "speaker": "witch",
+        "line": "d14"
+      },
+      {
+        "text": "running",
+        "start": 95.948167,
+        "end": 96.288167,
+        "speaker": "witch",
+        "line": "d14"
+      },
+      {
+        "text": "from",
+        "start": 96.288167,
+        "end": 96.748167,
+        "speaker": "witch",
+        "line": "d14"
+      },
+      {
+        "text": "a",
+        "start": 96.748167,
+        "end": 97.048167,
+        "speaker": "witch",
+        "line": "d14"
+      },
+      {
+        "text": "wolf.",
+        "start": 97.048167,
+        "end": 97.348167,
+        "speaker": "witch",
+        "line": "d14"
+      }
+    ]
+  },
+  {
+    "id": "caption-45",
+    "start": 97.948167,
+    "end": 100.868167,
+    "text": "At first, forever is excellent.",
+    "words": [
+      {
+        "text": "At",
+        "start": 97.948167,
+        "end": 98.268167,
+        "speaker": "narrator",
+        "line": "m01"
+      },
+      {
+        "text": "first,",
+        "start": 98.268167,
+        "end": 98.868167,
+        "speaker": "narrator",
+        "line": "m01"
+      },
+      {
+        "text": "forever",
+        "start": 99.228167,
+        "end": 99.648167,
+        "speaker": "narrator",
+        "line": "m01"
+      },
+      {
+        "text": "is",
+        "start": 99.648167,
+        "end": 100.168167,
+        "speaker": "narrator",
+        "line": "m01"
+      },
+      {
+        "text": "excellent.",
+        "start": 100.168167,
+        "end": 100.808167,
+        "speaker": "narrator",
+        "line": "m01"
+      }
+    ]
+  },
+  {
+    "id": "caption-46",
+    "start": 101.508167,
+    "end": 103.728166,
+    "text": "Cuts close. Winters pass.",
+    "words": [
+      {
+        "text": "Cuts",
+        "start": 101.508167,
+        "end": 101.548167,
+        "speaker": "narrator",
+        "line": "m01"
+      },
+      {
+        "text": "close.",
+        "start": 101.548167,
+        "end": 102.168166,
+        "speaker": "narrator",
+        "line": "m01"
+      },
+      {
+        "text": "Winters",
+        "start": 103.028167,
+        "end": 103.068167,
+        "speaker": "narrator",
+        "line": "m01"
+      },
+      {
+        "text": "pass.",
+        "start": 103.068167,
+        "end": 103.668166,
+        "speaker": "narrator",
+        "line": "m01"
+      }
+    ]
+  },
+  {
+    "id": "caption-47",
+    "start": 104.168166,
+    "end": 105.688166,
+    "text": "You never wake up with a",
+    "words": [
+      {
+        "text": "You",
+        "start": 104.168166,
+        "end": 104.308167,
+        "speaker": "narrator",
+        "line": "m01"
+      },
+      {
+        "text": "never",
+        "start": 104.308167,
+        "end": 104.768167,
+        "speaker": "narrator",
+        "line": "m01"
+      },
+      {
+        "text": "wake",
+        "start": 104.768167,
+        "end": 105.028167,
+        "speaker": "narrator",
+        "line": "m01"
+      },
+      {
+        "text": "up",
+        "start": 105.028167,
+        "end": 105.228167,
+        "speaker": "narrator",
+        "line": "m01"
+      },
+      {
+        "text": "with",
+        "start": 105.228167,
+        "end": 105.348167,
+        "speaker": "narrator",
+        "line": "m01"
+      },
+      {
+        "text": "a",
+        "start": 105.348167,
+        "end": 105.688166,
+        "speaker": "narrator",
+        "line": "m01"
+      }
+    ]
+  },
+  {
+    "id": "caption-48",
+    "start": 105.688166,
+    "end": 109.068167,
+    "text": "bad back. Marcus, unfortunately, does.",
+    "words": [
+      {
+        "text": "bad",
+        "start": 105.688166,
+        "end": 105.768167,
+        "speaker": "narrator",
+        "line": "m01"
+      },
+      {
+        "text": "back.",
+        "start": 105.768167,
+        "end": 106.228166,
+        "speaker": "narrator",
+        "line": "m01"
+      },
+      {
+        "text": "Marcus,",
+        "start": 106.968167,
+        "end": 107.391325,
+        "speaker": "narrator",
+        "line": "m01"
+      },
+      {
+        "text": "unfortunately,",
+        "start": 107.391325,
+        "end": 108.308166,
+        "speaker": "narrator",
+        "line": "m01"
+      },
+      {
+        "text": "does.",
+        "start": 108.988167,
+        "end": 109.008167,
+        "speaker": "narrator",
+        "line": "m01"
+      }
+    ]
+  },
+  {
+    "id": "caption-49",
+    "start": 109.508167,
+    "end": 110.708167,
+    "text": "What's your skincare routine?",
+    "words": [
+      {
+        "text": "What's",
+        "start": 109.508167,
+        "end": 109.788167,
+        "speaker": "marcus",
+        "line": "m02"
+      },
+      {
+        "text": "your",
+        "start": 109.788167,
+        "end": 109.968167,
+        "speaker": "marcus",
+        "line": "m02"
+      },
+      {
+        "text": "skincare",
+        "start": 109.968167,
+        "end": 110.328167,
+        "speaker": "marcus",
+        "line": "m02"
+      },
+      {
+        "text": "routine?",
+        "start": 110.328167,
+        "end": 110.648167,
+        "speaker": "marcus",
+        "line": "m02"
+      }
+    ]
+  },
+  {
+    "id": "caption-50",
+    "start": 111.308167,
+    "end": 113.01943800000001,
+    "text": "Uh... turnips?",
+    "words": [
+      {
+        "text": "Uh...",
+        "start": 111.308167,
+        "end": 111.920438,
+        "speaker": "you",
+        "line": "m03"
+      },
+      {
+        "text": "turnips?",
+        "start": 112.031438,
+        "end": 112.959438,
+        "speaker": "you",
+        "line": "m03"
+      }
+    ]
+  },
+  {
+    "id": "caption-51",
+    "start": 113.405855,
+    "end": 116.025855,
+    "text": "The same joke works for years.",
+    "words": [
+      {
+        "text": "The",
+        "start": 113.405855,
+        "end": 113.565855,
+        "speaker": "narrator",
+        "line": "m04"
+      },
+      {
+        "text": "same",
+        "start": 113.645855,
+        "end": 113.885855,
+        "speaker": "narrator",
+        "line": "m04"
+      },
+      {
+        "text": "joke",
+        "start": 114.045855,
+        "end": 114.285855,
+        "speaker": "narrator",
+        "line": "m04"
+      },
+      {
+        "text": "works",
+        "start": 114.445855,
+        "end": 114.765855,
+        "speaker": "narrator",
+        "line": "m04"
+      },
+      {
+        "text": "for",
+        "start": 114.845855,
+        "end": 115.005855,
+        "speaker": "narrator",
+        "line": "m04"
+      },
+      {
+        "text": "years.",
+        "start": 115.165855,
+        "end": 115.965855,
+        "speaker": "narrator",
+        "line": "m04"
+      }
+    ]
+  },
+  {
+    "id": "caption-52",
+    "start": 116.205855,
+    "end": 118.365855,
+    "text": "Then Marcus needs help carrying the",
+    "words": [
+      {
+        "text": "Then",
+        "start": 116.205855,
+        "end": 116.525855,
+        "speaker": "narrator",
+        "line": "m04"
+      },
+      {
+        "text": "Marcus",
+        "start": 116.845855,
+        "end": 117.245855,
+        "speaker": "narrator",
+        "line": "m04"
+      },
+      {
+        "text": "needs",
+        "start": 117.325855,
+        "end": 117.485855,
+        "speaker": "narrator",
+        "line": "m04"
+      },
+      {
+        "text": "help",
+        "start": 117.565855,
+        "end": 117.805855,
+        "speaker": "narrator",
+        "line": "m04"
+      },
+      {
+        "text": "carrying",
+        "start": 117.885855,
+        "end": 118.205855,
+        "speaker": "narrator",
+        "line": "m04"
+      },
+      {
+        "text": "the",
+        "start": 118.285855,
+        "end": 118.325855,
+        "speaker": "narrator",
+        "line": "m04"
+      }
+    ]
+  },
+  {
+    "id": "caption-53",
+    "start": 118.365855,
+    "end": 120.425855,
+    "text": "basket. Then he stops",
+    "words": [
+      {
+        "text": "basket.",
+        "start": 118.365855,
+        "end": 119.005855,
+        "speaker": "narrator",
+        "line": "m04"
+      },
+      {
+        "text": "Then",
+        "start": 119.405855,
+        "end": 119.725855,
+        "speaker": "narrator",
+        "line": "m04"
+      },
+      {
+        "text": "he",
+        "start": 119.965855,
+        "end": 120.045855,
+        "speaker": "narrator",
+        "line": "m04"
+      },
+      {
+        "text": "stops",
+        "start": 120.125855,
+        "end": 120.365855,
+        "speaker": "narrator",
+        "line": "m04"
+      }
+    ]
+  },
+  {
+    "id": "caption-54",
+    "start": 120.445855,
+    "end": 121.49510416666666,
+    "text": "coming to the field.",
+    "words": [
+      {
+        "text": "coming",
+        "start": 120.445855,
+        "end": 120.685855,
+        "speaker": "narrator",
+        "line": "m04"
+      },
+      {
+        "text": "to",
+        "start": 120.725855,
+        "end": 120.765855,
+        "speaker": "narrator",
+        "line": "m04"
+      },
+      {
+        "text": "the",
+        "start": 120.845855,
+        "end": 120.885855,
+        "speaker": "narrator",
+        "line": "m04"
+      },
+      {
+        "text": "field.",
+        "start": 120.925855,
+        "end": 121.465104,
+        "speaker": "narrator",
+        "line": "m04"
+      }
+    ]
+  },
+  {
+    "id": "caption-55",
+    "start": 121.725104,
+    "end": 122.76510400000001,
+    "text": "You never changed.",
+    "words": [
+      {
+        "text": "You",
+        "start": 121.725104,
+        "end": 121.945104,
+        "speaker": "marcus-old",
+        "line": "m05"
+      },
+      {
+        "text": "never",
+        "start": 121.945104,
+        "end": 122.185104,
+        "speaker": "marcus-old",
+        "line": "m05"
+      },
+      {
+        "text": "changed.",
+        "start": 122.185104,
+        "end": 122.705104,
+        "speaker": "marcus-old",
+        "line": "m05"
+      }
+    ]
+  },
+  {
+    "id": "caption-56",
+    "start": 122.885104,
+    "end": 123.90510400000001,
+    "text": "Not once.",
+    "words": [
+      {
+        "text": "Not",
+        "start": 122.885104,
+        "end": 123.525104,
+        "speaker": "marcus-old",
+        "line": "m05"
+      },
+      {
+        "text": "once.",
+        "start": 123.525104,
+        "end": 123.845104,
+        "speaker": "marcus-old",
+        "line": "m05"
+      }
+    ]
+  },
+  {
+    "id": "caption-57",
+    "start": 124.695104,
+    "end": 125.999104,
+    "text": "I thought we'd have more time.",
+    "words": [
+      {
+        "text": "I",
+        "start": 124.695104,
+        "end": 124.739104,
+        "speaker": "you",
+        "line": "m06"
+      },
+      {
+        "text": "thought",
+        "start": 124.759104,
+        "end": 124.899104,
+        "speaker": "you",
+        "line": "m06"
+      },
+      {
+        "text": "we'd",
+        "start": 124.926104,
+        "end": 125.059104,
+        "speaker": "you",
+        "line": "m06"
+      },
+      {
+        "text": "have",
+        "start": 125.091104,
+        "end": 125.219104,
+        "speaker": "you",
+        "line": "m06"
+      },
+      {
+        "text": "more",
+        "start": 125.251104,
+        "end": 125.379104,
+        "speaker": "you",
+        "line": "m06"
+      },
+      {
+        "text": "time.",
+        "start": 125.459104,
+        "end": 125.939104,
+        "speaker": "you",
+        "line": "m06"
+      }
+    ]
+  },
+  {
+    "id": "caption-58",
+    "start": 126.549312,
+    "end": 129.509313,
+    "text": "By 531, Marcus is gone.",
+    "words": [
+      {
+        "text": "By",
+        "start": 126.549312,
+        "end": 126.929312,
+        "speaker": "narrator",
+        "line": "m07"
+      },
+      {
+        "text": "531,",
+        "start": 126.929312,
+        "end": 127.729312,
+        "speaker": "narrator",
+        "line": "m07"
+      },
+      {
+        "text": "Marcus",
+        "start": 128.629312,
+        "end": 128.769313,
+        "speaker": "narrator",
+        "line": "m07"
+      },
+      {
+        "text": "is",
+        "start": 128.769313,
+        "end": 129.109312,
+        "speaker": "narrator",
+        "line": "m07"
+      },
+      {
+        "text": "gone.",
+        "start": 129.109312,
+        "end": 129.449313,
+        "speaker": "narrator",
+        "line": "m07"
+      }
+    ]
+  },
+  {
+    "id": "caption-59",
+    "start": 130.129312,
+    "end": 131.489313,
+    "text": "You still look 22.",
+    "words": [
+      {
+        "text": "You",
+        "start": 130.129312,
+        "end": 130.289313,
+        "speaker": "narrator",
+        "line": "m07"
+      },
+      {
+        "text": "still",
+        "start": 130.289313,
+        "end": 130.609312,
+        "speaker": "narrator",
+        "line": "m07"
+      },
+      {
+        "text": "look",
+        "start": 130.609312,
+        "end": 130.829313,
+        "speaker": "narrator",
+        "line": "m07"
+      },
+      {
+        "text": "22.",
+        "start": 130.829313,
+        "end": 131.429313,
+        "speaker": "narrator",
+        "line": "m07"
+      }
+    ]
+  },
+  {
+    "id": "caption-60",
+    "start": 132.129312,
+    "end": 133.589312,
+    "text": "You set a second cup on",
+    "words": [
+      {
+        "text": "You",
+        "start": 132.129312,
+        "end": 132.349313,
+        "speaker": "narrator",
+        "line": "m07"
+      },
+      {
+        "text": "set",
+        "start": 132.349313,
+        "end": 132.549312,
+        "speaker": "narrator",
+        "line": "m07"
+      },
+      {
+        "text": "a",
+        "start": 132.549312,
+        "end": 132.63217,
+        "speaker": "narrator",
+        "line": "m07"
+      },
+      {
+        "text": "second",
+        "start": 132.63217,
+        "end": 133.129312,
+        "speaker": "narrator",
+        "line": "m07"
+      },
+      {
+        "text": "cup",
+        "start": 133.129312,
+        "end": 133.389313,
+        "speaker": "narrator",
+        "line": "m07"
+      },
+      {
+        "text": "on",
+        "start": 133.389313,
+        "end": 133.589312,
+        "speaker": "narrator",
+        "line": "m07"
+      }
+    ]
+  },
+  {
+    "id": "caption-61",
+    "start": 133.589312,
+    "end": 135.089312,
+    "text": "the table before remembering.",
+    "words": [
+      {
+        "text": "the",
+        "start": 133.589312,
+        "end": 133.799312,
+        "speaker": "narrator",
+        "line": "m07"
+      },
+      {
+        "text": "table",
+        "start": 133.799312,
+        "end": 134.149312,
+        "speaker": "narrator",
+        "line": "m07"
+      },
+      {
+        "text": "before",
+        "start": 134.149312,
+        "end": 134.589312,
+        "speaker": "narrator",
+        "line": "m07"
+      },
+      {
+        "text": "remembering.",
+        "start": 134.589312,
+        "end": 135.029312,
+        "speaker": "narrator",
+        "line": "m07"
+      }
+    ]
+  },
+  {
+    "id": "caption-62",
+    "start": 135.959313,
+    "end": 137.471459,
+    "text": "Okay. New rule.",
+    "words": [
+      {
+        "text": "Okay.",
+        "start": 135.959313,
+        "end": 136.371459,
+        "speaker": "you",
+        "line": "m08"
+      },
+      {
+        "text": "New",
+        "start": 136.471459,
+        "end": 136.771459,
+        "speaker": "you",
+        "line": "m08"
+      },
+      {
+        "text": "rule.",
+        "start": 136.851459,
+        "end": 137.411459,
+        "speaker": "you",
+        "line": "m08"
+      }
+    ]
+  },
+  {
+    "id": "caption-63",
+    "start": 137.491459,
+    "end": 138.751459,
+    "text": "No more friends.",
+    "words": [
+      {
+        "text": "No",
+        "start": 137.491459,
+        "end": 137.651459,
+        "speaker": "you",
+        "line": "m08"
+      },
+      {
+        "text": "more",
+        "start": 137.699459,
+        "end": 137.891458,
+        "speaker": "you",
+        "line": "m08"
+      },
+      {
+        "text": "friends.",
+        "start": 137.971459,
+        "end": 138.691459,
+        "speaker": "you",
+        "line": "m08"
+      }
+    ]
+  },
+  {
+    "id": "caption-64",
+    "start": 139.036167,
+    "end": 141.756167,
+    "text": "Whenever your face starts raising questions,",
+    "words": [
+      {
+        "text": "Whenever",
+        "start": 139.036167,
+        "end": 139.476167,
+        "speaker": "narrator",
+        "line": "m09"
+      },
+      {
+        "text": "your",
+        "start": 139.476167,
+        "end": 139.836167,
+        "speaker": "narrator",
+        "line": "m09"
+      },
+      {
+        "text": "face",
+        "start": 139.836167,
+        "end": 140.156167,
+        "speaker": "narrator",
+        "line": "m09"
+      },
+      {
+        "text": "starts",
+        "start": 140.156167,
+        "end": 140.556167,
+        "speaker": "narrator",
+        "line": "m09"
+      },
+      {
+        "text": "raising",
+        "start": 140.556167,
+        "end": 140.896167,
+        "speaker": "narrator",
+        "line": "m09"
+      },
+      {
+        "text": "questions,",
+        "start": 140.896167,
+        "end": 141.696167,
+        "speaker": "narrator",
+        "line": "m09"
+      }
+    ]
+  },
+  {
+    "id": "caption-65",
+    "start": 142.176167,
+    "end": 144.376167,
+    "text": "you move. New village.",
+    "words": [
+      {
+        "text": "you",
+        "start": 142.176167,
+        "end": 142.396167,
+        "speaker": "narrator",
+        "line": "m09"
+      },
+      {
+        "text": "move.",
+        "start": 142.396167,
+        "end": 142.876167,
+        "speaker": "narrator",
+        "line": "m09"
+      },
+      {
+        "text": "New",
+        "start": 143.716166,
+        "end": 143.816167,
+        "speaker": "narrator",
+        "line": "m09"
+      },
+      {
+        "text": "village.",
+        "start": 143.816167,
+        "end": 144.316167,
+        "speaker": "narrator",
+        "line": "m09"
+      }
+    ]
+  },
+  {
+    "id": "caption-66",
+    "start": 145.056167,
+    "end": 147.736167,
+    "text": "New job. Same empty chair.",
+    "words": [
+      {
+        "text": "New",
+        "start": 145.056167,
+        "end": 145.276166,
+        "speaker": "narrator",
+        "line": "m09"
+      },
+      {
+        "text": "job.",
+        "start": 145.276166,
+        "end": 145.676167,
+        "speaker": "narrator",
+        "line": "m09"
+      },
+      {
+        "text": "Same",
+        "start": 146.696167,
+        "end": 146.776166,
+        "speaker": "narrator",
+        "line": "m09"
+      },
+      {
+        "text": "empty",
+        "start": 146.776166,
+        "end": 147.356166,
+        "speaker": "narrator",
+        "line": "m09"
+      },
+      {
+        "text": "chair.",
+        "start": 147.356166,
+        "end": 147.676167,
+        "speaker": "narrator",
+        "line": "m09"
+      }
+    ]
+  },
+  {
+    "id": "caption-67",
+    "start": 148.176167,
+    "end": 148.876167,
+    "text": "Had enough?",
+    "words": [
+      {
+        "text": "Had",
+        "start": 148.176167,
+        "end": 148.336167,
+        "speaker": "witch",
+        "line": "m10"
+      },
+      {
+        "text": "enough?",
+        "start": 148.393167,
+        "end": 148.816167,
+        "speaker": "witch",
+        "line": "m10"
+      }
+    ]
+  },
+  {
+    "id": "caption-68",
+    "start": 149.179229,
+    "end": 149.685187,
+    "text": "Nope!",
+    "words": [
+      {
+        "text": "Nope!",
+        "start": 149.179229,
+        "end": 149.625187,
+        "speaker": "you",
+        "line": "m11"
+      }
+    ]
+  },
+  {
+    "id": "caption-69",
+    "start": 149.962125,
+    "end": 153.102125,
+    "text": "Then an entire continent starts coughing.",
+    "words": [
+      {
+        "text": "Then",
+        "start": 149.962125,
+        "end": 150.502125,
+        "speaker": "narrator",
+        "line": "m12"
+      },
+      {
+        "text": "an",
+        "start": 150.502125,
+        "end": 150.782125,
+        "speaker": "narrator",
+        "line": "m12"
+      },
+      {
+        "text": "entire",
+        "start": 150.782125,
+        "end": 151.502125,
+        "speaker": "narrator",
+        "line": "m12"
+      },
+      {
+        "text": "continent",
+        "start": 151.502125,
+        "end": 152.162125,
+        "speaker": "narrator",
+        "line": "m12"
+      },
+      {
+        "text": "starts",
+        "start": 152.162125,
+        "end": 152.602125,
+        "speaker": "narrator",
+        "line": "m12"
+      },
+      {
+        "text": "coughing.",
+        "start": 152.602125,
+        "end": 153.102125,
+        "speaker": "narrator",
+        "line": "m12"
+      }
+    ]
+  },
+  {
+    "id": "caption-70",
+    "start": 153.102125,
+    "end": 154.982125,
+    "text": "And you don't.",
+    "words": [
+      {
+        "text": "And",
+        "start": 153.102125,
+        "end": 154.062125,
+        "speaker": "narrator",
+        "line": "m12"
+      },
+      {
+        "text": "you",
+        "start": 154.062125,
+        "end": 154.442125,
+        "speaker": "narrator",
+        "line": "m12"
+      },
+      {
+        "text": "don't.",
+        "start": 154.442125,
+        "end": 154.922125,
+        "speaker": "narrator",
+        "line": "m12"
+      }
+    ]
+  },
+  {
+    "id": "caption-71",
+    "start": 155.422125,
+    "end": 158.762125,
+    "text": "By 1348, the Black Death is",
+    "words": [
+      {
+        "text": "By",
+        "start": 155.422125,
+        "end": 155.642125,
+        "speaker": "narrator",
+        "line": "b01"
+      },
+      {
+        "text": "1348,",
+        "start": 155.642125,
+        "end": 156.942125,
+        "speaker": "narrator",
+        "line": "b01"
+      },
+      {
+        "text": "the",
+        "start": 157.442125,
+        "end": 157.662125,
+        "speaker": "narrator",
+        "line": "b01"
+      },
+      {
+        "text": "Black",
+        "start": 157.662125,
+        "end": 157.982125,
+        "speaker": "narrator",
+        "line": "b01"
+      },
+      {
+        "text": "Death",
+        "start": 157.982125,
+        "end": 158.322125,
+        "speaker": "narrator",
+        "line": "b01"
+      },
+      {
+        "text": "is",
+        "start": 158.322125,
+        "end": 158.762125,
+        "speaker": "narrator",
+        "line": "b01"
+      }
+    ]
+  },
+  {
+    "id": "caption-72",
+    "start": 158.762125,
+    "end": 160.142125,
+    "text": "tearing through Europe.",
+    "words": [
+      {
+        "text": "tearing",
+        "start": 158.762125,
+        "end": 159.222125,
+        "speaker": "narrator",
+        "line": "b01"
+      },
+      {
+        "text": "through",
+        "start": 159.222125,
+        "end": 159.682125,
+        "speaker": "narrator",
+        "line": "b01"
+      },
+      {
+        "text": "Europe.",
+        "start": 159.682125,
+        "end": 160.082125,
+        "speaker": "narrator",
+        "line": "b01"
+      }
+    ]
+  },
+  {
+    "id": "caption-73",
+    "start": 160.782125,
+    "end": 162.422125,
+    "text": "You carry water to your neighbours.",
+    "words": [
+      {
+        "text": "You",
+        "start": 160.782125,
+        "end": 160.902125,
+        "speaker": "narrator",
+        "line": "b01"
+      },
+      {
+        "text": "carry",
+        "start": 160.902125,
+        "end": 161.162125,
+        "speaker": "narrator",
+        "line": "b01"
+      },
+      {
+        "text": "water",
+        "start": 161.162125,
+        "end": 161.502125,
+        "speaker": "narrator",
+        "line": "b01"
+      },
+      {
+        "text": "to",
+        "start": 161.502125,
+        "end": 161.722125,
+        "speaker": "narrator",
+        "line": "b01"
+      },
+      {
+        "text": "your",
+        "start": 161.722125,
+        "end": 162.102125,
+        "speaker": "narrator",
+        "line": "b01"
+      },
+      {
+        "text": "neighbours.",
+        "start": 162.102125,
+        "end": 162.362125,
+        "speaker": "narrator",
+        "line": "b01"
+      }
+    ]
+  },
+  {
+    "id": "caption-74",
+    "start": 163.022125,
+    "end": 164.342125,
+    "text": "You wait for a fever.",
+    "words": [
+      {
+        "text": "You",
+        "start": 163.022125,
+        "end": 163.222125,
+        "speaker": "narrator",
+        "line": "b01"
+      },
+      {
+        "text": "wait",
+        "start": 163.222125,
+        "end": 163.442125,
+        "speaker": "narrator",
+        "line": "b01"
+      },
+      {
+        "text": "for",
+        "start": 163.442125,
+        "end": 163.662125,
+        "speaker": "narrator",
+        "line": "b01"
+      },
+      {
+        "text": "a",
+        "start": 163.662125,
+        "end": 164.182125,
+        "speaker": "narrator",
+        "line": "b01"
+      },
+      {
+        "text": "fever.",
+        "start": 164.182125,
+        "end": 164.282125,
+        "speaker": "narrator",
+        "line": "b01"
+      }
+    ]
+  },
+  {
+    "id": "caption-75",
+    "start": 165.102125,
+    "end": 165.302125,
+    "text": "Nothing.",
+    "words": [
+      {
+        "text": "Nothing.",
+        "start": 165.102125,
+        "end": 165.242125,
+        "speaker": "narrator",
+        "line": "b01"
+      }
+    ]
+  },
+  {
+    "id": "caption-76",
+    "start": 165.742125,
+    "end": 167.842125,
+    "text": "You're the only healthy man in",
+    "words": [
+      {
+        "text": "You're",
+        "start": 165.742125,
+        "end": 166.002125,
+        "speaker": "priest",
+        "line": "b02"
+      },
+      {
+        "text": "the",
+        "start": 166.002125,
+        "end": 166.262125,
+        "speaker": "priest",
+        "line": "b02"
+      },
+      {
+        "text": "only",
+        "start": 166.262125,
+        "end": 166.682125,
+        "speaker": "priest",
+        "line": "b02"
+      },
+      {
+        "text": "healthy",
+        "start": 166.682125,
+        "end": 167.162125,
+        "speaker": "priest",
+        "line": "b02"
+      },
+      {
+        "text": "man",
+        "start": 167.162125,
+        "end": 167.622125,
+        "speaker": "priest",
+        "line": "b02"
+      },
+      {
+        "text": "in",
+        "start": 167.622125,
+        "end": 167.842125,
+        "speaker": "priest",
+        "line": "b02"
+      }
+    ]
+  },
+  {
+    "id": "caption-77",
+    "start": 167.842125,
+    "end": 170.642125,
+    "text": "the village. That's witchcraft.",
+    "words": [
+      {
+        "text": "the",
+        "start": 167.842125,
+        "end": 168.102125,
+        "speaker": "priest",
+        "line": "b02"
+      },
+      {
+        "text": "village.",
+        "start": 168.102125,
+        "end": 168.462125,
+        "speaker": "priest",
+        "line": "b02"
+      },
+      {
+        "text": "That's",
+        "start": 169.522125,
+        "end": 169.922125,
+        "speaker": "priest",
+        "line": "b02"
+      },
+      {
+        "text": "witchcraft.",
+        "start": 169.922125,
+        "end": 170.582125,
+        "speaker": "priest",
+        "line": "b02"
+      }
+    ]
+  },
+  {
+    "id": "caption-78",
+    "start": 171.222125,
+    "end": 172.918229,
+    "text": "Technically, yes.",
+    "words": [
+      {
+        "text": "Technically,",
+        "start": 171.222125,
+        "end": 171.898229,
+        "speaker": "you",
+        "line": "b03"
+      },
+      {
+        "text": "yes.",
+        "start": 172.098229,
+        "end": 172.858229,
+        "speaker": "you",
+        "line": "b03"
+      }
+    ]
+  },
+  {
+    "id": "caption-79",
+    "start": 173.188458,
+    "end": 175.928458,
+    "text": "Explaining the contract seems unwise.",
+    "words": [
+      {
+        "text": "Explaining",
+        "start": 173.188458,
+        "end": 173.788458,
+        "speaker": "narrator",
+        "line": "b04"
+      },
+      {
+        "text": "the",
+        "start": 173.788458,
+        "end": 174.128458,
+        "speaker": "narrator",
+        "line": "b04"
+      },
+      {
+        "text": "contract",
+        "start": 174.128458,
+        "end": 174.628458,
+        "speaker": "narrator",
+        "line": "b04"
+      },
+      {
+        "text": "seems",
+        "start": 174.628458,
+        "end": 175.048458,
+        "speaker": "narrator",
+        "line": "b04"
+      },
+      {
+        "text": "unwise.",
+        "start": 175.048458,
+        "end": 175.868458,
+        "speaker": "narrator",
+        "line": "b04"
+      }
+    ]
+  },
+  {
+    "id": "caption-80",
+    "start": 176.648458,
+    "end": 178.388458,
+    "text": "So you add a fake name",
+    "words": [
+      {
+        "text": "So",
+        "start": 176.648458,
+        "end": 176.968458,
+        "speaker": "narrator",
+        "line": "b04"
+      },
+      {
+        "text": "you",
+        "start": 177.328458,
+        "end": 177.448459,
+        "speaker": "narrator",
+        "line": "b04"
+      },
+      {
+        "text": "add",
+        "start": 177.448459,
+        "end": 177.648458,
+        "speaker": "narrator",
+        "line": "b04"
+      },
+      {
+        "text": "a",
+        "start": 177.648458,
+        "end": 177.908458,
+        "speaker": "narrator",
+        "line": "b04"
+      },
+      {
+        "text": "fake",
+        "start": 177.908458,
+        "end": 178.128458,
+        "speaker": "narrator",
+        "line": "b04"
+      },
+      {
+        "text": "name",
+        "start": 178.128458,
+        "end": 178.388458,
+        "speaker": "narrator",
+        "line": "b04"
+      }
+    ]
+  },
+  {
+    "id": "caption-81",
+    "start": 178.388458,
+    "end": 180.468459,
+    "text": "to a burial list, leave your",
+    "words": [
+      {
+        "text": "to",
+        "start": 178.388458,
+        "end": 178.588458,
+        "speaker": "narrator",
+        "line": "b04"
+      },
+      {
+        "text": "a",
+        "start": 178.588458,
+        "end": 178.928458,
+        "speaker": "narrator",
+        "line": "b04"
+      },
+      {
+        "text": "burial",
+        "start": 178.928458,
+        "end": 179.108458,
+        "speaker": "narrator",
+        "line": "b04"
+      },
+      {
+        "text": "list,",
+        "start": 179.108458,
+        "end": 179.588458,
+        "speaker": "narrator",
+        "line": "b04"
+      },
+      {
+        "text": "leave",
+        "start": 180.228458,
+        "end": 180.248458,
+        "speaker": "narrator",
+        "line": "b04"
+      },
+      {
+        "text": "your",
+        "start": 180.248458,
+        "end": 180.468459,
+        "speaker": "narrator",
+        "line": "b04"
+      }
+    ]
+  },
+  {
+    "id": "caption-82",
+    "start": 180.468459,
+    "end": 181.688458,
+    "text": "coat beside a covered",
+    "words": [
+      {
+        "text": "coat",
+        "start": 180.468459,
+        "end": 180.788458,
+        "speaker": "narrator",
+        "line": "b04"
+      },
+      {
+        "text": "beside",
+        "start": 180.788458,
+        "end": 181.128458,
+        "speaker": "narrator",
+        "line": "b04"
+      },
+      {
+        "text": "a",
+        "start": 181.128458,
+        "end": 181.388458,
+        "speaker": "narrator",
+        "line": "b04"
+      },
+      {
+        "text": "covered",
+        "start": 181.388458,
+        "end": 181.688458,
+        "speaker": "narrator",
+        "line": "b04"
+      }
+    ]
+  },
+  {
+    "id": "caption-83",
+    "start": 181.688458,
+    "end": 183.568458,
+    "text": "stretcher, and slip away.",
+    "words": [
+      {
+        "text": "stretcher,",
+        "start": 181.688458,
+        "end": 182.528458,
+        "speaker": "narrator",
+        "line": "b04"
+      },
+      {
+        "text": "and",
+        "start": 182.588458,
+        "end": 182.968458,
+        "speaker": "narrator",
+        "line": "b04"
+      },
+      {
+        "text": "slip",
+        "start": 182.968458,
+        "end": 183.108458,
+        "speaker": "narrator",
+        "line": "b04"
+      },
+      {
+        "text": "away.",
+        "start": 183.108458,
+        "end": 183.508458,
+        "speaker": "narrator",
+        "line": "b04"
+      }
+    ]
+  },
+  {
+    "id": "caption-84",
+    "start": 183.928458,
+    "end": 185.328458,
+    "text": "You wait to see who comes",
+    "words": [
+      {
+        "text": "You",
+        "start": 183.928458,
+        "end": 184.148458,
+        "speaker": "narrator",
+        "line": "b05"
+      },
+      {
+        "text": "wait",
+        "start": 184.148458,
+        "end": 184.468458,
+        "speaker": "narrator",
+        "line": "b05"
+      },
+      {
+        "text": "to",
+        "start": 184.468458,
+        "end": 184.708458,
+        "speaker": "narrator",
+        "line": "b05"
+      },
+      {
+        "text": "see",
+        "start": 184.708458,
+        "end": 184.868458,
+        "speaker": "narrator",
+        "line": "b05"
+      },
+      {
+        "text": "who",
+        "start": 184.868458,
+        "end": 185.108458,
+        "speaker": "narrator",
+        "line": "b05"
+      },
+      {
+        "text": "comes",
+        "start": 185.108458,
+        "end": 185.328458,
+        "speaker": "narrator",
+        "line": "b05"
+      }
+    ]
+  },
+  {
+    "id": "caption-85",
+    "start": 185.328458,
+    "end": 187.328458,
+    "text": "looking. Nobody does.",
+    "words": [
+      {
+        "text": "looking.",
+        "start": 185.328458,
+        "end": 185.808458,
+        "speaker": "narrator",
+        "line": "b05"
+      },
+      {
+        "text": "Nobody",
+        "start": 186.488458,
+        "end": 186.808458,
+        "speaker": "narrator",
+        "line": "b05"
+      },
+      {
+        "text": "does.",
+        "start": 186.808458,
+        "end": 187.268458,
+        "speaker": "narrator",
+        "line": "b05"
+      }
+    ]
+  },
+  {
+    "id": "caption-86",
+    "start": 187.968458,
+    "end": 189.748459,
+    "text": "This time, there's nobody",
+    "words": [
+      {
+        "text": "This",
+        "start": 187.968458,
+        "end": 188.228459,
+        "speaker": "narrator",
+        "line": "b05"
+      },
+      {
+        "text": "time,",
+        "start": 188.228459,
+        "end": 188.688459,
+        "speaker": "narrator",
+        "line": "b05"
+      },
+      {
+        "text": "there's",
+        "start": 189.028458,
+        "end": 189.288458,
+        "speaker": "narrator",
+        "line": "b05"
+      },
+      {
+        "text": "nobody",
+        "start": 189.288458,
+        "end": 189.748459,
+        "speaker": "narrator",
+        "line": "b05"
+      }
+    ]
+  },
+  {
+    "id": "caption-87",
+    "start": 189.748459,
+    "end": 191.148458,
+    "text": "left who knows you.",
+    "words": [
+      {
+        "text": "left",
+        "start": 189.748459,
+        "end": 190.168458,
+        "speaker": "narrator",
+        "line": "b05"
+      },
+      {
+        "text": "who",
+        "start": 190.168458,
+        "end": 190.508458,
+        "speaker": "narrator",
+        "line": "b05"
+      },
+      {
+        "text": "knows",
+        "start": 190.508458,
+        "end": 190.768458,
+        "speaker": "narrator",
+        "line": "b05"
+      },
+      {
+        "text": "you.",
+        "start": 190.768458,
+        "end": 191.088458,
+        "speaker": "narrator",
+        "line": "b05"
+      }
+    ]
+  },
+  {
+    "id": "caption-88",
+    "start": 191.888458,
+    "end": 192.6580416666667,
+    "text": "Had enough?",
+    "words": [
+      {
+        "text": "Had",
+        "start": 191.888458,
+        "end": 191.983999,
+        "speaker": "witch",
+        "line": "b06"
+      },
+      {
+        "text": "enough?",
+        "start": 192.052999,
+        "end": 192.623999,
+        "speaker": "witch",
+        "line": "b06"
+      }
+    ]
+  },
+  {
+    "id": "caption-89",
+    "start": 193.078042,
+    "end": 195.030542,
+    "text": "No. Not yet.",
+    "words": [
+      {
+        "text": "No.",
+        "start": 193.078042,
+        "end": 193.770542,
+        "speaker": "you",
+        "line": "b07"
+      },
+      {
+        "text": "Not",
+        "start": 193.930542,
+        "end": 194.410542,
+        "speaker": "you",
+        "line": "b07"
+      },
+      {
+        "text": "yet.",
+        "start": 194.530542,
+        "end": 194.970542,
+        "speaker": "you",
+        "line": "b07"
+      }
+    ]
+  },
+  {
+    "id": "caption-90",
+    "start": 195.710542,
+    "end": 197.810542,
+    "text": "You can survive the disease.",
+    "words": [
+      {
+        "text": "You",
+        "start": 195.710542,
+        "end": 196.050542,
+        "speaker": "narrator",
+        "line": "b08"
+      },
+      {
+        "text": "can",
+        "start": 196.050542,
+        "end": 196.510542,
+        "speaker": "narrator",
+        "line": "b08"
+      },
+      {
+        "text": "survive",
+        "start": 196.510542,
+        "end": 197.030542,
+        "speaker": "narrator",
+        "line": "b08"
+      },
+      {
+        "text": "the",
+        "start": 197.030542,
+        "end": 197.350542,
+        "speaker": "narrator",
+        "line": "b08"
+      },
+      {
+        "text": "disease.",
+        "start": 197.350542,
+        "end": 197.750542,
+        "speaker": "narrator",
+        "line": "b08"
+      }
+    ]
+  },
+  {
+    "id": "caption-91",
+    "start": 198.410542,
+    "end": 200.370542,
+    "text": "You can't make yourself go back.",
+    "words": [
+      {
+        "text": "You",
+        "start": 198.410542,
+        "end": 198.550542,
+        "speaker": "narrator",
+        "line": "b08"
+      },
+      {
+        "text": "can't",
+        "start": 198.550542,
+        "end": 198.990542,
+        "speaker": "narrator",
+        "line": "b08"
+      },
+      {
+        "text": "make",
+        "start": 198.990542,
+        "end": 199.170542,
+        "speaker": "narrator",
+        "line": "b08"
+      },
+      {
+        "text": "yourself",
+        "start": 199.170542,
+        "end": 199.570542,
+        "speaker": "narrator",
+        "line": "b08"
+      },
+      {
+        "text": "go",
+        "start": 199.570542,
+        "end": 199.870542,
+        "speaker": "narrator",
+        "line": "b08"
+      },
+      {
+        "text": "back.",
+        "start": 199.870542,
+        "end": 200.310542,
+        "speaker": "narrator",
+        "line": "b08"
+      }
+    ]
+  },
+  {
+    "id": "caption-92",
+    "start": 200.930541,
+    "end": 203.710542,
+    "text": "And soon, disappearing gets harder.",
+    "words": [
+      {
+        "text": "And",
+        "start": 200.930541,
+        "end": 201.210542,
+        "speaker": "narrator",
+        "line": "b08"
+      },
+      {
+        "text": "soon,",
+        "start": 201.210542,
+        "end": 201.710542,
+        "speaker": "narrator",
+        "line": "b08"
+      },
+      {
+        "text": "disappearing",
+        "start": 202.130542,
+        "end": 202.810542,
+        "speaker": "narrator",
+        "line": "b08"
+      },
+      {
+        "text": "gets",
+        "start": 202.810542,
+        "end": 203.210542,
+        "speaker": "narrator",
+        "line": "b08"
+      },
+      {
+        "text": "harder.",
+        "start": 203.210542,
+        "end": 203.650542,
+        "speaker": "narrator",
+        "line": "b08"
+      }
+    ]
+  },
+  {
+    "id": "caption-93",
+    "start": 204.070542,
+    "end": 208.630542,
+    "text": "England, 1538. Parishes are ordered to",
+    "words": [
+      {
+        "text": "England,",
+        "start": 204.070542,
+        "end": 204.650542,
+        "speaker": "narrator",
+        "line": "p01"
+      },
+      {
+        "text": "1538.",
+        "start": 205.130542,
+        "end": 206.370542,
+        "speaker": "narrator",
+        "line": "p01"
+      },
+      {
+        "text": "Parishes",
+        "start": 207.410542,
+        "end": 207.490542,
+        "speaker": "narrator",
+        "line": "p01"
+      },
+      {
+        "text": "are",
+        "start": 207.490542,
+        "end": 207.910542,
+        "speaker": "narrator",
+        "line": "p01"
+      },
+      {
+        "text": "ordered",
+        "start": 207.910542,
+        "end": 208.150542,
+        "speaker": "narrator",
+        "line": "p01"
+      },
+      {
+        "text": "to",
+        "start": 208.150542,
+        "end": 208.630542,
+        "speaker": "narrator",
+        "line": "p01"
+      }
+    ]
+  },
+  {
+    "id": "caption-94",
+    "start": 208.630542,
+    "end": 211.610542,
+    "text": "record baptisms, marriages and burials.",
+    "words": [
+      {
+        "text": "record",
+        "start": 208.630542,
+        "end": 208.910542,
+        "speaker": "narrator",
+        "line": "p01"
+      },
+      {
+        "text": "baptisms,",
+        "start": 208.910542,
+        "end": 209.654071,
+        "speaker": "narrator",
+        "line": "p01"
+      },
+      {
+        "text": "marriages",
+        "start": 209.654071,
+        "end": 210.490542,
+        "speaker": "narrator",
+        "line": "p01"
+      },
+      {
+        "text": "and",
+        "start": 210.790541,
+        "end": 211.018542,
+        "speaker": "narrator",
+        "line": "p01"
+      },
+      {
+        "text": "burials.",
+        "start": 211.018542,
+        "end": 211.550542,
+        "speaker": "narrator",
+        "line": "p01"
+      }
+    ]
+  },
+  {
+    "id": "caption-95",
+    "start": 212.330542,
+    "end": 215.090542,
+    "text": "You've spent centuries escaping your past.",
+    "words": [
+      {
+        "text": "You've",
+        "start": 212.330542,
+        "end": 212.790542,
+        "speaker": "narrator",
+        "line": "p01"
+      },
+      {
+        "text": "spent",
+        "start": 212.790542,
+        "end": 212.890541,
+        "speaker": "narrator",
+        "line": "p01"
+      },
+      {
+        "text": "centuries",
+        "start": 212.890541,
+        "end": 213.690542,
+        "speaker": "narrator",
+        "line": "p01"
+      },
+      {
+        "text": "escaping",
+        "start": 213.690542,
+        "end": 214.170542,
+        "speaker": "narrator",
+        "line": "p01"
+      },
+      {
+        "text": "your",
+        "start": 214.170542,
+        "end": 214.530542,
+        "speaker": "narrator",
+        "line": "p01"
+      },
+      {
+        "text": "past.",
+        "start": 214.530542,
+        "end": 215.030542,
+        "speaker": "narrator",
+        "line": "p01"
+      }
+    ]
+  },
+  {
+    "id": "caption-96",
+    "start": 215.630542,
+    "end": 216.950542,
+    "text": "Now somebody wants it",
+    "words": [
+      {
+        "text": "Now",
+        "start": 215.630542,
+        "end": 215.970541,
+        "speaker": "narrator",
+        "line": "p01"
+      },
+      {
+        "text": "somebody",
+        "start": 215.970541,
+        "end": 216.450542,
+        "speaker": "narrator",
+        "line": "p01"
+      },
+      {
+        "text": "wants",
+        "start": 216.450542,
+        "end": 216.770541,
+        "speaker": "narrator",
+        "line": "p01"
+      },
+      {
+        "text": "it",
+        "start": 216.770541,
+        "end": 216.950542,
+        "speaker": "narrator",
+        "line": "p01"
+      }
+    ]
+  },
+  {
+    "id": "caption-97",
+    "start": 216.950542,
+    "end": 217.570541,
+    "text": "in a book.",
+    "words": [
+      {
+        "text": "in",
+        "start": 216.950542,
+        "end": 217.030542,
+        "speaker": "narrator",
+        "line": "p01"
+      },
+      {
+        "text": "a",
+        "start": 217.030542,
+        "end": 217.126542,
+        "speaker": "narrator",
+        "line": "p01"
+      },
+      {
+        "text": "book.",
+        "start": 217.126542,
+        "end": 217.510541,
+        "speaker": "narrator",
+        "line": "p01"
+      }
+    ]
+  },
+  {
+    "id": "caption-98",
+    "start": 218.010542,
+    "end": 220.630542,
+    "text": "Name? Baptism date?",
+    "words": [
+      {
+        "text": "Name?",
+        "start": 218.010542,
+        "end": 218.850542,
+        "speaker": "clerk",
+        "line": "p02"
+      },
+      {
+        "text": "Baptism",
+        "start": 218.938542,
+        "end": 219.530542,
+        "speaker": "clerk",
+        "line": "p02"
+      },
+      {
+        "text": "date?",
+        "start": 219.610542,
+        "end": 220.570542,
+        "speaker": "clerk",
+        "line": "p02"
+      }
+    ]
+  },
+  {
+    "id": "caption-99",
+    "start": 220.650542,
+    "end": 221.430542,
+    "text": "Parents?",
+    "words": [
+      {
+        "text": "Parents?",
+        "start": 220.650542,
+        "end": 221.370542,
+        "speaker": "clerk",
+        "line": "p02"
+      }
+    ]
+  },
+  {
+    "id": "caption-100",
+    "start": 221.661875,
+    "end": 225.601875,
+    "text": "Smith. Tuesday. Yes.",
+    "words": [
+      {
+        "text": "Smith.",
+        "start": 221.661875,
+        "end": 222.221875,
+        "speaker": "you",
+        "line": "p03"
+      },
+      {
+        "text": "Tuesday.",
+        "start": 222.221875,
+        "end": 224.101875,
+        "speaker": "you",
+        "line": "p03"
+      },
+      {
+        "text": "Yes.",
+        "start": 224.101875,
+        "end": 225.541875,
+        "speaker": "you",
+        "line": "p03"
+      }
+    ]
+  },
+  {
+    "id": "caption-101",
+    "start": 226.101875,
+    "end": 226.859708,
+    "text": "Your surname?",
+    "words": [
+      {
+        "text": "Your",
+        "start": 226.101875,
+        "end": 226.158708,
+        "speaker": "clerk",
+        "line": "p04"
+      },
+      {
+        "text": "surname?",
+        "start": 226.238708,
+        "end": 226.799708,
+        "speaker": "clerk",
+        "line": "p04"
+      }
+    ]
+  },
+  {
+    "id": "caption-102",
+    "start": 227.199208,
+    "end": 228.719208,
+    "text": "You try John Smith.",
+    "words": [
+      {
+        "text": "You",
+        "start": 227.199208,
+        "end": 227.479208,
+        "speaker": "narrator",
+        "line": "p05"
+      },
+      {
+        "text": "try",
+        "start": 227.479208,
+        "end": 227.859208,
+        "speaker": "narrator",
+        "line": "p05"
+      },
+      {
+        "text": "John",
+        "start": 227.859208,
+        "end": 228.319208,
+        "speaker": "narrator",
+        "line": "p05"
+      },
+      {
+        "text": "Smith.",
+        "start": 228.319208,
+        "end": 228.659208,
+        "speaker": "narrator",
+        "line": "p05"
+      }
+    ]
+  },
+  {
+    "id": "caption-103",
+    "start": 229.359208,
+    "end": 231.359208,
+    "text": "Then John Smith the Second.",
+    "words": [
+      {
+        "text": "Then",
+        "start": 229.359208,
+        "end": 229.879208,
+        "speaker": "narrator",
+        "line": "p05"
+      },
+      {
+        "text": "John",
+        "start": 229.879208,
+        "end": 230.379208,
+        "speaker": "narrator",
+        "line": "p05"
+      },
+      {
+        "text": "Smith",
+        "start": 230.379208,
+        "end": 230.599208,
+        "speaker": "narrator",
+        "line": "p05"
+      },
+      {
+        "text": "the",
+        "start": 230.599208,
+        "end": 230.832542,
+        "speaker": "narrator",
+        "line": "p05"
+      },
+      {
+        "text": "Second.",
+        "start": 230.832542,
+        "end": 231.299208,
+        "speaker": "narrator",
+        "line": "p05"
+      }
+    ]
+  },
+  {
+    "id": "caption-104",
+    "start": 231.979209,
+    "end": 234.059208,
+    "text": "By the next register, you're running",
+    "words": [
+      {
+        "text": "By",
+        "start": 231.979209,
+        "end": 232.099208,
+        "speaker": "narrator",
+        "line": "p05"
+      },
+      {
+        "text": "the",
+        "start": 232.099208,
+        "end": 232.219208,
+        "speaker": "narrator",
+        "line": "p05"
+      },
+      {
+        "text": "next",
+        "start": 232.219208,
+        "end": 232.639208,
+        "speaker": "narrator",
+        "line": "p05"
+      },
+      {
+        "text": "register,",
+        "start": 232.639208,
+        "end": 233.159208,
+        "speaker": "narrator",
+        "line": "p05"
+      },
+      {
+        "text": "you're",
+        "start": 233.659208,
+        "end": 233.799208,
+        "speaker": "narrator",
+        "line": "p05"
+      },
+      {
+        "text": "running",
+        "start": 233.799208,
+        "end": 234.059208,
+        "speaker": "narrator",
+        "line": "p05"
+      }
+    ]
+  },
+  {
+    "id": "caption-105",
+    "start": 234.059208,
+    "end": 235.159208,
+    "text": "out of ideas.",
+    "words": [
+      {
+        "text": "out",
+        "start": 234.059208,
+        "end": 234.339208,
+        "speaker": "narrator",
+        "line": "p05"
+      },
+      {
+        "text": "of",
+        "start": 234.339208,
+        "end": 234.639208,
+        "speaker": "narrator",
+        "line": "p05"
+      },
+      {
+        "text": "ideas.",
+        "start": 234.639208,
+        "end": 235.099208,
+        "speaker": "narrator",
+        "line": "p05"
+      }
+    ]
+  },
+  {
+    "id": "caption-106",
+    "start": 235.719208,
+    "end": 236.919208,
+    "text": "John Smith the Third?",
+    "words": [
+      {
+        "text": "John",
+        "start": 235.719208,
+        "end": 236.119208,
+        "speaker": "clerk",
+        "line": "p06"
+      },
+      {
+        "text": "Smith",
+        "start": 236.119208,
+        "end": 236.399208,
+        "speaker": "clerk",
+        "line": "p06"
+      },
+      {
+        "text": "the",
+        "start": 236.399208,
+        "end": 236.571708,
+        "speaker": "clerk",
+        "line": "p06"
+      },
+      {
+        "text": "Third?",
+        "start": 236.571708,
+        "end": 236.859208,
+        "speaker": "clerk",
+        "line": "p06"
+      }
+    ]
+  },
+  {
+    "id": "caption-107",
+    "start": 237.439208,
+    "end": 238.939208,
+    "text": "Proud family tradition.",
+    "words": [
+      {
+        "text": "Proud",
+        "start": 237.439208,
+        "end": 237.839208,
+        "speaker": "you",
+        "line": "p07"
+      },
+      {
+        "text": "family",
+        "start": 237.896208,
+        "end": 238.239208,
+        "speaker": "you",
+        "line": "p07"
+      },
+      {
+        "text": "tradition.",
+        "start": 238.295208,
+        "end": 238.879208,
+        "speaker": "you",
+        "line": "p07"
+      }
+    ]
+  },
+  {
+    "id": "caption-108",
+    "start": 239.232708,
+    "end": 241.172708,
+    "text": "A new name gets you through.",
+    "words": [
+      {
+        "text": "A",
+        "start": 239.232708,
+        "end": 239.492708,
+        "speaker": "narrator",
+        "line": "p08"
+      },
+      {
+        "text": "new",
+        "start": 239.492708,
+        "end": 239.812708,
+        "speaker": "narrator",
+        "line": "p08"
+      },
+      {
+        "text": "name",
+        "start": 239.812708,
+        "end": 240.092708,
+        "speaker": "narrator",
+        "line": "p08"
+      },
+      {
+        "text": "gets",
+        "start": 240.092708,
+        "end": 240.472708,
+        "speaker": "narrator",
+        "line": "p08"
+      },
+      {
+        "text": "you",
+        "start": 240.472708,
+        "end": 240.772708,
+        "speaker": "narrator",
+        "line": "p08"
+      },
+      {
+        "text": "through.",
+        "start": 240.772708,
+        "end": 241.112708,
+        "speaker": "narrator",
+        "line": "p08"
+      }
+    ]
+  },
+  {
+    "id": "caption-109",
+    "start": 241.892708,
+    "end": 244.192708,
+    "text": "Unfortunately, your next mistake",
+    "words": [
+      {
+        "text": "Unfortunately,",
+        "start": 241.892708,
+        "end": 242.512708,
+        "speaker": "narrator",
+        "line": "p08"
+      },
+      {
+        "text": "your",
+        "start": 243.172708,
+        "end": 243.292708,
+        "speaker": "narrator",
+        "line": "p08"
+      },
+      {
+        "text": "next",
+        "start": 243.292708,
+        "end": 243.672708,
+        "speaker": "narrator",
+        "line": "p08"
+      },
+      {
+        "text": "mistake",
+        "start": 243.672708,
+        "end": 244.192708,
+        "speaker": "narrator",
+        "line": "p08"
+      }
+    ]
+  },
+  {
+    "id": "caption-110",
+    "start": 244.192708,
+    "end": 245.372708,
+    "text": "comes with a frame.",
+    "words": [
+      {
+        "text": "comes",
+        "start": 244.192708,
+        "end": 244.592708,
+        "speaker": "narrator",
+        "line": "p08"
+      },
+      {
+        "text": "with",
+        "start": 244.592708,
+        "end": 244.832708,
+        "speaker": "narrator",
+        "line": "p08"
+      },
+      {
+        "text": "a",
+        "start": 244.832708,
+        "end": 244.912708,
+        "speaker": "narrator",
+        "line": "p08"
+      },
+      {
+        "text": "frame.",
+        "start": 244.912708,
+        "end": 245.312708,
+        "speaker": "narrator",
+        "line": "p08"
+      }
+    ]
+  },
+  {
+    "id": "caption-111",
+    "start": 245.732708,
+    "end": 249.792708,
+    "text": "Amsterdam, 1650. You meet Anna while",
+    "words": [
+      {
+        "text": "Amsterdam,",
+        "start": 245.732708,
+        "end": 246.472708,
+        "speaker": "narrator",
+        "line": "t01"
+      },
+      {
+        "text": "1650.",
+        "start": 246.932708,
+        "end": 247.892708,
+        "speaker": "narrator",
+        "line": "t01"
+      },
+      {
+        "text": "You",
+        "start": 248.692708,
+        "end": 248.712708,
+        "speaker": "narrator",
+        "line": "t01"
+      },
+      {
+        "text": "meet",
+        "start": 248.712708,
+        "end": 248.952708,
+        "speaker": "narrator",
+        "line": "t01"
+      },
+      {
+        "text": "Anna",
+        "start": 248.952708,
+        "end": 249.372708,
+        "speaker": "narrator",
+        "line": "t01"
+      },
+      {
+        "text": "while",
+        "start": 249.372708,
+        "end": 249.792708,
+        "speaker": "narrator",
+        "line": "t01"
+      }
+    ]
+  },
+  {
+    "id": "caption-112",
+    "start": 249.792708,
+    "end": 251.632708,
+    "text": "arguing over the price of a",
+    "words": [
+      {
+        "text": "arguing",
+        "start": 249.792708,
+        "end": 250.272708,
+        "speaker": "narrator",
+        "line": "t01"
+      },
+      {
+        "text": "over",
+        "start": 250.272708,
+        "end": 250.592708,
+        "speaker": "narrator",
+        "line": "t01"
+      },
+      {
+        "text": "the",
+        "start": 250.592708,
+        "end": 250.812708,
+        "speaker": "narrator",
+        "line": "t01"
+      },
+      {
+        "text": "price",
+        "start": 250.812708,
+        "end": 251.132708,
+        "speaker": "narrator",
+        "line": "t01"
+      },
+      {
+        "text": "of",
+        "start": 251.132708,
+        "end": 251.292708,
+        "speaker": "narrator",
+        "line": "t01"
+      },
+      {
+        "text": "a",
+        "start": 251.292708,
+        "end": 251.632708,
+        "speaker": "narrator",
+        "line": "t01"
+      }
+    ]
+  },
+  {
+    "id": "caption-113",
+    "start": 251.632708,
+    "end": 253.132708,
+    "text": "turnip. She wins.",
+    "words": [
+      {
+        "text": "turnip.",
+        "start": 251.632708,
+        "end": 251.892708,
+        "speaker": "narrator",
+        "line": "t01"
+      },
+      {
+        "text": "She",
+        "start": 252.472708,
+        "end": 252.632708,
+        "speaker": "narrator",
+        "line": "t01"
+      },
+      {
+        "text": "wins.",
+        "start": 252.632708,
+        "end": 253.072708,
+        "speaker": "narrator",
+        "line": "t01"
+      }
+    ]
+  },
+  {
+    "id": "caption-114",
+    "start": 253.672708,
+    "end": 255.672708,
+    "text": "You laugh before you remember you",
+    "words": [
+      {
+        "text": "You",
+        "start": 253.672708,
+        "end": 253.912709,
+        "speaker": "narrator",
+        "line": "t01"
+      },
+      {
+        "text": "laugh",
+        "start": 253.912709,
+        "end": 254.312708,
+        "speaker": "narrator",
+        "line": "t01"
+      },
+      {
+        "text": "before",
+        "start": 254.312708,
+        "end": 254.712708,
+        "speaker": "narrator",
+        "line": "t01"
+      },
+      {
+        "text": "you",
+        "start": 254.712708,
+        "end": 255.072708,
+        "speaker": "narrator",
+        "line": "t01"
+      },
+      {
+        "text": "remember",
+        "start": 255.072708,
+        "end": 255.292709,
+        "speaker": "narrator",
+        "line": "t01"
+      },
+      {
+        "text": "you",
+        "start": 255.292709,
+        "end": 255.672708,
+        "speaker": "narrator",
+        "line": "t01"
+      }
+    ]
+  },
+  {
+    "id": "caption-115",
+    "start": 255.672708,
+    "end": 257.232708,
+    "text": "aren't supposed to get attached.",
+    "words": [
+      {
+        "text": "aren't",
+        "start": 255.672708,
+        "end": 255.952709,
+        "speaker": "narrator",
+        "line": "t01"
+      },
+      {
+        "text": "supposed",
+        "start": 255.952709,
+        "end": 256.312708,
+        "speaker": "narrator",
+        "line": "t01"
+      },
+      {
+        "text": "to",
+        "start": 256.312708,
+        "end": 256.612708,
+        "speaker": "narrator",
+        "line": "t01"
+      },
+      {
+        "text": "get",
+        "start": 256.612708,
+        "end": 256.692708,
+        "speaker": "narrator",
+        "line": "t01"
+      },
+      {
+        "text": "attached.",
+        "start": 256.692708,
+        "end": 257.172708,
+        "speaker": "narrator",
+        "line": "t01"
+      }
+    ]
+  },
+  {
+    "id": "caption-116",
+    "start": 257.672708,
+    "end": 259.012708,
+    "text": "Do you ever stay in one",
+    "words": [
+      {
+        "text": "Do",
+        "start": 257.672708,
+        "end": 257.852708,
+        "speaker": "anna",
+        "line": "t02"
+      },
+      {
+        "text": "you",
+        "start": 257.852708,
+        "end": 258.052708,
+        "speaker": "anna",
+        "line": "t02"
+      },
+      {
+        "text": "ever",
+        "start": 258.052708,
+        "end": 258.332708,
+        "speaker": "anna",
+        "line": "t02"
+      },
+      {
+        "text": "stay",
+        "start": 258.332708,
+        "end": 258.572708,
+        "speaker": "anna",
+        "line": "t02"
+      },
+      {
+        "text": "in",
+        "start": 258.572708,
+        "end": 258.812708,
+        "speaker": "anna",
+        "line": "t02"
+      },
+      {
+        "text": "one",
+        "start": 258.812708,
+        "end": 259.012708,
+        "speaker": "anna",
+        "line": "t02"
+      }
+    ]
+  },
+  {
+    "id": "caption-117",
+    "start": 259.012708,
+    "end": 260.692708,
+    "text": "place long enough to miss it?",
+    "words": [
+      {
+        "text": "place",
+        "start": 259.012708,
+        "end": 259.352708,
+        "speaker": "anna",
+        "line": "t02"
+      },
+      {
+        "text": "long",
+        "start": 259.352708,
+        "end": 259.712708,
+        "speaker": "anna",
+        "line": "t02"
+      },
+      {
+        "text": "enough",
+        "start": 259.712708,
+        "end": 259.972708,
+        "speaker": "anna",
+        "line": "t02"
+      },
+      {
+        "text": "to",
+        "start": 259.972708,
+        "end": 260.252708,
+        "speaker": "anna",
+        "line": "t02"
+      },
+      {
+        "text": "miss",
+        "start": 260.252708,
+        "end": 260.412708,
+        "speaker": "anna",
+        "line": "t02"
+      },
+      {
+        "text": "it?",
+        "start": 260.412708,
+        "end": 260.632708,
+        "speaker": "anna",
+        "line": "t02"
+      }
+    ]
+  },
+  {
+    "id": "caption-118",
+    "start": 261.072708,
+    "end": 262.732708,
+    "text": "I don't stay anywhere for long.",
+    "words": [
+      {
+        "text": "I",
+        "start": 261.072708,
+        "end": 261.312708,
+        "speaker": "you",
+        "line": "t03"
+      },
+      {
+        "text": "don't",
+        "start": 261.312708,
+        "end": 261.592708,
+        "speaker": "you",
+        "line": "t03"
+      },
+      {
+        "text": "stay",
+        "start": 261.592708,
+        "end": 261.752708,
+        "speaker": "you",
+        "line": "t03"
+      },
+      {
+        "text": "anywhere",
+        "start": 261.752708,
+        "end": 262.172708,
+        "speaker": "you",
+        "line": "t03"
+      },
+      {
+        "text": "for",
+        "start": 262.172708,
+        "end": 262.372708,
+        "speaker": "you",
+        "line": "t03"
+      },
+      {
+        "text": "long.",
+        "start": 262.372708,
+        "end": 262.672708,
+        "speaker": "you",
+        "line": "t03"
+      }
+    ]
+  },
+  {
+    "id": "caption-119",
+    "start": 263.212708,
+    "end": 264.512708,
+    "text": "Then stop today.",
+    "words": [
+      {
+        "text": "Then",
+        "start": 263.212708,
+        "end": 263.552708,
+        "speaker": "anna",
+        "line": "t04"
+      },
+      {
+        "text": "stop",
+        "start": 263.552708,
+        "end": 263.932708,
+        "speaker": "anna",
+        "line": "t04"
+      },
+      {
+        "text": "today.",
+        "start": 263.932708,
+        "end": 264.452708,
+        "speaker": "anna",
+        "line": "t04"
+      }
+    ]
+  },
+  {
+    "id": "caption-120",
+    "start": 264.612708,
+    "end": 266.912708,
+    "text": "Come with me.",
+    "words": [
+      {
+        "text": "Come",
+        "start": 264.612708,
+        "end": 266.352708,
+        "speaker": "anna",
+        "line": "t04"
+      },
+      {
+        "text": "with",
+        "start": 266.352708,
+        "end": 266.592708,
+        "speaker": "anna",
+        "line": "t04"
+      },
+      {
+        "text": "me.",
+        "start": 266.592708,
+        "end": 266.852708,
+        "speaker": "anna",
+        "line": "t04"
+      }
+    ]
+  },
+  {
+    "id": "caption-121",
+    "start": 267.392708,
+    "end": 269.112708,
+    "text": "For the first time in over",
+    "words": [
+      {
+        "text": "For",
+        "start": 267.392708,
+        "end": 267.592708,
+        "speaker": "narrator",
+        "line": "t05"
+      },
+      {
+        "text": "the",
+        "start": 267.592708,
+        "end": 267.832708,
+        "speaker": "narrator",
+        "line": "t05"
+      },
+      {
+        "text": "first",
+        "start": 267.832708,
+        "end": 268.212708,
+        "speaker": "narrator",
+        "line": "t05"
+      },
+      {
+        "text": "time",
+        "start": 268.212708,
+        "end": 268.532708,
+        "speaker": "narrator",
+        "line": "t05"
+      },
+      {
+        "text": "in",
+        "start": 268.532708,
+        "end": 268.832708,
+        "speaker": "narrator",
+        "line": "t05"
+      },
+      {
+        "text": "over",
+        "start": 268.832708,
+        "end": 269.112708,
+        "speaker": "narrator",
+        "line": "t05"
+      }
+    ]
+  },
+  {
+    "id": "caption-122",
+    "start": 269.112708,
+    "end": 271.892708,
+    "text": "a thousand years, you start planning",
+    "words": [
+      {
+        "text": "a",
+        "start": 269.112708,
+        "end": 269.472708,
+        "speaker": "narrator",
+        "line": "t05"
+      },
+      {
+        "text": "thousand",
+        "start": 269.472708,
+        "end": 269.952708,
+        "speaker": "narrator",
+        "line": "t05"
+      },
+      {
+        "text": "years,",
+        "start": 269.952708,
+        "end": 270.632708,
+        "speaker": "narrator",
+        "line": "t05"
+      },
+      {
+        "text": "you",
+        "start": 271.132708,
+        "end": 271.232708,
+        "speaker": "narrator",
+        "line": "t05"
+      },
+      {
+        "text": "start",
+        "start": 271.232708,
+        "end": 271.512708,
+        "speaker": "narrator",
+        "line": "t05"
+      },
+      {
+        "text": "planning",
+        "start": 271.512708,
+        "end": 271.892708,
+        "speaker": "narrator",
+        "line": "t05"
+      }
+    ]
+  },
+  {
+    "id": "caption-123",
+    "start": 271.892708,
+    "end": 273.832708,
+    "text": "next week with another person.",
+    "words": [
+      {
+        "text": "next",
+        "start": 271.892708,
+        "end": 272.312708,
+        "speaker": "narrator",
+        "line": "t05"
+      },
+      {
+        "text": "week",
+        "start": 272.312708,
+        "end": 272.672709,
+        "speaker": "narrator",
+        "line": "t05"
+      },
+      {
+        "text": "with",
+        "start": 272.672709,
+        "end": 272.892708,
+        "speaker": "narrator",
+        "line": "t05"
+      },
+      {
+        "text": "another",
+        "start": 272.892708,
+        "end": 273.292708,
+        "speaker": "narrator",
+        "line": "t05"
+      },
+      {
+        "text": "person.",
+        "start": 273.292708,
+        "end": 273.772708,
+        "speaker": "narrator",
+        "line": "t05"
+      }
+    ]
+  },
+  {
+    "id": "caption-124",
+    "start": 274.272708,
+    "end": 275.470458,
+    "text": "Get your portrait done.",
+    "words": [
+      {
+        "text": "Get",
+        "start": 274.272708,
+        "end": 274.370458,
+        "speaker": "anna",
+        "line": "t06"
+      },
+      {
+        "text": "your",
+        "start": 274.402458,
+        "end": 274.530458,
+        "speaker": "anna",
+        "line": "t06"
+      },
+      {
+        "text": "portrait",
+        "start": 274.574458,
+        "end": 274.930458,
+        "speaker": "anna",
+        "line": "t06"
+      },
+      {
+        "text": "done.",
+        "start": 275.010458,
+        "end": 275.410458,
+        "speaker": "anna",
+        "line": "t06"
+      }
+    ]
+  },
+  {
+    "id": "caption-125",
+    "start": 275.610458,
+    "end": 276.830458,
+    "text": "For me.",
+    "words": [
+      {
+        "text": "For",
+        "start": 275.610458,
+        "end": 276.210458,
+        "speaker": "anna",
+        "line": "t06"
+      },
+      {
+        "text": "me.",
+        "start": 276.343458,
+        "end": 276.770458,
+        "speaker": "anna",
+        "line": "t06"
+      }
+    ]
+  },
+  {
+    "id": "caption-126",
+    "start": 277.174458,
+    "end": 277.874458,
+    "text": "Don't move.",
+    "words": [
+      {
+        "text": "Don't",
+        "start": 277.174458,
+        "end": 277.334458,
+        "speaker": "painter",
+        "line": "t07"
+      },
+      {
+        "text": "move.",
+        "start": 277.414458,
+        "end": 277.814458,
+        "speaker": "painter",
+        "line": "t07"
+      }
+    ]
+  },
+  {
+    "id": "caption-127",
+    "start": 278.208667,
+    "end": 279.13733333333323,
+    "text": "For how long?",
+    "words": [
+      {
+        "text": "For",
+        "start": 278.208667,
+        "end": 278.289938,
+        "speaker": "you",
+        "line": "t08"
+      },
+      {
+        "text": "how",
+        "start": 278.349938,
+        "end": 278.529938,
+        "speaker": "you",
+        "line": "t08"
+      },
+      {
+        "text": "long?",
+        "start": 278.609938,
+        "end": 279.089938,
+        "speaker": "you",
+        "line": "t08"
+      }
+    ]
+  },
+  {
+    "id": "caption-128",
+    "start": 279.367333,
+    "end": 279.767333,
+    "text": "Yes.",
+    "words": [
+      {
+        "text": "Yes.",
+        "start": 279.367333,
+        "end": 279.707333,
+        "speaker": "painter",
+        "line": "t09"
+      }
+    ]
+  },
+  {
+    "id": "caption-129",
+    "start": 280.287333,
+    "end": 282.387333,
+    "text": "When she sees the finished painting,",
+    "words": [
+      {
+        "text": "When",
+        "start": 280.287333,
+        "end": 280.567333,
+        "speaker": "narrator",
+        "line": "t10"
+      },
+      {
+        "text": "she",
+        "start": 280.567333,
+        "end": 280.727333,
+        "speaker": "narrator",
+        "line": "t10"
+      },
+      {
+        "text": "sees",
+        "start": 280.727333,
+        "end": 281.147333,
+        "speaker": "narrator",
+        "line": "t10"
+      },
+      {
+        "text": "the",
+        "start": 281.147333,
+        "end": 281.407333,
+        "speaker": "narrator",
+        "line": "t10"
+      },
+      {
+        "text": "finished",
+        "start": 281.407333,
+        "end": 281.787333,
+        "speaker": "narrator",
+        "line": "t10"
+      },
+      {
+        "text": "painting,",
+        "start": 281.787333,
+        "end": 282.327333,
+        "speaker": "narrator",
+        "line": "t10"
+      }
+    ]
+  },
+  {
+    "id": "caption-130",
+    "start": 282.807333,
+    "end": 285.107334,
+    "text": "she asks one ordinary question.",
+    "words": [
+      {
+        "text": "she",
+        "start": 282.807333,
+        "end": 283.047333,
+        "speaker": "narrator",
+        "line": "t10"
+      },
+      {
+        "text": "asks",
+        "start": 283.047333,
+        "end": 283.407333,
+        "speaker": "narrator",
+        "line": "t10"
+      },
+      {
+        "text": "one",
+        "start": 283.407333,
+        "end": 283.927333,
+        "speaker": "narrator",
+        "line": "t10"
+      },
+      {
+        "text": "ordinary",
+        "start": 283.927333,
+        "end": 284.487333,
+        "speaker": "narrator",
+        "line": "t10"
+      },
+      {
+        "text": "question.",
+        "start": 284.487333,
+        "end": 285.047334,
+        "speaker": "narrator",
+        "line": "t10"
+      }
+    ]
+  },
+  {
+    "id": "caption-131",
+    "start": 285.627333,
+    "end": 286.607333,
+    "text": "Will you still be",
+    "words": [
+      {
+        "text": "Will",
+        "start": 285.627333,
+        "end": 285.927333,
+        "speaker": "anna",
+        "line": "t11"
+      },
+      {
+        "text": "you",
+        "start": 285.927333,
+        "end": 286.187333,
+        "speaker": "anna",
+        "line": "t11"
+      },
+      {
+        "text": "still",
+        "start": 286.187333,
+        "end": 286.387333,
+        "speaker": "anna",
+        "line": "t11"
+      },
+      {
+        "text": "be",
+        "start": 286.387333,
+        "end": 286.607333,
+        "speaker": "anna",
+        "line": "t11"
+      }
+    ]
+  },
+  {
+    "id": "caption-132",
+    "start": 286.607333,
+    "end": 287.947333,
+    "text": "here in ten years?",
+    "words": [
+      {
+        "text": "here",
+        "start": 286.607333,
+        "end": 286.887333,
+        "speaker": "anna",
+        "line": "t11"
+      },
+      {
+        "text": "in",
+        "start": 286.887333,
+        "end": 287.247333,
+        "speaker": "anna",
+        "line": "t11"
+      },
+      {
+        "text": "ten",
+        "start": 287.247333,
+        "end": 287.487333,
+        "speaker": "anna",
+        "line": "t11"
+      },
+      {
+        "text": "years?",
+        "start": 287.487333,
+        "end": 287.887333,
+        "speaker": "anna",
+        "line": "t11"
+      }
+    ]
+  },
+  {
+    "id": "caption-133",
+    "start": 288.917333,
+    "end": 291.057333,
+    "text": "You see Marcus's empty chair.",
+    "words": [
+      {
+        "text": "You",
+        "start": 288.917333,
+        "end": 289.217333,
+        "speaker": "narrator",
+        "line": "t12"
+      },
+      {
+        "text": "see",
+        "start": 289.217333,
+        "end": 289.497333,
+        "speaker": "narrator",
+        "line": "t12"
+      },
+      {
+        "text": "Marcus's",
+        "start": 289.497333,
+        "end": 290.317333,
+        "speaker": "narrator",
+        "line": "t12"
+      },
+      {
+        "text": "empty",
+        "start": 290.317333,
+        "end": 290.597333,
+        "speaker": "narrator",
+        "line": "t12"
+      },
+      {
+        "text": "chair.",
+        "start": 290.597333,
+        "end": 290.997333,
+        "speaker": "narrator",
+        "line": "t12"
+      }
+    ]
+  },
+  {
+    "id": "caption-134",
+    "start": 291.817333,
+    "end": 294.017333,
+    "text": "That night, you leave before Anna",
+    "words": [
+      {
+        "text": "That",
+        "start": 291.817333,
+        "end": 292.017333,
+        "speaker": "narrator",
+        "line": "t12"
+      },
+      {
+        "text": "night,",
+        "start": 292.017333,
+        "end": 292.417333,
+        "speaker": "narrator",
+        "line": "t12"
+      },
+      {
+        "text": "you",
+        "start": 292.757333,
+        "end": 292.957333,
+        "speaker": "narrator",
+        "line": "t12"
+      },
+      {
+        "text": "leave",
+        "start": 292.957333,
+        "end": 293.277333,
+        "speaker": "narrator",
+        "line": "t12"
+      },
+      {
+        "text": "before",
+        "start": 293.277333,
+        "end": 293.717334,
+        "speaker": "narrator",
+        "line": "t12"
+      },
+      {
+        "text": "Anna",
+        "start": 293.717334,
+        "end": 294.017333,
+        "speaker": "narrator",
+        "line": "t12"
+      }
+    ]
+  },
+  {
+    "id": "caption-135",
+    "start": 294.017333,
+    "end": 296.097333,
+    "text": "wakes. The portrait stays.",
+    "words": [
+      {
+        "text": "wakes.",
+        "start": 294.017333,
+        "end": 294.477333,
+        "speaker": "narrator",
+        "line": "t12"
+      },
+      {
+        "text": "The",
+        "start": 295.057333,
+        "end": 295.217334,
+        "speaker": "narrator",
+        "line": "t12"
+      },
+      {
+        "text": "portrait",
+        "start": 295.217334,
+        "end": 295.597333,
+        "speaker": "narrator",
+        "line": "t12"
+      },
+      {
+        "text": "stays.",
+        "start": 295.597333,
+        "end": 296.037333,
+        "speaker": "narrator",
+        "line": "t12"
+      }
+    ]
+  },
+  {
+    "id": "caption-136",
+    "start": 296.997333,
+    "end": 298.597729,
+    "text": "Eh. Who's ever going",
+    "words": [
+      {
+        "text": "Eh.",
+        "start": 296.997333,
+        "end": 297.290729,
+        "speaker": "you",
+        "line": "t13"
+      },
+      {
+        "text": "Who's",
+        "start": 297.490729,
+        "end": 298.170729,
+        "speaker": "you",
+        "line": "t13"
+      },
+      {
+        "text": "ever",
+        "start": 298.202729,
+        "end": 298.330729,
+        "speaker": "you",
+        "line": "t13"
+      },
+      {
+        "text": "going",
+        "start": 298.370729,
+        "end": 298.570729,
+        "speaker": "you",
+        "line": "t13"
+      }
+    ]
+  },
+  {
+    "id": "caption-137",
+    "start": 298.597729,
+    "end": 299.670729,
+    "text": "to see this again?",
+    "words": [
+      {
+        "text": "to",
+        "start": 298.597729,
+        "end": 298.650729,
+        "speaker": "you",
+        "line": "t13"
+      },
+      {
+        "text": "see",
+        "start": 298.690729,
+        "end": 298.810729,
+        "speaker": "you",
+        "line": "t13"
+      },
+      {
+        "text": "this",
+        "start": 298.858729,
+        "end": 299.050729,
+        "speaker": "you",
+        "line": "t13"
+      },
+      {
+        "text": "again?",
+        "start": 299.103729,
+        "end": 299.610729,
+        "speaker": "you",
+        "line": "t13"
+      }
+    ]
+  },
+  {
+    "id": "caption-138",
+    "start": 300.090729,
+    "end": 303.370729,
+    "text": "Centuries later, a museum hangs it",
+    "words": [
+      {
+        "text": "Centuries",
+        "start": 300.090729,
+        "end": 300.770729,
+        "speaker": "narrator",
+        "line": "t14"
+      },
+      {
+        "text": "later,",
+        "start": 300.770729,
+        "end": 301.450729,
+        "speaker": "narrator",
+        "line": "t14"
+      },
+      {
+        "text": "a",
+        "start": 301.870729,
+        "end": 302.070729,
+        "speaker": "narrator",
+        "line": "t14"
+      },
+      {
+        "text": "museum",
+        "start": 302.070729,
+        "end": 302.590729,
+        "speaker": "narrator",
+        "line": "t14"
+      },
+      {
+        "text": "hangs",
+        "start": 302.590729,
+        "end": 303.090729,
+        "speaker": "narrator",
+        "line": "t14"
+      },
+      {
+        "text": "it",
+        "start": 303.090729,
+        "end": 303.370729,
+        "speaker": "narrator",
+        "line": "t14"
+      }
+    ]
+  },
+  {
+    "id": "caption-139",
+    "start": 303.370729,
+    "end": 304.290729,
+    "text": "at eye level.",
+    "words": [
+      {
+        "text": "at",
+        "start": 303.370729,
+        "end": 303.570729,
+        "speaker": "narrator",
+        "line": "t14"
+      },
+      {
+        "text": "eye",
+        "start": 303.570729,
+        "end": 303.970729,
+        "speaker": "narrator",
+        "line": "t14"
+      },
+      {
+        "text": "level.",
+        "start": 303.970729,
+        "end": 304.230729,
+        "speaker": "narrator",
+        "line": "t14"
+      }
+    ]
+  },
+  {
+    "id": "caption-140",
+    "start": 304.770729,
+    "end": 308.703456,
+    "text": "In 1839, Daguerre's photographic process is",
+    "words": [
+      {
+        "text": "In",
+        "start": 304.770729,
+        "end": 305.050729,
+        "speaker": "narrator",
+        "line": "f01"
+      },
+      {
+        "text": "1839,",
+        "start": 305.050729,
+        "end": 306.310729,
+        "speaker": "narrator",
+        "line": "f01"
+      },
+      {
+        "text": "Daguerre's",
+        "start": 306.970729,
+        "end": 307.350729,
+        "speaker": "narrator",
+        "line": "f01"
+      },
+      {
+        "text": "photographic",
+        "start": 307.350729,
+        "end": 308.070729,
+        "speaker": "narrator",
+        "line": "f01"
+      },
+      {
+        "text": "process",
+        "start": 308.070729,
+        "end": 308.550729,
+        "speaker": "narrator",
+        "line": "f01"
+      },
+      {
+        "text": "is",
+        "start": 308.550729,
+        "end": 308.703456,
+        "speaker": "narrator",
+        "line": "f01"
+      }
+    ]
+  },
+  {
+    "id": "caption-141",
+    "start": 308.703456,
+    "end": 311.226729,
+    "text": "announced. A face can now be",
+    "words": [
+      {
+        "text": "announced.",
+        "start": 308.703456,
+        "end": 309.390729,
+        "speaker": "narrator",
+        "line": "f01"
+      },
+      {
+        "text": "A",
+        "start": 309.990729,
+        "end": 310.230729,
+        "speaker": "narrator",
+        "line": "f01"
+      },
+      {
+        "text": "face",
+        "start": 310.230729,
+        "end": 310.490729,
+        "speaker": "narrator",
+        "line": "f01"
+      },
+      {
+        "text": "can",
+        "start": 310.490729,
+        "end": 310.810729,
+        "speaker": "narrator",
+        "line": "f01"
+      },
+      {
+        "text": "now",
+        "start": 310.810729,
+        "end": 311.070729,
+        "speaker": "narrator",
+        "line": "f01"
+      },
+      {
+        "text": "be",
+        "start": 311.070729,
+        "end": 311.226729,
+        "speaker": "narrator",
+        "line": "f01"
+      }
+    ]
+  },
+  {
+    "id": "caption-142",
+    "start": 311.226729,
+    "end": 313.030729,
+    "text": "recorded without a painter.",
+    "words": [
+      {
+        "text": "recorded",
+        "start": 311.226729,
+        "end": 311.850729,
+        "speaker": "narrator",
+        "line": "f01"
+      },
+      {
+        "text": "without",
+        "start": 311.850729,
+        "end": 312.350729,
+        "speaker": "narrator",
+        "line": "f01"
+      },
+      {
+        "text": "a",
+        "start": 312.350729,
+        "end": 312.670729,
+        "speaker": "narrator",
+        "line": "f01"
+      },
+      {
+        "text": "painter.",
+        "start": 312.670729,
+        "end": 312.970729,
+        "speaker": "narrator",
+        "line": "f01"
+      }
+    ]
+  },
+  {
+    "id": "caption-143",
+    "start": 313.650729,
+    "end": 316.090729,
+    "text": "You find the one comforting detail.",
+    "words": [
+      {
+        "text": "You",
+        "start": 313.650729,
+        "end": 313.87073,
+        "speaker": "narrator",
+        "line": "f01"
+      },
+      {
+        "text": "find",
+        "start": 313.87073,
+        "end": 314.150729,
+        "speaker": "narrator",
+        "line": "f01"
+      },
+      {
+        "text": "the",
+        "start": 314.150729,
+        "end": 314.570729,
+        "speaker": "narrator",
+        "line": "f01"
+      },
+      {
+        "text": "one",
+        "start": 314.570729,
+        "end": 314.970729,
+        "speaker": "narrator",
+        "line": "f01"
+      },
+      {
+        "text": "comforting",
+        "start": 314.970729,
+        "end": 315.510729,
+        "speaker": "narrator",
+        "line": "f01"
+      },
+      {
+        "text": "detail.",
+        "start": 315.510729,
+        "end": 316.030729,
+        "speaker": "narrator",
+        "line": "f01"
+      }
+    ]
+  },
+  {
+    "id": "caption-144",
+    "start": 316.530729,
+    "end": 318.910729,
+    "text": "Hold perfectly still for several minutes.",
+    "words": [
+      {
+        "text": "Hold",
+        "start": 316.530729,
+        "end": 316.890729,
+        "speaker": "photographer",
+        "line": "f02"
+      },
+      {
+        "text": "perfectly",
+        "start": 316.890729,
+        "end": 317.370729,
+        "speaker": "photographer",
+        "line": "f02"
+      },
+      {
+        "text": "still",
+        "start": 317.370729,
+        "end": 317.830729,
+        "speaker": "photographer",
+        "line": "f02"
+      },
+      {
+        "text": "for",
+        "start": 317.830729,
+        "end": 318.190729,
+        "speaker": "photographer",
+        "line": "f02"
+      },
+      {
+        "text": "several",
+        "start": 318.190729,
+        "end": 318.450729,
+        "speaker": "photographer",
+        "line": "f02"
+      },
+      {
+        "text": "minutes.",
+        "start": 318.450729,
+        "end": 318.850729,
+        "speaker": "photographer",
+        "line": "f02"
+      }
+    ]
+  },
+  {
+    "id": "caption-145",
+    "start": 319.430729,
+    "end": 322.290729,
+    "text": "You try. A feather tickles your",
+    "words": [
+      {
+        "text": "You",
+        "start": 319.430729,
+        "end": 319.770729,
+        "speaker": "narrator",
+        "line": "f03"
+      },
+      {
+        "text": "try.",
+        "start": 319.770729,
+        "end": 320.090729,
+        "speaker": "narrator",
+        "line": "f03"
+      },
+      {
+        "text": "A",
+        "start": 320.770729,
+        "end": 321.030729,
+        "speaker": "narrator",
+        "line": "f03"
+      },
+      {
+        "text": "feather",
+        "start": 321.030729,
+        "end": 321.310729,
+        "speaker": "narrator",
+        "line": "f03"
+      },
+      {
+        "text": "tickles",
+        "start": 321.310729,
+        "end": 321.970729,
+        "speaker": "narrator",
+        "line": "f03"
+      },
+      {
+        "text": "your",
+        "start": 321.970729,
+        "end": 322.290729,
+        "speaker": "narrator",
+        "line": "f03"
+      }
+    ]
+  },
+  {
+    "id": "caption-146",
+    "start": 322.290729,
+    "end": 325.490729,
+    "text": "nose. The sneeze ruins your face.",
+    "words": [
+      {
+        "text": "nose.",
+        "start": 322.290729,
+        "end": 322.690729,
+        "speaker": "narrator",
+        "line": "f03"
+      },
+      {
+        "text": "The",
+        "start": 323.390729,
+        "end": 323.470729,
+        "speaker": "narrator",
+        "line": "f03"
+      },
+      {
+        "text": "sneeze",
+        "start": 323.470729,
+        "end": 323.990729,
+        "speaker": "narrator",
+        "line": "f03"
+      },
+      {
+        "text": "ruins",
+        "start": 323.990729,
+        "end": 324.610729,
+        "speaker": "narrator",
+        "line": "f03"
+      },
+      {
+        "text": "your",
+        "start": 324.610729,
+        "end": 324.950729,
+        "speaker": "narrator",
+        "line": "f03"
+      },
+      {
+        "text": "face.",
+        "start": 324.950729,
+        "end": 325.430729,
+        "speaker": "narrator",
+        "line": "f03"
+      }
+    ]
+  },
+  {
+    "id": "caption-147",
+    "start": 326.150729,
+    "end": 328.59073,
+    "text": "Everything else comes out perfectly sharp.",
+    "words": [
+      {
+        "text": "Everything",
+        "start": 326.150729,
+        "end": 326.290729,
+        "speaker": "narrator",
+        "line": "f03"
+      },
+      {
+        "text": "else",
+        "start": 326.290729,
+        "end": 326.750729,
+        "speaker": "narrator",
+        "line": "f03"
+      },
+      {
+        "text": "comes",
+        "start": 326.750729,
+        "end": 327.030729,
+        "speaker": "narrator",
+        "line": "f03"
+      },
+      {
+        "text": "out",
+        "start": 327.030729,
+        "end": 327.430729,
+        "speaker": "narrator",
+        "line": "f03"
+      },
+      {
+        "text": "perfectly",
+        "start": 327.430729,
+        "end": 328.03073,
+        "speaker": "narrator",
+        "line": "f03"
+      },
+      {
+        "text": "sharp.",
+        "start": 328.03073,
+        "end": 328.53073,
+        "speaker": "narrator",
+        "line": "f03"
+      }
+    ]
+  },
+  {
+    "id": "caption-148",
+    "start": 329.130729,
+    "end": 331.010729,
+    "text": "Perfect. Do it again.",
+    "words": [
+      {
+        "text": "Perfect.",
+        "start": 329.130729,
+        "end": 329.710729,
+        "speaker": "you",
+        "line": "f04"
+      },
+      {
+        "text": "Do",
+        "start": 330.490729,
+        "end": 330.550729,
+        "speaker": "you",
+        "line": "f04"
+      },
+      {
+        "text": "it",
+        "start": 330.550729,
+        "end": 330.690729,
+        "speaker": "you",
+        "line": "f04"
+      },
+      {
+        "text": "again.",
+        "start": 330.690729,
+        "end": 330.950729,
+        "speaker": "you",
+        "line": "f04"
+      }
+    ]
+  },
+  {
+    "id": "caption-149",
+    "start": 331.450729,
+    "end": 332.830729,
+    "text": "You buy the plate.",
+    "words": [
+      {
+        "text": "You",
+        "start": 331.450729,
+        "end": 331.790729,
+        "speaker": "narrator",
+        "line": "f05"
+      },
+      {
+        "text": "buy",
+        "start": 331.790729,
+        "end": 332.070729,
+        "speaker": "narrator",
+        "line": "f05"
+      },
+      {
+        "text": "the",
+        "start": 332.070729,
+        "end": 332.330729,
+        "speaker": "narrator",
+        "line": "f05"
+      },
+      {
+        "text": "plate.",
+        "start": 332.330729,
+        "end": 332.770729,
+        "speaker": "narrator",
+        "line": "f05"
+      }
+    ]
+  },
+  {
+    "id": "caption-150",
+    "start": 333.330729,
+    "end": 334.230729,
+    "text": "But you can't buy",
+    "words": [
+      {
+        "text": "But",
+        "start": 333.330729,
+        "end": 333.510729,
+        "speaker": "narrator",
+        "line": "f05"
+      },
+      {
+        "text": "you",
+        "start": 333.510729,
+        "end": 333.650729,
+        "speaker": "narrator",
+        "line": "f05"
+      },
+      {
+        "text": "can't",
+        "start": 333.650729,
+        "end": 333.970729,
+        "speaker": "narrator",
+        "line": "f05"
+      },
+      {
+        "text": "buy",
+        "start": 333.970729,
+        "end": 334.230729,
+        "speaker": "narrator",
+        "line": "f05"
+      }
+    ]
+  },
+  {
+    "id": "caption-151",
+    "start": 334.230729,
+    "end": 335.830729,
+    "text": "every camera that's coming.",
+    "words": [
+      {
+        "text": "every",
+        "start": 334.230729,
+        "end": 334.770729,
+        "speaker": "narrator",
+        "line": "f05"
+      },
+      {
+        "text": "camera",
+        "start": 334.770729,
+        "end": 335.090729,
+        "speaker": "narrator",
+        "line": "f05"
+      },
+      {
+        "text": "that's",
+        "start": 335.090729,
+        "end": 335.430729,
+        "speaker": "narrator",
+        "line": "f05"
+      },
+      {
+        "text": "coming.",
+        "start": 335.430729,
+        "end": 335.770729,
+        "speaker": "narrator",
+        "line": "f05"
+      }
+    ]
+  },
+  {
+    "id": "caption-152",
+    "start": 336.190729,
+    "end": 338.930729,
+    "text": "Before the First World War, British",
+    "words": [
+      {
+        "text": "Before",
+        "start": 336.190729,
+        "end": 336.610729,
+        "speaker": "narrator",
+        "line": "s01"
+      },
+      {
+        "text": "the",
+        "start": 336.610729,
+        "end": 336.870729,
+        "speaker": "narrator",
+        "line": "s01"
+      },
+      {
+        "text": "First",
+        "start": 336.870729,
+        "end": 337.310729,
+        "speaker": "narrator",
+        "line": "s01"
+      },
+      {
+        "text": "World",
+        "start": 337.310729,
+        "end": 337.610729,
+        "speaker": "narrator",
+        "line": "s01"
+      },
+      {
+        "text": "War,",
+        "start": 337.610729,
+        "end": 338.210729,
+        "speaker": "narrator",
+        "line": "s01"
+      },
+      {
+        "text": "British",
+        "start": 338.610729,
+        "end": 338.930729,
+        "speaker": "narrator",
+        "line": "s01"
+      }
+    ]
+  },
+  {
+    "id": "caption-153",
+    "start": 338.930729,
+    "end": 341.237395,
+    "text": "travellers often went abroad without a",
+    "words": [
+      {
+        "text": "travellers",
+        "start": 338.930729,
+        "end": 339.470729,
+        "speaker": "narrator",
+        "line": "s01"
+      },
+      {
+        "text": "often",
+        "start": 339.470729,
+        "end": 340.010729,
+        "speaker": "narrator",
+        "line": "s01"
+      },
+      {
+        "text": "went",
+        "start": 340.010729,
+        "end": 340.270729,
+        "speaker": "narrator",
+        "line": "s01"
+      },
+      {
+        "text": "abroad",
+        "start": 340.270729,
+        "end": 340.750729,
+        "speaker": "narrator",
+        "line": "s01"
+      },
+      {
+        "text": "without",
+        "start": 340.750729,
+        "end": 341.150729,
+        "speaker": "narrator",
+        "line": "s01"
+      },
+      {
+        "text": "a",
+        "start": 341.150729,
+        "end": 341.237395,
+        "speaker": "narrator",
+        "line": "s01"
+      }
+    ]
+  },
+  {
+    "id": "caption-154",
+    "start": 341.237395,
+    "end": 343.550729,
+    "text": "passport. That changes.",
+    "words": [
+      {
+        "text": "passport.",
+        "start": 341.237395,
+        "end": 341.930728,
+        "speaker": "narrator",
+        "line": "s01"
+      },
+      {
+        "text": "That",
+        "start": 342.690729,
+        "end": 342.910728,
+        "speaker": "narrator",
+        "line": "s01"
+      },
+      {
+        "text": "changes.",
+        "start": 342.910728,
+        "end": 343.490729,
+        "speaker": "narrator",
+        "line": "s01"
+      }
+    ]
+  },
+  {
+    "id": "caption-155",
+    "start": 344.210729,
+    "end": 347.670728,
+    "text": "In 1920, an international conference agrees",
+    "words": [
+      {
+        "text": "In",
+        "start": 344.210729,
+        "end": 344.310729,
+        "speaker": "narrator",
+        "line": "s01"
+      },
+      {
+        "text": "1920,",
+        "start": 344.310729,
+        "end": 345.290729,
+        "speaker": "narrator",
+        "line": "s01"
+      },
+      {
+        "text": "an",
+        "start": 345.730729,
+        "end": 345.990729,
+        "speaker": "narrator",
+        "line": "s01"
+      },
+      {
+        "text": "international",
+        "start": 345.990729,
+        "end": 346.590728,
+        "speaker": "narrator",
+        "line": "s01"
+      },
+      {
+        "text": "conference",
+        "start": 346.590728,
+        "end": 347.150729,
+        "speaker": "narrator",
+        "line": "s01"
+      },
+      {
+        "text": "agrees",
+        "start": 347.150729,
+        "end": 347.670728,
+        "speaker": "narrator",
+        "line": "s01"
+      }
+    ]
+  },
+  {
+    "id": "caption-156",
+    "start": 347.670728,
+    "end": 349.690728,
+    "text": "a standard passport format.",
+    "words": [
+      {
+        "text": "a",
+        "start": 347.670728,
+        "end": 348.150729,
+        "speaker": "narrator",
+        "line": "s01"
+      },
+      {
+        "text": "standard",
+        "start": 348.150729,
+        "end": 348.490729,
+        "speaker": "narrator",
+        "line": "s01"
+      },
+      {
+        "text": "passport",
+        "start": 348.490729,
+        "end": 349.010728,
+        "speaker": "narrator",
+        "line": "s01"
+      },
+      {
+        "text": "format.",
+        "start": 349.010728,
+        "end": 349.630728,
+        "speaker": "narrator",
+        "line": "s01"
+      }
+    ]
+  },
+  {
+    "id": "caption-157",
+    "start": 350.130729,
+    "end": 350.770729,
+    "text": "Papers?",
+    "words": [
+      {
+        "text": "Papers?",
+        "start": 350.130729,
+        "end": 350.710729,
+        "speaker": "guard",
+        "line": "s02"
+      }
+    ]
+  },
+  {
+    "id": "caption-158",
+    "start": 351.210729,
+    "end": 352.350729,
+    "text": "I think it's slightly",
+    "words": [
+      {
+        "text": "I",
+        "start": 351.210729,
+        "end": 351.510729,
+        "speaker": "you",
+        "line": "s03"
+      },
+      {
+        "text": "think",
+        "start": 351.510729,
+        "end": 351.750729,
+        "speaker": "you",
+        "line": "s03"
+      },
+      {
+        "text": "it's",
+        "start": 351.750729,
+        "end": 351.990729,
+        "speaker": "you",
+        "line": "s03"
+      },
+      {
+        "text": "slightly",
+        "start": 351.990729,
+        "end": 352.350729,
+        "speaker": "you",
+        "line": "s03"
+      }
+    ]
+  },
+  {
+    "id": "caption-159",
+    "start": 352.350729,
+    "end": 353.090729,
+    "text": "out of date.",
+    "words": [
+      {
+        "text": "out",
+        "start": 352.350729,
+        "end": 352.610729,
+        "speaker": "you",
+        "line": "s03"
+      },
+      {
+        "text": "of",
+        "start": 352.610729,
+        "end": 352.750729,
+        "speaker": "you",
+        "line": "s03"
+      },
+      {
+        "text": "date.",
+        "start": 352.750729,
+        "end": 353.030729,
+        "speaker": "you",
+        "line": "s03"
+      }
+    ]
+  },
+  {
+    "id": "caption-160",
+    "start": 353.630729,
+    "end": 354.410729,
+    "text": "Date of birth?",
+    "words": [
+      {
+        "text": "Date",
+        "start": 353.630729,
+        "end": 353.930729,
+        "speaker": "guard",
+        "line": "s04"
+      },
+      {
+        "text": "of",
+        "start": 353.930729,
+        "end": 354.330729,
+        "speaker": "guard",
+        "line": "s04"
+      },
+      {
+        "text": "birth?",
+        "start": 354.330729,
+        "end": 354.350729,
+        "speaker": "guard",
+        "line": "s04"
+      }
+    ]
+  },
+  {
+    "id": "caption-161",
+    "start": 354.850729,
+    "end": 356.190729,
+    "text": "You want the short answer?",
+    "words": [
+      {
+        "text": "You",
+        "start": 354.850729,
+        "end": 355.110729,
+        "speaker": "you",
+        "line": "s05"
+      },
+      {
+        "text": "want",
+        "start": 355.110729,
+        "end": 355.310729,
+        "speaker": "you",
+        "line": "s05"
+      },
+      {
+        "text": "the",
+        "start": 355.310729,
+        "end": 355.490729,
+        "speaker": "you",
+        "line": "s05"
+      },
+      {
+        "text": "short",
+        "start": 355.490729,
+        "end": 355.750729,
+        "speaker": "you",
+        "line": "s05"
+      },
+      {
+        "text": "answer?",
+        "start": 355.750729,
+        "end": 356.130729,
+        "speaker": "you",
+        "line": "s05"
+      }
+    ]
+  },
+  {
+    "id": "caption-162",
+    "start": 356.630729,
+    "end": 359.650729,
+    "text": "Behind you, a familiar woman shuffles",
+    "words": [
+      {
+        "text": "Behind",
+        "start": 356.630729,
+        "end": 357.170729,
+        "speaker": "narrator",
+        "line": "s06"
+      },
+      {
+        "text": "you,",
+        "start": 357.170729,
+        "end": 357.590729,
+        "speaker": "narrator",
+        "line": "s06"
+      },
+      {
+        "text": "a",
+        "start": 357.950729,
+        "end": 358.230729,
+        "speaker": "narrator",
+        "line": "s06"
+      },
+      {
+        "text": "familiar",
+        "start": 358.230729,
+        "end": 358.590729,
+        "speaker": "narrator",
+        "line": "s06"
+      },
+      {
+        "text": "woman",
+        "start": 358.590729,
+        "end": 359.070729,
+        "speaker": "narrator",
+        "line": "s06"
+      },
+      {
+        "text": "shuffles",
+        "start": 359.070729,
+        "end": 359.650729,
+        "speaker": "narrator",
+        "line": "s06"
+      }
+    ]
+  },
+  {
+    "id": "caption-163",
+    "start": 359.650729,
+    "end": 361.050729,
+    "text": "forward in the queue.",
+    "words": [
+      {
+        "text": "forward",
+        "start": 359.650729,
+        "end": 360.250729,
+        "speaker": "narrator",
+        "line": "s06"
+      },
+      {
+        "text": "in",
+        "start": 360.250729,
+        "end": 360.470729,
+        "speaker": "narrator",
+        "line": "s06"
+      },
+      {
+        "text": "the",
+        "start": 360.470729,
+        "end": 360.670729,
+        "speaker": "narrator",
+        "line": "s06"
+      },
+      {
+        "text": "queue.",
+        "start": 360.670729,
+        "end": 360.990729,
+        "speaker": "narrator",
+        "line": "s06"
+      }
+    ]
+  },
+  {
+    "id": "caption-164",
+    "start": 361.490729,
+    "end": 362.250729,
+    "text": "Had enough?",
+    "words": [
+      {
+        "text": "Had",
+        "start": 361.490729,
+        "end": 361.810729,
+        "speaker": "witch",
+        "line": "s07"
+      },
+      {
+        "text": "enough?",
+        "start": 361.810729,
+        "end": 362.190729,
+        "speaker": "witch",
+        "line": "s07"
+      }
+    ]
+  },
+  {
+    "id": "caption-165",
+    "start": 362.630729,
+    "end": 364.750729,
+    "text": "Getting... close.",
+    "words": [
+      {
+        "text": "Getting...",
+        "start": 362.630729,
+        "end": 363.670729,
+        "speaker": "you",
+        "line": "s08"
+      },
+      {
+        "text": "close.",
+        "start": 363.670729,
+        "end": 364.690729,
+        "speaker": "you",
+        "line": "s08"
+      }
+    ]
+  },
+  {
+    "id": "caption-166",
+    "start": 365.190729,
+    "end": 366.850729,
+    "text": "Names can change.",
+    "words": [
+      {
+        "text": "Names",
+        "start": 365.190729,
+        "end": 365.730729,
+        "speaker": "narrator",
+        "line": "s09"
+      },
+      {
+        "text": "can",
+        "start": 365.730729,
+        "end": 366.150729,
+        "speaker": "narrator",
+        "line": "s09"
+      },
+      {
+        "text": "change.",
+        "start": 366.150729,
+        "end": 366.790729,
+        "speaker": "narrator",
+        "line": "s09"
+      }
+    ]
+  },
+  {
+    "id": "caption-167",
+    "start": 367.350729,
+    "end": 368.870729,
+    "text": "A photograph keeps asking",
+    "words": [
+      {
+        "text": "A",
+        "start": 367.350729,
+        "end": 367.550729,
+        "speaker": "narrator",
+        "line": "s09"
+      },
+      {
+        "text": "photograph",
+        "start": 367.550729,
+        "end": 368.070729,
+        "speaker": "narrator",
+        "line": "s09"
+      },
+      {
+        "text": "keeps",
+        "start": 368.070729,
+        "end": 368.450729,
+        "speaker": "narrator",
+        "line": "s09"
+      },
+      {
+        "text": "asking",
+        "start": 368.450729,
+        "end": 368.870729,
+        "speaker": "narrator",
+        "line": "s09"
+      }
+    ]
+  },
+  {
+    "id": "caption-168",
+    "start": 368.870729,
+    "end": 370.330729,
+    "text": "the same question.",
+    "words": [
+      {
+        "text": "the",
+        "start": 368.870729,
+        "end": 369.270729,
+        "speaker": "narrator",
+        "line": "s09"
+      },
+      {
+        "text": "same",
+        "start": 369.270729,
+        "end": 369.710729,
+        "speaker": "narrator",
+        "line": "s09"
+      },
+      {
+        "text": "question.",
+        "start": 369.710729,
+        "end": 370.270729,
+        "speaker": "narrator",
+        "line": "s09"
+      }
+    ]
+  },
+  {
+    "id": "caption-169",
+    "start": 370.690729,
+    "end": 373.890729,
+    "text": "By 2026, you aren't dodging one",
+    "words": [
+      {
+        "text": "By",
+        "start": 370.690729,
+        "end": 370.930729,
+        "speaker": "narrator",
+        "line": "r01"
+      },
+      {
+        "text": "2026,",
+        "start": 370.930729,
+        "end": 372.110729,
+        "speaker": "narrator",
+        "line": "r01"
+      },
+      {
+        "text": "you",
+        "start": 372.530729,
+        "end": 372.610729,
+        "speaker": "narrator",
+        "line": "r01"
+      },
+      {
+        "text": "aren't",
+        "start": 372.610729,
+        "end": 372.950729,
+        "speaker": "narrator",
+        "line": "r01"
+      },
+      {
+        "text": "dodging",
+        "start": 372.950729,
+        "end": 373.250729,
+        "speaker": "narrator",
+        "line": "r01"
+      },
+      {
+        "text": "one",
+        "start": 373.250729,
+        "end": 373.890729,
+        "speaker": "narrator",
+        "line": "r01"
+      }
+    ]
+  },
+  {
+    "id": "caption-170",
+    "start": 373.890729,
+    "end": 376.830729,
+    "text": "photograph. You're dodging everybody's.",
+    "words": [
+      {
+        "text": "photograph.",
+        "start": 373.890729,
+        "end": 374.450729,
+        "speaker": "narrator",
+        "line": "r01"
+      },
+      {
+        "text": "You're",
+        "start": 374.890729,
+        "end": 375.130729,
+        "speaker": "narrator",
+        "line": "r01"
+      },
+      {
+        "text": "dodging",
+        "start": 375.130729,
+        "end": 375.430729,
+        "speaker": "narrator",
+        "line": "r01"
+      },
+      {
+        "text": "everybody's.",
+        "start": 375.430729,
+        "end": 376.770729,
+        "speaker": "narrator",
+        "line": "r01"
+      }
+    ]
+  },
+  {
+    "id": "caption-171",
+    "start": 377.230729,
+    "end": 378.830729,
+    "text": "A stranger's holiday video.",
+    "words": [
+      {
+        "text": "A",
+        "start": 377.230729,
+        "end": 377.350729,
+        "speaker": "narrator",
+        "line": "r01"
+      },
+      {
+        "text": "stranger's",
+        "start": 377.350729,
+        "end": 378.070729,
+        "speaker": "narrator",
+        "line": "r01"
+      },
+      {
+        "text": "holiday",
+        "start": 378.070729,
+        "end": 378.270729,
+        "speaker": "narrator",
+        "line": "r01"
+      },
+      {
+        "text": "video.",
+        "start": 378.270729,
+        "end": 378.770729,
+        "speaker": "narrator",
+        "line": "r01"
+      }
+    ]
+  },
+  {
+    "id": "caption-172",
+    "start": 379.230729,
+    "end": 380.77073,
+    "text": "A tagged group photo.",
+    "words": [
+      {
+        "text": "A",
+        "start": 379.230729,
+        "end": 379.313586,
+        "speaker": "narrator",
+        "line": "r01"
+      },
+      {
+        "text": "tagged",
+        "start": 379.313586,
+        "end": 379.810729,
+        "speaker": "narrator",
+        "line": "r01"
+      },
+      {
+        "text": "group",
+        "start": 379.810729,
+        "end": 380.230729,
+        "speaker": "narrator",
+        "line": "r01"
+      },
+      {
+        "text": "photo.",
+        "start": 380.230729,
+        "end": 380.71073,
+        "speaker": "narrator",
+        "line": "r01"
+      }
+    ]
+  },
+  {
+    "id": "caption-173",
+    "start": 381.270729,
+    "end": 383.670729,
+    "text": "A family-tree website that keeps connecting",
+    "words": [
+      {
+        "text": "A",
+        "start": 381.270729,
+        "end": 381.450729,
+        "speaker": "narrator",
+        "line": "r01"
+      },
+      {
+        "text": "family-tree",
+        "start": 381.450729,
+        "end": 382.130729,
+        "speaker": "narrator",
+        "line": "r01"
+      },
+      {
+        "text": "website",
+        "start": 382.130729,
+        "end": 382.590729,
+        "speaker": "narrator",
+        "line": "r01"
+      },
+      {
+        "text": "that",
+        "start": 382.590729,
+        "end": 382.990729,
+        "speaker": "narrator",
+        "line": "r01"
+      },
+      {
+        "text": "keeps",
+        "start": 382.990729,
+        "end": 383.230729,
+        "speaker": "narrator",
+        "line": "r01"
+      },
+      {
+        "text": "connecting",
+        "start": 383.230729,
+        "end": 383.670729,
+        "speaker": "narrator",
+        "line": "r01"
+      }
+    ]
+  },
+  {
+    "id": "caption-174",
+    "start": 383.670729,
+    "end": 386.090729,
+    "text": "your face to your own ancestors.",
+    "words": [
+      {
+        "text": "your",
+        "start": 383.670729,
+        "end": 384.230729,
+        "speaker": "narrator",
+        "line": "r01"
+      },
+      {
+        "text": "face",
+        "start": 384.230729,
+        "end": 384.530729,
+        "speaker": "narrator",
+        "line": "r01"
+      },
+      {
+        "text": "to",
+        "start": 384.530729,
+        "end": 384.75073,
+        "speaker": "narrator",
+        "line": "r01"
+      },
+      {
+        "text": "your",
+        "start": 384.75073,
+        "end": 385.070729,
+        "speaker": "narrator",
+        "line": "r01"
+      },
+      {
+        "text": "own",
+        "start": 385.070729,
+        "end": 385.490729,
+        "speaker": "narrator",
+        "line": "r01"
+      },
+      {
+        "text": "ancestors.",
+        "start": 385.490729,
+        "end": 386.030729,
+        "speaker": "narrator",
+        "line": "r01"
+      }
+    ]
+  },
+  {
+    "id": "caption-175",
+    "start": 386.830729,
+    "end": 388.190729,
+    "text": "Stop suggesting me as",
+    "words": [
+      {
+        "text": "Stop",
+        "start": 386.830729,
+        "end": 387.270729,
+        "speaker": "you",
+        "line": "r02"
+      },
+      {
+        "text": "suggesting",
+        "start": 387.270729,
+        "end": 387.730729,
+        "speaker": "you",
+        "line": "r02"
+      },
+      {
+        "text": "me",
+        "start": 387.730729,
+        "end": 388.010729,
+        "speaker": "you",
+        "line": "r02"
+      },
+      {
+        "text": "as",
+        "start": 388.010729,
+        "end": 388.190729,
+        "speaker": "you",
+        "line": "r02"
+      }
+    ]
+  },
+  {
+    "id": "caption-176",
+    "start": 388.190729,
+    "end": 389.290729,
+    "text": "my own ancestor.",
+    "words": [
+      {
+        "text": "my",
+        "start": 388.190729,
+        "end": 388.370729,
+        "speaker": "you",
+        "line": "r02"
+      },
+      {
+        "text": "own",
+        "start": 388.370729,
+        "end": 388.690729,
+        "speaker": "you",
+        "line": "r02"
+      },
+      {
+        "text": "ancestor.",
+        "start": 388.690729,
+        "end": 389.230729,
+        "speaker": "you",
+        "line": "r02"
+      }
+    ]
+  },
+  {
+    "id": "caption-177",
+    "start": 389.850729,
+    "end": 391.410729,
+    "text": "Then you reach the airport.",
+    "words": [
+      {
+        "text": "Then",
+        "start": 389.850729,
+        "end": 390.270729,
+        "speaker": "narrator",
+        "line": "r03"
+      },
+      {
+        "text": "you",
+        "start": 390.270729,
+        "end": 390.530729,
+        "speaker": "narrator",
+        "line": "r03"
+      },
+      {
+        "text": "reach",
+        "start": 390.530729,
+        "end": 390.710729,
+        "speaker": "narrator",
+        "line": "r03"
+      },
+      {
+        "text": "the",
+        "start": 390.710729,
+        "end": 391.130729,
+        "speaker": "narrator",
+        "line": "r03"
+      },
+      {
+        "text": "airport.",
+        "start": 391.130729,
+        "end": 391.350729,
+        "speaker": "narrator",
+        "line": "r03"
+      }
+    ]
+  },
+  {
+    "id": "caption-178",
+    "start": 392.010729,
+    "end": 393.693586,
+    "text": "The portrait is on the officer's",
+    "words": [
+      {
+        "text": "The",
+        "start": 392.010729,
+        "end": 392.250729,
+        "speaker": "narrator",
+        "line": "r03"
+      },
+      {
+        "text": "portrait",
+        "start": 392.250729,
+        "end": 392.550729,
+        "speaker": "narrator",
+        "line": "r03"
+      },
+      {
+        "text": "is",
+        "start": 392.550729,
+        "end": 392.850729,
+        "speaker": "narrator",
+        "line": "r03"
+      },
+      {
+        "text": "on",
+        "start": 392.850729,
+        "end": 392.990729,
+        "speaker": "narrator",
+        "line": "r03"
+      },
+      {
+        "text": "the",
+        "start": 392.990729,
+        "end": 393.190729,
+        "speaker": "narrator",
+        "line": "r03"
+      },
+      {
+        "text": "officer's",
+        "start": 393.190729,
+        "end": 393.693586,
+        "speaker": "narrator",
+        "line": "r03"
+      }
+    ]
+  },
+  {
+    "id": "caption-179",
+    "start": 393.693586,
+    "end": 396.190729,
+    "text": "screen. Your passport is on the",
+    "words": [
+      {
+        "text": "screen.",
+        "start": 393.693586,
+        "end": 394.070729,
+        "speaker": "narrator",
+        "line": "r03"
+      },
+      {
+        "text": "Your",
+        "start": 394.670729,
+        "end": 394.850729,
+        "speaker": "narrator",
+        "line": "r03"
+      },
+      {
+        "text": "passport",
+        "start": 394.850729,
+        "end": 395.270729,
+        "speaker": "narrator",
+        "line": "r03"
+      },
+      {
+        "text": "is",
+        "start": 395.270729,
+        "end": 395.630729,
+        "speaker": "narrator",
+        "line": "r03"
+      },
+      {
+        "text": "on",
+        "start": 395.630729,
+        "end": 395.790729,
+        "speaker": "narrator",
+        "line": "r03"
+      },
+      {
+        "text": "the",
+        "start": 395.790729,
+        "end": 396.190729,
+        "speaker": "narrator",
+        "line": "r03"
+      }
+    ]
+  },
+  {
+    "id": "caption-180",
+    "start": 396.190729,
+    "end": 397.990729,
+    "text": "desk. Same face.",
+    "words": [
+      {
+        "text": "desk.",
+        "start": 396.190729,
+        "end": 396.390729,
+        "speaker": "narrator",
+        "line": "r03"
+      },
+      {
+        "text": "Same",
+        "start": 397.290729,
+        "end": 397.390729,
+        "speaker": "narrator",
+        "line": "r03"
+      },
+      {
+        "text": "face.",
+        "start": 397.390729,
+        "end": 397.930729,
+        "speaker": "narrator",
+        "line": "r03"
+      }
+    ]
+  },
+  {
+    "id": "caption-181",
+    "start": 398.530729,
+    "end": 400.630729,
+    "text": "Nearly four centuries apart.",
+    "words": [
+      {
+        "text": "Nearly",
+        "start": 398.530729,
+        "end": 398.750729,
+        "speaker": "narrator",
+        "line": "r03"
+      },
+      {
+        "text": "four",
+        "start": 398.750729,
+        "end": 399.49073,
+        "speaker": "narrator",
+        "line": "r03"
+      },
+      {
+        "text": "centuries",
+        "start": 399.49073,
+        "end": 399.970729,
+        "speaker": "narrator",
+        "line": "r03"
+      },
+      {
+        "text": "apart.",
+        "start": 399.970729,
+        "end": 400.570729,
+        "speaker": "narrator",
+        "line": "r03"
+      }
+    ]
+  },
+  {
+    "id": "caption-182",
+    "start": 401.070729,
+    "end": 402.250729,
+    "text": "Explain this.",
+    "words": [
+      {
+        "text": "Explain",
+        "start": 401.070729,
+        "end": 401.750729,
+        "speaker": "officer",
+        "line": "r04"
+      },
+      {
+        "text": "this.",
+        "start": 401.750729,
+        "end": 402.190729,
+        "speaker": "officer",
+        "line": "r04"
+      }
+    ]
+  },
+  {
+    "id": "caption-183",
+    "start": 402.730729,
+    "end": 403.390729,
+    "text": "You know what?",
+    "words": [
+      {
+        "text": "You",
+        "start": 402.730729,
+        "end": 402.890729,
+        "speaker": "you",
+        "line": "r05"
+      },
+      {
+        "text": "know",
+        "start": 402.890729,
+        "end": 403.050729,
+        "speaker": "you",
+        "line": "r05"
+      },
+      {
+        "text": "what?",
+        "start": 403.050729,
+        "end": 403.330729,
+        "speaker": "you",
+        "line": "r05"
+      }
+    ]
+  },
+  {
+    "id": "caption-184",
+    "start": 403.690729,
+    "end": 404.610729,
+    "text": "I've had enough.",
+    "words": [
+      {
+        "text": "I've",
+        "start": 403.690729,
+        "end": 404.090729,
+        "speaker": "you",
+        "line": "r05"
+      },
+      {
+        "text": "had",
+        "start": 404.090729,
+        "end": 404.230729,
+        "speaker": "you",
+        "line": "r05"
+      },
+      {
+        "text": "enough.",
+        "start": 404.230729,
+        "end": 404.550729,
+        "speaker": "you",
+        "line": "r05"
+      }
+    ]
+  },
+  {
+    "id": "caption-185",
+    "start": 405.130729,
+    "end": 407.350729,
+    "text": "The officer removes her cap.",
+    "words": [
+      {
+        "text": "The",
+        "start": 405.130729,
+        "end": 405.410729,
+        "speaker": "narrator",
+        "line": "r06"
+      },
+      {
+        "text": "officer",
+        "start": 405.410729,
+        "end": 405.950729,
+        "speaker": "narrator",
+        "line": "r06"
+      },
+      {
+        "text": "removes",
+        "start": 405.950729,
+        "end": 406.590729,
+        "speaker": "narrator",
+        "line": "r06"
+      },
+      {
+        "text": "her",
+        "start": 406.590729,
+        "end": 406.870729,
+        "speaker": "narrator",
+        "line": "r06"
+      },
+      {
+        "text": "cap.",
+        "start": 406.870729,
+        "end": 407.290729,
+        "speaker": "narrator",
+        "line": "r06"
+      }
+    ]
+  },
+  {
+    "id": "caption-186",
+    "start": 407.790729,
+    "end": 412.290729,
+    "text": "Finally. Fifteen hundred and fifty years.",
+    "words": [
+      {
+        "text": "Finally.",
+        "start": 407.790729,
+        "end": 408.670729,
+        "speaker": "witch",
+        "line": "r07"
+      },
+      {
+        "text": "Fifteen",
+        "start": 409.450729,
+        "end": 409.910729,
+        "speaker": "witch",
+        "line": "r07"
+      },
+      {
+        "text": "hundred",
+        "start": 409.910729,
+        "end": 410.350729,
+        "speaker": "witch",
+        "line": "r07"
+      },
+      {
+        "text": "and",
+        "start": 410.350729,
+        "end": 410.770729,
+        "speaker": "witch",
+        "line": "r07"
+      },
+      {
+        "text": "fifty",
+        "start": 410.770729,
+        "end": 411.470729,
+        "speaker": "witch",
+        "line": "r07"
+      },
+      {
+        "text": "years.",
+        "start": 411.470729,
+        "end": 412.230729,
+        "speaker": "witch",
+        "line": "r07"
+      }
+    ]
+  },
+  {
+    "id": "caption-187",
+    "start": 412.650729,
+    "end": 414.690729,
+    "text": "So? Yes?",
+    "words": [
+      {
+        "text": "So?",
+        "start": 412.650729,
+        "end": 413.230729,
+        "speaker": "witch",
+        "line": "e01"
+      },
+      {
+        "text": "Yes?",
+        "start": 413.310729,
+        "end": 414.630729,
+        "speaker": "witch",
+        "line": "e01"
+      }
+    ]
+  },
+  {
+    "id": "caption-188",
+    "start": 415.420729,
+    "end": 417.480729,
+    "text": "Are you really that old?",
+    "words": [
+      {
+        "text": "Are",
+        "start": 415.420729,
+        "end": 415.660729,
+        "speaker": "kid",
+        "line": "e02"
+      },
+      {
+        "text": "you",
+        "start": 415.660729,
+        "end": 415.960729,
+        "speaker": "kid",
+        "line": "e02"
+      },
+      {
+        "text": "really",
+        "start": 415.960729,
+        "end": 416.420729,
+        "speaker": "kid",
+        "line": "e02"
+      },
+      {
+        "text": "that",
+        "start": 416.420729,
+        "end": 416.840729,
+        "speaker": "kid",
+        "line": "e02"
+      },
+      {
+        "text": "old?",
+        "start": 416.840729,
+        "end": 417.420729,
+        "speaker": "kid",
+        "line": "e02"
+      }
+    ]
+  },
+  {
+    "id": "caption-189",
+    "start": 417.920729,
+    "end": 419.780729,
+    "text": "Fifteen hundred and seventy-two.",
+    "words": [
+      {
+        "text": "Fifteen",
+        "start": 417.920729,
+        "end": 418.387396,
+        "speaker": "you",
+        "line": "e03"
+      },
+      {
+        "text": "hundred",
+        "start": 418.387396,
+        "end": 418.854062,
+        "speaker": "you",
+        "line": "e03"
+      },
+      {
+        "text": "and",
+        "start": 418.854062,
+        "end": 419.054062,
+        "speaker": "you",
+        "line": "e03"
+      },
+      {
+        "text": "seventy-two.",
+        "start": 419.054062,
+        "end": 419.720729,
+        "speaker": "you",
+        "line": "e03"
+      }
+    ]
+  },
+  {
+    "id": "caption-190",
+    "start": 420.270729,
+    "end": 421.610729,
+    "text": "Cool. I'm nine.",
+    "words": [
+      {
+        "text": "Cool.",
+        "start": 420.270729,
+        "end": 420.750729,
+        "speaker": "kid",
+        "line": "e04"
+      },
+      {
+        "text": "I'm",
+        "start": 420.990729,
+        "end": 421.170729,
+        "speaker": "kid",
+        "line": "e04"
+      },
+      {
+        "text": "nine.",
+        "start": 421.170729,
+        "end": 421.550729,
+        "speaker": "kid",
+        "line": "e04"
+      }
+    ]
+  },
+  {
+    "id": "caption-191",
+    "start": 422.140729,
+    "end": 424.040729,
+    "text": "The kid makes room on the",
+    "words": [
+      {
+        "text": "The",
+        "start": 422.140729,
+        "end": 422.420729,
+        "speaker": "narrator",
+        "line": "e05"
+      },
+      {
+        "text": "kid",
+        "start": 422.420729,
+        "end": 422.680729,
+        "speaker": "narrator",
+        "line": "e05"
+      },
+      {
+        "text": "makes",
+        "start": 422.680729,
+        "end": 422.980729,
+        "speaker": "narrator",
+        "line": "e05"
+      },
+      {
+        "text": "room",
+        "start": 422.980729,
+        "end": 423.380729,
+        "speaker": "narrator",
+        "line": "e05"
+      },
+      {
+        "text": "on",
+        "start": 423.380729,
+        "end": 423.600729,
+        "speaker": "narrator",
+        "line": "e05"
+      },
+      {
+        "text": "the",
+        "start": 423.600729,
+        "end": 424.040729,
+        "speaker": "narrator",
+        "line": "e05"
+      }
+    ]
+  },
+  {
+    "id": "caption-192",
+    "start": 424.040729,
+    "end": 426.100729,
+    "text": "bench. You start to walk away.",
+    "words": [
+      {
+        "text": "bench.",
+        "start": 424.040729,
+        "end": 424.100729,
+        "speaker": "narrator",
+        "line": "e05"
+      },
+      {
+        "text": "You",
+        "start": 424.780729,
+        "end": 424.900729,
+        "speaker": "narrator",
+        "line": "e05"
+      },
+      {
+        "text": "start",
+        "start": 424.900729,
+        "end": 425.180729,
+        "speaker": "narrator",
+        "line": "e05"
+      },
+      {
+        "text": "to",
+        "start": 425.180729,
+        "end": 425.540729,
+        "speaker": "narrator",
+        "line": "e05"
+      },
+      {
+        "text": "walk",
+        "start": 425.540729,
+        "end": 425.600729,
+        "speaker": "narrator",
+        "line": "e05"
+      },
+      {
+        "text": "away.",
+        "start": 425.600729,
+        "end": 426.040729,
+        "speaker": "narrator",
+        "line": "e05"
+      }
+    ]
+  },
+  {
+    "id": "caption-193",
+    "start": 426.680729,
+    "end": 428.060729,
+    "text": "Then you sit down.",
+    "words": [
+      {
+        "text": "Then",
+        "start": 426.680729,
+        "end": 427.020729,
+        "speaker": "narrator",
+        "line": "e05"
+      },
+      {
+        "text": "you",
+        "start": 427.020729,
+        "end": 427.400729,
+        "speaker": "narrator",
+        "line": "e05"
+      },
+      {
+        "text": "sit",
+        "start": 427.400729,
+        "end": 427.560729,
+        "speaker": "narrator",
+        "line": "e05"
+      },
+      {
+        "text": "down.",
+        "start": 427.560729,
+        "end": 428.000729,
+        "speaker": "narrator",
+        "line": "e05"
+      }
+    ]
+  },
+  {
+    "id": "caption-194",
+    "start": 428.480729,
+    "end": 429.660729,
+    "text": "Rock, paper, scissors?",
+    "words": [
+      {
+        "text": "Rock,",
+        "start": 428.480729,
+        "end": 428.840729,
+        "speaker": "kid",
+        "line": "e06"
+      },
+      {
+        "text": "paper,",
+        "start": 429.160729,
+        "end": 429.180729,
+        "speaker": "kid",
+        "line": "e06"
+      },
+      {
+        "text": "scissors?",
+        "start": 429.380729,
+        "end": 429.600729,
+        "speaker": "kid",
+        "line": "e06"
+      }
+    ]
+  },
+  {
+    "id": "caption-195",
+    "start": 430.300729,
+    "end": 431.760729,
+    "text": "I've been training for this.",
+    "words": [
+      {
+        "text": "I've",
+        "start": 430.300729,
+        "end": 430.680729,
+        "speaker": "you",
+        "line": "e07"
+      },
+      {
+        "text": "been",
+        "start": 430.680729,
+        "end": 430.820729,
+        "speaker": "you",
+        "line": "e07"
+      },
+      {
+        "text": "training",
+        "start": 430.820729,
+        "end": 431.120729,
+        "speaker": "you",
+        "line": "e07"
+      },
+      {
+        "text": "for",
+        "start": 431.120729,
+        "end": 431.360729,
+        "speaker": "you",
+        "line": "e07"
+      },
+      {
+        "text": "this.",
+        "start": 431.360729,
+        "end": 431.700729,
+        "speaker": "you",
+        "line": "e07"
+      }
+    ]
+  },
+  {
+    "id": "caption-196",
+    "start": 432.200729,
+    "end": 434.540729,
+    "text": "Someone laughs, and you don't start",
+    "words": [
+      {
+        "text": "Someone",
+        "start": 432.200729,
+        "end": 432.660729,
+        "speaker": "narrator",
+        "line": "e08"
+      },
+      {
+        "text": "laughs,",
+        "start": 432.660729,
+        "end": 433.300729,
+        "speaker": "narrator",
+        "line": "e08"
+      },
+      {
+        "text": "and",
+        "start": 433.300729,
+        "end": 433.800729,
+        "speaker": "narrator",
+        "line": "e08"
+      },
+      {
+        "text": "you",
+        "start": 433.800729,
+        "end": 434.000729,
+        "speaker": "narrator",
+        "line": "e08"
+      },
+      {
+        "text": "don't",
+        "start": 434.000729,
+        "end": 434.300729,
+        "speaker": "narrator",
+        "line": "e08"
+      },
+      {
+        "text": "start",
+        "start": 434.300729,
+        "end": 434.540729,
+        "speaker": "narrator",
+        "line": "e08"
+      }
+    ]
+  },
+  {
+    "id": "caption-197",
+    "start": 434.540729,
+    "end": 435.980729,
+    "text": "planning how to leave.",
+    "words": [
+      {
+        "text": "planning",
+        "start": 434.540729,
+        "end": 435.000729,
+        "speaker": "narrator",
+        "line": "e08"
+      },
+      {
+        "text": "how",
+        "start": 435.000729,
+        "end": 435.300729,
+        "speaker": "narrator",
+        "line": "e08"
+      },
+      {
+        "text": "to",
+        "start": 435.300729,
+        "end": 435.520729,
+        "speaker": "narrator",
+        "line": "e08"
+      },
+      {
+        "text": "leave.",
+        "start": 435.520729,
+        "end": 435.920729,
+        "speaker": "narrator",
+        "line": "e08"
+      }
+    ]
+  },
+  {
+    "id": "caption-198",
+    "start": 436.380729,
+    "end": 437.840729,
+    "text": "I wasn't scared of dying.",
+    "words": [
+      {
+        "text": "I",
+        "start": 436.380729,
+        "end": 436.600729,
+        "speaker": "you",
+        "line": "e09"
+      },
+      {
+        "text": "wasn't",
+        "start": 436.600729,
+        "end": 436.900729,
+        "speaker": "you",
+        "line": "e09"
+      },
+      {
+        "text": "scared",
+        "start": 436.900729,
+        "end": 437.160729,
+        "speaker": "you",
+        "line": "e09"
+      },
+      {
+        "text": "of",
+        "start": 437.160729,
+        "end": 437.400729,
+        "speaker": "you",
+        "line": "e09"
+      },
+      {
+        "text": "dying.",
+        "start": 437.400729,
+        "end": 437.780729,
+        "speaker": "you",
+        "line": "e09"
+      }
+    ]
+  },
+  {
+    "id": "caption-199",
+    "start": 438.360729,
+    "end": 439.920729,
+    "text": "I was scared of losing people,",
+    "words": [
+      {
+        "text": "I",
+        "start": 438.360729,
+        "end": 438.400729,
+        "speaker": "you",
+        "line": "e09"
+      },
+      {
+        "text": "was",
+        "start": 438.400729,
+        "end": 438.600729,
+        "speaker": "you",
+        "line": "e09"
+      },
+      {
+        "text": "scared",
+        "start": 438.600729,
+        "end": 438.840729,
+        "speaker": "you",
+        "line": "e09"
+      },
+      {
+        "text": "of",
+        "start": 438.840729,
+        "end": 439.080729,
+        "speaker": "you",
+        "line": "e09"
+      },
+      {
+        "text": "losing",
+        "start": 439.080729,
+        "end": 439.340729,
+        "speaker": "you",
+        "line": "e09"
+      },
+      {
+        "text": "people,",
+        "start": 439.340729,
+        "end": 439.860729,
+        "speaker": "you",
+        "line": "e09"
+      }
+    ]
+  },
+  {
+    "id": "caption-200",
+    "start": 440.240729,
+    "end": 441.300729,
+    "text": "so I stopped living.",
+    "words": [
+      {
+        "text": "so",
+        "start": 440.240729,
+        "end": 440.320729,
+        "speaker": "you",
+        "line": "e09"
+      },
+      {
+        "text": "I",
+        "start": 440.320729,
+        "end": 440.620729,
+        "speaker": "you",
+        "line": "e09"
+      },
+      {
+        "text": "stopped",
+        "start": 440.620729,
+        "end": 440.880729,
+        "speaker": "you",
+        "line": "e09"
+      },
+      {
+        "text": "living.",
+        "start": 440.880729,
+        "end": 441.240729,
+        "speaker": "you",
+        "line": "e09"
+      }
+    ]
+  },
+  {
+    "id": "caption-201",
+    "start": 442.340729,
+    "end": 443.700729,
+    "text": "And now?",
+    "words": [
+      {
+        "text": "And",
+        "start": 442.340729,
+        "end": 443.280729,
+        "speaker": "witch",
+        "line": "e10"
+      },
+      {
+        "text": "now?",
+        "start": 443.280729,
+        "end": 443.640729,
+        "speaker": "witch",
+        "line": "e10"
+      }
+    ]
+  },
+  {
+    "id": "caption-202",
+    "start": 444.280729,
+    "end": 446.260729,
+    "text": "No. Not yet.",
+    "words": [
+      {
+        "text": "No.",
+        "start": 444.280729,
+        "end": 444.940729,
+        "speaker": "you",
+        "line": "e11"
+      },
+      {
+        "text": "Not",
+        "start": 445.160729,
+        "end": 445.820729,
+        "speaker": "you",
+        "line": "e11"
+      },
+      {
+        "text": "yet.",
+        "start": 445.820729,
+        "end": 446.200729,
+        "speaker": "you",
+        "line": "e11"
+      }
+    ]
+  },
+  {
+    "id": "caption-203",
+    "start": 446.900729,
+    "end": 448.920729,
+    "text": "But this time I'm making friends.",
+    "words": [
+      {
+        "text": "But",
+        "start": 446.900729,
+        "end": 447.060729,
+        "speaker": "you",
+        "line": "e11"
+      },
+      {
+        "text": "this",
+        "start": 447.060729,
+        "end": 447.240729,
+        "speaker": "you",
+        "line": "e11"
+      },
+      {
+        "text": "time",
+        "start": 447.240729,
+        "end": 447.560729,
+        "speaker": "you",
+        "line": "e11"
+      },
+      {
+        "text": "I'm",
+        "start": 447.860729,
+        "end": 448.180729,
+        "speaker": "you",
+        "line": "e11"
+      },
+      {
+        "text": "making",
+        "start": 448.180729,
+        "end": 448.440729,
+        "speaker": "you",
+        "line": "e11"
+      },
+      {
+        "text": "friends.",
+        "start": 448.440729,
+        "end": 448.860729,
+        "speaker": "you",
+        "line": "e11"
+      }
+    ]
+  },
+  {
+    "id": "caption-204",
+    "start": 449.680729,
+    "end": 452.080729,
+    "text": "Good. Your contract auto-renews.",
+    "words": [
+      {
+        "text": "Good.",
+        "start": 449.680729,
+        "end": 450.100729,
+        "speaker": "witch",
+        "line": "e12"
+      },
+      {
+        "text": "Your",
+        "start": 450.500729,
+        "end": 450.720729,
+        "speaker": "witch",
+        "line": "e12"
+      },
+      {
+        "text": "contract",
+        "start": 450.720729,
+        "end": 451.120729,
+        "speaker": "witch",
+        "line": "e12"
+      },
+      {
+        "text": "auto-renews.",
+        "start": 451.120729,
+        "end": 452.020729,
+        "speaker": "witch",
+        "line": "e12"
+      }
+    ]
+  },
+  {
+    "id": "caption-205",
+    "start": 452.680729,
+    "end": 454.880729,
+    "text": "Your next check-in is a hundred",
+    "words": [
+      {
+        "text": "Your",
+        "start": 452.680729,
+        "end": 453.000729,
+        "speaker": "narrator",
+        "line": "e13"
+      },
+      {
+        "text": "next",
+        "start": 453.000729,
+        "end": 453.400729,
+        "speaker": "narrator",
+        "line": "e13"
+      },
+      {
+        "text": "check-in",
+        "start": 453.400729,
+        "end": 453.880729,
+        "speaker": "narrator",
+        "line": "e13"
+      },
+      {
+        "text": "is",
+        "start": 453.880729,
+        "end": 454.160729,
+        "speaker": "narrator",
+        "line": "e13"
+      },
+      {
+        "text": "a",
+        "start": 454.160729,
+        "end": 454.440729,
+        "speaker": "narrator",
+        "line": "e13"
+      },
+      {
+        "text": "hundred",
+        "start": 454.440729,
+        "end": 454.880729,
+        "speaker": "narrator",
+        "line": "e13"
+      }
+    ]
+  },
+  {
+    "id": "caption-206",
+    "start": 454.880729,
+    "end": 457.800729,
+    "text": "years away. For once, you're making",
+    "words": [
+      {
+        "text": "years",
+        "start": 454.880729,
+        "end": 455.320729,
+        "speaker": "narrator",
+        "line": "e13"
+      },
+      {
+        "text": "away.",
+        "start": 455.320729,
+        "end": 455.920729,
+        "speaker": "narrator",
+        "line": "e13"
+      },
+      {
+        "text": "For",
+        "start": 456.360729,
+        "end": 456.520729,
+        "speaker": "narrator",
+        "line": "e13"
+      },
+      {
+        "text": "once,",
+        "start": 456.520729,
+        "end": 457.100729,
+        "speaker": "narrator",
+        "line": "e13"
+      },
+      {
+        "text": "you're",
+        "start": 457.400729,
+        "end": 457.540729,
+        "speaker": "narrator",
+        "line": "e13"
+      },
+      {
+        "text": "making",
+        "start": 457.540729,
+        "end": 457.800729,
+        "speaker": "narrator",
+        "line": "e13"
+      }
+    ]
+  },
+  {
+    "id": "caption-207",
+    "start": 457.800729,
+    "end": 458.880729,
+    "text": "plans for tomorrow.",
+    "words": [
+      {
+        "text": "plans",
+        "start": 457.800729,
+        "end": 458.180729,
+        "speaker": "narrator",
+        "line": "e13"
+      },
+      {
+        "text": "for",
+        "start": 458.180729,
+        "end": 458.520729,
+        "speaker": "narrator",
+        "line": "e13"
+      },
+      {
+        "text": "tomorrow.",
+        "start": 458.520729,
+        "end": 458.820729,
+        "speaker": "narrator",
+        "line": "e13"
+      }
+    ]
+  },
+  {
+    "id": "caption-208",
+    "start": 459.540729,
+    "end": 460.560729,
+    "text": "Best of three?",
+    "words": [
+      {
+        "text": "Best",
+        "start": 459.540729,
+        "end": 459.940729,
+        "speaker": "kid",
+        "line": "e14"
+      },
+      {
+        "text": "of",
+        "start": 459.940729,
+        "end": 460.100729,
+        "speaker": "kid",
+        "line": "e14"
+      },
+      {
+        "text": "three?",
+        "start": 460.100729,
+        "end": 460.500729,
+        "speaker": "kid",
+        "line": "e14"
+      }
+    ]
+  },
+  {
+    "id": "caption-209",
+    "start": 461.090729,
+    "end": 462.890729,
+    "text": "Sure. I've got time.",
+    "words": [
+      {
+        "text": "Sure.",
+        "start": 461.090729,
+        "end": 461.510729,
+        "speaker": "you",
+        "line": "e15"
+      },
+      {
+        "text": "I've",
+        "start": 461.890729,
+        "end": 462.390729,
+        "speaker": "you",
+        "line": "e15"
+      },
+      {
+        "text": "got",
+        "start": 462.390729,
+        "end": 462.570729,
+        "speaker": "you",
+        "line": "e15"
+      },
+      {
+        "text": "time.",
+        "start": 462.570729,
+        "end": 462.830729,
+        "speaker": "you",
+        "line": "e15"
+      }
+    ]
+  }
+]

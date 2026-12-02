@@ -1,0 +1,576 @@
+[
+  {
+    "text": "You're",
+    "startMs": 0,
+    "endMs": 94,
+    "timestampMs": 0,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 141,
+    "endMs": 188,
+    "timestampMs": 141,
+    "confidence": null
+  },
+  {
+    "text": " pilot,",
+    "startMs": 283,
+    "endMs": 989,
+    "timestampMs": 283,
+    "confidence": null
+  },
+  {
+    "text": " 10",
+    "startMs": 1130,
+    "endMs": 1319,
+    "timestampMs": 1130,
+    "confidence": null
+  },
+  {
+    "text": " minutes",
+    "startMs": 1413,
+    "endMs": 1696,
+    "timestampMs": 1413,
+    "confidence": null
+  },
+  {
+    "text": " from",
+    "startMs": 1790,
+    "endMs": 1884,
+    "timestampMs": 1790,
+    "confidence": null
+  },
+  {
+    "text": " Heathrow…",
+    "startMs": 1978,
+    "endMs": 2826,
+    "timestampMs": 1978,
+    "confidence": null
+  },
+  {
+    "text": " when",
+    "startMs": 3109,
+    "endMs": 3297,
+    "timestampMs": 3109,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 3344,
+    "endMs": 3391,
+    "timestampMs": 3344,
+    "confidence": null
+  },
+  {
+    "text": " runway",
+    "startMs": 3486,
+    "endMs": 4051,
+    "timestampMs": 3486,
+    "confidence": null
+  },
+  {
+    "text": " disappears.",
+    "startMs": 4145,
+    "endMs": 5464,
+    "timestampMs": 4145,
+    "confidence": null
+  },
+  {
+    "text": " Ireland",
+    "startMs": 5747,
+    "endMs": 6218,
+    "timestampMs": 5747,
+    "confidence": null
+  },
+  {
+    "text": " wakes",
+    "startMs": 6312,
+    "endMs": 6594,
+    "timestampMs": 6312,
+    "confidence": null
+  },
+  {
+    "text": " up",
+    "startMs": 6689,
+    "endMs": 6877,
+    "timestampMs": 6689,
+    "confidence": null
+  },
+  {
+    "text": " with",
+    "startMs": 6971,
+    "endMs": 7066,
+    "timestampMs": 6971,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 7113,
+    "endMs": 7160,
+    "timestampMs": 7113,
+    "confidence": null
+  },
+  {
+    "text": " new",
+    "startMs": 7348,
+    "endMs": 7537,
+    "timestampMs": 7348,
+    "confidence": null
+  },
+  {
+    "text": " northern",
+    "startMs": 7725,
+    "endMs": 8102,
+    "timestampMs": 7725,
+    "confidence": null
+  },
+  {
+    "text": " coast.",
+    "startMs": 8196,
+    "endMs": 8997,
+    "timestampMs": 8196,
+    "confidence": null
+  },
+  {
+    "text": " Calais",
+    "startMs": 9232,
+    "endMs": 9798,
+    "timestampMs": 9232,
+    "confidence": null
+  },
+  {
+    "text": " now",
+    "startMs": 9892,
+    "endMs": 10080,
+    "timestampMs": 9892,
+    "confidence": null
+  },
+  {
+    "text": " looks",
+    "startMs": 10174,
+    "endMs": 10457,
+    "timestampMs": 10174,
+    "confidence": null
+  },
+  {
+    "text": " out",
+    "startMs": 10598,
+    "endMs": 10740,
+    "timestampMs": 10598,
+    "confidence": null
+  },
+  {
+    "text": " at",
+    "startMs": 10834,
+    "endMs": 10928,
+    "timestampMs": 10834,
+    "confidence": null
+  },
+  {
+    "text": " open",
+    "startMs": 11022,
+    "endMs": 11399,
+    "timestampMs": 11022,
+    "confidence": null
+  },
+  {
+    "text": " Atlantic.",
+    "startMs": 11776,
+    "endMs": 12435,
+    "timestampMs": 11776,
+    "confidence": null
+  },
+  {
+    "text": " In",
+    "startMs": 12718,
+    "endMs": 12812,
+    "timestampMs": 12718,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 12906,
+    "endMs": 13001,
+    "timestampMs": 12906,
+    "confidence": null
+  },
+  {
+    "text": " Channel",
+    "startMs": 13095,
+    "endMs": 13377,
+    "timestampMs": 13095,
+    "confidence": null
+  },
+  {
+    "text": " Tunnel,",
+    "startMs": 13472,
+    "endMs": 14037,
+    "timestampMs": 13472,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 14131,
+    "endMs": 14225,
+    "timestampMs": 14131,
+    "confidence": null
+  },
+  {
+    "text": " train",
+    "startMs": 14461,
+    "endMs": 14696,
+    "timestampMs": 14461,
+    "confidence": null
+  },
+  {
+    "text": " slams",
+    "startMs": 14979,
+    "endMs": 15450,
+    "timestampMs": 14979,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 15497,
+    "endMs": 15544,
+    "timestampMs": 15497,
+    "confidence": null
+  },
+  {
+    "text": " brakes.",
+    "startMs": 15638,
+    "endMs": 16392,
+    "timestampMs": 15638,
+    "confidence": null
+  },
+  {
+    "text": " The",
+    "startMs": 16580,
+    "endMs": 16675,
+    "timestampMs": 16580,
+    "confidence": null
+  },
+  {
+    "text": " tracks",
+    "startMs": 16769,
+    "endMs": 17240,
+    "timestampMs": 16769,
+    "confidence": null
+  },
+  {
+    "text": " just",
+    "startMs": 17334,
+    "endMs": 17617,
+    "timestampMs": 17334,
+    "confidence": null
+  },
+  {
+    "text": " end",
+    "startMs": 17805,
+    "endMs": 18088,
+    "timestampMs": 17805,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 18135,
+    "endMs": 18182,
+    "timestampMs": 18135,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 18276,
+    "endMs": 18370,
+    "timestampMs": 18276,
+    "confidence": null
+  },
+  {
+    "text": " sea.",
+    "startMs": 18465,
+    "endMs": 19218,
+    "timestampMs": 18465,
+    "confidence": null
+  },
+  {
+    "text": " The",
+    "startMs": 19595,
+    "endMs": 19689,
+    "timestampMs": 19595,
+    "confidence": null
+  },
+  {
+    "text": " pound",
+    "startMs": 19783,
+    "endMs": 20254,
+    "timestampMs": 19783,
+    "confidence": null
+  },
+  {
+    "text": " was",
+    "startMs": 20349,
+    "endMs": 20443,
+    "timestampMs": 20349,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 20537,
+    "endMs": 20631,
+    "timestampMs": 20537,
+    "confidence": null
+  },
+  {
+    "text": " world's",
+    "startMs": 20726,
+    "endMs": 21197,
+    "timestampMs": 20726,
+    "confidence": null
+  },
+  {
+    "text": " fourth",
+    "startMs": 21338,
+    "endMs": 21573,
+    "timestampMs": 21338,
+    "confidence": null
+  },
+  {
+    "text": " most",
+    "startMs": 21668,
+    "endMs": 21950,
+    "timestampMs": 21668,
+    "confidence": null
+  },
+  {
+    "text": " traded",
+    "startMs": 22044,
+    "endMs": 22421,
+    "timestampMs": 22044,
+    "confidence": null
+  },
+  {
+    "text": " currency.",
+    "startMs": 22515,
+    "endMs": 23458,
+    "timestampMs": 22515,
+    "confidence": null
+  },
+  {
+    "text": " Overnight,",
+    "startMs": 23740,
+    "endMs": 24635,
+    "timestampMs": 23740,
+    "confidence": null
+  },
+  {
+    "text": " 38",
+    "startMs": 24871,
+    "endMs": 25530,
+    "timestampMs": 24871,
+    "confidence": null
+  },
+  {
+    "text": " percent",
+    "startMs": 25718,
+    "endMs": 26190,
+    "timestampMs": 25718,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 26237,
+    "endMs": 26284,
+    "timestampMs": 26237,
+    "confidence": null
+  },
+  {
+    "text": " global",
+    "startMs": 26472,
+    "endMs": 26849,
+    "timestampMs": 26472,
+    "confidence": null
+  },
+  {
+    "text": " currency",
+    "startMs": 26943,
+    "endMs": 27414,
+    "timestampMs": 26943,
+    "confidence": null
+  },
+  {
+    "text": " trading",
+    "startMs": 27508,
+    "endMs": 27979,
+    "timestampMs": 27508,
+    "confidence": null
+  },
+  {
+    "text": " goes",
+    "startMs": 28074,
+    "endMs": 28450,
+    "timestampMs": 28074,
+    "confidence": null
+  },
+  {
+    "text": " dark.",
+    "startMs": 28545,
+    "endMs": 29345,
+    "timestampMs": 28545,
+    "confidence": null
+  },
+  {
+    "text": " And",
+    "startMs": 29675,
+    "endMs": 29864,
+    "timestampMs": 29675,
+    "confidence": null
+  },
+  {
+    "text": " 14",
+    "startMs": 29958,
+    "endMs": 30429,
+    "timestampMs": 29958,
+    "confidence": null
+  },
+  {
+    "text": " countries",
+    "startMs": 30523,
+    "endMs": 31088,
+    "timestampMs": 30523,
+    "confidence": null
+  },
+  {
+    "text": " wake",
+    "startMs": 31277,
+    "endMs": 31559,
+    "timestampMs": 31277,
+    "confidence": null
+  },
+  {
+    "text": " up",
+    "startMs": 31654,
+    "endMs": 31936,
+    "timestampMs": 31654,
+    "confidence": null
+  },
+  {
+    "text": " with",
+    "startMs": 32030,
+    "endMs": 32125,
+    "timestampMs": 32030,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 32313,
+    "endMs": 32596,
+    "timestampMs": 32313,
+    "confidence": null
+  },
+  {
+    "text": " king.",
+    "startMs": 32831,
+    "endMs": 33443,
+    "timestampMs": 32831,
+    "confidence": null
+  },
+  {
+    "text": " So",
+    "startMs": 33820,
+    "endMs": 33914,
+    "timestampMs": 33820,
+    "confidence": null
+  },
+  {
+    "text": " which",
+    "startMs": 34009,
+    "endMs": 34197,
+    "timestampMs": 34009,
+    "confidence": null
+  },
+  {
+    "text": " country",
+    "startMs": 34291,
+    "endMs": 34668,
+    "timestampMs": 34291,
+    "confidence": null
+  },
+  {
+    "text": " vanishes",
+    "startMs": 34762,
+    "endMs": 35233,
+    "timestampMs": 34762,
+    "confidence": null
+  },
+  {
+    "text": " next?",
+    "startMs": 35328,
+    "endMs": 36081,
+    "timestampMs": 35328,
+    "confidence": null
+  },
+  {
+    "text": " Comment",
+    "startMs": 36270,
+    "endMs": 36552,
+    "timestampMs": 36270,
+    "confidence": null
+  },
+  {
+    "text": " below.",
+    "startMs": 36788,
+    "endMs": 37306,
+    "timestampMs": 36788,
+    "confidence": null
+  },
+  {
+    "text": " Because",
+    "startMs": 37589,
+    "endMs": 37871,
+    "timestampMs": 37589,
+    "confidence": null
+  },
+  {
+    "text": " tomorrow,",
+    "startMs": 37965,
+    "endMs": 38907,
+    "timestampMs": 37965,
+    "confidence": null
+  },
+  {
+    "text": " you",
+    "startMs": 39190,
+    "endMs": 39473,
+    "timestampMs": 39190,
+    "confidence": null
+  },
+  {
+    "text": " could",
+    "startMs": 39567,
+    "endMs": 39755,
+    "timestampMs": 39567,
+    "confidence": null
+  },
+  {
+    "text": " be",
+    "startMs": 39802,
+    "endMs": 39850,
+    "timestampMs": 39802,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 39944,
+    "endMs": 40038,
+    "timestampMs": 39944,
+    "confidence": null
+  },
+  {
+    "text": " pilot…",
+    "startMs": 40132,
+    "endMs": 40956,
+    "timestampMs": 40132,
+    "confidence": null
+  }
+]

@@ -1,0 +1,63 @@
+{
+  "model_id": "whisper-1",
+  "sourceFile": "public/episodes/full-stack-subscriber/source-gemini-take-1.mp3",
+  "sourceSha256": "8cfbffe3fa1326482e595b936895df7d5d30032513a07ef11db74942e3b0ad3f",
+  "words": [
+    {
+      "text": "Same.",
+      "type": "word",
+      "start": 0,
+      "end": 0.8399999737739563
+    },
+    {
+      "text": "Done!",
+      "type": "word",
+      "start": 0.8399999737739563,
+      "end": 1.8600000143051147
+    },
+    {
+      "text": "What",
+      "type": "word",
+      "start": 2.0799999237060547,
+      "end": 2.640000104904175
+    },
+    {
+      "text": "do",
+      "type": "word",
+      "start": 2.640000104904175,
+      "end": 2.799999952316284
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 2.799999952316284,
+      "end": 2.9200000762939453
+    },
+    {
+      "text": "put",
+      "type": "word",
+      "start": 2.9200000762939453,
+      "end": 3.0799999237060547
+    },
+    {
+      "text": "on",
+      "type": "word",
+      "start": 3.0799999237060547,
+      "end": 3.259999990463257
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 3.259999990463257,
+      "end": 3.5399999618530273
+    },
+    {
+      "text": "CV?",
+      "type": "word",
+      "start": 3.5399999618530273,
+      "end": 3.8399999141693115
+    }
+  ],
+  "text": "Same. Done! What do you put on your CV?",
+  "tokenMerges": []
+}

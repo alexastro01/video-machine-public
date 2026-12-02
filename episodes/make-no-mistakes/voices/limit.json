@@ -1,0 +1,58 @@
+{
+  "source": "public/episodes/make-no-mistakes/voices/limit-take1.wav",
+  "sha256": "2d889895e6c1d60e8d8bceba2e3e578720a9364e7b4b79f613c81e05f66cd198",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "MAKE NO MISTAKES DOES NOT GET YOU PAST RATE LIMITS",
+  "words": [
+    {
+      "text": "'Make",
+      "start": 1.9225,
+      "end": 2.1025
+    },
+    {
+      "text": "no",
+      "start": 2.1825,
+      "end": 2.2625
+    },
+    {
+      "text": "mistakes'",
+      "start": 2.3625,
+      "end": 2.8025
+    },
+    {
+      "text": "does",
+      "start": 2.9825,
+      "end": 3.1225
+    },
+    {
+      "text": "not",
+      "start": 3.1625,
+      "end": 3.3025
+    },
+    {
+      "text": "get",
+      "start": 3.3425,
+      "end": 3.4625
+    },
+    {
+      "text": "you",
+      "start": 3.5025,
+      "end": 3.5825
+    },
+    {
+      "text": "past",
+      "start": 3.6425,
+      "end": 3.8625
+    },
+    {
+      "text": "rate",
+      "start": 3.9425,
+      "end": 4.0825
+    },
+    {
+      "text": "limits.",
+      "start": 4.1225,
+      "end": 4.4425
+    }
+  ]
+}

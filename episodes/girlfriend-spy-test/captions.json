@@ -1,0 +1,401 @@
+[
+  {
+    "text": "Is",
+    "startMs": 0,
+    "endMs": 44,
+    "timestampMs": 0,
+    "confidence": null
+  },
+  {
+    "text": "your",
+    "startMs": 92,
+    "endMs": 284,
+    "timestampMs": 92,
+    "confidence": null
+  },
+  {
+    "text": "girlfriend",
+    "startMs": 328,
+    "endMs": 764,
+    "timestampMs": 328,
+    "confidence": null
+  },
+  {
+    "text": "a",
+    "startMs": 844,
+    "endMs": 924,
+    "timestampMs": 844,
+    "confidence": null
+  },
+  {
+    "text": "Chinese",
+    "startMs": 984,
+    "endMs": 1404,
+    "timestampMs": 984,
+    "confidence": null
+  },
+  {
+    "text": "spy?",
+    "startMs": 1524,
+    "endMs": 2204,
+    "timestampMs": 1524,
+    "confidence": null
+  },
+  {
+    "text": "Quick",
+    "startMs": 2337,
+    "endMs": 3004,
+    "timestampMs": 2337,
+    "confidence": null
+  },
+  {
+    "text": "test.",
+    "startMs": 3100,
+    "endMs": 3485,
+    "timestampMs": 3100,
+    "confidence": null
+  },
+  {
+    "text": "Is",
+    "startMs": 3959,
+    "endMs": 4439,
+    "timestampMs": 3959,
+    "confidence": null
+  },
+  {
+    "text": "she",
+    "startMs": 4499,
+    "endMs": 4679,
+    "timestampMs": 4499,
+    "confidence": null
+  },
+  {
+    "text": "way",
+    "startMs": 4779,
+    "endMs": 5079,
+    "timestampMs": 4779,
+    "confidence": null
+  },
+  {
+    "text": "out",
+    "startMs": 5139,
+    "endMs": 5319,
+    "timestampMs": 5139,
+    "confidence": null
+  },
+  {
+    "text": "of",
+    "startMs": 5346,
+    "endMs": 5399,
+    "timestampMs": 5346,
+    "confidence": null
+  },
+  {
+    "text": "your",
+    "startMs": 5431,
+    "endMs": 5559,
+    "timestampMs": 5431,
+    "confidence": null
+  },
+  {
+    "text": "league?",
+    "startMs": 5605,
+    "endMs": 6093,
+    "timestampMs": 5605,
+    "confidence": null
+  },
+  {
+    "text": "Do",
+    "startMs": 6473,
+    "endMs": 6743,
+    "timestampMs": 6473,
+    "confidence": null
+  },
+  {
+    "text": "you",
+    "startMs": 6763,
+    "endMs": 6823,
+    "timestampMs": 6763,
+    "confidence": null
+  },
+  {
+    "text": "work",
+    "startMs": 6871,
+    "endMs": 7063,
+    "timestampMs": 6871,
+    "confidence": null
+  },
+  {
+    "text": "in",
+    "startMs": 7090,
+    "endMs": 7143,
+    "timestampMs": 7090,
+    "confidence": null
+  },
+  {
+    "text": "AI?",
+    "startMs": 7263,
+    "endMs": 7876,
+    "timestampMs": 7263,
+    "confidence": null
+  },
+  {
+    "text": "Does",
+    "startMs": 8196,
+    "endMs": 8295,
+    "timestampMs": 8196,
+    "confidence": null
+  },
+  {
+    "text": "she",
+    "startMs": 8315,
+    "endMs": 8375,
+    "timestampMs": 8315,
+    "confidence": null
+  },
+  {
+    "text": "look",
+    "startMs": 8407,
+    "endMs": 8535,
+    "timestampMs": 8407,
+    "confidence": null
+  },
+  {
+    "text": "at",
+    "startMs": 8562,
+    "endMs": 8615,
+    "timestampMs": 8562,
+    "confidence": null
+  },
+  {
+    "text": "your",
+    "startMs": 8647,
+    "endMs": 8775,
+    "timestampMs": 8647,
+    "confidence": null
+  },
+  {
+    "text": "GPU",
+    "startMs": 8895,
+    "endMs": 9415,
+    "timestampMs": 8895,
+    "confidence": null
+  },
+  {
+    "text": "the",
+    "startMs": 9435,
+    "endMs": 9495,
+    "timestampMs": 9435,
+    "confidence": null
+  },
+  {
+    "text": "way",
+    "startMs": 9535,
+    "endMs": 9655,
+    "timestampMs": 9535,
+    "confidence": null
+  },
+  {
+    "text": "she",
+    "startMs": 9715,
+    "endMs": 9895,
+    "timestampMs": 9715,
+    "confidence": null
+  },
+  {
+    "text": "never",
+    "startMs": 9948,
+    "endMs": 10215,
+    "timestampMs": 9948,
+    "confidence": null
+  },
+  {
+    "text": "looks",
+    "startMs": 10255,
+    "endMs": 10455,
+    "timestampMs": 10255,
+    "confidence": null
+  },
+  {
+    "text": "at",
+    "startMs": 10482,
+    "endMs": 10535,
+    "timestampMs": 10482,
+    "confidence": null
+  },
+  {
+    "text": "you?",
+    "startMs": 10615,
+    "endMs": 11032,
+    "timestampMs": 10615,
+    "confidence": null
+  },
+  {
+    "text": "Did",
+    "startMs": 11382,
+    "endMs": 11702,
+    "timestampMs": 11382,
+    "confidence": null
+  },
+  {
+    "text": "you",
+    "startMs": 11722,
+    "endMs": 11782,
+    "timestampMs": 11722,
+    "confidence": null
+  },
+  {
+    "text": "meet",
+    "startMs": 11830,
+    "endMs": 12022,
+    "timestampMs": 11830,
+    "confidence": null
+  },
+  {
+    "text": "in",
+    "startMs": 12049,
+    "endMs": 12102,
+    "timestampMs": 12049,
+    "confidence": null
+  },
+  {
+    "text": "a",
+    "startMs": 12182,
+    "endMs": 12262,
+    "timestampMs": 12182,
+    "confidence": null
+  },
+  {
+    "text": "bar",
+    "startMs": 12342,
+    "endMs": 12582,
+    "timestampMs": 12342,
+    "confidence": null
+  },
+  {
+    "text": "in",
+    "startMs": 12635,
+    "endMs": 12742,
+    "timestampMs": 12635,
+    "confidence": null
+  },
+  {
+    "text": "Taipei?",
+    "startMs": 12833,
+    "endMs": 13382,
+    "timestampMs": 12833,
+    "confidence": null
+  },
+  {
+    "text": "Bro...",
+    "startMs": 14183,
+    "endMs": 15074,
+    "timestampMs": 14183,
+    "confidence": null
+  },
+  {
+    "text": "if",
+    "startMs": 15127,
+    "endMs": 15234,
+    "timestampMs": 15127,
+    "confidence": null
+  },
+  {
+    "text": "she's",
+    "startMs": 15294,
+    "endMs": 15554,
+    "timestampMs": 15294,
+    "confidence": null
+  },
+  {
+    "text": "a",
+    "startMs": 15654,
+    "endMs": 15754,
+    "timestampMs": 15654,
+    "confidence": null
+  },
+  {
+    "text": "10,",
+    "startMs": 15804,
+    "endMs": 16274,
+    "timestampMs": 15804,
+    "confidence": null
+  },
+  {
+    "text": "you're",
+    "startMs": 16314,
+    "endMs": 16514,
+    "timestampMs": 16314,
+    "confidence": null
+  },
+  {
+    "text": "an",
+    "startMs": 16567,
+    "endMs": 16674,
+    "timestampMs": 16567,
+    "confidence": null
+  },
+  {
+    "text": "asset.",
+    "startMs": 16741,
+    "endMs": 17234,
+    "timestampMs": 16741,
+    "confidence": null
+  },
+  {
+    "text": "Relax.",
+    "startMs": 17694,
+    "endMs": 18294,
+    "timestampMs": 17694,
+    "confidence": null
+  },
+  {
+    "text": "My",
+    "startMs": 18334,
+    "endMs": 18414,
+    "timestampMs": 18334,
+    "confidence": null
+  },
+  {
+    "text": "laptop",
+    "startMs": 18460,
+    "endMs": 18734,
+    "timestampMs": 18460,
+    "confidence": null
+  },
+  {
+    "text": "has",
+    "startMs": 18794,
+    "endMs": 18974,
+    "timestampMs": 18794,
+    "confidence": null
+  },
+  {
+    "text": "integrated",
+    "startMs": 19018,
+    "endMs": 19454,
+    "timestampMs": 19018,
+    "confidence": null
+  },
+  {
+    "text": "graphics.",
+    "startMs": 19507,
+    "endMs": 20091,
+    "timestampMs": 19507,
+    "confidence": null
+  },
+  {
+    "text": "Test",
+    "startMs": 21291,
+    "endMs": 21551,
+    "timestampMs": 21291,
+    "confidence": null
+  },
+  {
+    "text": "complete.",
+    "startMs": 21604,
+    "endMs": 22268,
+    "timestampMs": 21604,
+    "confidence": null
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "file": "renders/ok-message-motion/ok-message-teen-boy-voice-1p2x-v3.mp4",
+  "sha256": "33e7edfcdc785e8e83da050395d5ba36f65421b8be627900aac6973c8d94ca34",
+  "metadata": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "r_frame_rate": "60/1",
+        "duration": "26.700000",
+        "nb_frames": "1602"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "r_frame_rate": "0/0",
+        "duration": "26.709000",
+        "nb_frames": "1254"
+      }
+    ],
+    "format": {
+      "duration": "26.709000"
+    }
+  },
+  "decodedFrames": 1602,
+  "minFrameStdDev": 14.848,
+  "blackFrames": 0,
+  "flatFrames": 0,
+  "playbackRate": 1.2,
+  "pitchPreserved": true,
+  "loudnessSummary": "\n\n  Integrated loudness:\n    I:         -17.7 LUFS\n    Threshold: -28.1 LUFS\n\n  Loudness range:\n    LRA:         2.4 LU\n    Threshold: -38.0 LUFS\n    LRA low:   -19.3 LUFS\n    LRA high:  -16.9 LUFS\n\n  True peak:\n    Peak:       -4.9 dBFS\n[out#0/null @ 0x74ec08780] video:663KiB audio:5008KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nframe= 1602 fps=0.0 q=-0.0 Lsize=N/A time=00:00:26.70 bitrate=N/A speed= 136x elapsed=0:00:00.19    \n",
+  "speechVerification": {
+    "expected": 75,
+    "heard": 75,
+    "allWordsMatch": true,
+    "transcript": "transcript-final-1p2x-v3.json",
+    "selectedNarrationStemUnchanged": true,
+    "narrationSha256": "b17c7100ce628ae04e9c17e264d18b69f0287d5fb5ad02378f50d9fbca31ed6c"
+  },
+  "motionReview": {
+    "report": "episodes/ok-message-motion-teen/motion-review.md",
+    "correctedSourceFrames": 8,
+    "decodedMotionSequences": [
+      "renders/ok-message-motion/motion-v3-email-sequence.jpg",
+      "renders/ok-message-motion/motion-v3-tap-sequence.jpg"
+    ],
+    "emailFollowsDisplayedRoute": true,
+    "tapFeedbackFollowsContact": true,
+    "colourChangesInterpolate": true,
+    "testsPassed": 59
+  },
+  "visualReview": {
+    "completeContactSheetInspected": true,
+    "encodedEmailSequenceInspected": true,
+    "encodedTapSequenceInspected": true,
+    "completeNapkinReplyVisible": true,
+    "completeClosingEmojiVisible": true,
+    "endingFreezeAbsent": true
+  }
+}

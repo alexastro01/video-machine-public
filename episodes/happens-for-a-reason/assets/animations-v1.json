@@ -1,0 +1,426 @@
+{
+  "witch-cast": {
+    "atlas": "episodes/happens-for-a-reason/art/witch-cast-atlas.png",
+    "metadata": "episodes/happens-for-a-reason/art/witch-cast-atlas.json",
+    "width": 3072,
+    "height": 2304,
+    "cellWidth": 768,
+    "cellHeight": 768,
+    "columns": 4,
+    "rows": 3,
+    "frameCount": 12,
+    "frameDurationMs": 100,
+    "crop": {
+      "x": 76,
+      "y": 22,
+      "width": 505,
+      "height": 740
+    },
+    "cells": [
+      {
+        "left": 202,
+        "right": 576,
+        "top": 26,
+        "bottom": 756,
+        "pixels": 157559
+      },
+      {
+        "left": 204,
+        "right": 572,
+        "top": 26,
+        "bottom": 756,
+        "pixels": 157539
+      },
+      {
+        "left": 207,
+        "right": 564,
+        "top": 28,
+        "bottom": 756,
+        "pixels": 157429
+      },
+      {
+        "left": 182,
+        "right": 564,
+        "top": 31,
+        "bottom": 756,
+        "pixels": 157266
+      },
+      {
+        "left": 183,
+        "right": 566,
+        "top": 31,
+        "bottom": 756,
+        "pixels": 156806
+      },
+      {
+        "left": 156,
+        "right": 564,
+        "top": 30,
+        "bottom": 756,
+        "pixels": 159979
+      },
+      {
+        "left": 80,
+        "right": 563,
+        "top": 29,
+        "bottom": 756,
+        "pixels": 165579
+      },
+      {
+        "left": 80,
+        "right": 563,
+        "top": 29,
+        "bottom": 756,
+        "pixels": 167091
+      },
+      {
+        "left": 82,
+        "right": 565,
+        "top": 28,
+        "bottom": 757,
+        "pixels": 167388
+      },
+      {
+        "left": 82,
+        "right": 564,
+        "top": 28,
+        "bottom": 756,
+        "pixels": 167116
+      },
+      {
+        "left": 81,
+        "right": 562,
+        "top": 28,
+        "bottom": 756,
+        "pixels": 167121
+      },
+      {
+        "left": 80,
+        "right": 563,
+        "top": 28,
+        "bottom": 756,
+        "pixels": 167299
+      }
+    ],
+    "nativeAnimation": true,
+    "playback": "once, then hold; no repeated character cycle"
+  },
+  "girl-smile": {
+    "atlas": "episodes/happens-for-a-reason/art/girl-smile-atlas.png",
+    "metadata": "episodes/happens-for-a-reason/art/girl-smile-atlas.json",
+    "width": 3072,
+    "height": 2304,
+    "cellWidth": 768,
+    "cellHeight": 768,
+    "columns": 4,
+    "rows": 3,
+    "frameCount": 12,
+    "frameDurationMs": 100,
+    "crop": {
+      "x": 201,
+      "y": 31,
+      "width": 350,
+      "height": 718
+    },
+    "cells": [
+      {
+        "left": 238,
+        "right": 546,
+        "top": 38,
+        "bottom": 744,
+        "pixels": 151592
+      },
+      {
+        "left": 235,
+        "right": 542,
+        "top": 38,
+        "bottom": 744,
+        "pixels": 150478
+      },
+      {
+        "left": 233,
+        "right": 540,
+        "top": 38,
+        "bottom": 744,
+        "pixels": 150610
+      },
+      {
+        "left": 234,
+        "right": 541,
+        "top": 38,
+        "bottom": 744,
+        "pixels": 150441
+      },
+      {
+        "left": 237,
+        "right": 542,
+        "top": 37,
+        "bottom": 742,
+        "pixels": 150655
+      },
+      {
+        "left": 236,
+        "right": 542,
+        "top": 37,
+        "bottom": 742,
+        "pixels": 150179
+      },
+      {
+        "left": 234,
+        "right": 540,
+        "top": 37,
+        "bottom": 742,
+        "pixels": 150732
+      },
+      {
+        "left": 234,
+        "right": 541,
+        "top": 37,
+        "bottom": 742,
+        "pixels": 150302
+      },
+      {
+        "left": 238,
+        "right": 542,
+        "top": 35,
+        "bottom": 742,
+        "pixels": 151795
+      },
+      {
+        "left": 205,
+        "right": 541,
+        "top": 35,
+        "bottom": 742,
+        "pixels": 155623
+      },
+      {
+        "left": 234,
+        "right": 540,
+        "top": 35,
+        "bottom": 742,
+        "pixels": 151925
+      },
+      {
+        "left": 234,
+        "right": 541,
+        "top": 35,
+        "bottom": 742,
+        "pixels": 150477
+      }
+    ],
+    "nativeAnimation": true,
+    "playback": "once, then hold; no repeated character cycle"
+  },
+  "miko-wet": {
+    "atlas": "episodes/happens-for-a-reason/art/miko-wet-atlas.png",
+    "metadata": "episodes/happens-for-a-reason/art/miko-wet-atlas.json",
+    "width": 3072,
+    "height": 2304,
+    "cellWidth": 768,
+    "cellHeight": 768,
+    "columns": 4,
+    "rows": 3,
+    "frameCount": 12,
+    "frameDurationMs": 100,
+    "crop": {
+      "x": 97,
+      "y": 24,
+      "width": 596,
+      "height": 714
+    },
+    "cells": [
+      {
+        "left": 101,
+        "right": 647,
+        "top": 29,
+        "bottom": 733,
+        "pixels": 163393
+      },
+      {
+        "left": 112,
+        "right": 651,
+        "top": 29,
+        "bottom": 733,
+        "pixels": 162591
+      },
+      {
+        "left": 121,
+        "right": 668,
+        "top": 29,
+        "bottom": 733,
+        "pixels": 161971
+      },
+      {
+        "left": 132,
+        "right": 688,
+        "top": 29,
+        "bottom": 733,
+        "pixels": 164024
+      },
+      {
+        "left": 118,
+        "right": 687,
+        "top": 28,
+        "bottom": 731,
+        "pixels": 165791
+      },
+      {
+        "left": 101,
+        "right": 667,
+        "top": 28,
+        "bottom": 732,
+        "pixels": 162955
+      },
+      {
+        "left": 102,
+        "right": 661,
+        "top": 28,
+        "bottom": 731,
+        "pixels": 162779
+      },
+      {
+        "left": 115,
+        "right": 660,
+        "top": 28,
+        "bottom": 731,
+        "pixels": 159900
+      },
+      {
+        "left": 119,
+        "right": 654,
+        "top": 28,
+        "bottom": 730,
+        "pixels": 160629
+      },
+      {
+        "left": 135,
+        "right": 651,
+        "top": 28,
+        "bottom": 731,
+        "pixels": 159314
+      },
+      {
+        "left": 150,
+        "right": 661,
+        "top": 28,
+        "bottom": 731,
+        "pixels": 158463
+      },
+      {
+        "left": 166,
+        "right": 665,
+        "top": 29,
+        "bottom": 731,
+        "pixels": 158208
+      }
+    ],
+    "nativeAnimation": true,
+    "playback": "once, then hold; no repeated character cycle"
+  },
+  "witch-eye-roll": {
+    "atlas": "episodes/happens-for-a-reason/art/witch-eye-roll-atlas.png",
+    "metadata": "episodes/happens-for-a-reason/art/witch-eye-roll-atlas.json",
+    "width": 3072,
+    "height": 2304,
+    "cellWidth": 768,
+    "cellHeight": 768,
+    "columns": 4,
+    "rows": 3,
+    "frameCount": 12,
+    "frameDurationMs": 100,
+    "crop": {
+      "x": 170,
+      "y": 14,
+      "width": 389,
+      "height": 749
+    },
+    "cells": [
+      {
+        "left": 174,
+        "right": 554,
+        "top": 19,
+        "bottom": 758,
+        "pixels": 157051
+      },
+      {
+        "left": 176,
+        "right": 554,
+        "top": 19,
+        "bottom": 758,
+        "pixels": 155251
+      },
+      {
+        "left": 175,
+        "right": 554,
+        "top": 20,
+        "bottom": 758,
+        "pixels": 156224
+      },
+      {
+        "left": 175,
+        "right": 554,
+        "top": 19,
+        "bottom": 758,
+        "pixels": 155038
+      },
+      {
+        "left": 175,
+        "right": 554,
+        "top": 18,
+        "bottom": 757,
+        "pixels": 156355
+      },
+      {
+        "left": 176,
+        "right": 554,
+        "top": 18,
+        "bottom": 757,
+        "pixels": 156487
+      },
+      {
+        "left": 175,
+        "right": 554,
+        "top": 18,
+        "bottom": 757,
+        "pixels": 156649
+      },
+      {
+        "left": 175,
+        "right": 554,
+        "top": 18,
+        "bottom": 757,
+        "pixels": 156508
+      },
+      {
+        "left": 174,
+        "right": 554,
+        "top": 18,
+        "bottom": 757,
+        "pixels": 158274
+      },
+      {
+        "left": 176,
+        "right": 554,
+        "top": 18,
+        "bottom": 757,
+        "pixels": 157408
+      },
+      {
+        "left": 175,
+        "right": 554,
+        "top": 18,
+        "bottom": 757,
+        "pixels": 157481
+      },
+      {
+        "left": 175,
+        "right": 554,
+        "top": 18,
+        "bottom": 757,
+        "pixels": 156878
+      }
+    ],
+    "nativeAnimation": true,
+    "playback": "once, then hold; no repeated character cycle"
+  }
+}

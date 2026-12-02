@@ -1,0 +1,53 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 3.759999990463257,
+  "text": "Overengineered. I'll clean it up. Start over.",
+  "words": [
+    {
+      "word": "Overengineered",
+      "start": 0.5199999809265137,
+      "end": 0.9399999976158142
+    },
+    {
+      "word": "I'll",
+      "start": 1.6200000047683716,
+      "end": 1.7599999904632568
+    },
+    {
+      "word": "clean",
+      "start": 1.7599999904632568,
+      "end": 1.940000057220459
+    },
+    {
+      "word": "it",
+      "start": 1.940000057220459,
+      "end": 2.0999999046325684
+    },
+    {
+      "word": "up",
+      "start": 2.0999999046325684,
+      "end": 2.319999933242798
+    },
+    {
+      "word": "Start",
+      "start": 2.9200000762939453,
+      "end": 3.059999942779541
+    },
+    {
+      "word": "over",
+      "start": 3.059999942779541,
+      "end": 3.3399999141693115
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 4
+  },
+  "sourceFile": "public/episodes/ai-review-loop/source-astra-take-1.mp3",
+  "sourceSha256": "78966f9987401a1722832587bdec0482948e7736d0d1a703aaa801160a4c5fcf",
+  "model": "whisper-1",
+  "requestId": "req_eda74dd059c24fb482c98d7b84bd7301",
+  "createdAt": "2026-11-17T11:25:53.550Z",
+  "automaticRetries": 0
+}

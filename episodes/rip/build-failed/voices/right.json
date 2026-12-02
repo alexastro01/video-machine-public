@@ -1,0 +1,23 @@
+{
+  "source": "public/episodes/rip/build-failed/voices/right.wav",
+  "sha256": "c682a050f85d757d7fd6fd9a577d1fa39e2715fae34acf3831f47f3bec8e2e4b",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "YOU'RE ABSOLUTELY RIGHT",
+  "words": [
+    {
+      "text": "…You're",
+      "start": 1.5625,
+      "end": 1.7625
+    },
+    {
+      "text": "absolutely",
+      "start": 1.8225,
+      "end": 2.3225
+    },
+    {
+      "text": "right.",
+      "start": 2.4025,
+      "end": 2.6025
+    }
+  ]
+}

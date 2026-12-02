@@ -1,0 +1,116 @@
+{
+  "music": {
+    "source": "public/episodes/time-speeds-up/music-takes/take-1.mp3",
+    "sourceOffset": 4,
+    "lufs": -25.5,
+    "fadeInStart": 0.65,
+    "fadeInDuration": 0.8,
+    "fadeOutDuration": 0.6,
+    "quietRange": [
+      22.6,
+      24.57
+    ],
+    "quietGain": 0.25
+  },
+  "events": [
+    {
+      "time": 0.25,
+      "kind": "noise",
+      "duration": 0.1,
+      "low": 1300,
+      "high": 6000,
+      "gain": 0.016,
+      "action": "one phone swipe after the opening words begin"
+    },
+    {
+      "time": 13.49,
+      "kind": "noise",
+      "duration": 0.09,
+      "low": 150,
+      "high": 2200,
+      "gain": 0.055,
+      "action": "phone contacts the bed"
+    },
+    {
+      "time": 15.31,
+      "kind": "noise",
+      "duration": 0.11,
+      "low": 120,
+      "high": 1700,
+      "gain": 0.045,
+      "action": "first left-turn step"
+    },
+    {
+      "time": 15.65,
+      "kind": "noise",
+      "duration": 0.11,
+      "low": 120,
+      "high": 1700,
+      "gain": 0.038,
+      "action": "second left-turn step"
+    },
+    {
+      "time": 17.32,
+      "kind": "glass",
+      "duration": 0.14,
+      "frequency": 420,
+      "gain": 0.025,
+      "action": "bowl and spoon contact"
+    },
+    {
+      "time": 19.05,
+      "kind": "noise",
+      "duration": 0.055,
+      "low": 600,
+      "high": 4000,
+      "gain": 0.025,
+      "action": "call screen tap"
+    },
+    {
+      "time": 29.1,
+      "kind": "glass",
+      "duration": 0.14,
+      "frequency": 420,
+      "gain": 0.018,
+      "action": "spoon on bowl before the bad taste"
+    },
+    {
+      "time": 33.66,
+      "kind": "file",
+      "file": "grandma-chuckle.mp3",
+      "sourceStart": 0.1,
+      "duration": 0.84,
+      "gain": 0.1,
+      "action": "wordless Grandma chuckle after her own joke"
+    },
+    {
+      "time": 34.54,
+      "kind": "glass",
+      "duration": 0.18,
+      "frequency": 650,
+      "gain": 0.025,
+      "action": "ROUTE jar settles"
+    },
+    {
+      "time": 34.6,
+      "kind": "glass",
+      "duration": 0.18,
+      "frequency": 745,
+      "gain": 0.023,
+      "action": "FOOD jar settles"
+    },
+    {
+      "time": 34.66,
+      "kind": "glass",
+      "duration": 0.18,
+      "frequency": 835,
+      "gain": 0.021,
+      "action": "CALL jar settles"
+    }
+  ],
+  "soundVerification": "Levels and timings measured; not listened to in this tool session.",
+  "speakerTracks": [
+    "friend",
+    "miko"
+  ]
+}

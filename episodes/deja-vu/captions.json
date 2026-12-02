@@ -1,0 +1,247 @@
+[
+  {
+    "text": " Wait…",
+    "startMs": 33,
+    "endMs": 700,
+    "timestampMs": 33,
+    "confidence": null
+  },
+  {
+    "text": " I've",
+    "startMs": 700,
+    "endMs": 933,
+    "timestampMs": 700,
+    "confidence": null
+  },
+  {
+    "text": " been",
+    "startMs": 933,
+    "endMs": 1083,
+    "timestampMs": 933,
+    "confidence": null
+  },
+  {
+    "text": " here",
+    "startMs": 1083,
+    "endMs": 1483,
+    "timestampMs": 1083,
+    "confidence": null
+  },
+  {
+    "text": " before.",
+    "startMs": 1483,
+    "endMs": 2000,
+    "timestampMs": 1483,
+    "confidence": null
+  },
+  {
+    "text": " You've",
+    "startMs": 2000,
+    "endMs": 2267,
+    "timestampMs": 2000,
+    "confidence": null
+  },
+  {
+    "text": " never",
+    "startMs": 2267,
+    "endMs": 2433,
+    "timestampMs": 2267,
+    "confidence": null
+  },
+  {
+    "text": " been",
+    "startMs": 2433,
+    "endMs": 2667,
+    "timestampMs": 2433,
+    "confidence": null
+  },
+  {
+    "text": " here.",
+    "startMs": 2667,
+    "endMs": 3133,
+    "timestampMs": 2667,
+    "confidence": null
+  },
+  {
+    "text": " Past",
+    "startMs": 3133,
+    "endMs": 3333,
+    "timestampMs": 3133,
+    "confidence": null
+  },
+  {
+    "text": " life?",
+    "startMs": 3333,
+    "endMs": 3983,
+    "timestampMs": 3333,
+    "confidence": null
+  },
+  {
+    "text": " Really?!",
+    "startMs": 3983,
+    "endMs": 4500,
+    "timestampMs": 3983,
+    "confidence": null
+  },
+  {
+    "text": " No.",
+    "startMs": 4500,
+    "endMs": 5142,
+    "timestampMs": 4500,
+    "confidence": null
+  },
+  {
+    "text": " Same",
+    "startMs": 5142,
+    "endMs": 5408,
+    "timestampMs": 5142,
+    "confidence": null
+  },
+  {
+    "text": " layout",
+    "startMs": 5408,
+    "endMs": 5675,
+    "timestampMs": 5408,
+    "confidence": null
+  },
+  {
+    "text": " as",
+    "startMs": 5675,
+    "endMs": 5908,
+    "timestampMs": 5675,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 5908,
+    "endMs": 6008,
+    "timestampMs": 5908,
+    "confidence": null
+  },
+  {
+    "text": " room",
+    "startMs": 6008,
+    "endMs": 6158,
+    "timestampMs": 6008,
+    "confidence": null
+  },
+  {
+    "text": " you",
+    "startMs": 6158,
+    "endMs": 6292,
+    "timestampMs": 6158,
+    "confidence": null
+  },
+  {
+    "text": " forgot.",
+    "startMs": 6292,
+    "endMs": 6892,
+    "timestampMs": 6292,
+    "confidence": null
+  },
+  {
+    "text": " Familiar,",
+    "startMs": 6892,
+    "endMs": 7508,
+    "timestampMs": 6892,
+    "confidence": null
+  },
+  {
+    "text": " plus",
+    "startMs": 7508,
+    "endMs": 7708,
+    "timestampMs": 7508,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 7708,
+    "endMs": 7875,
+    "timestampMs": 7708,
+    "confidence": null
+  },
+  {
+    "text": " memory,",
+    "startMs": 7875,
+    "endMs": 8400,
+    "timestampMs": 7875,
+    "confidence": null
+  },
+  {
+    "text": " equals",
+    "startMs": 8400,
+    "endMs": 9083,
+    "timestampMs": 8400,
+    "confidence": null
+  },
+  {
+    "text": " déjà",
+    "startMs": 9083,
+    "endMs": 9417,
+    "timestampMs": 9083,
+    "confidence": null
+  },
+  {
+    "text": " vu.",
+    "startMs": 9417,
+    "endMs": 9925,
+    "timestampMs": 9417,
+    "confidence": null
+  },
+  {
+    "text": " So",
+    "startMs": 9925,
+    "endMs": 10225,
+    "timestampMs": 9925,
+    "confidence": null
+  },
+  {
+    "text": " next",
+    "startMs": 10225,
+    "endMs": 10492,
+    "timestampMs": 10225,
+    "confidence": null
+  },
+  {
+    "text": " time",
+    "startMs": 10492,
+    "endMs": 10742,
+    "timestampMs": 10492,
+    "confidence": null
+  },
+  {
+    "text": " you",
+    "startMs": 10742,
+    "endMs": 10925,
+    "timestampMs": 10742,
+    "confidence": null
+  },
+  {
+    "text": " walk",
+    "startMs": 10925,
+    "endMs": 11092,
+    "timestampMs": 10925,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 11092,
+    "endMs": 11292,
+    "timestampMs": 11092,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 11292,
+    "endMs": 11408,
+    "timestampMs": 11292,
+    "confidence": null
+  },
+  {
+    "text": " think…",
+    "startMs": 11408,
+    "endMs": 12000,
+    "timestampMs": 11408,
+    "confidence": null
+  }
+]

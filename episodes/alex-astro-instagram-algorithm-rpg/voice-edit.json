@@ -1,0 +1,119 @@
+{
+  "frames": 747,
+  "fps": 60,
+  "voiceChain": "highpass=f=80,equalizer=f=200:t=q:w=1:g=2,deesser=i=.3:m=.35:f=.62,acompressor=threshold=.11:ratio=3:attack=7:release=70:knee=2.5:detection=rms",
+  "selections": {
+    "alex": "Ujyn17YnLcSbOkLmvD6v",
+    "opus": "YQTVxzr0Q9wcX9WlW92s"
+  },
+  "islands": [
+    {
+      "role": "alex",
+      "first": 0,
+      "last": 1,
+      "offsetSample": 0,
+      "tempo": 1.03,
+      "sourceStart": 0.012,
+      "sourceEnd": 0.9865
+    },
+    {
+      "role": "alex",
+      "first": 2,
+      "last": 8,
+      "offsetSample": 49494,
+      "tempo": 1.16,
+      "sourceStart": 1.4385,
+      "sourceEnd": 3.0575
+    },
+    {
+      "role": "opus",
+      "first": 0,
+      "last": 0,
+      "offsetSample": 125127,
+      "tempo": 1.05,
+      "sourceStart": 0.1985,
+      "sourceEnd": 0.6265000000000001
+    },
+    {
+      "role": "opus",
+      "first": 1,
+      "last": 4,
+      "offsetSample": 148053,
+      "tempo": 1.06,
+      "sourceStart": 1.0585,
+      "sourceEnd": 2.4665
+    },
+    {
+      "role": "opus",
+      "first": 5,
+      "last": 8,
+      "offsetSample": 216131,
+      "tempo": 1.12,
+      "sourceStart": 2.7585,
+      "sourceEnd": 3.8865
+    },
+    {
+      "role": "opus",
+      "first": 9,
+      "last": 9,
+      "offsetSample": 271194,
+      "tempo": 1.08,
+      "sourceStart": 4.3985,
+      "sourceEnd": 4.7665
+    },
+    {
+      "role": "opus",
+      "first": 10,
+      "last": 10,
+      "offsetSample": 292830,
+      "tempo": 1.12,
+      "sourceStart": 4.9385,
+      "sourceEnd": 5.5065
+    },
+    {
+      "role": "opus",
+      "first": 11,
+      "last": 11,
+      "offsetSample": 322453,
+      "tempo": 1.14,
+      "sourceStart": 5.5985000000000005,
+      "sourceEnd": 6.166499999999999
+    },
+    {
+      "role": "opus",
+      "first": 12,
+      "last": 12,
+      "offsetSample": 351409,
+      "tempo": 1.08,
+      "sourceStart": 6.338500000000001,
+      "sourceEnd": 6.786499999999999
+    },
+    {
+      "role": "opus",
+      "first": 13,
+      "last": 18,
+      "offsetSample": 377800,
+      "tempo": 1.16,
+      "sourceStart": 7.258500000000001,
+      "sourceEnd": 8.8465
+    },
+    {
+      "role": "opus",
+      "first": 19,
+      "last": 23,
+      "offsetSample": 450230,
+      "tempo": 1.16,
+      "sourceStart": 9.2785,
+      "sourceEnd": 10.6465
+    },
+    {
+      "role": "opus",
+      "first": 24,
+      "last": 30,
+      "offsetSample": 513557,
+      "tempo": 1.14,
+      "sourceStart": 10.8985,
+      "sourceEnd": 12.837499999999999
+    }
+  ]
+}

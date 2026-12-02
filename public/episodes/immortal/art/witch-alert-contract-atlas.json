@@ -1,0 +1,96 @@
+{
+  "id": "witch-alert-contract",
+  "width": 3072,
+  "height": 2304,
+  "cellWidth": 768,
+  "cellHeight": 768,
+  "columns": 4,
+  "rows": 3,
+  "frameCount": 12,
+  "frameDurationMs": 200,
+  "crop": {
+    "x": 141,
+    "y": 16,
+    "width": 514,
+    "height": 742
+  },
+  "cells": [
+    {
+      "left": 148,
+      "top": 20,
+      "right": 617,
+      "bottom": 757
+    },
+    {
+      "left": 145,
+      "top": 19,
+      "right": 613,
+      "bottom": 757
+    },
+    {
+      "left": 141,
+      "top": 19,
+      "right": 628,
+      "bottom": 757
+    },
+    {
+      "left": 143,
+      "top": 17,
+      "right": 651,
+      "bottom": 757
+    },
+    {
+      "left": 147,
+      "top": 17,
+      "right": 654,
+      "bottom": 755
+    },
+    {
+      "left": 144,
+      "top": 18,
+      "right": 652,
+      "bottom": 755
+    },
+    {
+      "left": 142,
+      "top": 18,
+      "right": 652,
+      "bottom": 755
+    },
+    {
+      "left": 143,
+      "top": 18,
+      "right": 652,
+      "bottom": 756
+    },
+    {
+      "left": 147,
+      "top": 16,
+      "right": 634,
+      "bottom": 756
+    },
+    {
+      "left": 144,
+      "top": 16,
+      "right": 612,
+      "bottom": 756
+    },
+    {
+      "left": 142,
+      "top": 16,
+      "right": 612,
+      "bottom": 756
+    },
+    {
+      "left": 144,
+      "top": 16,
+      "right": 611,
+      "bottom": 756
+    }
+  ],
+  "background": false,
+  "worldHeight": 3.167073170731707,
+  "source": "output/imagegen/immortal-film-v2/witch-alert-contract/witch-alert-contract.gif",
+  "nativeAnimation": true,
+  "playback": "finite action then hold"
+}

@@ -1,0 +1,21 @@
+{
+  "sourceSha256": "700cddc2162b74d28ecba498ecbbd1acbf03c0fd6f992de8530790a938a26a91",
+  "method": "wav2vec2 ASR base 960h, full CTC Viterbi path on the selected WAV, 20 ms stride",
+  "words": [
+    {
+      "text": "I",
+      "start": 0.1425,
+      "end": 0.1625
+    },
+    {
+      "text": "improved\u2026",
+      "start": 0.2425,
+      "end": 0.6225
+    },
+    {
+      "text": "emotionally.",
+      "start": 0.9225,
+      "end": 1.5425
+    }
+  ]
+}

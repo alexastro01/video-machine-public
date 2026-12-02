@@ -1,0 +1,96 @@
+{
+  "id": "officer-cap-reveal-v3",
+  "width": 3072,
+  "height": 2304,
+  "cellWidth": 768,
+  "cellHeight": 768,
+  "columns": 4,
+  "rows": 3,
+  "frameCount": 12,
+  "frameDurationMs": 200,
+  "crop": {
+    "x": 113,
+    "y": 4,
+    "width": 384,
+    "height": 757
+  },
+  "cells": [
+    {
+      "left": 279,
+      "top": 21,
+      "right": 495,
+      "bottom": 760
+    },
+    {
+      "left": 192,
+      "top": 20,
+      "right": 496,
+      "bottom": 759
+    },
+    {
+      "left": 225,
+      "top": 20,
+      "right": 496,
+      "bottom": 760
+    },
+    {
+      "left": 229,
+      "top": 20,
+      "right": 496,
+      "bottom": 759
+    },
+    {
+      "left": 231,
+      "top": 18,
+      "right": 495,
+      "bottom": 759
+    },
+    {
+      "left": 229,
+      "top": 4,
+      "right": 496,
+      "bottom": 759
+    },
+    {
+      "left": 199,
+      "top": 4,
+      "right": 496,
+      "bottom": 759
+    },
+    {
+      "left": 125,
+      "top": 39,
+      "right": 496,
+      "bottom": 759
+    },
+    {
+      "left": 114,
+      "top": 36,
+      "right": 496,
+      "bottom": 760
+    },
+    {
+      "left": 113,
+      "top": 36,
+      "right": 496,
+      "bottom": 759
+    },
+    {
+      "left": 166,
+      "top": 36,
+      "right": 496,
+      "bottom": 759
+    },
+    {
+      "left": 220,
+      "top": 36,
+      "right": 496,
+      "bottom": 760
+    }
+  ],
+  "background": false,
+  "worldHeight": 2.9666216216216212,
+  "source": "output/imagegen/immortal-film-v2/officer-cap-reveal-v3/officer-cap-reveal-v3.gif",
+  "nativeAnimation": true,
+  "playback": "finite action then hold"
+}

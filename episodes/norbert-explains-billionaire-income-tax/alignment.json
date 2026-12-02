@@ -1,0 +1,148 @@
+{
+  "source": "public/episodes/norbert-explains-billionaire-income-tax/kai-opening.mp3",
+  "sha256": "74c56c03c5b64154669f497222df7c3be6cc6181cf9b24aced855753ec65b860",
+  "model": "WAV2VEC2_ASR_BASE_960H",
+  "independentCTC": "MEEKO WOKE UP A BILLION DOLLARS RICHER HE OWES ZERO FEDERAL INCOME TAX ON THAT GAIN HIS STOCK DOUBLED IN PRICE OVER NIGHT HE HASN'T SOLD A SINGLE SHARE",
+  "words": [
+    {
+      "text": "Miko",
+      "start": 0.2225,
+      "end": 0.5225
+    },
+    {
+      "text": "woke",
+      "start": 0.6425,
+      "end": 0.8425
+    },
+    {
+      "text": "up",
+      "start": 0.9425,
+      "end": 0.9825
+    },
+    {
+      "text": "a",
+      "start": 1.0825,
+      "end": 1.1025
+    },
+    {
+      "text": "billion",
+      "start": 1.2625,
+      "end": 1.6625
+    },
+    {
+      "text": "dollars",
+      "start": 1.7625,
+      "end": 2.1225
+    },
+    {
+      "text": "richer.",
+      "start": 2.2625,
+      "end": 2.6025
+    },
+    {
+      "text": "He",
+      "start": 3.1625,
+      "end": 3.2625
+    },
+    {
+      "text": "owes",
+      "start": 3.3625,
+      "end": 3.5025
+    },
+    {
+      "text": "zero",
+      "start": 3.6225,
+      "end": 4.0025
+    },
+    {
+      "text": "federal",
+      "start": 4.1425,
+      "end": 4.4625
+    },
+    {
+      "text": "income",
+      "start": 4.5825,
+      "end": 4.8625
+    },
+    {
+      "text": "tax",
+      "start": 4.9025,
+      "end": 5.0825
+    },
+    {
+      "text": "on",
+      "start": 5.2225,
+      "end": 5.2625
+    },
+    {
+      "text": "that",
+      "start": 5.3225,
+      "end": 5.4625
+    },
+    {
+      "text": "gain.",
+      "start": 5.5425,
+      "end": 5.8025
+    },
+    {
+      "text": "His",
+      "start": 6.4025,
+      "end": 6.5225
+    },
+    {
+      "text": "stock",
+      "start": 6.6025,
+      "end": 6.8625
+    },
+    {
+      "text": "doubled",
+      "start": 7.0625,
+      "end": 7.4225
+    },
+    {
+      "text": "in",
+      "start": 7.5025,
+      "end": 7.5425
+    },
+    {
+      "text": "price",
+      "start": 7.6225,
+      "end": 7.8825
+    },
+    {
+      "text": "overnight.",
+      "start": 8.0225,
+      "end": 8.6025
+    },
+    {
+      "text": "He",
+      "start": 9.0625,
+      "end": 9.1425
+    },
+    {
+      "text": "hasn’t",
+      "start": 9.2225,
+      "end": 9.5025
+    },
+    {
+      "text": "sold",
+      "start": 9.6025,
+      "end": 9.8425
+    },
+    {
+      "text": "a",
+      "start": 9.9625,
+      "end": 9.9825
+    },
+    {
+      "text": "single",
+      "start": 10.1625,
+      "end": 10.5025
+    },
+    {
+      "text": "share.",
+      "start": 10.5825,
+      "end": 10.9625
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 2.9600000381469727,
+  "text": "Why is the job market literal hell right now?",
+  "words": [
+    {
+      "word": "Why",
+      "start": 0,
+      "end": 0.36000001430511475
+    },
+    {
+      "word": "is",
+      "start": 0.36000001430511475,
+      "end": 0.5
+    },
+    {
+      "word": "the",
+      "start": 0.5,
+      "end": 0.8399999737739563
+    },
+    {
+      "word": "job",
+      "start": 0.8399999737739563,
+      "end": 0.9800000190734863
+    },
+    {
+      "word": "market",
+      "start": 0.9800000190734863,
+      "end": 1.2400000095367432
+    },
+    {
+      "word": "literal",
+      "start": 1.2400000095367432,
+      "end": 1.7999999523162842
+    },
+    {
+      "word": "hell",
+      "start": 1.7999999523162842,
+      "end": 2.0799999237060547
+    },
+    {
+      "word": "right",
+      "start": 2.0799999237060547,
+      "end": 2.4000000953674316
+    },
+    {
+      "word": "now",
+      "start": 2.4000000953674316,
+      "end": 2.640000104904175
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 3
+  },
+  "sourceFile": "episodes/alex-astro-job-market-hell/takes/alex-question.mp3",
+  "sourceSha256": "54f41c74efec66bedaa9a660e7f09f4c0f22a8ba0e94ae9eb9582a0acd579e36",
+  "model": "whisper-1",
+  "requestId": "req_ef3fcaffa74c48d2a3a12248cf27d9aa",
+  "createdAt": "2026-11-21T11:14:54.027Z",
+  "automaticRetries": 0
+}

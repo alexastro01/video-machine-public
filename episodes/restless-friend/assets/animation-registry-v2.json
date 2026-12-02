@@ -1,0 +1,95 @@
+{
+  "version": 2,
+  "animations": {
+    "kai-bite": {
+      "atlas": "public/episodes/restless-friend/art/kai-bite-atlas.png",
+      "metadata": "public/episodes/restless-friend/art/kai-bite-atlas.json",
+      "gif": "public/episodes/restless-friend/art/kai-bite-transparent.gif",
+      "nativeSource": "output/imagegen/restless-friend-v1/kai-pizza-bite-v2/bite.gif",
+      "nativeFrames": 12,
+      "frameMs": 100,
+      "singleCycleSeconds": 1.2,
+      "maxUsableFrame": 11,
+      "omittedClippedSourceFrames": []
+    },
+    "kai-tap": {
+      "atlas": "public/episodes/restless-friend/art/kai-tap-atlas.png",
+      "metadata": "public/episodes/restless-friend/art/kai-tap-atlas.json",
+      "gif": "public/episodes/restless-friend/art/kai-tap-transparent.gif",
+      "nativeSource": "output/imagegen/restless-friend-v1/kai-heel-tap-v2/tap.gif",
+      "nativeFrames": 12,
+      "frameMs": 100,
+      "singleCycleSeconds": 1.2,
+      "maxUsableFrame": 11,
+      "omittedClippedSourceFrames": []
+    },
+    "miko-react": {
+      "atlas": "public/episodes/restless-friend/art/miko-react-atlas.png",
+      "metadata": "public/episodes/restless-friend/art/miko-react-atlas.json",
+      "gif": "public/episodes/restless-friend/art/miko-react-transparent.gif",
+      "nativeSource": "output/imagegen/restless-friend-v1/miko-salad-reaction-v2/reaction.gif",
+      "nativeFrames": 12,
+      "frameMs": 100,
+      "singleCycleSeconds": 1.2,
+      "maxUsableFrame": 11,
+      "omittedClippedSourceFrames": []
+    },
+    "miko-tap": {
+      "atlas": "public/episodes/restless-friend/art/miko-tap-atlas.png",
+      "metadata": "public/episodes/restless-friend/art/miko-tap-atlas.json",
+      "gif": "public/episodes/restless-friend/art/miko-tap-transparent.gif",
+      "nativeSource": "output/imagegen/restless-friend-v1/miko-heel-tap/tap.gif",
+      "nativeFrames": 12,
+      "frameMs": 100,
+      "singleCycleSeconds": 1.2,
+      "maxUsableFrame": 11,
+      "omittedClippedSourceFrames": []
+    },
+    "kai-walk": {
+      "atlas": "public/episodes/restless-friend/art/kai-walk-atlas.png",
+      "metadata": "public/episodes/restless-friend/art/kai-walk-atlas.json",
+      "gif": "public/episodes/restless-friend/art/kai-walk-transparent.gif",
+      "nativeSource": "output/imagegen/restless-friend-v1/kai-phone-walk/walk.gif",
+      "nativeFrames": 12,
+      "frameMs": 100,
+      "singleCycleSeconds": 1.2,
+      "maxUsableFrame": 11,
+      "omittedClippedSourceFrames": []
+    },
+    "kai-stand": {
+      "atlas": "public/episodes/restless-friend/art/kai-stand-atlas.png",
+      "metadata": "public/episodes/restless-friend/art/kai-stand-atlas.json",
+      "gif": "public/episodes/restless-friend/art/kai-stand-transparent.gif",
+      "nativeSource": "output/imagegen/restless-friend-v1/kai-stand/stand.gif",
+      "nativeFrames": 12,
+      "frameMs": 100,
+      "singleCycleSeconds": 1.2,
+      "maxUsableFrame": 10,
+      "omittedClippedSourceFrames": [
+        11
+      ]
+    }
+  },
+  "matte": "#ff00ff, soft 36\u2013130 with despill",
+  "sourceImagesPerSheet": 4,
+  "model": "gpt-image-2.6-sunburst",
+  "nativeFrameSize": [
+    768,
+    768
+  ],
+  "sourceCuration": "Standing action plays through complete frame 10 and holds; source frame 11 touches the top border and is retained but never used.",
+  "supportAnimations": {
+    "ada": {
+      "atlas": "public/episodes/restless-friend/art/ada-writing-atlas.png",
+      "metadata": "public/episodes/restless-friend/art/ada-writing-atlas.json",
+      "gif": "public/episodes/restless-friend/art/ada-writing-transparent.gif",
+      "nativeSource": "output/imagegen/restless-friend-v2/ada-writing/writing.gif",
+      "nativeFrames": 12,
+      "frameMs": 100,
+      "maxUsableFrame": 11
+    }
+  },
+  "staticOverrides": {
+    "miko-standing": "public/episodes/restless-friend/art/miko-standing-complete-v2.png"
+  }
+}

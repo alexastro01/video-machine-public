@@ -1,0 +1,88 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 5.199999809265137,
+  "text": "The board needs you to sign a £40m deal. You can use a lawyer.",
+  "words": [
+    {
+      "word": "The",
+      "start": 0,
+      "end": 0.2199999988079071
+    },
+    {
+      "word": "board",
+      "start": 0.2199999988079071,
+      "end": 0.47999998927116394
+    },
+    {
+      "word": "needs",
+      "start": 0.47999998927116394,
+      "end": 0.7200000286102295
+    },
+    {
+      "word": "you",
+      "start": 0.7200000286102295,
+      "end": 0.8600000143051147
+    },
+    {
+      "word": "to",
+      "start": 0.8600000143051147,
+      "end": 1.2200000286102295
+    },
+    {
+      "word": "sign",
+      "start": 1.2200000286102295,
+      "end": 1.2200000286102295
+    },
+    {
+      "word": "a",
+      "start": 1.2200000286102295,
+      "end": 1.5199999809265137
+    },
+    {
+      "word": "£40m",
+      "start": 1.5199999809265137,
+      "end": 2.299999952316284
+    },
+    {
+      "word": "deal",
+      "start": 2.299999952316284,
+      "end": 3.0799999237060547
+    },
+    {
+      "word": "You",
+      "start": 3.7200000286102295,
+      "end": 3.9600000381469727
+    },
+    {
+      "word": "can",
+      "start": 3.9600000381469727,
+      "end": 4.139999866485596
+    },
+    {
+      "word": "use",
+      "start": 4.139999866485596,
+      "end": 4.28000020980835
+    },
+    {
+      "word": "a",
+      "start": 4.28000020980835,
+      "end": 4.739999771118164
+    },
+    {
+      "word": "lawyer",
+      "start": 4.739999771118164,
+      "end": 4.739999771118164
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 6
+  },
+  "sourceFile": "public/episodes/billionaire-body-swap-3/source-assistant-take-1.mp3",
+  "sourceSha256": "5315bc08a1b8c8f32a8c30e810eeee53c380d401f1c4de73e162cbdaad036b94",
+  "model": "whisper-1",
+  "requestId": "req_90d731de95bc4cb19f2697b8cc208f52",
+  "createdAt": "2026-11-15T21:30:26.667Z",
+  "automaticRetries": 0
+}

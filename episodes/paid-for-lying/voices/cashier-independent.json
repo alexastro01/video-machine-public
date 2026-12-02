@@ -1,0 +1,38 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 2.640000104904175,
+  "text": "Card only. Nice scarf.",
+  "words": [
+    {
+      "word": "Card",
+      "start": 0,
+      "end": 0.4399999976158142
+    },
+    {
+      "word": "only",
+      "start": 0.4399999976158142,
+      "end": 0.8799999952316284
+    },
+    {
+      "word": "Nice",
+      "start": 1.8600000143051147,
+      "end": 2
+    },
+    {
+      "word": "scarf",
+      "start": 2,
+      "end": 2.440000057220459
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 3
+  },
+  "sourceFile": "public/episodes/paid-for-lying/source-cashier-take-1.mp3",
+  "sourceSha256": "1b17eb144bbae50e6748a0e0dae03ada7b59ef8bfa3746f235c972188e5f08c1",
+  "model": "whisper-1",
+  "requestId": "req_03efebe79b224d63be981f304a3cd8ee",
+  "createdAt": "2026-11-13T11:35:25.185Z",
+  "automaticRetries": 0
+}

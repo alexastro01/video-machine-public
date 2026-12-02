@@ -1,0 +1,11 @@
+{
+  "signature": {
+    "sha256": "061e50349086bd0d84a3f6bef4293447b3d2ed81a05e892ecc42d625b281216c",
+    "frameMs": 180,
+    "recoveredCellWidth": null,
+    "cropBox": null,
+    "columnCropBoxes": null
+  },
+  "packagedFrames": 60,
+  "packagedDuration": 2.0
+}

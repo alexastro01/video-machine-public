@@ -1,0 +1,131 @@
+{
+  "generation_id": "8vR5Ndox7qQoSqaWGbOW",
+  "text": "Had enough?\n\nHad enough?\n\nHad enough?\n\nFinally. Fifteen hundred and fifty years.\n\nSo? Yes?\n\nAnd now?\n\nGood. Your contract auto-renews.",
+  "word_count": 20,
+  "spoken_duration_secs": 18.32,
+  "words": [
+    {
+      "text": "Had",
+      "type": "word",
+      "start": 0,
+      "end": 0.16
+    },
+    {
+      "text": "enough?",
+      "type": "word",
+      "start": 0.217,
+      "end": 0.64
+    },
+    {
+      "text": "Had",
+      "type": "word",
+      "start": 0.94,
+      "end": 1.84
+    },
+    {
+      "text": "enough?",
+      "type": "word",
+      "start": 1.909,
+      "end": 2.48
+    },
+    {
+      "text": "Had",
+      "type": "word",
+      "start": 2.88,
+      "end": 4.08
+    },
+    {
+      "text": "enough?",
+      "type": "word",
+      "start": 4.16,
+      "end": 4.72
+    },
+    {
+      "text": "Finally.",
+      "type": "word",
+      "start": 4.98,
+      "end": 7.04
+    },
+    {
+      "text": "Fifteen",
+      "type": "word",
+      "start": 7.26,
+      "end": 8.16
+    },
+    {
+      "text": "hundred",
+      "type": "word",
+      "start": 8.22,
+      "end": 8.64
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 8.72,
+      "end": 8.96
+    },
+    {
+      "text": "fifty",
+      "type": "word",
+      "start": 9.027,
+      "end": 9.36
+    },
+    {
+      "text": "years.",
+      "type": "word",
+      "start": 9.467,
+      "end": 10.24
+    },
+    {
+      "text": "So?",
+      "type": "word",
+      "start": 10.72,
+      "end": 11.76
+    },
+    {
+      "text": "Yes?",
+      "type": "word",
+      "start": 12.14,
+      "end": 13.52
+    },
+    {
+      "text": "And",
+      "type": "word",
+      "start": 13.74,
+      "end": 14.4
+    },
+    {
+      "text": "now?",
+      "type": "word",
+      "start": 14.5,
+      "end": 15.44
+    },
+    {
+      "text": "Good.",
+      "type": "word",
+      "start": 15.568,
+      "end": 16.36
+    },
+    {
+      "text": "Your",
+      "type": "word",
+      "start": 16.416,
+      "end": 16.64
+    },
+    {
+      "text": "contract",
+      "type": "word",
+      "start": 16.702,
+      "end": 17.2
+    },
+    {
+      "text": "auto-renews.",
+      "type": "word",
+      "start": 17.264,
+      "end": 18.32
+    }
+  ],
+  "sourceTake": 1,
+  "sourceFile": "public/episodes/immortal/source-witch-full-take-1.mp3",
+  "removedDirectionTags": []
+}

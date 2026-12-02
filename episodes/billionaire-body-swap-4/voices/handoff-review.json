@@ -1,0 +1,176 @@
+{
+  "sourceAssembly": "scripts/dialogue_media.py",
+  "unityPlaybackSpeed": true,
+  "lines": [
+    {
+      "line": "hook",
+      "sourceWindowStart": 0.03327083333333333,
+      "sourceWindowEnd": 3.36,
+      "outputFirstWord": 0.066729,
+      "outputLastWord": 3.246729,
+      "narrationSegmentStart": 0,
+      "narrationSegmentEnd": 3.3267291666666665,
+      "wordTailsInsideSegment": true
+    },
+    {
+      "line": "lawyer",
+      "sourceWindowStart": 0.033,
+      "sourceWindowEnd": 1.328,
+      "outputFirstWord": 3.533729,
+      "outputLastWord": 4.553729,
+      "narrationSegmentStart": 3.4267291666666666,
+      "narrationSegmentEnd": 4.721729166666666,
+      "wordTailsInsideSegment": true
+    },
+    {
+      "line": "stay",
+      "sourceWindowStart": 0.10591666666666667,
+      "sourceWindowEnd": 1.6452916666666666,
+      "outputFirstWord": 4.975812,
+      "outputLastWord": 6.275812,
+      "narrationSegmentStart": 4.901729166666667,
+      "narrationSegmentEnd": 6.441104166666666,
+      "wordTailsInsideSegment": true
+    },
+    {
+      "line": "internship",
+      "sourceWindowStart": 0.0161875,
+      "sourceWindowEnd": 2.828895833333333,
+      "outputFirstWord": 6.734917,
+      "outputLastWord": 9.414917,
+      "narrationSegmentStart": 6.691104166666666,
+      "narrationSegmentEnd": 9.503812499999999,
+      "wordTailsInsideSegment": true
+    },
+    {
+      "line": "talent",
+      "sourceWindowStart": 1.631375,
+      "sourceWindowEnd": 3.2383125,
+      "outputFirstWord": 9.832437,
+      "outputLastWord": 11.172437,
+      "narrationSegmentStart": 9.7038125,
+      "narrationSegmentEnd": 11.310749999999999,
+      "wordTailsInsideSegment": true
+    },
+    {
+      "line": "partner",
+      "sourceWindowStart": 3.2193541666666663,
+      "sourceWindowEnd": 5.560791666666667,
+      "outputFirstWord": 11.571396,
+      "outputLastWord": 13.751396,
+      "narrationSegmentStart": 11.51075,
+      "narrationSegmentEnd": 13.8521875,
+      "wordTailsInsideSegment": true
+    },
+    {
+      "line": "exposure",
+      "sourceWindowStart": 3.550041666666667,
+      "sourceWindowEnd": 4.898562500000001,
+      "outputFirstWord": 14.102146,
+      "outputLastWord": 15.242146,
+      "narrationSegmentStart": 14.0321875,
+      "narrationSegmentEnd": 15.380708333333333,
+      "wordTailsInsideSegment": true
+    },
+    {
+      "line": "familiar",
+      "sourceWindowStart": 1.9997083333333334,
+      "sourceWindowEnd": 5.516770833333333,
+      "outputFirstWord": 15.741,
+      "outputLastWord": 18.981,
+      "narrationSegmentStart": 15.600708333333333,
+      "narrationSegmentEnd": 19.117770833333335,
+      "wordTailsInsideSegment": true
+    },
+    {
+      "line": "fire",
+      "sourceWindowStart": 5.871666666666667,
+      "sourceWindowEnd": 8.236229166666666,
+      "outputFirstWord": 19.556104,
+      "outputLastWord": 21.736104,
+      "narrationSegmentStart": 19.467770833333333,
+      "narrationSegmentEnd": 21.83233333333333,
+      "wordTailsInsideSegment": true
+    },
+    {
+      "line": "why",
+      "sourceWindowStart": 5.788541666666666,
+      "sourceWindowEnd": 6.368,
+      "outputFirstWord": 22.103792,
+      "outputLastWord": 22.463792,
+      "narrationSegmentStart": 22.012333333333334,
+      "narrationSegmentEnd": 22.59179166666667,
+      "wordTailsInsideSegment": true
+    },
+    {
+      "line": "performance",
+      "sourceWindowStart": 5.234520833333333,
+      "sourceWindowEnd": 6.311937499999999,
+      "outputFirstWord": 22.807271,
+      "outputLastWord": 23.627271,
+      "narrationSegmentStart": 22.741791666666668,
+      "narrationSegmentEnd": 23.819208333333336,
+      "wordTailsInsideSegment": true
+    },
+    {
+      "line": "last",
+      "sourceWindowStart": 6.682354166666666,
+      "sourceWindowEnd": 9.178666666666667,
+      "outputFirstWord": 24.076854,
+      "outputLastWord": 26.376854,
+      "narrationSegmentStart": 23.999208333333335,
+      "narrationSegmentEnd": 26.495520833333337,
+      "wordTailsInsideSegment": true
+    },
+    {
+      "line": "exactly",
+      "sourceWindowStart": 6.507499999999999,
+      "sourceWindowEnd": 7.421291666666667,
+      "outputFirstWord": 26.748021,
+      "outputLastWord": 27.468021,
+      "narrationSegmentStart": 26.675520833333337,
+      "narrationSegmentEnd": 27.589312500000005,
+      "wordTailsInsideSegment": true
+    },
+    {
+      "line": "manager",
+      "sourceWindowStart": 8.561770833333332,
+      "sourceWindowEnd": 11.726729166666665,
+      "outputFirstWord": 28.007542,
+      "outputLastWord": 31.047542,
+      "narrationSegmentStart": 27.949312500000005,
+      "narrationSegmentEnd": 31.11427083333334,
+      "wordTailsInsideSegment": true
+    },
+    {
+      "line": "procedure",
+      "sourceWindowStart": 7.6734583333333335,
+      "sourceWindowEnd": 8.764875,
+      "outputFirstWord": 31.480813,
+      "outputLastWord": 32.340813,
+      "narrationSegmentStart": 31.354270833333338,
+      "narrationSegmentEnd": 32.445687500000005,
+      "wordTailsInsideSegment": true
+    },
+    {
+      "line": "trip",
+      "sourceWindowStart": 12.088624999999999,
+      "sourceWindowEnd": 14.979999999999999,
+      "outputFirstWord": 32.937063,
+      "outputLastWord": 35.617063,
+      "narrationSegmentStart": 32.7856875,
+      "narrationSegmentEnd": 35.677062500000005,
+      "wordTailsInsideSegment": true
+    },
+    {
+      "line": "worked",
+      "sourceWindowStart": 9.518229166666668,
+      "sourceWindowEnd": 10.17,
+      "outputFirstWord": 36.178833,
+      "outputLastWord": 36.738833,
+      "narrationSegmentStart": 36.1570625,
+      "narrationSegmentEnd": 36.80883333333333,
+      "wordTailsInsideSegment": true
+    }
+  ]
+}

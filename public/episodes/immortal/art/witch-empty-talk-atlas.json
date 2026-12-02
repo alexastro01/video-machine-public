@@ -1,0 +1,96 @@
+{
+  "id": "witch-empty-talk",
+  "width": 3072,
+  "height": 2304,
+  "cellWidth": 768,
+  "cellHeight": 768,
+  "columns": 4,
+  "rows": 3,
+  "frameCount": 12,
+  "frameDurationMs": 300,
+  "crop": {
+    "x": 116,
+    "y": 26,
+    "width": 525,
+    "height": 728
+  },
+  "cells": [
+    {
+      "left": 127,
+      "top": 27,
+      "right": 640,
+      "bottom": 753
+    },
+    {
+      "left": 126,
+      "top": 27,
+      "right": 639,
+      "bottom": 753
+    },
+    {
+      "left": 126,
+      "top": 27,
+      "right": 639,
+      "bottom": 753
+    },
+    {
+      "left": 126,
+      "top": 27,
+      "right": 639,
+      "bottom": 753
+    },
+    {
+      "left": 116,
+      "top": 26,
+      "right": 640,
+      "bottom": 753
+    },
+    {
+      "left": 117,
+      "top": 26,
+      "right": 640,
+      "bottom": 753
+    },
+    {
+      "left": 120,
+      "top": 26,
+      "right": 639,
+      "bottom": 753
+    },
+    {
+      "left": 122,
+      "top": 26,
+      "right": 639,
+      "bottom": 753
+    },
+    {
+      "left": 127,
+      "top": 26,
+      "right": 640,
+      "bottom": 752
+    },
+    {
+      "left": 126,
+      "top": 26,
+      "right": 640,
+      "bottom": 752
+    },
+    {
+      "left": 126,
+      "top": 26,
+      "right": 639,
+      "bottom": 752
+    },
+    {
+      "left": 126,
+      "top": 26,
+      "right": 639,
+      "bottom": 752
+    }
+  ],
+  "background": false,
+  "worldHeight": 3.0944181721776953,
+  "nativeAnimation": true,
+  "source": "output/imagegen/immortal-sample-v1/witch-empty-talk/witch-empty-talk.gif",
+  "playback": "finite action then hold"
+}

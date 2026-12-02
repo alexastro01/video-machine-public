@@ -1,0 +1,414 @@
+{
+  "model": "WAV2VEC2_ASR_BASE_960H",
+  "source": "narration.wav",
+  "sha256": "48b3e3dd24a4f800b384bf00099f4cd687004d2a574a155894ed52bb0962ca45",
+  "independentCTC": "NO ONE IS STUDYING COMPUTER SCIENCE ANY MORE BUT WHY THEY TOLD US LEARNED A CODE YOU'RE SET FOR LIFE SO WHAT DO YOU DO NOW I'M BETWEEN JOBS DID A I TAKE THE BEGINNER JOBS ALLEGEDLY EVEN MY STUDY GROUP LEFT ONE OF THEM'S A NURSE NOW SHE'S THRIVING BUT HERE'S WHAT NOBODY'S TELLING YOU FEWER STUDENTS NOW MEANS FEWER GRADUATES LATER SO SOON I'M RARE RARE LIKE A PRINTER THAT WORKS I'N TOP OF MY CLASS YOU'RE THE CLASS",
+  "words": [
+    {
+      "text": "No",
+      "start": 0.0825,
+      "end": 0.2025
+    },
+    {
+      "text": "one",
+      "start": 0.3225,
+      "end": 0.4025
+    },
+    {
+      "text": "is",
+      "start": 0.4825,
+      "end": 0.5225
+    },
+    {
+      "text": "studying",
+      "start": 0.6425,
+      "end": 1.0025
+    },
+    {
+      "text": "computer",
+      "start": 1.0625,
+      "end": 1.5025
+    },
+    {
+      "text": "science",
+      "start": 1.5825,
+      "end": 1.9225
+    },
+    {
+      "text": "anymore.",
+      "start": 2.0225,
+      "end": 2.3825
+    },
+    {
+      "text": "…anymore…",
+      "start": 2.4625,
+      "end": 2.7425
+    },
+    {
+      "text": "anymore…",
+      "start": 2.8425,
+      "end": 3.1425
+    },
+    {
+      "text": "…BUT",
+      "start": 3.2625,
+      "end": 3.4025
+    },
+    {
+      "text": "WHY?!",
+      "start": 3.6225,
+      "end": 4.0225
+    },
+    {
+      "text": "They",
+      "start": 4.4025,
+      "end": 4.5425
+    },
+    {
+      "text": "told",
+      "start": 4.6625,
+      "end": 4.9025
+    },
+    {
+      "text": "us:",
+      "start": 5.0225,
+      "end": 5.0825
+    },
+    {
+      "text": "learn",
+      "start": 5.3425,
+      "end": 5.5425
+    },
+    {
+      "text": "to",
+      "start": 5.6225,
+      "end": 5.6825
+    },
+    {
+      "text": "code…",
+      "start": 5.7425,
+      "end": 6.1025
+    },
+    {
+      "text": "you're",
+      "start": 6.3225,
+      "end": 6.5225
+    },
+    {
+      "text": "set",
+      "start": 6.6625,
+      "end": 6.8825
+    },
+    {
+      "text": "for",
+      "start": 6.9625,
+      "end": 7.0825
+    },
+    {
+      "text": "life.",
+      "start": 7.1825,
+      "end": 7.5025
+    },
+    {
+      "text": "So…",
+      "start": 7.7025,
+      "end": 8.0025
+    },
+    {
+      "text": "what",
+      "start": 8.4625,
+      "end": 8.5825
+    },
+    {
+      "text": "do",
+      "start": 8.6225,
+      "end": 8.6625
+    },
+    {
+      "text": "you",
+      "start": 8.7225,
+      "end": 8.8025
+    },
+    {
+      "text": "do",
+      "start": 8.8625,
+      "end": 8.9625
+    },
+    {
+      "text": "now?",
+      "start": 9.0425,
+      "end": 9.2825
+    },
+    {
+      "text": "…I'm",
+      "start": 9.8425,
+      "end": 9.9625
+    },
+    {
+      "text": "between",
+      "start": 10.1825,
+      "end": 10.5625
+    },
+    {
+      "text": "jobs.",
+      "start": 10.6625,
+      "end": 11.0825
+    },
+    {
+      "text": "Did",
+      "start": 11.4225,
+      "end": 11.5625
+    },
+    {
+      "text": "AI",
+      "start": 11.7425,
+      "end": 11.9825
+    },
+    {
+      "text": "take",
+      "start": 12.1025,
+      "end": 12.2625
+    },
+    {
+      "text": "the",
+      "start": 12.3225,
+      "end": 12.3825
+    },
+    {
+      "text": "beginner",
+      "start": 12.4425,
+      "end": 12.8625
+    },
+    {
+      "text": "jobs?",
+      "start": 12.9225,
+      "end": 13.2625
+    },
+    {
+      "text": "…Allegedly.",
+      "start": 13.6825,
+      "end": 14.4025
+    },
+    {
+      "text": "Even",
+      "start": 14.9425,
+      "end": 15.1025
+    },
+    {
+      "text": "my",
+      "start": 15.1825,
+      "end": 15.2625
+    },
+    {
+      "text": "study",
+      "start": 15.4225,
+      "end": 15.7625
+    },
+    {
+      "text": "group",
+      "start": 15.8425,
+      "end": 16.0425
+    },
+    {
+      "text": "left.",
+      "start": 16.1425,
+      "end": 16.4025
+    },
+    {
+      "text": "One",
+      "start": 16.6625,
+      "end": 16.7425
+    },
+    {
+      "text": "of",
+      "start": 16.7825,
+      "end": 16.8225
+    },
+    {
+      "text": "them's",
+      "start": 16.8825,
+      "end": 17.0825
+    },
+    {
+      "text": "a",
+      "start": 17.1625,
+      "end": 17.1825
+    },
+    {
+      "text": "nurse",
+      "start": 17.2825,
+      "end": 17.5425
+    },
+    {
+      "text": "now.",
+      "start": 17.6425,
+      "end": 17.8425
+    },
+    {
+      "text": "She's",
+      "start": 18.0625,
+      "end": 18.2825
+    },
+    {
+      "text": "thriving.",
+      "start": 18.4625,
+      "end": 19.1625
+    },
+    {
+      "text": "But",
+      "start": 19.5425,
+      "end": 19.6425
+    },
+    {
+      "text": "here's",
+      "start": 19.7425,
+      "end": 20.0425
+    },
+    {
+      "text": "what",
+      "start": 20.1025,
+      "end": 20.2425
+    },
+    {
+      "text": "nobody's",
+      "start": 20.3825,
+      "end": 20.8425
+    },
+    {
+      "text": "telling",
+      "start": 20.9225,
+      "end": 21.2425
+    },
+    {
+      "text": "you.",
+      "start": 21.2825,
+      "end": 21.4425
+    },
+    {
+      "text": "Fewer",
+      "start": 21.7425,
+      "end": 22.0225
+    },
+    {
+      "text": "students",
+      "start": 22.1025,
+      "end": 22.4825
+    },
+    {
+      "text": "now…",
+      "start": 22.5625,
+      "end": 22.7825
+    },
+    {
+      "text": "means",
+      "start": 23.0425,
+      "end": 23.2825
+    },
+    {
+      "text": "fewer",
+      "start": 23.4825,
+      "end": 23.7625
+    },
+    {
+      "text": "graduates",
+      "start": 23.8425,
+      "end": 24.3225
+    },
+    {
+      "text": "later.",
+      "start": 24.3825,
+      "end": 24.6825
+    },
+    {
+      "text": "So",
+      "start": 25.0425,
+      "end": 25.1625
+    },
+    {
+      "text": "soon…",
+      "start": 25.3025,
+      "end": 25.5625
+    },
+    {
+      "text": "I'm",
+      "start": 25.8025,
+      "end": 25.9225
+    },
+    {
+      "text": "rare?",
+      "start": 26.0625,
+      "end": 26.3625
+    },
+    {
+      "text": "Rare.",
+      "start": 26.8825,
+      "end": 27.1825
+    },
+    {
+      "text": "Like",
+      "start": 27.4025,
+      "end": 27.6025
+    },
+    {
+      "text": "a",
+      "start": 27.6825,
+      "end": 27.7025
+    },
+    {
+      "text": "printer",
+      "start": 27.8025,
+      "end": 28.1425
+    },
+    {
+      "text": "that",
+      "start": 28.2025,
+      "end": 28.3225
+    },
+    {
+      "text": "works.",
+      "start": 28.3825,
+      "end": 28.6825
+    },
+    {
+      "text": "I'm",
+      "start": 28.9425,
+      "end": 29.0025
+    },
+    {
+      "text": "top",
+      "start": 29.1825,
+      "end": 29.4025
+    },
+    {
+      "text": "of",
+      "start": 29.4825,
+      "end": 29.5225
+    },
+    {
+      "text": "my",
+      "start": 29.6025,
+      "end": 29.6825
+    },
+    {
+      "text": "class!",
+      "start": 29.7625,
+      "end": 30.2025
+    },
+    {
+      "text": "…You're",
+      "start": 30.7425,
+      "end": 30.9825
+    },
+    {
+      "text": "the",
+      "start": 31.0625,
+      "end": 31.1425
+    },
+    {
+      "text": "class.",
+      "start": 31.1825,
+      "end": 31.6825
+    }
+  ],
+  "openingAlignment": "opening/transcript-source.json"
+}

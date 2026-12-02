@@ -1,0 +1,92 @@
+[
+  {
+    "id": "narrator",
+    "generationId": "yKiJZrvZKYCP4up5OWM5",
+    "price": {
+      "credits": 580.9418999999999,
+      "price_cents": 10.562579999999999,
+      "cost_fiat_currency": "usd"
+    },
+    "duration": 45.92,
+    "voiceId": "Lp5SU1ckjyd2NepgKkhH",
+    "nodeId": "BiSFOGN5aGvfoJ9XUCFK",
+    "file": "public/episodes/immortal/source-narrator-take-1.mp3"
+  },
+  {
+    "id": "witch",
+    "generationId": "7ycSqfTcgGp6QrPAb2L1",
+    "price": {
+      "credits": 202.9797,
+      "price_cents": 3.6905400000000004,
+      "cost_fiat_currency": "usd"
+    },
+    "duration": 15.84,
+    "voiceId": "cgSgspJ2msm6clMCkdW9",
+    "nodeId": "JatrQGEyopp52yl1rYvT",
+    "file": "public/episodes/immortal/source-witch-take-1.mp3"
+  },
+  {
+    "id": "officer",
+    "generationId": "ScakSyXOjSZGQuTQPozT",
+    "price": {
+      "credits": 86.9913,
+      "price_cents": 1.5816599999999998,
+      "cost_fiat_currency": "usd"
+    },
+    "duration": 9.12,
+    "voiceId": "cgSgspJ2msm6clMCkdW9",
+    "nodeId": "jqrE2Zz4idwBvNgIKjAZ",
+    "file": "public/episodes/immortal/source-officer-take-1.mp3"
+  },
+  {
+    "id": "marcus",
+    "generationId": "8iAYiAaMnpbVQ5wPh4Nz",
+    "price": {
+      "credits": 21.997799999999998,
+      "price_cents": 0.39996,
+      "cost_fiat_currency": "usd"
+    },
+    "duration": 1.04,
+    "voiceId": "iP95p4xoKVk53GoZ742B",
+    "nodeId": "V8oK6B7wCpc99z4NpORe",
+    "file": "public/episodes/immortal/source-marcus-take-1.mp3"
+  },
+  {
+    "id": "messenger",
+    "generationId": "UBjqaZD1OWUZ3ClnMl4F",
+    "price": {
+      "credits": 52.994699999999995,
+      "price_cents": 0.96354,
+      "cost_fiat_currency": "usd"
+    },
+    "duration": 2.32,
+    "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+    "nodeId": "4aX2KjbRsg717VmAN2wQ",
+    "file": "public/episodes/immortal/source-messenger-take-1.mp3"
+  },
+  {
+    "id": "music",
+    "generationId": "RKSmpfJzngCke7D86bmI",
+    "price": {
+      "credits": 1349.7,
+      "price_cents": 24.54,
+      "cost_fiat_currency": "usd"
+    },
+    "duration": 90,
+    "nodeId": "6cw8baYjtNK3HSHtlM57",
+    "file": "public/episodes/immortal/source-music-take-1.mp3"
+  },
+  {
+    "id": "norbert",
+    "generationId": "eDBMM1hVDgd8onSjMZ4P",
+    "price": {
+      "credits": 177.98219999999998,
+      "price_cents": 3.2360399999999996,
+      "cost_fiat_currency": "usd"
+    },
+    "duration": 15.12,
+    "voiceId": "S0ypc51SmsvcKXTWvjqJ",
+    "file": "public/episodes/immortal/source-norbert-take-1.mp3",
+    "nodeId": "NerIuqKVhILb59GbswkK"
+  }
+]

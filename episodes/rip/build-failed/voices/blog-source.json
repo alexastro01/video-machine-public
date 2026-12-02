@@ -1,0 +1,27 @@
+{
+  "provider": "OpenAI",
+  "model": "gpt-live-1",
+  "voiceId": "voice_6afdd1643fa881918f7de7ec65518be3",
+  "voice": "Astra Spark",
+  "sessionId": "live_u1_Em2C6p3oMnVLQ2KXqm7grwnZ3jro5mdk",
+  "modelReturned": "gpt-live-1",
+  "returnedVoice": {
+    "id": "voice_6afdd1643fa881918f7de7ec65518be3"
+  },
+  "input": "I wrote one blog post.",
+  "direction": "A dry, incredulous understatement directly to camera. Lean a little on ONE. Speak conversationally in about 1.4 seconds.",
+  "instructions": "A 21-year-old American woman performing the spirited heroine of an English-language anime dub. A distinctly high, light speaking soprano, clear and sweet. Her everyday dialogue sits around D4 to E4, with effortless little leaps above it when she gets worked up. Her sound is focused forward with a light bell-like ring, little chest weight, clear vowel shapes and feather-light consonants. She talks in fast, connected bursts. An objection tumbles out, then suddenly turns into an embarrassed little question. Even when she grows quiet her voice stays up in that airy head register. Expressive, funny, and close to the listener, like talking to a friend. A real actor's changing rhythm and breaths. Perform one line as Opus in a dry office comedy, word for word in the supplied text. Do not add a preamble, laughter, a sigh or an acknowledgment. Speak once. A dry, incredulous understatement directly to camera. Lean a little on ONE. Speak conversationally in about 1.4 seconds.",
+  "transcript": "I wrote one blog post.",
+  "createdAt": "2026-11-19T19:34:56.348Z",
+  "secondsCaptured": 6.58,
+  "usage": {
+    "seconds": 6
+  },
+  "events": {
+    "session.started": 1,
+    "session.output_audio.delta": 66,
+    "session.instructions.appended": 1,
+    "session.output_transcript.delta": 5,
+    "session.closed": 1
+  }
+}

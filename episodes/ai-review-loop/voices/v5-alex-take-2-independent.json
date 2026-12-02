@@ -1,0 +1,55 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 2.9600000381469727,
+  "text": "Opus, can you help me review Astra's code?",
+  "words": [
+    {
+      "word": "Opus",
+      "start": 0,
+      "end": 0.41999998688697815
+    },
+    {
+      "word": "can",
+      "start": 0.8600000143051147,
+      "end": 1
+    },
+    {
+      "word": "you",
+      "start": 1,
+      "end": 1.2200000286102295
+    },
+    {
+      "word": "help",
+      "start": 1.2200000286102295,
+      "end": 1.3200000524520874
+    },
+    {
+      "word": "me",
+      "start": 1.3200000524520874,
+      "end": 1.5800000429153442
+    },
+    {
+      "word": "review",
+      "start": 1.5800000429153442,
+      "end": 1.7999999523162842
+    },
+    {
+      "word": "Astra's",
+      "start": 1.7999999523162842,
+      "end": 2.4600000381469727
+    },
+    {
+      "word": "code",
+      "start": 2.4600000381469727,
+      "end": 2.619999885559082
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 3
+  },
+  "sourceFile": "public/episodes/ai-review-loop/source-v5-alex-take-2.mp3",
+  "model": "whisper-1",
+  "transcriptPrompt": null
+}

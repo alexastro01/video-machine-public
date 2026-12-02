@@ -1,0 +1,51 @@
+[
+  {
+    "id": "sent",
+    "start": 0,
+    "duration": 0.21,
+    "sourceOffset": 0,
+    "peakGain": 0.12
+  },
+  {
+    "id": "received",
+    "start": 0.28,
+    "duration": 0.72,
+    "sourceOffset": 0,
+    "peakGain": 0.16
+  },
+  {
+    "id": "lift",
+    "start": 2.0,
+    "duration": 0.58,
+    "sourceOffset": 0,
+    "peakGain": 0.1
+  },
+  {
+    "id": "lift",
+    "start": 2.78,
+    "duration": 0.32,
+    "sourceOffset": 0,
+    "peakGain": 0.1
+  },
+  {
+    "id": "impact",
+    "start": 4.12,
+    "duration": 0.8,
+    "sourceOffset": 0,
+    "peakGain": 0.25
+  },
+  {
+    "id": "bounce",
+    "start": 4.42,
+    "duration": 0.12,
+    "sourceOffset": 0,
+    "peakGain": 0.08
+  },
+  {
+    "id": "received",
+    "start": 5.92,
+    "duration": 0.4,
+    "sourceOffset": 0,
+    "peakGain": 0.07
+  }
+]

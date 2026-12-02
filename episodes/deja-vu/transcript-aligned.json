@@ -1,0 +1,218 @@
+{
+  "sourceTake": "line-edit-v1",
+  "sourceFile": "public/episodes/deja-vu/source-edited.wav",
+  "speed": 1.0,
+  "model": "stable-ts/Whisper-small.en forced alignment per cut segment",
+  "words": [
+    {
+      "text": "Wait…",
+      "start": 0.04,
+      "end": 0.59,
+      "line": "01a"
+    },
+    {
+      "text": "I've",
+      "start": 0.84,
+      "end": 1.12,
+      "line": "01b"
+    },
+    {
+      "text": "been",
+      "start": 1.12,
+      "end": 1.3,
+      "line": "01b"
+    },
+    {
+      "text": "here",
+      "start": 1.3,
+      "end": 1.78,
+      "line": "01b"
+    },
+    {
+      "text": "before.",
+      "start": 1.78,
+      "end": 2.27,
+      "line": "01b"
+    },
+    {
+      "text": "You've",
+      "start": 2.4,
+      "end": 2.72,
+      "line": "02"
+    },
+    {
+      "text": "never",
+      "start": 2.72,
+      "end": 2.92,
+      "line": "02"
+    },
+    {
+      "text": "been",
+      "start": 2.92,
+      "end": 3.2,
+      "line": "02"
+    },
+    {
+      "text": "here.",
+      "start": 3.2,
+      "end": 3.59,
+      "line": "02"
+    },
+    {
+      "text": "Past",
+      "start": 3.76,
+      "end": 4.0,
+      "line": "03"
+    },
+    {
+      "text": "life?",
+      "start": 4.0,
+      "end": 4.69,
+      "line": "03"
+    },
+    {
+      "text": "Really?!",
+      "start": 4.78,
+      "end": 5.3,
+      "line": "04"
+    },
+    {
+      "text": "No.",
+      "start": 5.4,
+      "end": 6.01,
+      "line": "05"
+    },
+    {
+      "text": "Same",
+      "start": 6.17,
+      "end": 6.49,
+      "line": "06a"
+    },
+    {
+      "text": "layout",
+      "start": 6.49,
+      "end": 6.81,
+      "line": "06a"
+    },
+    {
+      "text": "as",
+      "start": 6.81,
+      "end": 7.09,
+      "line": "06a"
+    },
+    {
+      "text": "a",
+      "start": 7.09,
+      "end": 7.21,
+      "line": "06a"
+    },
+    {
+      "text": "room",
+      "start": 7.21,
+      "end": 7.39,
+      "line": "06a"
+    },
+    {
+      "text": "you",
+      "start": 7.39,
+      "end": 7.55,
+      "line": "06a"
+    },
+    {
+      "text": "forgot.",
+      "start": 7.55,
+      "end": 8.0,
+      "line": "06a"
+    },
+    {
+      "text": "Familiar,",
+      "start": 8.27,
+      "end": 8.85,
+      "line": "06b"
+    },
+    {
+      "text": "plus",
+      "start": 9.01,
+      "end": 9.25,
+      "line": "06b"
+    },
+    {
+      "text": "no",
+      "start": 9.25,
+      "end": 9.45,
+      "line": "06b"
+    },
+    {
+      "text": "memory,",
+      "start": 9.45,
+      "end": 9.87,
+      "line": "06b"
+    },
+    {
+      "text": "equals",
+      "start": 10.08,
+      "end": 10.61,
+      "line": "06b"
+    },
+    {
+      "text": "déjà",
+      "start": 10.9,
+      "end": 11.3,
+      "line": "06b"
+    },
+    {
+      "text": "vu.",
+      "start": 11.3,
+      "end": 11.73,
+      "line": "06b"
+    },
+    {
+      "text": "So",
+      "start": 11.91,
+      "end": 12.27,
+      "line": "07"
+    },
+    {
+      "text": "next",
+      "start": 12.27,
+      "end": 12.59,
+      "line": "07"
+    },
+    {
+      "text": "time",
+      "start": 12.59,
+      "end": 12.89,
+      "line": "07"
+    },
+    {
+      "text": "you",
+      "start": 12.89,
+      "end": 13.11,
+      "line": "07"
+    },
+    {
+      "text": "walk",
+      "start": 13.11,
+      "end": 13.31,
+      "line": "07"
+    },
+    {
+      "text": "in",
+      "start": 13.31,
+      "end": 13.55,
+      "line": "07"
+    },
+    {
+      "text": "and",
+      "start": 13.55,
+      "end": 13.69,
+      "line": "07"
+    },
+    {
+      "text": "think…",
+      "start": 13.69,
+      "end": 14.22,
+      "line": "07"
+    }
+  ]
+}

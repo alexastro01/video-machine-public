@@ -1,0 +1,92 @@
+{
+  "sampleRate": 48000,
+  "music": false,
+  "echo": {
+    "word": "anymore",
+    "isolatedSource": "quiet.mp3",
+    "placements": {
+      "times": [
+        2.62,
+        3.26
+      ],
+      "levelsDb": [
+        -5.5,
+        -9.0
+      ]
+    },
+    "reflectionsSecondsAndGains": [
+      [
+        0,
+        1
+      ],
+      [
+        0.029,
+        0.24
+      ],
+      [
+        0.057,
+        0.14
+      ],
+      [
+        0.089,
+        0.09
+      ],
+      [
+        0.122,
+        0.055
+      ]
+    ]
+  },
+  "sources": {
+    "cheer": "FASTEDITOR / 230 mixed sound effcts / Kids Cheering - Gaming Sound Effect (HD) (320 kbps).mp3",
+    "clap": "FASTEDITOR / 450 cinematic sound effects / mix/clap-10-36723.mp3",
+    "lamp": "FASTEDITOR / 450 cinematic sound effects / mix/lamp-click_on_off-104823.mp3"
+  },
+  "cues": [
+    {
+      "sound": "single ceiling lamp and room air",
+      "at": 0,
+      "seconds": 5.0,
+      "relativeRmsDb": -12
+    },
+    {
+      "sound": "lamp relay",
+      "at": 0.09,
+      "seconds": 0.135,
+      "relativeRmsDb": -11
+    },
+    {
+      "sound": "parents cheering",
+      "at": 5.0,
+      "seconds": 2.28,
+      "relativeRmsDb": -11.5
+    },
+    {
+      "sound": "parents clap",
+      "at": 6.0833,
+      "seconds": 0.13,
+      "relativeRmsDb": -11
+    },
+    {
+      "sound": "parents clap",
+      "at": 6.4833,
+      "seconds": 0.13,
+      "relativeRmsDb": -11
+    },
+    {
+      "sound": "parents clap",
+      "at": 7.4,
+      "seconds": 0.13,
+      "relativeRmsDb": -11
+    },
+    {
+      "sound": "parents clap",
+      "at": 7.9,
+      "seconds": 0.13,
+      "relativeRmsDb": -11
+    }
+  ],
+  "masterLufs": -14.0,
+  "aacTruePeakDbtp": -1.4,
+  "timing": "Word alignment on conformed 48 kHz mono voice stem including the two echoes."
+}

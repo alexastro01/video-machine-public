@@ -1,0 +1,73 @@
+{
+  "source": "public/episodes/make-no-mistakes-story/voices/stream-take1.wav",
+  "sha256": "5f38be6873f93dce75d7ebf5680c0748b436ebbeb3b5a2ebcec2688521dd9fc3",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "EACH PIECE SHIPS AS IS READY THAT WHY ALEX WATCHES IT TYPE OUT",
+  "words": [
+    {
+      "text": "Each",
+      "start": 1.8425,
+      "end": 1.9625
+    },
+    {
+      "text": "piece",
+      "start": 2.0425,
+      "end": 2.2825
+    },
+    {
+      "text": "ships",
+      "start": 2.4425,
+      "end": 2.7225
+    },
+    {
+      "text": "as",
+      "start": 2.9625,
+      "end": 3.0225
+    },
+    {
+      "text": "it's",
+      "start": 3.1225,
+      "end": 3.2025
+    },
+    {
+      "text": "ready.",
+      "start": 3.2225,
+      "end": 3.4425
+    },
+    {
+      "text": "That's",
+      "start": 4.0225,
+      "end": 4.1825
+    },
+    {
+      "text": "why",
+      "start": 4.2225,
+      "end": 4.3225
+    },
+    {
+      "text": "Alex",
+      "start": 4.5625,
+      "end": 4.7825
+    },
+    {
+      "text": "watches",
+      "start": 4.9425,
+      "end": 5.2625
+    },
+    {
+      "text": "it",
+      "start": 5.3425,
+      "end": 5.4025
+    },
+    {
+      "text": "type",
+      "start": 5.4625,
+      "end": 5.6625
+    },
+    {
+      "text": "out.",
+      "start": 5.7825,
+      "end": 5.9025
+    }
+  ]
+}

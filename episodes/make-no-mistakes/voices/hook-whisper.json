@@ -1,0 +1,131 @@
+{
+  "text": " How does OpenAI handle over 2.5 billion messages a day when a bajillion of them say make no mistakes? weeks.",
+  "words": [
+    {
+      "word": " How",
+      "start": 1.6599999999999993,
+      "end": 2.46,
+      "probability": 0.8520179390907288
+    },
+    {
+      "word": " does",
+      "start": 2.46,
+      "end": 2.68,
+      "probability": 0.9931104183197021
+    },
+    {
+      "word": " OpenAI",
+      "start": 2.68,
+      "end": 3.12,
+      "probability": 0.8101021647453308
+    },
+    {
+      "word": " handle",
+      "start": 3.12,
+      "end": 3.58,
+      "probability": 0.992426872253418
+    },
+    {
+      "word": " over",
+      "start": 3.58,
+      "end": 4.0,
+      "probability": 0.985126793384552
+    },
+    {
+      "word": " 2",
+      "start": 4.0,
+      "end": 4.32,
+      "probability": 0.9720715284347534
+    },
+    {
+      "word": ".5",
+      "start": 4.32,
+      "end": 4.94,
+      "probability": 0.992440938949585
+    },
+    {
+      "word": " billion",
+      "start": 4.94,
+      "end": 5.34,
+      "probability": 0.8654499053955078
+    },
+    {
+      "word": " messages",
+      "start": 5.34,
+      "end": 5.88,
+      "probability": 0.9894313812255859
+    },
+    {
+      "word": " a",
+      "start": 5.88,
+      "end": 6.1,
+      "probability": 0.9946486353874207
+    },
+    {
+      "word": " day",
+      "start": 6.1,
+      "end": 6.3,
+      "probability": 0.999466598033905
+    },
+    {
+      "word": " when",
+      "start": 6.3,
+      "end": 6.72,
+      "probability": 0.6392931938171387
+    },
+    {
+      "word": " a",
+      "start": 6.72,
+      "end": 7.28,
+      "probability": 0.9289107918739319
+    },
+    {
+      "word": " bajillion",
+      "start": 7.28,
+      "end": 7.7,
+      "probability": 0.9751129945119222
+    },
+    {
+      "word": " of",
+      "start": 7.7,
+      "end": 7.94,
+      "probability": 0.9920006990432739
+    },
+    {
+      "word": " them",
+      "start": 7.94,
+      "end": 8.16,
+      "probability": 0.9985931515693665
+    },
+    {
+      "word": " say",
+      "start": 8.16,
+      "end": 8.56,
+      "probability": 0.6788581609725952
+    },
+    {
+      "word": " make",
+      "start": 8.56,
+      "end": 8.86,
+      "probability": 0.33917567133903503
+    },
+    {
+      "word": " no",
+      "start": 8.86,
+      "end": 9.04,
+      "probability": 0.9969274401664734
+    },
+    {
+      "word": " mistakes?",
+      "start": 9.04,
+      "end": 9.34,
+      "probability": 0.9814139008522034
+    },
+    {
+      "word": " weeks.",
+      "start": 9.34,
+      "end": 9.58,
+      "probability": 0.03974749520421028
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "provider": "OpenAI API",
+  "endpoint": "/v1/audio/speech",
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "marin",
+  "input": "No.",
+  "instructions": "Dry witch, flat deadpan, instant. One clipped word.",
+  "response_format": "wav",
+  "speed": 1,
+  "createdAt": "2026-11-11T11:12:26.314Z",
+  "requestId": "req_5786d8b954854e4d84447ae9e818298e",
+  "sourceFile": "public/episodes/deja-vu/lines/05-witch-take-1.wav",
+  "automaticRetries": 0,
+  "disclosure": "Narration generated with OpenAI's marin AI voice.",
+  "documentation": "https://developers.openai.com/api/docs/guides/text-to-speech"
+}

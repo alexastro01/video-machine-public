@@ -1,0 +1,23 @@
+{
+  "source": "public/episodes/rip/build-failed/voices/wait.wav",
+  "sha256": "6d1026a99f2a39bf4b63a66e10ab836229e64a2eda318b84c5a0bfd31d57a699",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "TFOR",
+  "words": [
+    {
+      "text": "Wait",
+      "start": 2.1425,
+      "end": 2.3025
+    },
+    {
+      "text": "for",
+      "start": 2.3625,
+      "end": 2.4825
+    },
+    {
+      "text": "it.",
+      "start": 2.5225,
+      "end": 2.6025
+    }
+  ]
+}

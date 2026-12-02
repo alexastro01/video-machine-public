@@ -1,0 +1,303 @@
+{
+  "lines": [
+    {
+      "id": "aunt",
+      "role": "aunt",
+      "text": "So… what do you do now?",
+      "scene": "dinner",
+      "pose": "aunt-chat",
+      "gap": 0.0,
+      "pages": [
+        2,
+        4
+      ],
+      "keep": [
+        [
+          0.17,
+          0.86
+        ],
+        [
+          1.14,
+          2.22
+        ]
+      ]
+    },
+    {
+      "id": "between",
+      "role": "alex",
+      "text": "…I'm between jobs.",
+      "scene": "dinner",
+      "pose": "quiet",
+      "gap": 0.215,
+      "pages": [
+        3
+      ],
+      "keep": [
+        [
+          0.85,
+          1.2
+        ],
+        [
+          1.3,
+          2.34
+        ]
+      ]
+    },
+    {
+      "id": "robots",
+      "role": "alex",
+      "text": "Did AI take the beginner jobs?",
+      "scene": "board",
+      "pose": "ceiling",
+      "gap": 0.14,
+      "pages": [
+        3,
+        3
+      ],
+      "keep": [
+        [
+          0.036,
+          1.94
+        ]
+      ]
+    },
+    {
+      "id": "allegedly",
+      "role": "opus",
+      "text": "…Allegedly.",
+      "scene": "board",
+      "pose": "opus-secret",
+      "gap": 0.19,
+      "pages": [
+        1
+      ],
+      "keep": [
+        [
+          0.11,
+          1.155
+        ]
+      ]
+    },
+    {
+      "id": "left",
+      "role": "alex",
+      "text": "Even my study group left.",
+      "scene": "study",
+      "pose": "quiet",
+      "gap": 0.195,
+      "pages": [
+        3,
+        2
+      ],
+      "keep": [
+        [
+          0.1,
+          1.64
+        ]
+      ]
+    },
+    {
+      "id": "nurse",
+      "role": "opus",
+      "text": "One of them's a nurse now. She's thriving.",
+      "scene": "study",
+      "pose": "opus-dry",
+      "gap": 0.045,
+      "pages": [
+        3,
+        3,
+        2
+      ],
+      "keep": [
+        [
+          0.19,
+          1.53
+        ],
+        [
+          1.77,
+          3.12
+        ]
+      ]
+    },
+    {
+      "id": "rehook",
+      "role": "opus",
+      "text": "But here's what nobody's telling you.",
+      "scene": "rehook",
+      "pose": "opus-secret",
+      "gap": 0.05,
+      "pages": [
+        3,
+        3
+      ],
+      "keep": [
+        [
+          0.025,
+          2.055
+        ]
+      ]
+    },
+    {
+      "id": "graduates",
+      "role": "opus",
+      "text": "Fewer students now… means fewer graduates later.",
+      "scene": "portal",
+      "pose": "opus-secret",
+      "gap": 0.05,
+      "pages": [
+        3,
+        2,
+        2
+      ],
+      "keep": [
+        [
+          0.095,
+          1.295
+        ],
+        [
+          1.58,
+          3.4
+        ]
+      ]
+    },
+    {
+      "id": "rare",
+      "role": "alex",
+      "text": "So soon… I'm rare?",
+      "scene": "portal",
+      "pose": "flashback",
+      "gap": 0.05,
+      "pages": [
+        2,
+        2
+      ],
+      "keep": [
+        [
+          0.12,
+          0.836
+        ],
+        [
+          1.19,
+          2.04
+        ]
+      ]
+    },
+    {
+      "id": "printer",
+      "role": "opus",
+      "text": "Rare. Like a printer that works.",
+      "scene": "portal",
+      "pose": "opus-dry",
+      "gap": 0.035,
+      "pages": [
+        1,
+        3,
+        2
+      ],
+      "keep": [
+        [
+          0.147,
+          0.82
+        ],
+        [
+          2.12,
+          3.49
+        ]
+      ]
+    },
+    {
+      "id": "trophy",
+      "role": "alex",
+      "text": "I'm top of my class!",
+      "scene": "payoff",
+      "pose": "flashback",
+      "gap": 0.055,
+      "pages": [
+        3,
+        2
+      ],
+      "keep": [
+        [
+          0.165,
+          1.57
+        ]
+      ]
+    },
+    {
+      "id": "class",
+      "role": "opus",
+      "text": "…You're the class.",
+      "scene": "payoff",
+      "pose": "opus-dry",
+      "gap": 0.28,
+      "pages": [
+        3
+      ],
+      "keep": [
+        [
+          0.145,
+          1.28
+        ]
+      ]
+    }
+  ],
+  "labels": {
+    "quest": "JUNIOR QUEST",
+    "future": "A FEW YEARS LATER",
+    "offer": "OFFER",
+    "counter": "STUDENTS: 1"
+  },
+  "scenes": [
+    {
+      "id": "empty",
+      "label": "Alex hears his echo",
+      "action": "hear-echo",
+      "set": "lecture-theatre"
+    },
+    {
+      "id": "flashback",
+      "label": "The same hall in 2019",
+      "action": "cheer-in-class",
+      "set": "lecture-theatre-2019"
+    },
+    {
+      "id": "dinner",
+      "label": "The family turns",
+      "action": "turn-at-dinner",
+      "set": "family-dining-room"
+    },
+    {
+      "id": "board",
+      "label": "The last junior quest",
+      "action": "snatch-scrolls",
+      "set": "campus-quest-board"
+    },
+    {
+      "id": "study",
+      "label": "The disappearing study group",
+      "action": "leave-study-group",
+      "set": "campus-study-room"
+    },
+    {
+      "id": "rehook",
+      "label": "Opus leans in",
+      "action": "lean-in",
+      "set": "campus-study-room"
+    },
+    {
+      "id": "portal",
+      "label": "Future offers",
+      "action": "rush-with-offers",
+      "set": "future-courtyard"
+    },
+    {
+      "id": "payoff",
+      "label": "A class of one",
+      "action": "catch-trophy",
+      "set": "lecture-theatre"
+    }
+  ],
+  "seconds": 32,
+  "dinnerStartFrame": 459,
+  "loopHoldFrames": 8
+}

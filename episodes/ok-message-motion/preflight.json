@@ -1,0 +1,13 @@
+{
+  "sourceTranscript": "transcript-narrator.json",
+  "correctedMixTranscript": "transcript-corrected-mix.json",
+  "sourceWaveformCuts": "alignment-adjustments.json",
+  "wordsMatch": 75,
+  "missingWords": [],
+  "newDuration": 36.766666666666666,
+  "transitionFrames": {
+    "studyStartStd": 28.6,
+    "senderStartStd": 43.41,
+    "payoffStartStd": 23.43
+  }
+}

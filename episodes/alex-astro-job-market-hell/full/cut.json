@@ -1,0 +1,387 @@
+{
+  "frames": 2520,
+  "takes": [
+    {
+      "id": "castle",
+      "role": "opus",
+      "at": 385,
+      "frames": 331,
+      "keep": [
+        [
+          0.095,
+          2.48
+        ],
+        [
+          2.85,
+          6.62
+        ]
+      ],
+      "pages": [
+        3,
+        3,
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "tavern",
+      "role": "opus",
+      "at": 726,
+      "frames": 169,
+      "keep": [
+        [
+          0.035,
+          1.69
+        ],
+        [
+          1.91,
+          3.18
+        ]
+      ],
+      "pages": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "dungeon",
+      "role": "alex",
+      "at": 1135,
+      "frames": 155,
+      "keep": [
+        [
+          0.12,
+          1.57
+        ],
+        [
+          1.74,
+          2.845
+        ]
+      ],
+      "pages": [
+        4,
+        3
+      ]
+    },
+    {
+      "id": "ghost",
+      "role": "opus",
+      "at": 1349,
+      "frames": 221,
+      "keep": [
+        [
+          0.025,
+          2.1
+        ],
+        [
+          2.52,
+          4.51
+        ]
+      ],
+      "pages": [
+        3,
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "tower",
+      "role": "opus",
+      "at": 1658,
+      "frames": 199,
+      "keep": [
+        [
+          0.012,
+          1.52
+        ],
+        [
+          1.84,
+          3.74
+        ]
+      ],
+      "pages": [
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "forge",
+      "role": "opus",
+      "at": 1880,
+      "frames": 285,
+      "keep": [
+        [
+          0.105,
+          1.7
+        ],
+        [
+          2.06,
+          3.26
+        ],
+        [
+          3.55,
+          5.999
+        ]
+      ],
+      "pages": [
+        4,
+        2,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "sword",
+      "role": "alex",
+      "at": 2173,
+      "frames": 224,
+      "keep": [
+        [
+          1.248,
+          6.135
+        ]
+      ],
+      "pages": [
+        4,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "letter",
+      "role": "opus",
+      "at": 2422,
+      "frames": 98,
+      "keep": [
+        [
+          0.13,
+          1.927
+        ]
+      ],
+      "pages": [
+        3,
+        2,
+        2
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "gate",
+      "action": "letter-rain",
+      "set": "junior-town-gate",
+      "anchor": "Why is",
+      "label": "Junior Town gate",
+      "start": 0
+    },
+    {
+      "id": "castle",
+      "action": "close-drawbridge",
+      "set": "senior-castle",
+      "anchor": "Software job postings",
+      "label": "Seniors Only castle",
+      "start": 384,
+      "reframes": [
+        0,
+        90,
+        180,
+        263
+      ],
+      "sign": "SENIORS ONLY",
+      "card": {
+        "lines": [
+          "71% of the software",
+          "postings rebound = senior roles"
+        ],
+        "source": "Indeed Hiring Lab, Jul 2026",
+        "fromWord": [
+          "castle",
+          7
+        ]
+      },
+      "events": {
+        "lower": 0,
+        "slam": [
+          "castle",
+          6
+        ]
+      }
+    },
+    {
+      "id": "tavern",
+      "action": "unroll-quest",
+      "set": "quest-tavern",
+      "anchor": "Entry level",
+      "label": "Tavern quest board",
+      "start": 720,
+      "reframes": [
+        0,
+        67,
+        141
+      ],
+      "sign": "JUNIOR QUEST",
+      "labels": [
+        "3+ years",
+        "shipped product",
+        "coding agents",
+        "open source…"
+      ],
+      "card": {
+        "lines": [
+          "Recent CS grads: 7.0% unemployed.",
+          "All recent grads: 4.2%"
+        ],
+        "source": "NY Fed, 2024 data",
+        "from": 60
+      },
+      "events": {
+        "tug": 3,
+        "roll": 12,
+        "door": 65,
+        "tail": 175
+      }
+    },
+    {
+      "id": "dungeon",
+      "action": "light-boss-doors",
+      "set": "interview-dungeon",
+      "anchor": "Three days",
+      "label": "Interview dungeon",
+      "start": 942,
+      "reframes": [
+        0,
+        85,
+        174,
+        262
+      ],
+      "labels": [
+        "Coding test",
+        "Take-home",
+        "System design",
+        "3-day work trial"
+      ],
+      "events": {
+        "door1": 7,
+        "door2": 67,
+        "door3": 126,
+        "door4": 185
+      }
+    },
+    {
+      "id": "ghost",
+      "action": "float-postings",
+      "set": "quiet-ghost-town",
+      "anchor": "And one in five",
+      "label": "Ghost town",
+      "start": 1296,
+      "reframes": [
+        0,
+        92,
+        183,
+        267
+      ],
+      "card": {
+        "lines": [
+          "~1 in 5 postings showed",
+          "no hiring activity"
+        ],
+        "source": "Greenhouse clients via WSJ, Q2 2026",
+        "fromWord": [
+          "ghost",
+          5
+        ]
+      },
+      "events": {
+        "first": 5,
+        "second": 81,
+        "third": 183,
+        "depart": 267
+      }
+    },
+    {
+      "id": "tower",
+      "action": "swarm-pigeon",
+      "set": "messenger-tower",
+      "anchor": "Your cold DM",
+      "label": "Messenger tower",
+      "start": 1642,
+      "reframes": [
+        0,
+        72,
+        155
+      ],
+      "sign": "10,000 AI DMs",
+      "card": {
+        "lines": [
+          "95 applications per job",
+          "(28 in 2021)"
+        ],
+        "source": "Greenhouse, 2025",
+        "from": 91
+      },
+      "events": {
+        "release": 7,
+        "swarm": [
+          "tower",
+          3
+        ]
+      }
+    },
+    {
+      "id": "forge",
+      "action": "forge-skills",
+      "set": "skills-forge",
+      "anchor": "So what still works",
+      "label": "The forge",
+      "start": 1878,
+      "reframes": [
+        0,
+        88,
+        183,
+        253
+      ],
+      "labels": [
+        "FUNDAMENTALS",
+        "AI"
+      ],
+      "events": {
+        "copper": [
+          "forge",
+          4
+        ],
+        "azure": [
+          "forge",
+          6
+        ],
+        "clang": [
+          "forge",
+          10
+        ]
+      }
+    },
+    {
+      "id": "payoff",
+      "action": "offer-letter",
+      "set": "skills-forge",
+      "anchor": "So I have to beat",
+      "label": "Cover letter",
+      "start": 2172,
+      "reframes": [
+        0,
+        94,
+        181,
+        250
+      ],
+      "events": {
+        "offer": 250,
+        "raise": [
+          "sword",
+          7
+        ]
+      }
+    }
+  ]
+}

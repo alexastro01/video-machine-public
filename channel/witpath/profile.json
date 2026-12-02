@@ -1,0 +1,7 @@
+{
+  "name": "Witpath",
+  "primaryAspectRatio": "9:16",
+  "fps": 30,
+  "renderer": "remotion",
+  "styleGuide": "channel/witpath/style.md"
+}

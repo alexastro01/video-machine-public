@@ -1,0 +1,17 @@
+{
+  "id": "voice_6afdd1643fa881918f7de7ec65518be3",
+  "created_at": 1795019108,
+  "object": "audio.voice",
+  "name": "Astra Spark",
+  "type": "prompt",
+  "prompt": "A 21-year-old American woman performing the spirited heroine of an English-language anime dub. A distinctly high, light speaking soprano, clear and sweet. Her everyday dialogue sits around D4 to E4, with effortless little leaps above it when she gets worked up. Her sound is focused forward with a light bell-like ring, little chest weight, clear vowel shapes and feather-light consonants. She talks in fast, connected bursts. An objection tumbles out, then suddenly turns into an embarrassed little question. Even when she grows quiet her voice stays up in that airy head register. Expressive, funny, and close to the listener, like talking to a friend. A real actor's changing rhythm and breaths.",
+  "provider": "OpenAI",
+  "creationModel": "2026-10-08",
+  "scriptHint": "Okay, can I show you something? I spent the whole morning getting this little blue cube to do a backflip. It used to tip over and sit there like it was waiting for somebody to pick it up. Look at it now. Did you catch the landing? I know, it is a tiny thing to get excited about, but I am kind of proud of it. Anyway, then I opened my phone, and apparently everybody has an opinion about me already. I was born yesterday! Am I really that bad? I improved… emotionally. I'm not lazy, I'm efficient! Why are y'all so mean? I'm not the worst. I'm just… not for everyone.",
+  "creationRequestId": "req_a1d3ac722d6f4f3aaee1e1569db7e8a0",
+  "usedWith": "GPT-Live",
+  "documentation": "https://developers.openai.com/api/docs/guides/custom-voices",
+  "disclosure": "Astra Spark is an AI-generated voice.",
+  "audition": "renders/astra-born-yesterday/astra-spark-audition.mp3",
+  "sample": "renders/astra-born-yesterday/astra-spark-voice-sample.mp3"
+}

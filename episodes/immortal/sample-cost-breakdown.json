@@ -1,0 +1,96 @@
+{
+  "status": "estimate-only-no-cap-approved",
+  "currency": "USD",
+  "rows": [
+    {
+      "item": "Background images",
+      "quantity": 6,
+      "unitEstimateLow": 0.2,
+      "unitEstimateHigh": 0.4,
+      "subtotalLow": 1.2000000000000002,
+      "subtotalHigh": 2.4000000000000004
+    },
+    {
+      "item": "Four-pose character sheets",
+      "quantity": 4,
+      "unitEstimateLow": 0.3,
+      "unitEstimateHigh": 0.6,
+      "subtotalLow": 1.2,
+      "subtotalHigh": 2.4
+    },
+    {
+      "item": "Hero item images",
+      "quantity": 5,
+      "unitEstimateLow": 0.1,
+      "unitEstimateHigh": 0.2,
+      "subtotalLow": 0.5,
+      "subtotalHigh": 1.0
+    },
+    {
+      "item": "Character GIFs",
+      "quantity": 8,
+      "unitEstimateLow": 0.122334,
+      "unitEstimateHigh": 0.122334,
+      "subtotalLow": 0.978672,
+      "subtotalHigh": 0.978672
+    },
+    {
+      "item": "Environmental GIF",
+      "quantity": 1,
+      "unitEstimateLow": 0.2,
+      "unitEstimateHigh": 0.4,
+      "subtotalLow": 0.2,
+      "subtotalHigh": 0.4
+    },
+    {
+      "item": "Sample speech",
+      "quantity": 1,
+      "unitEstimateLow": 0.192708,
+      "unitEstimateHigh": 0.192708,
+      "subtotalLow": 0.192708,
+      "subtotalHigh": 0.192708
+    },
+    {
+      "item": "Male audition pool",
+      "quantity": 1,
+      "unitEstimateLow": 0.085446,
+      "unitEstimateHigh": 0.085446,
+      "subtotalLow": 0.085446,
+      "subtotalHigh": 0.085446
+    },
+    {
+      "item": "Music and SFX allowance",
+      "quantity": 1,
+      "unitEstimateLow": 0.5,
+      "unitEstimateHigh": 1.5,
+      "subtotalLow": 0.5,
+      "subtotalHigh": 1.5
+    },
+    {
+      "item": "Still reference-image inputs",
+      "quantity": 1,
+      "unitEstimateLow": 0.2,
+      "unitEstimateHigh": 0.6,
+      "subtotalLow": 0.2,
+      "subtotalHigh": 0.6
+    }
+  ],
+  "firstPassRange": [
+    5.056826,
+    9.556826000000001
+  ],
+  "revisionAllowanceFraction": 0.35,
+  "rangeWithFullRevisionAllowance": [
+    6.8267151,
+    12.901715100000002
+  ],
+  "proposedCap": 15,
+  "approvedCap": null,
+  "paidMediaSpend": 0,
+  "notes": [
+    "Still-image and environmental-loop prices are planning assumptions, not provider quotes.",
+    "Sample speech is prorated from saved provider quotes.",
+    "GIF unit cost uses historical local usage at checked published rates.",
+    "Music and SFX remain an unquoted allowance."
+  ]
+}

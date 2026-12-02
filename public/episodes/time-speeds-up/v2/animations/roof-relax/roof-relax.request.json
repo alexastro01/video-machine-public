@@ -1,0 +1,19 @@
+{
+  "nativeAnimation": true,
+  "endpoint": "/v1/images/edits",
+  "request": {
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Animate the attached reference as ONE finite action with beginning and end, in exactly 12 coherent animation frames. Keep this exact illustrated/pixel-textured style, character identity, body proportions, clothing and geometry. Keep the camera and background registered and absolutely still. No text, labels, captions, camera zoom, cuts, flashes, morphing, duplicated body parts or scene changes. Preserve clean outlines. Miko remains safely seated on the same rooftop ledge with both hands resting on the stone and feet hanging as in the reference. He slowly looks a little toward the warm rising sun to the LEFT, relaxes his eyebrows and shoulders, then holds a very small contented smile. His red scarf shifts slightly in a light breeze with coherent cloth, not a separate waving ribbon. Keep exactly two hands and two feet. No child or second character enters. End looking peacefully toward the sunrise.\n",
+    "output_format": "gif",
+    "frame_count": 12,
+    "frame_duration_ms": 200,
+    "size": "512x912",
+    "quality": "medium",
+    "n": 1,
+    "background": "opaque"
+  },
+  "reference": "public/episodes/time-speeds-up/art/roof.png",
+  "referenceSHA256": "dc6c77674ec7930c81a2550807763f7aa72c2fd4b6a419df82cf479bfeef862f",
+  "startedAt": "2026-11-12T16:30:06.855Z",
+  "automaticRetries": 0
+}

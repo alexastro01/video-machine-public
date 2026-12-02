@@ -1,0 +1,20 @@
+{
+  "provider": "OpenAI",
+  "roles": {
+    "astra": "voice_6afdd1643fa881918f7de7ec65518be3",
+    "alex": "cedar"
+  },
+  "directions": {
+    "news": "Astra is telling a friend the headline she saw about herself. Say the whole thing in a flowing, brisk five-second read, around 220 words per minute. Keep the model name together as G P T six point two Astra. Give just a tiny pause after released. Let the Twitter attribution roll off her tongue, more amused than formal.",
+    "yesterday": "She blurts the first sentence to a friend in astonishment, leaning into yesterday. The next question is quieter and genuinely vulnerable. About three seconds.",
+    "growth": "This is Astra's punchline. She tells a friend she improved, then proudly emphasizes the entire word emotionally out loud with a bright, assured little grin. It should ring out louder than improved. Clearly voice every syllable of emotionally at normal speaking volume, including the final ly. One quick pause after improved. It takes about two seconds.",
+    "efficient": "Indignant anime-comedy beat. Toss out the defense in a quick high, bright voice, lift playfully on efficient, then let your guard slip on the question. Keep that last question light and high, with genuine hurt behind it. The word mean has a little upward flick. About three seconds, conversational intensity.",
+    "hurt": "The comment actually stings. Say the admission under your breath, as one intimate thought, with just a small emphasis on really. Keep the consonants clear. About two seconds.",
+    "question": "Warm low-key young adult male developer. He is trying to cheer up a friend, curious rather than patronizing. A very short pause after 'Hey, Astra', then find a smile on the practical question. Natural forward pace, about 2.7 seconds. Pronounce Astra AS-truh.",
+    "everyone": "She has just seen one kind comment. A small, relieved smile on the first sentence. Hesitate briefly after just, then say the last three words softly in a single breath as her eyes shift to the side. About three seconds."
+  },
+  "models": {
+    "astra": "gpt-live-1",
+    "alex": "gpt-4o-mini-tts-2025-12-15"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "immortal",
+  "title": "What If You Were Immortal?",
+  "confirmedOn": "2026-11-11",
+  "confirmationSource": "Robert's answers to the 22 preproduction questions in this chat",
+  "format": {
+    "aspectRatio": "16:9",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "targetDurationSeconds": [
+      360,
+      480
+    ],
+    "playbackSpeed": 1
+  },
+  "story": {
+    "adaptation": "Preserve the supplied plot and ending. Expand dialogue, improve jokes and correct historical or continuity problems.",
+    "structure": "A continuous third-person narrator connects character dialogue and time jumps.",
+    "tone": "Funny adventure with sincere grief and loneliness.",
+    "audience": "Teens and adults. Death and illness remain non-graphic.",
+    "protagonist": {
+      "castId": "miko",
+      "storyName": "Norbert",
+      "physicalAge": 22,
+      "identity": "Existing face, hair and red scarf",
+      "wardrobe": "Period-appropriate outfits"
+    },
+    "immortality": {
+      "ageless": true,
+      "healsInjuries": true,
+      "resistsDisease": true,
+      "feelsPain": true,
+      "effectOfSayingYes": "Intentionally unstated"
+    },
+    "rock": "Appears in every era. A few tiny, easily missed reactions precede the unmistakable final blink.",
+    "newPrincipalCast": [
+      "Marcus, young and old",
+      "Anna"
+    ],
+    "minorCast": "Reuse suitable character designs and voices without confusing simultaneous speakers."
+  },
+  "visuals": {
+    "reference": "references/thumbnail-user.png",
+    "direction": "Combine the thumbnail's detailed pixel art, gold/cool-blue lighting and depth with the current channel's character acting, crisp outlines and purposeful 3D camera work.",
+    "generation": "OpenAI API is permitted for characters, props, environments, finite character GIFs and useful environmental GIF loops, after the spending cap is set.",
+    "blender": "Use selectively for spatially important props, contact actions and camera moves.",
+    "sources": "Mostly original animation; occasional useful archival documents or images with provenance."
+  },
+  "edit": {
+    "rhythm": "Fast cuts for comedy and action, longer holds for grief, tension and meaningful reactions.",
+    "captions": {
+      "wordsPerChunk": [
+        3,
+        6
+      ],
+      "placement": "Lower third, kept clear of faces, hands and story props",
+      "style": "Readable white text with a dark outline; no box or duplicate heading",
+      "timing": "Exact selected recordings"
+    },
+    "text": "Only dates, quantities and in-world writing needed to follow the story. No chapter cards or decorative end card.",
+    "soundtrack": "One recurring musical theme with era-specific arrangements and deliberate breathing room."
+  },
+  "voices": {
+    "norbert": "Audition two expressive male voices using both comic and emotional passages.",
+    "witch": "Keep the approved witch design and Jessica voice.",
+    "narrator": "Use the existing channel narrator as the planning default; no narrator change was requested."
+  },
+  "production": {
+    "firstCheckpoint": "A finished 60\u201390 second sample showing the airport and a historical scene, after script and visual-plan agreement.",
+    "budget": "Estimate after the outline, then Robert sets a cap before paid generation.",
+    "deadline": null,
+    "priority": "Quality over a fixed publication date",
+    "paidGenerationAuthorized": true,
+    "spendingCapUsd": 45,
+    "scriptApproved": true,
+    "visualPlanApproved": true,
+    "sampleApproved": false,
+    "finishedFilmApproved": false,
+    "authorizationScope": "Full film, including sample, revisions, auditions and discarded attempts",
+    "fullProductionAuthorizedOn": "2026-11-11",
+    "approvalSource": "Robert selected US$45 total, following the existing full-film estimate"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "rigDirectory": "episodes/alex-astro-ai-slop-three-fixes/media/alex/",
+  "voiceEdits": [
+    {"sourceIn": 0.08, "sourceOut": 1.62, "start": 4, "words": [0, 4]},
+    {"sourceIn": 1.82, "sourceOut": 3.31, "start": 97, "words": [4, 9]},
+    {"sourceIn": 3.8, "sourceOut": 4.498, "start": 191, "words": [9, 10]},
+    {"sourceIn": 4.8, "sourceOut": 5.488, "start": 261, "words": [10, 11]},
+    {"sourceIn": 5.893, "sourceOut": 6.592, "start": 343, "words": [11, 12]}
+  ],
+  "captionSizes": [4, 5, 1, 1, 1],
+  "accentWords": [2, 7, 9, 10, 11],
+  "blinks": [93, 286, 383],
+  "cards": [
+    {"title": "Allow Opus to edit 1 file?", "start": 0, "clicks": [{"frame": 1, "peak": 0.23}]},
+    {"title": "Edit 14 files?", "start": 180, "clicks": [{"word": 9, "peak": 0.15}]},
+    {"title": "Edit 212 files?", "start": 250, "clicks": [{"word": 10, "peak": 0.15}, {"word": 10, "offset": 8, "peak": 0.13}]},
+    {"title": "Run npm install?", "start": 332, "clicks": [{"word": 11, "peak": 0.16}]}
+  ],
+  "sound": {"libraryFile": "Clicks/Click_07.wav", "sourceIn": 0, "sourceOut": 0.061354, "sourceAccent": 0.005021}
+}

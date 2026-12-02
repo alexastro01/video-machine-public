@@ -1,0 +1,178 @@
+{
+  "rich-before": {
+    "file": "episodes/billionaire-body-swap/art/rich-before.png",
+    "width": 547,
+    "height": 920,
+    "pivotX": 342.5,
+    "footY": 915,
+    "worldHeight": 2.55,
+    "sourceCrop": [
+      213,
+      36,
+      760,
+      956
+    ]
+  },
+  "rich-wow": {
+    "file": "episodes/billionaire-body-swap/art/rich-wow.png",
+    "width": 469,
+    "height": 921,
+    "pivotX": 202.0,
+    "footY": 916,
+    "worldHeight": 2.55,
+    "sourceCrop": [
+      247,
+      42,
+      716,
+      963
+    ]
+  },
+  "rich-talk": {
+    "file": "episodes/billionaire-body-swap/art/rich-talk.png",
+    "width": 598,
+    "height": 908,
+    "pivotX": 230.0,
+    "footY": 903,
+    "worldHeight": 2.55,
+    "sourceCrop": [
+      283,
+      29,
+      881,
+      937
+    ]
+  },
+  "rich-reach": {
+    "file": "episodes/billionaire-body-swap/art/rich-reach.png",
+    "width": 614,
+    "height": 903,
+    "pivotX": 195.0,
+    "footY": 898,
+    "worldHeight": 2.55,
+    "sourceCrop": [
+      209,
+      34,
+      823,
+      937
+    ]
+  },
+  "miko-bare": {
+    "file": "episodes/billionaire-body-swap/art/miko-bare.png",
+    "width": 553,
+    "height": 909,
+    "pivotX": 217.5,
+    "footY": 904,
+    "worldHeight": 2.48,
+    "sourceCrop": [
+      274,
+      23,
+      827,
+      932
+    ]
+  },
+  "miko-seated": {
+    "file": "episodes/billionaire-body-swap/art/miko-seated.png",
+    "width": 429,
+    "height": 864,
+    "pivotX": 281.0,
+    "footY": 859,
+    "worldHeight": 1.78,
+    "sourceCrop": [
+      272,
+      40,
+      701,
+      904
+    ]
+  },
+  "miko-talk": {
+    "file": "episodes/billionaire-body-swap/art/miko-talk.png",
+    "width": 411,
+    "height": 841,
+    "pivotX": 266.0,
+    "footY": 836,
+    "worldHeight": 1.78,
+    "sourceCrop": [
+      301,
+      31,
+      712,
+      872
+    ]
+  },
+  "miko-bite": {
+    "file": "episodes/billionaire-body-swap/art/miko-bite.png",
+    "width": 409,
+    "height": 843,
+    "pivotX": 265.0,
+    "footY": 838,
+    "worldHeight": 1.78,
+    "sourceCrop": [
+      257,
+      34,
+      666,
+      877
+    ]
+  },
+  "mum-door": {
+    "file": "episodes/billionaire-body-swap/art/mum-door.png",
+    "width": 497,
+    "height": 886,
+    "pivotX": 335.0,
+    "footY": 881,
+    "worldHeight": 2.35,
+    "sourceCrop": [
+      174,
+      56,
+      671,
+      942
+    ]
+  },
+  "mum-question": {
+    "file": "episodes/billionaire-body-swap/art/mum-question.png",
+    "width": 487,
+    "height": 894,
+    "pivotX": 309.0,
+    "footY": 889,
+    "worldHeight": 2.35,
+    "sourceCrop": [
+      166,
+      48,
+      653,
+      942
+    ]
+  },
+  "mum-point": {
+    "file": "episodes/billionaire-body-swap/art/mum-point.png",
+    "width": 522,
+    "height": 902,
+    "pivotX": 187.0,
+    "footY": 897,
+    "worldHeight": 2.35,
+    "sourceCrop": [
+      318,
+      23,
+      840,
+      925
+    ]
+  },
+  "mum-serve": {
+    "file": "episodes/billionaire-body-swap/art/mum-serve.png",
+    "width": 339,
+    "height": 894,
+    "pivotX": 183.5,
+    "footY": 889,
+    "worldHeight": 2.35,
+    "sourceCrop": [
+      296,
+      23,
+      635,
+      917
+    ]
+  },
+  "handshake-pair": {
+    "file": "episodes/billionaire-body-swap/art/handshake-pair.png",
+    "width": 801,
+    "height": 872,
+    "pivotX": 424.5,
+    "footY": 867,
+    "worldHeight": 2.55
+  }
+}

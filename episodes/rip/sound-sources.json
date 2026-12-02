@@ -1,0 +1,92 @@
+{
+  "key": {
+    "source": "450 cinematic sound effects/Clicks/Click_02.wav",
+    "sha256": "74de383e54b0a830327b8870560efa288e4f0c1133f3c63417e9c4465552ea4f",
+    "trim": [
+      0,
+      0.085
+    ],
+    "filter": "highpass=f=280,lowpass=f=5800",
+    "accent": 0.006
+  },
+  "mouse": {
+    "source": "450 cinematic sound effects/mix/mouse-clicks-and-scrolling-54931.mp3",
+    "sha256": "9b16d2e8627fe1ccb87dca4a5e807906e0c657709cbd6b5ce92fa951ec992095",
+    "trim": [
+      1.594,
+      1.677
+    ],
+    "filter": "highpass=f=170,lowpass=f=4900",
+    "accent": 0.009
+  },
+  "typing": {
+    "source": "336 SFX/MIX/typing_keyboard.mp3",
+    "sha256": "e4530ddd5f37de522a922a5d60ffce2964933063651cbd013875d939111ed80b",
+    "trim": [
+      0.015,
+      1.015
+    ],
+    "filter": "highpass=f=190,lowpass=f=6100",
+    "accent": 0.021
+  },
+  "stone": {
+    "source": "230 mixed sound effcts/Minecraft Fall Damage (Crack) - Sound Effect (HD) (320 kbps).mp3",
+    "sha256": "eb49c78245fc3033712fc7e3ff48a50ea27c3748df0c4ba8df94687fd1b75956",
+    "trim": [
+      0.495,
+      0.685
+    ],
+    "filter": "aresample=48000,asetrate=37500,aresample=48000,highpass=f=115,lowpass=f=1600",
+    "accent": 0.03
+  },
+  "pop": {
+    "source": "450 cinematic sound effects/mix/floraphonic-ui-pop-up-5-197889.mp3",
+    "sha256": "eb83c3604f6501b4f16b9af9dfae04873e6c3ef38ba7e6bf963505f47ef190a3",
+    "trim": [
+      0.01,
+      0.088
+    ],
+    "filter": "highpass=f=280,lowpass=f=4200",
+    "accent": 0.015
+  },
+  "air": {
+    "source": "450 cinematic sound effects/Swishes/Sharp swoosh.wav",
+    "sha256": "865fd92fcc97762c6d34d41e4a249a188ce94d373d7f95838b04e55c536aab7f",
+    "trim": [
+      0.04,
+      0.385
+    ],
+    "filter": "highpass=f=190,lowpass=f=5800",
+    "accent": 0.12
+  },
+  "error": {
+    "source": "450 cinematic sound effects/Digital HUD Interface Sounds/Wrong.wav",
+    "sha256": "4829508b5ac52f16c341ef24eaa9deba7746dd5d0abd4ff7b1783455a546e6a0",
+    "trim": [
+      0.01,
+      0.37
+    ],
+    "filter": "highpass=f=280,lowpass=f=2300",
+    "accent": 0.035
+  },
+  "success": {
+    "source": "450 cinematic sound effects/Digital HUD Interface Sounds/Right (bells).wav",
+    "sha256": "31acb1f29bb90f17c49033db10a2fed3ca24658f551b3f0faf2fa72b493585f5",
+    "trim": [
+      0.001,
+      0.684
+    ],
+    "filter": "highpass=f=400,lowpass=f=4200",
+    "accent": 0.022
+  },
+  "boom": {
+    "source": "450 cinematic sound effects/Epic Cinematic Trailer Impact - Pack 2/Epic Cinematic Trailer Impact - 01.wav",
+    "sha256": "6f396d91e708bbf4c73c78c34292812e7bd34b4980b48a0f8a0fea0754fc675a",
+    "trim": [
+      1.43,
+      1.93
+    ],
+    "filter": "highpass=f=43,lowpass=f=5200,equalizer=f=235:t=q:w=1.1:g=3,afade=t=in:st=0:d=0.003,afade=t=out:st=0.09:d=0.40",
+    "accent": 0.017
+  }
+}

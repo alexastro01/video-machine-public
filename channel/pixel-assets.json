@@ -1,0 +1,65 @@
+{
+  "mode": "built-in image_gen",
+  "intent": "Generate a rebuilt pixel atlas using the supplied image as a style reference",
+  "asset": "public/pixel/miko-rpg-atlas.png",
+  "prompt": "channel/pixel-sprite-rpg-prompt.txt",
+  "reference": "channel/references/pixel-character-style.jpg",
+  "metadata": "public/pixel/miko-rpg-atlas.json",
+  "sourceDimensions": [
+    1774,
+    887
+  ],
+  "poses": 8,
+  "transparentBackground": true,
+  "alphaCutoff": 0.65,
+  "previousAsset": "public/pixel/miko-atlas.png",
+  "intermediateCleanup": "public/pixel/miko-clean-atlas.png",
+  "selectionReason": "Cleaner silhouette, clearer pupils and more expressive poses while retaining the pixel-art direction",
+  "candidates": [
+    {
+      "asset": "public/pixel/miko-atlas.png",
+      "prompt": "channel/pixel-sprite-prompt.txt",
+      "mode": "built-in image_gen",
+      "status": "original"
+    },
+    {
+      "asset": "public/pixel/miko-clean-atlas.png",
+      "prompt": "channel/pixel-sprite-clean-prompt.txt",
+      "mode": "built-in image_gen edit",
+      "status": "intermediate cleanup"
+    },
+    {
+      "asset": "public/pixel/miko-rpg-atlas.png",
+      "prompt": "channel/pixel-sprite-rpg-prompt.txt",
+      "mode": "built-in image_gen",
+      "status": "active"
+    }
+  ],
+  "supportingTudorCast": {
+    "asset": "public/pixel/tudor-npcs.png",
+    "metadata": "public/pixel/tudor-npcs.json",
+    "prompt": "channel/tudor-npc-prompt.txt",
+    "mode": "built-in image_gen"
+  },
+  "tudorActions": {
+    "asset": "public/pixel/miko-tudor-actions.png",
+    "metadata": "public/pixel/miko-tudor-actions.json",
+    "prompt": "channel/miko-tudor-actions-prompt.txt",
+    "catalog": "channel/miko-tudor-actions.json",
+    "mode": "built-in image_gen"
+  },
+  "activeTudorManifest": "channel/tudor-assets-v4.json",
+  "fourPoseCore": {
+    "asset": "public/pixel/miko-actions-four-v1.png",
+    "metadata": "public/pixel/miko-actions-four-v1.json",
+    "prompt": "channel/miko-actions-four-v1-prompt.txt",
+    "status": "used in survive-1500 v3"
+  },
+  "fourPoseExtra": {
+    "asset": "public/pixel/miko-actions-four-extra-v1.png",
+    "metadata": "public/pixel/miko-actions-four-extra-v1.json",
+    "prompt": "channel/tudor-v3-prompts/miko-extra.txt",
+    "status": "used in survive-1500 v3"
+  },
+  "activeEpisodeManifest": "channel/uk-assets-v1.json"
+}

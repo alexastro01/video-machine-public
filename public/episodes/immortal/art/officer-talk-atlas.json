@@ -1,0 +1,96 @@
+{
+  "id": "officer-talk",
+  "width": 3072,
+  "height": 2304,
+  "cellWidth": 768,
+  "cellHeight": 768,
+  "columns": 4,
+  "rows": 3,
+  "frameCount": 12,
+  "frameDurationMs": 200,
+  "crop": {
+    "x": 164,
+    "y": 15,
+    "width": 392,
+    "height": 742
+  },
+  "cells": [
+    {
+      "left": 165,
+      "top": 18,
+      "right": 555,
+      "bottom": 756
+    },
+    {
+      "left": 165,
+      "top": 18,
+      "right": 555,
+      "bottom": 756
+    },
+    {
+      "left": 164,
+      "top": 18,
+      "right": 555,
+      "bottom": 756
+    },
+    {
+      "left": 164,
+      "top": 18,
+      "right": 554,
+      "bottom": 756
+    },
+    {
+      "left": 167,
+      "top": 16,
+      "right": 555,
+      "bottom": 754
+    },
+    {
+      "left": 181,
+      "top": 16,
+      "right": 555,
+      "bottom": 754
+    },
+    {
+      "left": 229,
+      "top": 16,
+      "right": 554,
+      "bottom": 754
+    },
+    {
+      "left": 269,
+      "top": 16,
+      "right": 554,
+      "bottom": 754
+    },
+    {
+      "left": 269,
+      "top": 15,
+      "right": 555,
+      "bottom": 753
+    },
+    {
+      "left": 269,
+      "top": 15,
+      "right": 555,
+      "bottom": 753
+    },
+    {
+      "left": 270,
+      "top": 15,
+      "right": 555,
+      "bottom": 753
+    },
+    {
+      "left": 269,
+      "top": 15,
+      "right": 554,
+      "bottom": 753
+    }
+  ],
+  "background": false,
+  "worldHeight": 2.9151584479340404,
+  "nativeAnimation": true,
+  "source": "output/imagegen/immortal-sample-v1/officer-talk/officer-talk.gif",
+  "playback": "finite action then hold"
+}

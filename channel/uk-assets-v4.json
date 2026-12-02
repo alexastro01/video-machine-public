@@ -1,0 +1,23 @@
+{
+  "episode": "uk-disappears",
+  "revision": "v4",
+  "baseAssets": "channel/uk-assets-v1.json",
+  "preservedSceneryReference": "episodes/uk-disappears/review-v3.md",
+  "animation": {
+    "key": "pilot-reaction-v2",
+    "kind": "native-generated-character-animation",
+    "nativeGif": "output/imagegen/miko-pilot-reaction-v2/miko-pilot-reaction-v2.gif",
+    "provenance": "output/imagegen/miko-pilot-reaction-v2/miko-pilot-reaction-v2.provenance.json",
+    "prompt": "output/imagegen/miko-pilot-reaction-v2/prompt.txt",
+    "inspection": "output/imagegen/miko-pilot-reaction-v2/inspection.json",
+    "file": "public/pixel/animations/miko-pilot-reaction-v2-atlas.png",
+    "metadata": "public/pixel/animations/miko-pilot-reaction-v2-atlas.json",
+    "sourceFrames": 12,
+    "sourceFrameDurationMs": 100,
+    "sourceDurationSeconds": 1.2,
+    "processing": "Removed green matte and spill; packaged source frames in a transparent atlas. No generated in-between frames.",
+    "playback": "Episode time selects atlas frames. Opening holds surprised frame 8; closer plays the action once, then holds opening frame 0.",
+    "alignment": "Common crop; horizontal pivot from frame 0; measured foot baseline per frame.",
+    "knownLimitations": "Small variations in face shape and head size remain in the generated source. Playback retains its 10fps pixel-art cadence."
+  }
+}

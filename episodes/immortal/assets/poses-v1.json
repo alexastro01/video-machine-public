@@ -1,0 +1,478 @@
+{
+  "norbert-modern-neutral": {
+    "id": "norbert-modern-neutral",
+    "file": "episodes/immortal/art/norbert-modern-neutral.png",
+    "width": 394,
+    "height": 871,
+    "pivotX": 231.0,
+    "footY": 867,
+    "worldHeight": 2.8,
+    "source": "output/imagegen/immortal-sample-v1/norbert-modern-four.png",
+    "sourceCell": 0,
+    "rawBox": [
+      338,
+      41,
+      732,
+      912
+    ]
+  },
+  "norbert-modern-talk": {
+    "id": "norbert-modern-talk",
+    "file": "episodes/immortal/art/norbert-modern-talk.png",
+    "width": 535,
+    "height": 859,
+    "pivotX": 281.0,
+    "footY": 855,
+    "worldHeight": 2.7614236509758894,
+    "source": "output/imagegen/immortal-sample-v1/norbert-modern-four.png",
+    "sourceCell": 1,
+    "rawBox": [
+      241,
+      59,
+      776,
+      918
+    ]
+  },
+  "norbert-modern-catch": {
+    "id": "norbert-modern-catch",
+    "file": "episodes/immortal/art/norbert-modern-catch.png",
+    "width": 472,
+    "height": 867,
+    "pivotX": 225.0,
+    "footY": 863,
+    "worldHeight": 2.787141216991963,
+    "source": "output/imagegen/immortal-sample-v1/norbert-modern-four.png",
+    "sourceCell": 2,
+    "rawBox": [
+      344,
+      90,
+      816,
+      957
+    ]
+  },
+  "norbert-modern-explain": {
+    "id": "norbert-modern-explain",
+    "file": "episodes/immortal/art/norbert-modern-explain.png",
+    "width": 531,
+    "height": 864,
+    "pivotX": 241.5,
+    "footY": 860,
+    "worldHeight": 2.7774971297359357,
+    "source": "output/imagegen/immortal-sample-v1/norbert-modern-four.png",
+    "sourceCell": 3,
+    "rawBox": [
+      273,
+      94,
+      804,
+      958
+    ]
+  },
+  "norbert-476-neutral": {
+    "id": "norbert-476-neutral",
+    "file": "episodes/immortal/art/norbert-476-neutral.png",
+    "width": 412,
+    "height": 843,
+    "pivotX": 254.0,
+    "footY": 839,
+    "worldHeight": 2.7999999999999994,
+    "source": "output/imagegen/immortal-sample-v1/norbert-476-four.png",
+    "sourceCell": 0,
+    "rawBox": [
+      336,
+      62,
+      748,
+      905
+    ]
+  },
+  "norbert-476-harvest": {
+    "id": "norbert-476-harvest",
+    "file": "episodes/immortal/art/norbert-476-harvest.png",
+    "width": 482,
+    "height": 737,
+    "pivotX": 241.0,
+    "footY": 733,
+    "worldHeight": 2.447924080664294,
+    "source": "output/imagegen/immortal-sample-v1/norbert-476-four.png",
+    "sourceCell": 1,
+    "rawBox": [
+      353,
+      145,
+      835,
+      882
+    ]
+  },
+  "norbert-476-run": {
+    "id": "norbert-476-run",
+    "file": "episodes/immortal/art/norbert-476-run.png",
+    "width": 565,
+    "height": 791,
+    "pivotX": 130.5,
+    "footY": 787,
+    "worldHeight": 2.627283511269276,
+    "source": "output/imagegen/immortal-sample-v1/norbert-476-four.png",
+    "sourceCell": 2,
+    "rawBox": [
+      322,
+      113,
+      887,
+      904
+    ]
+  },
+  "norbert-476-seated": {
+    "id": "norbert-476-seated",
+    "file": "episodes/immortal/art/norbert-476-seated.png",
+    "width": 516,
+    "height": 825,
+    "pivotX": 135.5,
+    "footY": 821,
+    "worldHeight": 2.7402135231316724,
+    "source": "output/imagegen/immortal-sample-v1/norbert-476-four.png",
+    "sourceCell": 3,
+    "rawBox": [
+      319,
+      85,
+      835,
+      910
+    ]
+  },
+  "marcus-neutral": {
+    "id": "marcus-neutral",
+    "file": "episodes/immortal/art/marcus-neutral.png",
+    "width": 319,
+    "height": 838,
+    "pivotX": 160.5,
+    "footY": 834,
+    "worldHeight": 2.7999999999999994,
+    "source": "output/imagegen/immortal-sample-v1/marcus-young-four.png",
+    "sourceCell": 0,
+    "rawBox": [
+      432,
+      78,
+      751,
+      916
+    ]
+  },
+  "marcus-basket": {
+    "id": "marcus-basket",
+    "file": "episodes/immortal/art/marcus-basket.png",
+    "width": 353,
+    "height": 843,
+    "pivotX": 196.5,
+    "footY": 839,
+    "worldHeight": 2.8167064439140805,
+    "source": "output/imagegen/immortal-sample-v1/marcus-young-four.png",
+    "sourceCell": 1,
+    "rawBox": [
+      314,
+      77,
+      667,
+      920
+    ]
+  },
+  "marcus-question": {
+    "id": "marcus-question",
+    "file": "episodes/immortal/art/marcus-question.png",
+    "width": 352,
+    "height": 858,
+    "pivotX": 156.5,
+    "footY": 854,
+    "worldHeight": 2.866825775656324,
+    "source": "output/imagegen/immortal-sample-v1/marcus-young-four.png",
+    "sourceCell": 2,
+    "rawBox": [
+      427,
+      99,
+      779,
+      957
+    ]
+  },
+  "marcus-laugh": {
+    "id": "marcus-laugh",
+    "file": "episodes/immortal/art/marcus-laugh.png",
+    "width": 481,
+    "height": 857,
+    "pivotX": 275.5,
+    "footY": 853,
+    "worldHeight": 2.8634844868735083,
+    "source": "output/imagegen/immortal-sample-v1/marcus-young-four.png",
+    "sourceCell": 3,
+    "rawBox": [
+      242,
+      100,
+      723,
+      957
+    ]
+  },
+  "officer-neutral": {
+    "id": "officer-neutral",
+    "file": "episodes/immortal/art/officer-neutral.png",
+    "width": 302,
+    "height": 860,
+    "pivotX": 128.0,
+    "footY": 856,
+    "worldHeight": 2.9,
+    "source": "output/imagegen/immortal-sample-v1/witch-officer-uniform.png",
+    "sourceCell": 0,
+    "rawBox": [
+      403,
+      83,
+      705,
+      943
+    ]
+  },
+  "officer-talk": {
+    "id": "officer-talk",
+    "file": "episodes/immortal/art/officer-talk.png",
+    "width": 474,
+    "height": 861,
+    "pivotX": 283.0,
+    "footY": 857,
+    "worldHeight": 2.903372093023256,
+    "source": "output/imagegen/immortal-sample-v1/witch-officer-uniform.png",
+    "sourceCell": 1,
+    "rawBox": [
+      279,
+      83,
+      753,
+      944
+    ]
+  },
+  "officer-screen": {
+    "id": "officer-screen",
+    "file": "episodes/immortal/art/officer-screen.png",
+    "width": 510,
+    "height": 840,
+    "pivotX": 323.0,
+    "footY": 836,
+    "worldHeight": 2.832558139534884,
+    "source": "output/imagegen/immortal-sample-v1/witch-officer-uniform.png",
+    "sourceCell": 2,
+    "rawBox": [
+      268,
+      106,
+      778,
+      946
+    ]
+  },
+  "officer-reveal": {
+    "id": "officer-reveal",
+    "file": "episodes/immortal/art/officer-reveal.png",
+    "width": 431,
+    "height": 807,
+    "pivotX": 262.0,
+    "footY": 803,
+    "worldHeight": 2.7212790697674416,
+    "source": "output/imagegen/immortal-sample-v1/witch-officer-uniform.png",
+    "sourceCell": 3,
+    "rawBox": [
+      286,
+      149,
+      717,
+      956
+    ]
+  },
+  "wolf-stand": {
+    "id": "wolf-stand",
+    "file": "episodes/immortal/art/wolf-stand.png",
+    "width": 637,
+    "height": 406,
+    "pivotX": 304.0,
+    "footY": 402,
+    "worldHeight": 1.25,
+    "source": "output/imagegen/immortal-sample-v1/wolf-four.png",
+    "sourceCell": 0,
+    "rawBox": [
+      81,
+      221,
+      718,
+      627
+    ]
+  },
+  "wolf-sniff": {
+    "id": "wolf-sniff",
+    "file": "episodes/immortal/art/wolf-sniff.png",
+    "width": 625,
+    "height": 343,
+    "pivotX": 363.0,
+    "footY": 339,
+    "worldHeight": 1.0560344827586208,
+    "source": "output/imagegen/immortal-sample-v1/wolf-four.png",
+    "sourceCell": 1,
+    "rawBox": [
+      106,
+      281,
+      731,
+      624
+    ]
+  },
+  "wolf-run-a": {
+    "id": "wolf-run-a",
+    "file": "episodes/immortal/art/wolf-run-a.png",
+    "width": 642,
+    "height": 342,
+    "pivotX": 334.5,
+    "footY": 338,
+    "worldHeight": 1.0529556650246306,
+    "source": "output/imagegen/immortal-sample-v1/wolf-four.png",
+    "sourceCell": 2,
+    "rawBox": [
+      81,
+      242,
+      723,
+      584
+    ]
+  },
+  "wolf-run-b": {
+    "id": "wolf-run-b",
+    "file": "episodes/immortal/art/wolf-run-b.png",
+    "width": 658,
+    "height": 344,
+    "pivotX": 322.5,
+    "footY": 340,
+    "worldHeight": 1.0591133004926108,
+    "source": "output/imagegen/immortal-sample-v1/wolf-four.png",
+    "sourceCell": 3,
+    "rawBox": [
+      100,
+      249,
+      758,
+      593
+    ]
+  },
+  "support-messenger": {
+    "id": "support-messenger",
+    "file": "episodes/immortal/art/support-messenger.png",
+    "width": 487,
+    "height": 795,
+    "pivotX": 287.5,
+    "footY": 791,
+    "worldHeight": 2.85,
+    "source": "output/imagegen/immortal-sample-v1/late-antique-support-four.png",
+    "sourceCell": 0,
+    "rawBox": [
+      287,
+      83,
+      774,
+      878
+    ]
+  },
+  "support-messenger-run": {
+    "id": "support-messenger-run",
+    "file": "episodes/immortal/art/support-messenger-run.png",
+    "width": 620,
+    "height": 723,
+    "pivotX": 526.5,
+    "footY": 719,
+    "worldHeight": 2.5918867924528306,
+    "source": "output/imagegen/immortal-sample-v1/late-antique-support-four.png",
+    "sourceCell": 1,
+    "rawBox": [
+      206,
+      129,
+      826,
+      852
+    ]
+  },
+  "support-farmer": {
+    "id": "support-farmer",
+    "file": "episodes/immortal/art/support-farmer.png",
+    "width": 375,
+    "height": 862,
+    "pivotX": 209.0,
+    "footY": 858,
+    "worldHeight": 3.0901886792452835,
+    "source": "output/imagegen/immortal-sample-v1/late-antique-support-four.png",
+    "sourceCell": 2,
+    "rawBox": [
+      337,
+      88,
+      712,
+      950
+    ]
+  },
+  "support-farmer-adjust": {
+    "id": "support-farmer-adjust",
+    "file": "episodes/immortal/art/support-farmer-adjust.png",
+    "width": 388,
+    "height": 860,
+    "pivotX": 214.0,
+    "footY": 856,
+    "worldHeight": 3.0830188679245283,
+    "source": "output/imagegen/immortal-sample-v1/late-antique-support-four.png",
+    "sourceCell": 3,
+    "rawBox": [
+      338,
+      99,
+      726,
+      959
+    ]
+  },
+  "witch-neutral": {
+    "id": "witch-neutral",
+    "file": "episodes/immortal/art/witch-neutral.png",
+    "width": 503,
+    "height": 895,
+    "pivotX": 249.0,
+    "footY": 891,
+    "worldHeight": 3.15,
+    "source": "public/pixel/cast/witch-four-v1.png",
+    "sourceCell": 0,
+    "rawBox": [
+      263,
+      66,
+      766,
+      961
+    ]
+  },
+  "witch-cast": {
+    "id": "witch-cast",
+    "file": "episodes/immortal/art/witch-cast.png",
+    "width": 676,
+    "height": 850,
+    "pivotX": 330.0,
+    "footY": 846,
+    "worldHeight": 2.9916201117318435,
+    "source": "public/pixel/cast/witch-four-v1.png",
+    "sourceCell": 1,
+    "rawBox": [
+      278,
+      112,
+      954,
+      962
+    ]
+  },
+  "witch-present": {
+    "id": "witch-present",
+    "file": "episodes/immortal/art/witch-present.png",
+    "width": 670,
+    "height": 878,
+    "pivotX": 328.5,
+    "footY": 874,
+    "worldHeight": 3.090167597765363,
+    "source": "public/pixel/cast/witch-four-v1.png",
+    "sourceCell": 2,
+    "rawBox": [
+      183,
+      179,
+      853,
+      1057
+    ]
+  },
+  "witch-eye-roll": {
+    "id": "witch-eye-roll",
+    "file": "episodes/immortal/art/witch-eye-roll.png",
+    "width": 466,
+    "height": 876,
+    "pivotX": 202.5,
+    "footY": 872,
+    "worldHeight": 3.083128491620112,
+    "source": "public/pixel/cast/witch-four-v1.png",
+    "sourceCell": 3,
+    "rawBox": [
+      405,
+      182,
+      871,
+      1058
+    ]
+  }
+}

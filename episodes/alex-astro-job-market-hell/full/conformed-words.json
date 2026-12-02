@@ -1,0 +1,418 @@
+{
+  "castle": {
+    "file": "castle.wav",
+    "sha256": "b2f941d3444b4537eeb72aa043f98af68c3b06538c14df7f2afb86e979a9781d",
+    "independentCTC": "SOFTWARE JOBPOSTINGS ARE COMING BACK BUT SEVENTY ONE PER CENT OF THE COME BACK IS SENIOR ROLLS",
+    "words": [
+      {
+        "text": "Software",
+        "start": 0.1225,
+        "end": 0.5025
+      },
+      {
+        "text": "job",
+        "start": 0.5625,
+        "end": 0.7225
+      },
+      {
+        "text": "postings",
+        "start": 0.8025,
+        "end": 1.2225
+      },
+      {
+        "text": "are",
+        "start": 1.2625,
+        "end": 1.3425
+      },
+      {
+        "text": "coming",
+        "start": 1.3825,
+        "end": 1.5825
+      },
+      {
+        "text": "back…",
+        "start": 1.6425,
+        "end": 1.9025
+      },
+      {
+        "text": "…but",
+        "start": 2.2425,
+        "end": 2.4025
+      },
+      {
+        "text": "71%",
+        "start": 2.6425,
+        "end": 3.6825
+      },
+      {
+        "text": "of",
+        "start": 3.7225,
+        "end": 3.7625
+      },
+      {
+        "text": "the",
+        "start": 3.8025,
+        "end": 3.8625
+      },
+      {
+        "text": "comeback",
+        "start": 3.9225,
+        "end": 4.3025
+      },
+      {
+        "text": "is",
+        "start": 4.5425,
+        "end": 4.6025
+      },
+      {
+        "text": "senior",
+        "start": 4.7025,
+        "end": 5.0425
+      },
+      {
+        "text": "roles.",
+        "start": 5.1025,
+        "end": 5.3825
+      }
+    ]
+  },
+  "tavern": {
+    "file": "tavern.wav",
+    "sha256": "36ff4f82d5863cd39d8fa2736d7529598ce973669a2adb9a2a33735c37954506",
+    "independentCTC": "ENTRY LEVELL NOW MEANS ALREADY SENIOUR",
+    "words": [
+      {
+        "text": "Entry",
+        "start": 0.0825,
+        "end": 0.3625
+      },
+      {
+        "text": "level",
+        "start": 0.4225,
+        "end": 0.6825
+      },
+      {
+        "text": "now",
+        "start": 0.8825,
+        "end": 1.0425
+      },
+      {
+        "text": "means",
+        "start": 1.1625,
+        "end": 1.4825
+      },
+      {
+        "text": "'already",
+        "start": 1.7025,
+        "end": 2.0225
+      },
+      {
+        "text": "senior.'",
+        "start": 2.1625,
+        "end": 2.6625
+      }
+    ]
+  },
+  "dungeon": {
+    "file": "dungeon.wav",
+    "sha256": "a945901e53ebf9f8ee71e855754a18158088e2ba20132b050114363fb11b46db",
+    "independentCTC": "THREE DAYS OF WORK FOR AM MAYBE",
+    "words": [
+      {
+        "text": "Three",
+        "start": 0.1425,
+        "end": 0.4025
+      },
+      {
+        "text": "days",
+        "start": 0.4625,
+        "end": 0.6825
+      },
+      {
+        "text": "of",
+        "start": 0.7625,
+        "end": 0.8025
+      },
+      {
+        "text": "work…",
+        "start": 0.9825,
+        "end": 1.2425
+      },
+      {
+        "text": "for",
+        "start": 1.5825,
+        "end": 1.7425
+      },
+      {
+        "text": "a",
+        "start": 1.8425,
+        "end": 1.8625
+      },
+      {
+        "text": "MAYBE?",
+        "start": 2.0425,
+        "end": 2.5225
+      }
+    ]
+  },
+  "ghost": {
+    "file": "ghost.wav",
+    "sha256": "9f858404c269fea27583ca3c0b56573b7672a3d4a9e73d4f0fc774b308041636",
+    "independentCTC": "AND ONE IN FIVE POSTINGS NO HIRING ACTIVITY THAT QUARTER",
+    "words": [
+      {
+        "text": "And",
+        "start": 0.1225,
+        "end": 0.2025
+      },
+      {
+        "text": "one",
+        "start": 0.4025,
+        "end": 0.4825
+      },
+      {
+        "text": "in",
+        "start": 0.5625,
+        "end": 0.6025
+      },
+      {
+        "text": "five",
+        "start": 0.8025,
+        "end": 1.0425
+      },
+      {
+        "text": "postings?",
+        "start": 1.1625,
+        "end": 1.6825
+      },
+      {
+        "text": "No",
+        "start": 2.0625,
+        "end": 2.2025
+      },
+      {
+        "text": "hiring",
+        "start": 2.2825,
+        "end": 2.6025
+      },
+      {
+        "text": "activity",
+        "start": 2.6625,
+        "end": 3.0025
+      },
+      {
+        "text": "that",
+        "start": 3.0625,
+        "end": 3.1825
+      },
+      {
+        "text": "quarter.",
+        "start": 3.2425,
+        "end": 3.6025
+      }
+    ]
+  },
+  "tower": {
+    "file": "tower.wav",
+    "sha256": "5b7463e2005f500bfe298d0185264cbad1647c3112c4daad6dccd5087a03a3a0",
+    "independentCTC": "YOUR COLD D M BURIED UNDER A I SPAM",
+    "words": [
+      {
+        "text": "Your",
+        "start": 0.0625,
+        "end": 0.2225
+      },
+      {
+        "text": "cold",
+        "start": 0.3625,
+        "end": 0.6625
+      },
+      {
+        "text": "DM?",
+        "start": 0.7625,
+        "end": 1.1825
+      },
+      {
+        "text": "Buried",
+        "start": 1.5425,
+        "end": 1.9025
+      },
+      {
+        "text": "under",
+        "start": 1.9825,
+        "end": 2.1625
+      },
+      {
+        "text": "AI",
+        "start": 2.3425,
+        "end": 2.6025
+      },
+      {
+        "text": "spam.",
+        "start": 2.7425,
+        "end": 3.1625
+      }
+    ]
+  },
+  "forge": {
+    "file": "forge.wav",
+    "sha256": "379b198a28bccc94e717f5af893507e3a777cc649d4d1ca639e04f376ee8f6ba",
+    "independentCTC": "SO WHAT STILL WORKS REAL FUNDAMENTALS AND BEING CERY GOOD WITH A I",
+    "words": [
+      {
+        "text": "So",
+        "start": 0.1225,
+        "end": 0.2425
+      },
+      {
+        "text": "what",
+        "start": 0.5225,
+        "end": 0.6625
+      },
+      {
+        "text": "still",
+        "start": 0.7225,
+        "end": 0.9225
+      },
+      {
+        "text": "works?",
+        "start": 0.9825,
+        "end": 1.3225
+      },
+      {
+        "text": "Real",
+        "start": 1.5425,
+        "end": 1.7225
+      },
+      {
+        "text": "fundamentals…",
+        "start": 1.8025,
+        "end": 2.4225
+      },
+      {
+        "text": "and",
+        "start": 2.6625,
+        "end": 2.7625
+      },
+      {
+        "text": "being",
+        "start": 2.8425,
+        "end": 3.0625
+      },
+      {
+        "text": "scary",
+        "start": 3.2825,
+        "end": 3.7225
+      },
+      {
+        "text": "good",
+        "start": 3.8025,
+        "end": 3.9825
+      },
+      {
+        "text": "with",
+        "start": 4.0625,
+        "end": 4.1625
+      },
+      {
+        "text": "AI.",
+        "start": 4.3025,
+        "end": 4.7225
+      }
+    ]
+  },
+  "sword": {
+    "file": "sword.wav",
+    "sha256": "689d1801c944eccf798fdaccae72540da094eab9689ca2d9767a96ab84e67130",
+    "independentCTC": "SO I HAVE TO BEAT A EY POWER DEVELOPERS USING A AY",
+    "words": [
+      {
+        "text": "So",
+        "start": 0.1425,
+        "end": 0.2225
+      },
+      {
+        "text": "I",
+        "start": 0.3425,
+        "end": 0.3625
+      },
+      {
+        "text": "have",
+        "start": 0.4625,
+        "end": 0.5825
+      },
+      {
+        "text": "to",
+        "start": 0.6425,
+        "end": 0.7025
+      },
+      {
+        "text": "beat",
+        "start": 0.7425,
+        "end": 0.9225
+      },
+      {
+        "text": "AI-powered",
+        "start": 1.1425,
+        "end": 1.7425
+      },
+      {
+        "text": "developers…",
+        "start": 1.7825,
+        "end": 2.3425
+      },
+      {
+        "text": "using",
+        "start": 2.8225,
+        "end": 3.0225
+      },
+      {
+        "text": "AI.",
+        "start": 3.2425,
+        "end": 3.6425
+      }
+    ]
+  },
+  "letter": {
+    "file": "letter.wav",
+    "sha256": "39862cc064344f31ca7d3ec0dada56739aaaadfa77d1a2a6368f569c06969a35",
+    "independentCTC": "WANT ME TO WRITE YOUR COVERLETTER",
+    "words": [
+      {
+        "text": "…Want",
+        "start": 0.2025,
+        "end": 0.3625
+      },
+      {
+        "text": "me",
+        "start": 0.4225,
+        "end": 0.4625
+      },
+      {
+        "text": "to",
+        "start": 0.5425,
+        "end": 0.5825
+      },
+      {
+        "text": "write",
+        "start": 0.6425,
+        "end": 0.7825
+      },
+      {
+        "text": "your",
+        "start": 0.8225,
+        "end": 0.9225
+      },
+      {
+        "text": "cover",
+        "start": 0.9625,
+        "end": 1.1625
+      },
+      {
+        "text": "letter?",
+        "start": 1.2425,
+        "end": 1.5225
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "nativeAnimation": true,
+  "endpoint": "/v1/images/edits",
+  "request": {
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Animate ONLY this supplied Miko character in exactly the same smooth flat cartoon drawing style. Keep the background one perfectly uniform magenta #FF00FF. Fixed camera and full-body view. Preserve Miko's dark tousled hair, warm skin, teal jacket, ivory shirt, navy trousers, shoes and red scarf. Exactly two arms, two hands, two legs and two shoes. No prop.\nOne finite small loss-of-balance action across twelve frames. He begins with a confident smile and arms loosely extended as in the reference. His torso tips gently to his left, his eyebrows rise and eyes open wider, his arms make one small counterbalancing adjustment, his knees flex slightly, and he recovers to a steady two-foot stance with a sheepish open-eyed half-smile. The feet stay close to the floor and do not cross or change identity. Keep both hands, shoes, hair and scarf entirely inside the picture with wide margins. The trailing scarf lags once and settles. End the recovery, with no second wobble, no repeated cycle and no fall or injury. Draw a coherent anatomically consistent character in every frame. No extra hands, floating body pieces, blurred lines, effects, text, scene, ground, camera movement, image grids or duplicated strips.\n",
+    "output_format": "gif",
+    "frame_count": 12,
+    "frame_duration_ms": 100,
+    "size": "768x768",
+    "quality": "high",
+    "n": 1,
+    "background": "opaque"
+  },
+  "reference": "public/episodes/beer-feels-good/art/miko-wobble-key.png",
+  "referenceSHA256": "1fd66e48cea3e75a555afe2ff4aedcea480c8e74213284927dc6970ea5213235",
+  "startedAt": "2026-11-17T18:09:10.976Z",
+  "automaticRetries": 0
+}

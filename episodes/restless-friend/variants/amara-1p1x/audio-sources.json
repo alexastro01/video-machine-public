@@ -1,0 +1,28 @@
+{
+  "voice": {
+    "id": "amara-1p1x",
+    "voice": "Amara original ElevenLabs voice",
+    "provider": "ElevenLabs MCP, saved take",
+    "narrationPlaybackRate": 1.1,
+    "deliveryPlaybackRate": 1,
+    "sourceTake": 2,
+    "duration": 33.833333333333336
+  },
+  "music": "Saved ElevenLabs channel score; -28 LUFS before speech ducking",
+  "effects": "Original synthesized Foley including pen strokes; mapped with the picture from exact camera/action anchors",
+  "firstPassLoudnorm": {
+    "input_i": "-16.94",
+    "input_tp": "-1.17",
+    "input_lra": "2.50",
+    "input_thresh": "-26.99",
+    "output_i": "-15.18",
+    "output_tp": "-2.00",
+    "output_lra": "1.60",
+    "output_thresh": "-25.19",
+    "normalization_type": "dynamic",
+    "target_offset": "1.18"
+  },
+  "master": "public/episodes/restless-friend/variants/amara-1p1x/delivery-mix.wav",
+  "samples": 1624000,
+  "sampleRate": 48000
+}

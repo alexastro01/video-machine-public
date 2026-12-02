@@ -1,0 +1,16 @@
+{
+  "provider": "OpenAI API",
+  "endpoint": "/v1/audio/speech",
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "coral",
+  "input": "GPT six point two Astra is the worst model ever released. At least, that's what people are saying on Twitter.",
+  "instructions": "A calm, young adult female news anchor: casually deadpan, brisk and absolutely clear. Dryly quote the verdict and then attribute it to Twitter. A single continuous brisk read, tiny pause between sentences. Read GPT-6.2 as 'G P T six point two' and say AS-truh. Aim for five seconds. No intro, ad libs or sound effects.",
+  "response_format": "wav",
+  "speed": 1,
+  "createdAt": "2026-11-18T15:16:17.535Z",
+  "requestId": "req_efe4ada7c47b45798282fdfe23c29930",
+  "sourceFile": "public/episodes/astra-born-yesterday/voices/news.wav",
+  "automaticRetries": 0,
+  "disclosure": "Narration generated with OpenAI's coral AI voice.",
+  "documentation": "https://developers.openai.com/api/docs/guides/text-to-speech"
+}

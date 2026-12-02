@@ -1,0 +1,1335 @@
+{
+  "id": "immortal",
+  "revision": 3,
+  "fps": 30,
+  "narrationSpeed": 1,
+  "voices": {},
+  "lineRecordings": {
+    "a01": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/a01.wav",
+      "words": "revisions/viewer-v2/a01-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "a02": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-a02.wav",
+      "words": "revisions/viewer-tails-v2/a02-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 2.18
+    },
+    "a03": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-a03.wav",
+      "words": "revisions/viewer-tails-v2/a03-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 1.66
+    },
+    "a05": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/a05.wav",
+      "words": "revisions/viewer-v2/a05-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "d02": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-d02.wav",
+      "words": "revisions/viewer-tails-v2/d02-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 2.06
+    },
+    "d03": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-d03.wav",
+      "words": "revisions/viewer-tails-v2/d03-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 0.98
+    },
+    "d04": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/d04.wav",
+      "words": "revisions/viewer-v2/d04-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "d06": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-d06.wav",
+      "words": "revisions/viewer-tails-v2/d06-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 1.78
+    },
+    "d07": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/d07.wav",
+      "words": "revisions/viewer-v2/d07-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "d09": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/d09.wav",
+      "words": "revisions/viewer-v2/d09-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "d10": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/d10.wav",
+      "words": "revisions/viewer-v2/d10-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "m03": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/m03.wav",
+      "words": "revisions/viewer-v2/m03-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "m04": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/m04.wav",
+      "words": "revisions/viewer-v2/m04-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "m05": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-m05.wav",
+      "words": "revisions/viewer-tails-v2/m05-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 2.42
+    },
+    "m06": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/m06.wav",
+      "words": "revisions/viewer-v2/m06-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "m08": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/m08.wav",
+      "words": "revisions/viewer-v2/m08-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "m10": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/m10.wav",
+      "words": "revisions/viewer-v2/m10-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "m11": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/m11.wav",
+      "words": "revisions/viewer-v2/m11-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "b02": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-b02.wav",
+      "words": "revisions/viewer-tails-v2/b02-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 5.22
+    },
+    "b03": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/b03.wav",
+      "words": "revisions/viewer-v2/b03-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "b06": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/b06.wav",
+      "words": "revisions/viewer-v2/b06-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "b07": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/b07.wav",
+      "words": "revisions/viewer-v2/b07-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "p02": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/p02.wav",
+      "words": "revisions/viewer-v2/p02-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "p04": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/p04.wav",
+      "words": "revisions/viewer-v2/p04-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "p07": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/p07.wav",
+      "words": "revisions/viewer-v2/p07-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "t06": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/t06.wav",
+      "words": "revisions/viewer-v2/t06-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "t07": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/t07.wav",
+      "words": "revisions/viewer-v2/t07-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "t08": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/t08.wav",
+      "words": "revisions/viewer-v2/t08-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "t09": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-t09.wav",
+      "words": "revisions/viewer-tails-v2/t09-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 0.66
+    },
+    "t10": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-t10.wav",
+      "words": "revisions/viewer-tails-v2/t10-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 5.08
+    },
+    "t11": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-t11.wav",
+      "words": "revisions/viewer-tails-v2/t11-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 2.54
+    },
+    "t13": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/t13.wav",
+      "words": "revisions/viewer-v2/t13-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "t14": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-t14.wav",
+      "words": "revisions/viewer-tails-v2/t14-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 4.5
+    },
+    "f02": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-f02.wav",
+      "words": "revisions/viewer-tails-v2/f02-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 2.64
+    },
+    "f04": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/f04.wav",
+      "words": "revisions/viewer-v2/f04-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "s01": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/s01.wav",
+      "words": "revisions/viewer-v2/s01-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "s02": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/s02.wav",
+      "words": "revisions/viewer-v2/s02-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "s04": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/s04.wav",
+      "words": "revisions/viewer-v2/s04-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "s05": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/s05.wav",
+      "words": "revisions/viewer-v2/s05-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "s07": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/s07.wav",
+      "words": "revisions/viewer-v2/s07-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "s08": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/s08.wav",
+      "words": "revisions/viewer-v2/s08-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "s09": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/s09.wav",
+      "words": "revisions/viewer-v2/s09-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "r02": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-r02.wav",
+      "words": "revisions/viewer-tails-v2/r02-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 2.76
+    },
+    "r04": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-r04.wav",
+      "words": "revisions/viewer-tails-v2/r04-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 1.4
+    },
+    "r05": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-r05.wav",
+      "words": "revisions/viewer-tails-v2/r05-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 2.14
+    },
+    "r06": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/r06.wav",
+      "words": "revisions/viewer-v2/r06-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "r07": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/r07.wav",
+      "words": "revisions/viewer-v2/r07-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "e01": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-e01.wav",
+      "words": "revisions/viewer-tails-v2/e01-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 2.32
+    },
+    "e04": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/e04.wav",
+      "words": "revisions/viewer-v2/e04-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "e06": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-e06.wav",
+      "words": "revisions/viewer-tails-v2/e06-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 1.56
+    },
+    "e07": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/e07.wav",
+      "words": "revisions/viewer-v2/e07-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "e09": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-e09.wav",
+      "words": "revisions/viewer-tails-v2/e09-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 5.26
+    },
+    "e10": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/e10.wav",
+      "words": "revisions/viewer-v2/e10-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "e11": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/reused/e11.wav",
+      "words": "revisions/viewer-v2/e11-reused-words.json",
+      "recordingBasis": "existing selected take"
+    },
+    "e12": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-e12.wav",
+      "words": "revisions/viewer-tails-v2/e12-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 2.6
+    },
+    "a04": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/source-a04-take-1.mp3",
+      "words": "revisions/viewer-v2/a04-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 7.36
+    },
+    "d01": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/source-d01-take-2.mp3",
+      "words": "revisions/viewer-v2/d01-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 9.86
+    },
+    "d05": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-d05.wav",
+      "words": "revisions/viewer-tails-v2/d05-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 10.14
+    },
+    "d08": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/source-d08-take-1.mp3",
+      "words": "revisions/viewer-v2/d08-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 8.8
+    },
+    "d11": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/source-d11-take-1.mp3",
+      "words": "revisions/v3/d11-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 13.04
+    },
+    "d12": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-d12.wav",
+      "words": "revisions/viewer-tails-v2/d12-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 2.38
+    },
+    "d13": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-d13.wav",
+      "words": "revisions/viewer-tails-v2/d13-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 1.3
+    },
+    "d14": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-d14.wav",
+      "words": "revisions/viewer-tails-v2/d14-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 2.16
+    },
+    "m01": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/source-m01-take-1.mp3",
+      "words": "revisions/viewer-v2/m01-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 11.3
+    },
+    "m02": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-m02.wav",
+      "words": "revisions/viewer-tails-v2/m02-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 1.54
+    },
+    "m07": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-m07.wav",
+      "words": "revisions/viewer-tails-v2/m07-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 8.96
+    },
+    "m09": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/source-m09-take-1.mp3",
+      "words": "revisions/viewer-v2/m09-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 8.88
+    },
+    "m12": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-m12.wav",
+      "words": "revisions/viewer-tails-v2/m12-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 5.28
+    },
+    "b01": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/source-b01-take-1.mp3",
+      "words": "revisions/viewer-v2/b01-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 10.06
+    },
+    "b04": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/source-b04-take-2.mp3",
+      "words": "revisions/viewer-v2/b04-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 10.56
+    },
+    "b05": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/source-b05-take-1.mp3",
+      "words": "revisions/viewer-v2/b05-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 7.36
+    },
+    "b08": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/source-b08-take-1.mp3",
+      "words": "revisions/viewer-v2/b08-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 8.18
+    },
+    "p01": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/source-p01-take-1.mp3",
+      "words": "revisions/viewer-v2/p01-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 13.68
+    },
+    "p03": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-p03.wav",
+      "words": "revisions/viewer-tails-v2/p03-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 4.18
+    },
+    "p05": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-p05.wav",
+      "words": "revisions/viewer-tails-v2/p05-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 8.26
+    },
+    "p06": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-p06.wav",
+      "words": "revisions/viewer-tails-v2/p06-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 1.42
+    },
+    "p08": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/source-p08-take-1.mp3",
+      "words": "revisions/viewer-v2/p08-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 6.32
+    },
+    "t01": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/source-t01-take-1.mp3",
+      "words": "revisions/viewer-v2/t01-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 11.68
+    },
+    "t02": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-t02.wav",
+      "words": "revisions/viewer-tails-v2/t02-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 3.14
+    },
+    "t03": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-t03.wav",
+      "words": "revisions/viewer-tails-v2/t03-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 1.88
+    },
+    "t04": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-t04.wav",
+      "words": "revisions/viewer-tails-v2/t04-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 3.92
+    },
+    "t05": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/source-t05-take-1.mp3",
+      "words": "revisions/viewer-v2/t05-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 6.62
+    },
+    "t12": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-t12.wav",
+      "words": "revisions/viewer-tails-v2/t12-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 7.68
+    },
+    "f01": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/source-f01-take-1.mp3",
+      "words": "revisions/viewer-v2/f01-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 11.5
+    },
+    "f03": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/source-f03-take-1.mp3",
+      "words": "revisions/viewer-v2/f03-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 9.28
+    },
+    "f05": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/source-f05-take-1.mp3",
+      "words": "revisions/viewer-v2/f05-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 4.56
+    },
+    "s03": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-s03.wav",
+      "words": "revisions/viewer-tails-v2/s03-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 2.16
+    },
+    "s06": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/source-s06-take-1.mp3",
+      "words": "revisions/viewer-v2/s06-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 4.6
+    },
+    "r01": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-r01.wav",
+      "words": "revisions/viewer-tails-v2/r01-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 15.88
+    },
+    "r03": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/source-r03-take-1.mp3",
+      "words": "revisions/viewer-v2/r03-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 10.96
+    },
+    "e02": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/source-e02-take-1.mp3",
+      "words": "revisions/viewer-v2/e02-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 2.24
+    },
+    "e03": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/source-e03-take-1.mp3",
+      "words": "revisions/viewer-v2/e03-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 2.0
+    },
+    "e05": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/source-e05-take-1.mp3",
+      "words": "revisions/viewer-v2/e05-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 6.08
+    },
+    "e08": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/source-e08-take-1.mp3",
+      "words": "revisions/viewer-v2/e08-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 3.92
+    },
+    "e13": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-e13.wav",
+      "words": "revisions/viewer-tails-v2/e13-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 6.6
+    },
+    "e14": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-v2/source-e14-take-1.mp3",
+      "words": "revisions/viewer-v2/e14-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 1.2
+    },
+    "e15": {
+      "sourceFile": "public/episodes/immortal/revisions/viewer-tails-v2/source-e15.wav",
+      "words": "revisions/viewer-tails-v2/e15-words.json",
+      "sourceStart": 0.0,
+      "sourceEnd": 2.02
+    }
+  },
+  "lines": [
+    {
+      "id": "a01",
+      "speaker": "officer",
+      "character": "officer",
+      "text": "Sir... your face matches a painting. From 1650.",
+      "chapter": "airport-open",
+      "afterPause": 0.26
+    },
+    {
+      "id": "a02",
+      "speaker": "you",
+      "character": "you",
+      "text": "Would you believe I have a twin?",
+      "chapter": "airport-open",
+      "afterPause": 0.26
+    },
+    {
+      "id": "a03",
+      "speaker": "officer",
+      "character": "officer",
+      "text": "The painting is in a museum.",
+      "chapter": "airport-open",
+      "afterPause": 0.26
+    },
+    {
+      "id": "a04",
+      "speaker": "narrator",
+      "character": "narrator",
+      "text": "You've survived fifteen hundred and fifty years. Airport security might finally be the thing that gets you.",
+      "chapter": "airport-open",
+      "afterPause": 0.26
+    },
+    {
+      "id": "a05",
+      "speaker": "you",
+      "character": "you",
+      "text": "Okay. Let me explain. It started a long time ago.",
+      "chapter": "airport-open",
+      "afterPause": 0.26
+    },
+    {
+      "id": "d01",
+      "speaker": "narrator",
+      "character": "narrator",
+      "text": "Italy. The year is 476. You're 22, farming with your best friend Marcus, when a messenger brings news.",
+      "chapter": "the-deal",
+      "afterPause": 0.26
+    },
+    {
+      "id": "d02",
+      "speaker": "messenger",
+      "character": "messenger",
+      "text": "They've overthrown the emperor in Ravenna!",
+      "chapter": "the-deal",
+      "afterPause": 0.26
+    },
+    {
+      "id": "d03",
+      "speaker": "marcus",
+      "character": "marcus",
+      "text": "Is that bad?",
+      "chapter": "the-deal",
+      "afterPause": 0.26
+    },
+    {
+      "id": "d04",
+      "speaker": "you",
+      "character": "you",
+      "text": "For us? Probably.",
+      "chapter": "the-deal",
+      "afterPause": 0.26
+    },
+    {
+      "id": "d05",
+      "speaker": "narrator",
+      "character": "narrator",
+      "text": "The empire is falling. But you have a more immediate problem. That night, a wolf chases you straight into a witch's kitchen.",
+      "chapter": "the-deal",
+      "afterPause": 0.26
+    },
+    {
+      "id": "d06",
+      "speaker": "witch",
+      "character": "witch",
+      "text": "You're terrified of dying.",
+      "chapter": "the-deal",
+      "afterPause": 0.26
+    },
+    {
+      "id": "d07",
+      "speaker": "you",
+      "character": "you",
+      "text": "I'm 22. Around here that's basically retired.",
+      "chapter": "the-deal",
+      "afterPause": 0.26
+    },
+    {
+      "id": "d08",
+      "speaker": "narrator",
+      "character": "narrator",
+      "text": "You're not actually old. High childhood mortality drags down the average. But the wolf hasn't read the statistics.",
+      "chapter": "the-deal",
+      "afterPause": 0.26
+    },
+    {
+      "id": "d09",
+      "speaker": "witch",
+      "character": "witch",
+      "text": "I can fix that. Forever. Every century or so, when you least expect me, I'll ask one question. Had enough? Say yes, and it ends.",
+      "chapter": "the-deal",
+      "afterPause": 0.26
+    },
+    {
+      "id": "d10",
+      "speaker": "you",
+      "character": "you",
+      "text": "I will never say yes.",
+      "chapter": "the-deal",
+      "afterPause": 0.26
+    },
+    {
+      "id": "d11",
+      "speaker": "narrator",
+      "character": "narrator",
+      "text": "Without that pact, you would have died centuries ago. Now you stop aging. Illness can't kill you. And wounds heal. You check for hidden fees. None that you understand.",
+      "chapter": "the-deal",
+      "afterPause": 0.26
+    },
+    {
+      "id": "d12",
+      "speaker": "witch",
+      "character": "witch",
+      "text": "The healing doesn't stop it from hurting.",
+      "chapter": "the-deal",
+      "afterPause": 0.26
+    },
+    {
+      "id": "d13",
+      "speaker": "you",
+      "character": "you",
+      "text": "You could have led with that.",
+      "chapter": "the-deal",
+      "afterPause": 0.26
+    },
+    {
+      "id": "d14",
+      "speaker": "witch",
+      "character": "witch",
+      "text": "You were running from a wolf.",
+      "chapter": "the-deal",
+      "afterPause": 0.26
+    },
+    {
+      "id": "m01",
+      "speaker": "narrator",
+      "character": "narrator",
+      "text": "At first, forever is excellent. Cuts close. Winters pass. You never wake up with a bad back. Marcus, unfortunately, does.",
+      "chapter": "marcus",
+      "afterPause": 0.26
+    },
+    {
+      "id": "m02",
+      "speaker": "marcus",
+      "character": "marcus",
+      "text": "What's your skincare routine?",
+      "chapter": "marcus",
+      "afterPause": 0.26
+    },
+    {
+      "id": "m03",
+      "speaker": "you",
+      "character": "you",
+      "text": "Uh... turnips?",
+      "chapter": "marcus",
+      "afterPause": 0.26
+    },
+    {
+      "id": "m04",
+      "speaker": "narrator",
+      "character": "narrator",
+      "text": "The same joke works for years. Then Marcus needs help carrying the basket. Then he stops coming to the field.",
+      "chapter": "marcus",
+      "afterPause": 0.26
+    },
+    {
+      "id": "m05",
+      "speaker": "marcus-old",
+      "character": "marcus-old",
+      "text": "You never changed. Not once.",
+      "chapter": "marcus",
+      "afterPause": 0.55
+    },
+    {
+      "id": "m06",
+      "speaker": "you",
+      "character": "you",
+      "text": "I thought we'd have more time.",
+      "chapter": "marcus",
+      "afterPause": 0.55
+    },
+    {
+      "id": "m07",
+      "speaker": "narrator",
+      "character": "narrator",
+      "text": "By 531, Marcus is gone. You still look 22. You set a second cup on the table before remembering.",
+      "chapter": "marcus",
+      "afterPause": 0.45
+    },
+    {
+      "id": "m08",
+      "speaker": "you",
+      "character": "you",
+      "text": "Okay. New rule. No more friends.",
+      "chapter": "marcus",
+      "afterPause": 0.26
+    },
+    {
+      "id": "m09",
+      "speaker": "narrator",
+      "character": "narrator",
+      "text": "Whenever your face starts raising questions, you move. New village. New job. Same empty chair.",
+      "chapter": "marcus",
+      "afterPause": 0.26
+    },
+    {
+      "id": "m10",
+      "speaker": "witch",
+      "character": "witch",
+      "text": "Had enough?",
+      "chapter": "marcus",
+      "afterPause": 0.26
+    },
+    {
+      "id": "m11",
+      "speaker": "you",
+      "character": "you",
+      "text": "Nope!",
+      "chapter": "marcus",
+      "afterPause": 0.26
+    },
+    {
+      "id": "m12",
+      "speaker": "narrator",
+      "character": "narrator",
+      "text": "Then an entire continent starts coughing. And you don't.",
+      "chapter": "marcus",
+      "afterPause": 0.18
+    },
+    {
+      "id": "b01",
+      "speaker": "narrator",
+      "character": "narrator",
+      "text": "By 1348, the Black Death is tearing through Europe. You carry water to your neighbours. You wait for a fever. Nothing.",
+      "chapter": "black-death",
+      "afterPause": 0.26
+    },
+    {
+      "id": "b02",
+      "speaker": "priest",
+      "character": "priest",
+      "text": "You're the only healthy man in the village. That's witchcraft.",
+      "chapter": "black-death",
+      "afterPause": 0.26
+    },
+    {
+      "id": "b03",
+      "speaker": "you",
+      "character": "you",
+      "text": "Technically, yes.",
+      "chapter": "black-death",
+      "afterPause": 0.26
+    },
+    {
+      "id": "b04",
+      "speaker": "narrator",
+      "character": "narrator",
+      "text": "Explaining the contract seems unwise. So you add a fake name to a burial list, leave your coat beside a covered stretcher, and slip away.",
+      "chapter": "black-death",
+      "afterPause": 0.18
+    },
+    {
+      "id": "b05",
+      "speaker": "narrator",
+      "character": "narrator",
+      "text": "You wait to see who comes looking. Nobody does. This time, there's nobody left who knows you.",
+      "chapter": "black-death",
+      "afterPause": 0.6
+    },
+    {
+      "id": "b06",
+      "speaker": "witch",
+      "character": "witch",
+      "text": "Had enough?",
+      "chapter": "black-death",
+      "afterPause": 0.45
+    },
+    {
+      "id": "b07",
+      "speaker": "you",
+      "character": "you",
+      "text": "No. Not yet.",
+      "chapter": "black-death",
+      "afterPause": 0.6
+    },
+    {
+      "id": "b08",
+      "speaker": "narrator",
+      "character": "narrator",
+      "text": "You can survive the disease. You can't make yourself go back. And soon, disappearing gets harder.",
+      "chapter": "black-death",
+      "afterPause": 0.18
+    },
+    {
+      "id": "p01",
+      "speaker": "narrator",
+      "character": "narrator",
+      "text": "England, 1538. Parishes are ordered to record baptisms, marriages and burials. You've spent centuries escaping your past. Now somebody wants it in a book.",
+      "chapter": "paperwork",
+      "afterPause": 0.26
+    },
+    {
+      "id": "p02",
+      "speaker": "clerk",
+      "character": "clerk",
+      "text": "Name? Baptism date? Parents?",
+      "chapter": "paperwork",
+      "afterPause": 0.26
+    },
+    {
+      "id": "p03",
+      "speaker": "you",
+      "character": "you",
+      "text": "Smith. Tuesday. Yes.",
+      "chapter": "paperwork",
+      "afterPause": 0.26
+    },
+    {
+      "id": "p04",
+      "speaker": "clerk",
+      "character": "clerk",
+      "text": "Your surname?",
+      "chapter": "paperwork",
+      "afterPause": 0.26
+    },
+    {
+      "id": "p05",
+      "speaker": "narrator",
+      "character": "narrator",
+      "text": "You try John Smith. Then John Smith the Second. By the next register, you're running out of ideas.",
+      "chapter": "paperwork",
+      "afterPause": 0.26
+    },
+    {
+      "id": "p06",
+      "speaker": "clerk",
+      "character": "clerk",
+      "text": "John Smith the Third?",
+      "chapter": "paperwork",
+      "afterPause": 0.26
+    },
+    {
+      "id": "p07",
+      "speaker": "you",
+      "character": "you",
+      "text": "Proud family tradition.",
+      "chapter": "paperwork",
+      "afterPause": 0.26
+    },
+    {
+      "id": "p08",
+      "speaker": "narrator",
+      "character": "narrator",
+      "text": "A new name gets you through. Unfortunately, your next mistake comes with a frame.",
+      "chapter": "paperwork",
+      "afterPause": 0.18
+    },
+    {
+      "id": "t01",
+      "speaker": "narrator",
+      "character": "narrator",
+      "text": "Amsterdam, 1650. You meet Anna while arguing over the price of a turnip. She wins. You laugh before you remember you aren't supposed to get attached.",
+      "chapter": "painting",
+      "afterPause": 0.26
+    },
+    {
+      "id": "t02",
+      "speaker": "anna",
+      "character": "anna",
+      "text": "Do you ever stay in one place long enough to miss it?",
+      "chapter": "painting",
+      "afterPause": 0.26
+    },
+    {
+      "id": "t03",
+      "speaker": "you",
+      "character": "you",
+      "text": "I don't stay anywhere for long.",
+      "chapter": "painting",
+      "afterPause": 0.26
+    },
+    {
+      "id": "t04",
+      "speaker": "anna",
+      "character": "anna",
+      "text": "Then stop today. Come with me.",
+      "chapter": "painting",
+      "afterPause": 0.26
+    },
+    {
+      "id": "t05",
+      "speaker": "narrator",
+      "character": "narrator",
+      "text": "For the first time in over a thousand years, you start planning next week with another person.",
+      "chapter": "painting",
+      "afterPause": 0.26
+    },
+    {
+      "id": "t06",
+      "speaker": "anna",
+      "character": "anna",
+      "text": "Get your portrait done. For me.",
+      "chapter": "painting",
+      "afterPause": 0.26
+    },
+    {
+      "id": "t07",
+      "speaker": "painter",
+      "character": "painter",
+      "text": "Don't move.",
+      "chapter": "painting",
+      "afterPause": 0.26
+    },
+    {
+      "id": "t08",
+      "speaker": "you",
+      "character": "you",
+      "text": "For how long?",
+      "chapter": "painting",
+      "afterPause": 0.26
+    },
+    {
+      "id": "t09",
+      "speaker": "painter",
+      "character": "painter",
+      "text": "Yes.",
+      "chapter": "painting",
+      "afterPause": 0.26
+    },
+    {
+      "id": "t10",
+      "speaker": "narrator",
+      "character": "narrator",
+      "text": "When she sees the finished painting, she asks one ordinary question.",
+      "chapter": "painting",
+      "afterPause": 0.26
+    },
+    {
+      "id": "t11",
+      "speaker": "anna",
+      "character": "anna",
+      "text": "Will you still be here in ten years?",
+      "chapter": "painting",
+      "afterPause": 0.75
+    },
+    {
+      "id": "t12",
+      "speaker": "narrator",
+      "character": "narrator",
+      "text": "You see Marcus's empty chair. That night, you leave before Anna wakes. The portrait stays.",
+      "chapter": "painting",
+      "afterPause": 0.4
+    },
+    {
+      "id": "t13",
+      "speaker": "you",
+      "character": "you",
+      "text": "Eh. Who's ever going to see this again?",
+      "chapter": "painting",
+      "afterPause": 0.4
+    },
+    {
+      "id": "t14",
+      "speaker": "narrator",
+      "character": "narrator",
+      "text": "Centuries later, a museum hangs it at eye level.",
+      "chapter": "painting",
+      "afterPause": 0.18
+    },
+    {
+      "id": "f01",
+      "speaker": "narrator",
+      "character": "narrator",
+      "text": "In 1839, Daguerre's photographic process is announced. A face can now be recorded without a painter. You find the one comforting detail.",
+      "chapter": "photography",
+      "afterPause": 0.26
+    },
+    {
+      "id": "f02",
+      "speaker": "photographer",
+      "character": "photographer",
+      "text": "Hold perfectly still for several minutes.",
+      "chapter": "photography",
+      "afterPause": 0.26
+    },
+    {
+      "id": "f03",
+      "speaker": "narrator",
+      "character": "narrator",
+      "text": "You try. A feather tickles your nose. The sneeze ruins your face. Everything else comes out perfectly sharp.",
+      "chapter": "photography",
+      "afterPause": 0.26
+    },
+    {
+      "id": "f04",
+      "speaker": "you",
+      "character": "you",
+      "text": "Perfect. Do it again.",
+      "chapter": "photography",
+      "afterPause": 0.26
+    },
+    {
+      "id": "f05",
+      "speaker": "narrator",
+      "character": "narrator",
+      "text": "You buy the plate. But you can't buy every camera that's coming.",
+      "chapter": "photography",
+      "afterPause": 0.18
+    },
+    {
+      "id": "s01",
+      "speaker": "narrator",
+      "character": "narrator",
+      "text": "Before the First World War, British travellers often went abroad without a passport. That changes. In 1920, an international conference agrees a standard passport format.",
+      "chapter": "passports",
+      "afterPause": 0.26
+    },
+    {
+      "id": "s02",
+      "speaker": "guard",
+      "character": "guard",
+      "text": "Papers?",
+      "chapter": "passports",
+      "afterPause": 0.26
+    },
+    {
+      "id": "s03",
+      "speaker": "you",
+      "character": "you",
+      "text": "I think it's slightly out of date.",
+      "chapter": "passports",
+      "afterPause": 0.26
+    },
+    {
+      "id": "s04",
+      "speaker": "guard",
+      "character": "guard",
+      "text": "Date of birth?",
+      "chapter": "passports",
+      "afterPause": 0.26
+    },
+    {
+      "id": "s05",
+      "speaker": "you",
+      "character": "you",
+      "text": "You want the short answer?",
+      "chapter": "passports",
+      "afterPause": 0.26
+    },
+    {
+      "id": "s06",
+      "speaker": "narrator",
+      "character": "narrator",
+      "text": "Behind you, a familiar woman shuffles forward in the queue.",
+      "chapter": "passports",
+      "afterPause": 0.26
+    },
+    {
+      "id": "s07",
+      "speaker": "witch",
+      "character": "witch",
+      "text": "Had enough?",
+      "chapter": "passports",
+      "afterPause": 0.26
+    },
+    {
+      "id": "s08",
+      "speaker": "you",
+      "character": "you",
+      "text": "Getting... close.",
+      "chapter": "passports",
+      "afterPause": 0.26
+    },
+    {
+      "id": "s09",
+      "speaker": "narrator",
+      "character": "narrator",
+      "text": "Names can change. A photograph keeps asking the same question.",
+      "chapter": "passports",
+      "afterPause": 0.18
+    },
+    {
+      "id": "r01",
+      "speaker": "narrator",
+      "character": "narrator",
+      "text": "By 2026, you aren't dodging one photograph. You're dodging everybody's. A stranger's holiday video. A tagged group photo. A family-tree website that keeps connecting your face to your own ancestors.",
+      "chapter": "the-trap",
+      "afterPause": 0.26
+    },
+    {
+      "id": "r02",
+      "speaker": "you",
+      "character": "you",
+      "text": "Stop suggesting me as my own ancestor.",
+      "chapter": "the-trap",
+      "afterPause": 0.26
+    },
+    {
+      "id": "r03",
+      "speaker": "narrator",
+      "character": "narrator",
+      "text": "Then you reach the airport. The portrait is on the officer's screen. Your passport is on the desk. Same face. Nearly four centuries apart.",
+      "chapter": "the-trap",
+      "afterPause": 0.26
+    },
+    {
+      "id": "r04",
+      "speaker": "officer",
+      "character": "officer",
+      "text": "Explain this.",
+      "chapter": "the-trap",
+      "afterPause": 0.26
+    },
+    {
+      "id": "r05",
+      "speaker": "you",
+      "character": "you",
+      "text": "You know what? I've had enough.",
+      "chapter": "the-trap",
+      "afterPause": 0.26
+    },
+    {
+      "id": "r06",
+      "speaker": "narrator",
+      "character": "narrator",
+      "text": "The officer removes her cap.",
+      "chapter": "the-trap",
+      "afterPause": 0.26
+    },
+    {
+      "id": "r07",
+      "speaker": "witch",
+      "character": "witch",
+      "text": "Finally. Fifteen hundred and fifty years.",
+      "chapter": "the-trap",
+      "afterPause": 0.18
+    },
+    {
+      "id": "e01",
+      "speaker": "witch",
+      "character": "witch",
+      "text": "So? Yes?",
+      "chapter": "the-choice",
+      "afterPause": 0.45
+    },
+    {
+      "id": "e02",
+      "speaker": "kid",
+      "character": "kid",
+      "text": "Are you really that old?",
+      "chapter": "the-choice",
+      "afterPause": 0.26
+    },
+    {
+      "id": "e03",
+      "speaker": "you",
+      "character": "you",
+      "text": "Fifteen hundred and seventy-two.",
+      "chapter": "the-choice",
+      "afterPause": 0.35
+    },
+    {
+      "id": "e04",
+      "speaker": "kid",
+      "character": "kid",
+      "text": "Cool. I'm nine.",
+      "chapter": "the-choice",
+      "afterPause": 0.35
+    },
+    {
+      "id": "e05",
+      "speaker": "narrator",
+      "character": "narrator",
+      "text": "The kid makes room on the bench. You start to walk away. Then you sit down.",
+      "chapter": "the-choice",
+      "afterPause": 0.26
+    },
+    {
+      "id": "e06",
+      "speaker": "kid",
+      "character": "kid",
+      "text": "Rock, paper, scissors?",
+      "chapter": "the-choice",
+      "afterPause": 0.26
+    },
+    {
+      "id": "e07",
+      "speaker": "you",
+      "character": "you",
+      "text": "I've been training for this.",
+      "chapter": "the-choice",
+      "afterPause": 0.26
+    },
+    {
+      "id": "e08",
+      "speaker": "narrator",
+      "character": "narrator",
+      "text": "Someone laughs, and you don't start planning how to leave.",
+      "chapter": "the-choice",
+      "afterPause": 0.26
+    },
+    {
+      "id": "e09",
+      "speaker": "you",
+      "character": "you",
+      "text": "I wasn't scared of dying. I was scared of losing people, so I stopped living.",
+      "chapter": "the-choice",
+      "afterPause": 0.7
+    },
+    {
+      "id": "e10",
+      "speaker": "witch",
+      "character": "witch",
+      "text": "And now?",
+      "chapter": "the-choice",
+      "afterPause": 0.4
+    },
+    {
+      "id": "e11",
+      "speaker": "you",
+      "character": "you",
+      "text": "No. Not yet. But this time I'm making friends.",
+      "chapter": "the-choice",
+      "afterPause": 0.6
+    },
+    {
+      "id": "e12",
+      "speaker": "witch",
+      "character": "witch",
+      "text": "Good. Your contract auto-renews.",
+      "chapter": "the-choice",
+      "afterPause": 0.4
+    },
+    {
+      "id": "e13",
+      "speaker": "narrator",
+      "character": "narrator",
+      "text": "Your next check-in is a hundred years away. For once, you're making plans for tomorrow.",
+      "chapter": "the-choice",
+      "afterPause": 0.26
+    },
+    {
+      "id": "e14",
+      "speaker": "kid",
+      "character": "kid",
+      "text": "Best of three?",
+      "chapter": "the-choice",
+      "afterPause": 0.35
+    },
+    {
+      "id": "e15",
+      "speaker": "you",
+      "character": "you",
+      "text": "Sure. I've got time.",
+      "chapter": "the-choice",
+      "afterPause": 3.6
+    }
+  ],
+  "musicFadeSeconds": 3,
+  "captionReplacements": {}
+}

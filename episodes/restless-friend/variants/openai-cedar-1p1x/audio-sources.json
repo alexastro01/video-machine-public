@@ -1,0 +1,28 @@
+{
+  "voice": {
+    "id": "openai-cedar-1p1x",
+    "voice": "OpenAI Cedar AI voice",
+    "provider": "OpenAI API",
+    "narrationPlaybackRate": 1.1,
+    "deliveryPlaybackRate": 1,
+    "sourceTake": 1,
+    "duration": 31.133333333333333
+  },
+  "music": "Saved ElevenLabs channel score; -28 LUFS before speech ducking",
+  "effects": "Original synthesized Foley including pen strokes; mapped with the picture from exact camera/action anchors",
+  "firstPassLoudnorm": {
+    "input_i": "-17.04",
+    "input_tp": "-1.15",
+    "input_lra": "3.60",
+    "input_thresh": "-27.48",
+    "output_i": "-15.99",
+    "output_tp": "-2.00",
+    "output_lra": "1.90",
+    "output_thresh": "-26.15",
+    "normalization_type": "dynamic",
+    "target_offset": "1.99"
+  },
+  "master": "public/episodes/restless-friend/variants/openai-cedar-1p1x/delivery-mix.wav",
+  "samples": 1494400,
+  "sampleRate": 48000
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "text": "I'm a senior developer.",
+    "startMs": 90,
+    "endMs": 1327,
+    "timestampMs": 90,
+    "confidence": null
+  },
+  {
+    "text": "This is my whole job.",
+    "startMs": 1729,
+    "endMs": 3147,
+    "timestampMs": 1729,
+    "confidence": null
+  },
+  {
+    "text": "Approve.",
+    "startMs": 3215,
+    "endMs": 3913,
+    "timestampMs": 3215,
+    "confidence": null
+  },
+  {
+    "text": "Approve.",
+    "startMs": 4389,
+    "endMs": 5110,
+    "timestampMs": 4389,
+    "confidence": null
+  },
+  {
+    "text": "Approve.",
+    "startMs": 5752,
+    "endMs": 6472,
+    "timestampMs": 5752,
+    "confidence": null
+  }
+]

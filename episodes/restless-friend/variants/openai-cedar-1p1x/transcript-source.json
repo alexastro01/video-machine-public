@@ -1,0 +1,407 @@
+{
+  "sourceTake": 1,
+  "sourceFile": "public/episodes/restless-friend/variants/openai-cedar-1p1x/source-edited.wav",
+  "model": "stable-ts/Whisper-small.en forced alignment",
+  "words": [
+    {
+      "text": "Your",
+      "start": 0.0,
+      "end": 0.2
+    },
+    {
+      "text": "friend",
+      "start": 0.2,
+      "end": 0.5
+    },
+    {
+      "text": "eats",
+      "start": 0.5,
+      "end": 0.82
+    },
+    {
+      "text": "everything\u2026",
+      "start": 0.82,
+      "end": 1.86
+    },
+    {
+      "text": "and",
+      "start": 1.86,
+      "end": 1.88
+    },
+    {
+      "text": "stays",
+      "start": 1.88,
+      "end": 2.16
+    },
+    {
+      "text": "lean.",
+      "start": 2.16,
+      "end": 2.48
+    },
+    {
+      "text": "How?",
+      "start": 3.1,
+      "end": 3.42
+    },
+    {
+      "text": "In",
+      "start": 3.84,
+      "end": 3.94
+    },
+    {
+      "text": "nineteen",
+      "start": 3.94,
+      "end": 4.14
+    },
+    {
+      "text": "ninety-nine,",
+      "start": 4.14,
+      "end": 4.9
+    },
+    {
+      "text": "scientists",
+      "start": 5.14,
+      "end": 5.42
+    },
+    {
+      "text": "gave",
+      "start": 5.42,
+      "end": 5.74
+    },
+    {
+      "text": "sixteen",
+      "start": 5.74,
+      "end": 6.14
+    },
+    {
+      "text": "people",
+      "start": 6.14,
+      "end": 6.58
+    },
+    {
+      "text": "a",
+      "start": 6.84,
+      "end": 6.96
+    },
+    {
+      "text": "thousand",
+      "start": 7.08,
+      "end": 7.36
+    },
+    {
+      "text": "extra",
+      "start": 7.36,
+      "end": 7.8
+    },
+    {
+      "text": "calories",
+      "start": 7.8,
+      "end": 8.14
+    },
+    {
+      "text": "a",
+      "start": 8.14,
+      "end": 8.3
+    },
+    {
+      "text": "day",
+      "start": 8.3,
+      "end": 8.48
+    },
+    {
+      "text": "for",
+      "start": 8.48,
+      "end": 8.68
+    },
+    {
+      "text": "eight",
+      "start": 8.76,
+      "end": 8.9
+    },
+    {
+      "text": "weeks.",
+      "start": 8.9,
+      "end": 10.06
+    },
+    {
+      "text": "Fat",
+      "start": 10.06,
+      "end": 10.08
+    },
+    {
+      "text": "gain?",
+      "start": 10.08,
+      "end": 10.46
+    },
+    {
+      "text": "From",
+      "start": 10.92,
+      "end": 11.04
+    },
+    {
+      "text": "point",
+      "start": 11.04,
+      "end": 11.3
+    },
+    {
+      "text": "three",
+      "start": 11.3,
+      "end": 11.56
+    },
+    {
+      "text": "six",
+      "start": 11.56,
+      "end": 11.82
+    },
+    {
+      "text": "kilos\u2026",
+      "start": 11.94,
+      "end": 12.7
+    },
+    {
+      "text": "to",
+      "start": 12.7,
+      "end": 12.74
+    },
+    {
+      "text": "four",
+      "start": 12.74,
+      "end": 13.02
+    },
+    {
+      "text": "point",
+      "start": 13.02,
+      "end": 13.26
+    },
+    {
+      "text": "two",
+      "start": 13.26,
+      "end": 13.52
+    },
+    {
+      "text": "three.",
+      "start": 13.52,
+      "end": 13.8
+    },
+    {
+      "text": "One",
+      "start": 14.64,
+      "end": 14.82
+    },
+    {
+      "text": "big",
+      "start": 14.82,
+      "end": 15.04
+    },
+    {
+      "text": "difference",
+      "start": 15.04,
+      "end": 15.46
+    },
+    {
+      "text": "was",
+      "start": 15.46,
+      "end": 15.78
+    },
+    {
+      "text": "NEAT:",
+      "start": 15.78,
+      "end": 16.6
+    },
+    {
+      "text": "movement",
+      "start": 16.6,
+      "end": 16.86
+    },
+    {
+      "text": "outside",
+      "start": 16.86,
+      "end": 17.4
+    },
+    {
+      "text": "exercise.",
+      "start": 17.4,
+      "end": 17.88
+    },
+    {
+      "text": "Fidgeting.",
+      "start": 18.9,
+      "end": 19.12
+    },
+    {
+      "text": "Pacing.",
+      "start": 19.82,
+      "end": 20.1
+    },
+    {
+      "text": "Standing.",
+      "start": 20.68,
+      "end": 21.0
+    },
+    {
+      "text": "One",
+      "start": 21.6,
+      "end": 21.76
+    },
+    {
+      "text": "person's",
+      "start": 21.76,
+      "end": 22.16
+    },
+    {
+      "text": "increase",
+      "start": 22.16,
+      "end": 22.46
+    },
+    {
+      "text": "reached",
+      "start": 22.46,
+      "end": 22.98
+    },
+    {
+      "text": "six",
+      "start": 23.06,
+      "end": 23.3
+    },
+    {
+      "text": "hundred",
+      "start": 23.3,
+      "end": 23.54
+    },
+    {
+      "text": "ninety-two",
+      "start": 23.54,
+      "end": 24.04
+    },
+    {
+      "text": "calories",
+      "start": 24.16,
+      "end": 24.32
+    },
+    {
+      "text": "a",
+      "start": 24.32,
+      "end": 24.52
+    },
+    {
+      "text": "day.",
+      "start": 24.52,
+      "end": 24.7
+    },
+    {
+      "text": "That's",
+      "start": 25.36,
+      "end": 25.54
+    },
+    {
+      "text": "all",
+      "start": 25.6,
+      "end": 25.78
+    },
+    {
+      "text": "their",
+      "start": 25.78,
+      "end": 25.98
+    },
+    {
+      "text": "extra",
+      "start": 25.98,
+      "end": 26.34
+    },
+    {
+      "text": "everyday",
+      "start": 26.34,
+      "end": 26.66
+    },
+    {
+      "text": "movement,",
+      "start": 26.66,
+      "end": 27.12
+    },
+    {
+      "text": "not",
+      "start": 27.52,
+      "end": 27.7
+    },
+    {
+      "text": "leg",
+      "start": 27.7,
+      "end": 27.9
+    },
+    {
+      "text": "tapping",
+      "start": 27.9,
+      "end": 28.18
+    },
+    {
+      "text": "alone.",
+      "start": 28.18,
+      "end": 28.28
+    },
+    {
+      "text": "So",
+      "start": 29.3,
+      "end": 29.4
+    },
+    {
+      "text": "while",
+      "start": 29.4,
+      "end": 29.6
+    },
+    {
+      "text": "you're",
+      "start": 29.6,
+      "end": 29.8
+    },
+    {
+      "text": "watching",
+      "start": 29.8,
+      "end": 29.98
+    },
+    {
+      "text": "his",
+      "start": 30.1,
+      "end": 30.24
+    },
+    {
+      "text": "pizza\u2026",
+      "start": 30.24,
+      "end": 31.3
+    },
+    {
+      "text": "watch",
+      "start": 31.3,
+      "end": 31.42
+    },
+    {
+      "text": "his",
+      "start": 31.42,
+      "end": 31.62
+    },
+    {
+      "text": "feet.",
+      "start": 31.62,
+      "end": 32.88
+    },
+    {
+      "text": "Tag",
+      "start": 32.88,
+      "end": 32.94
+    },
+    {
+      "text": "that",
+      "start": 32.94,
+      "end": 33.2
+    },
+    {
+      "text": "restless",
+      "start": 33.2,
+      "end": 33.48
+    },
+    {
+      "text": "friend.",
+      "start": 33.48,
+      "end": 33.82
+    }
+  ]
+}

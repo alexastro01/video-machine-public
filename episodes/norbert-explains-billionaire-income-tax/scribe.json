@@ -1,0 +1,151 @@
+{
+  "model": "eleven_scribe_v1",
+  "text": "[curious] Miko woke up a billion dollars richer. He owes zero federal income tax on that gain.\n\nHis stock doubled in price overnight. He hasn’t sold a single share.",
+  "words": [
+    {
+      "text": "[curious]",
+      "start": 0,
+      "end": 0.128
+    },
+    {
+      "text": "Miko",
+      "start": 0.16,
+      "end": 0.56
+    },
+    {
+      "text": "woke",
+      "start": 0.64,
+      "end": 0.8
+    },
+    {
+      "text": "up",
+      "start": 0.88,
+      "end": 0.96
+    },
+    {
+      "text": "a",
+      "start": 1.04,
+      "end": 1.2
+    },
+    {
+      "text": "billion",
+      "start": 1.28,
+      "end": 1.68
+    },
+    {
+      "text": "dollars",
+      "start": 1.76,
+      "end": 2.16
+    },
+    {
+      "text": "richer.",
+      "start": 2.24,
+      "end": 2.88
+    },
+    {
+      "text": "He",
+      "start": 3.12,
+      "end": 3.28
+    },
+    {
+      "text": "owes",
+      "start": 3.32,
+      "end": 3.6
+    },
+    {
+      "text": "zero",
+      "start": 3.68,
+      "end": 4
+    },
+    {
+      "text": "federal",
+      "start": 4.16,
+      "end": 4.4
+    },
+    {
+      "text": "income",
+      "start": 4.56,
+      "end": 4.8
+    },
+    {
+      "text": "tax",
+      "start": 4.88,
+      "end": 5.12
+    },
+    {
+      "text": "on",
+      "start": 5.2,
+      "end": 5.28
+    },
+    {
+      "text": "that",
+      "start": 5.4,
+      "end": 5.52
+    },
+    {
+      "text": "gain.",
+      "start": 5.72,
+      "end": 6.16
+    },
+    {
+      "text": "His",
+      "start": 6.4,
+      "end": 6.56
+    },
+    {
+      "text": "stock",
+      "start": 6.64,
+      "end": 7.04
+    },
+    {
+      "text": "doubled",
+      "start": 7.08,
+      "end": 7.44
+    },
+    {
+      "text": "in",
+      "start": 7.52,
+      "end": 7.6
+    },
+    {
+      "text": "price",
+      "start": 7.76,
+      "end": 7.92
+    },
+    {
+      "text": "overnight.",
+      "start": 8,
+      "end": 9
+    },
+    {
+      "text": "He",
+      "start": 9.04,
+      "end": 9.2
+    },
+    {
+      "text": "hasn’t",
+      "start": 9.28,
+      "end": 9.6
+    },
+    {
+      "text": "sold",
+      "start": 9.72,
+      "end": 9.84
+    },
+    {
+      "text": "a",
+      "start": 10.08,
+      "end": 10.12
+    },
+    {
+      "text": "single",
+      "start": 10.16,
+      "end": 10.56
+    },
+    {
+      "text": "share.",
+      "start": 10.76,
+      "end": 11.2
+    }
+  ]
+}

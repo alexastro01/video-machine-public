@@ -1,0 +1,37 @@
+{
+  "provider": "OpenAI",
+  "model": "gpt-live-1",
+  "voiceId": "voice_6afdd1643fa881918f7de7ec65518be3",
+  "voice": "Astra Spark",
+  "sessionId": "live_u2_Elcl3p3oMYFflrwxPYs3ECCIemqks3fx",
+  "modelReturned": "gpt-live-1",
+  "returnedVoice": {
+    "id": "voice_6afdd1643fa881918f7de7ec65518be3"
+  },
+  "input": "I'm not lazy, I'm efficient! Why are y'all so mean?",
+  "direction": "Indignant anime-comedy beat. Toss out the defense in a quick high, bright voice, lift playfully on efficient, then let your guard slip on the question. Keep that last question light and high, with genuine hurt behind it. The word mean has a little upward flick. About three seconds, conversational intensity.",
+  "instructions": "You perform one line of dialogue for a recorded short. You are Astra, a young adult anime heroine with a light soprano speaking register. Keep the high, animated placement of this designed voice on every phrase. A 21-year-old American woman performing the spirited heroine of an English-language anime dub. A distinctly high, light speaking soprano, clear and sweet. Her everyday dialogue sits around D4 to E4, with effortless little leaps above it when she gets worked up. Her sound is focused forward with a light bell-like ring, little chest weight, clear vowel shapes and feather-light consonants. She talks in fast, connected bursts. An objection tumbles out, then suddenly turns into an embarrassed little question. Even when she grows quiet her voice stays up in that airy head register. Expressive, funny, and close to the listener, like talking to a friend. A real actor's changing rhythm and breaths. Speak the supplied script word for word as a spontaneous remark. No introduction, acknowledgments, sound effects or commentary. End the take after this one line. Indignant anime-comedy beat. Toss out the defense in a quick high, bright voice, lift playfully on efficient, then let your guard slip on the question. Keep that last question light and high, with genuine hurt behind it. The word mean has a little upward flick. About three seconds, conversational intensity.",
+  "transcript": "I'm not lazy, I'm efficient! Why are y'all so mean?",
+  "createdAt": "2026-11-18T16:25:19.087Z",
+  "secondsCaptured": 5.76,
+  "usage": {
+    "seconds": 5
+  },
+  "events": {
+    "session.started": 1,
+    "session.output_audio.delta": 58,
+    "session.instructions.appended": 1,
+    "session.output_transcript.delta": 8,
+    "session.closed": 1
+  },
+  "sourceFile": "public/episodes/astra-born-yesterday/voices/v3-spark-efficient-raw.wav",
+  "sourceSha256": "db8b395409efceb58fa086f92a21e0bfea5c42f3863576d58c914d43d37314ce",
+  "selectedFile": "public/episodes/astra-born-yesterday/voices/v3-spark-efficient.wav",
+  "selectedSha256": "a070121b2da2201cdfed17cab46c3145e13647ff2d026822806e1aa12c375865",
+  "sourceWindowSeconds": [
+    1.8,
+    4.77
+  ],
+  "processing": "Lossless PCM trim of leading and trailing silence.",
+  "disclosure": "Astra Spark is an AI-generated voice."
+}

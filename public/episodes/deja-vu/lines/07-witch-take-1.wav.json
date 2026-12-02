@@ -1,0 +1,16 @@
+{
+  "provider": "OpenAI API",
+  "endpoint": "/v1/audio/speech",
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "marin",
+  "input": "So next time you walk in and think…",
+  "instructions": "Dry witch, sly and knowing, leading into a punchline. Quick and even. Let the last word trail off as if the next voice finishes the sentence.",
+  "response_format": "wav",
+  "speed": 1,
+  "createdAt": "2026-11-11T11:12:26.733Z",
+  "requestId": "req_80294352d9544f63922f1341a17f7218",
+  "sourceFile": "public/episodes/deja-vu/lines/07-witch-take-1.wav",
+  "automaticRetries": 0,
+  "disclosure": "Narration generated with OpenAI's marin AI voice.",
+  "documentation": "https://developers.openai.com/api/docs/guides/text-to-speech"
+}

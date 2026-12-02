@@ -1,0 +1,22 @@
+[
+  {
+    "speaker": "narrator",
+    "sourceFile": "public/episodes/ok-message/source-take-1.mp3",
+    "sourceSha256": "df672e4efd6372a2727758f638b0f04a4f0a2acb2bddfd3c633ec2a8ee84755e",
+    "sourceStart": 0,
+    "sourceEnd": 4.16,
+    "outputStart": 0,
+    "outputEnd": 4.16,
+    "playbackRate": 1
+  },
+  {
+    "speaker": "message",
+    "sourceFile": "public/episodes/ok-message/source-take-5.mp3",
+    "sourceSha256": "8ba836efbbc08b9fff6093624f5e10bc6026f660a54afe89092c05392f8763ab",
+    "sourceStart": 0,
+    "sourceEnd": 1.28,
+    "outputStart": 6.08,
+    "outputEnd": 7.36,
+    "playbackRate": 1
+  }
+]

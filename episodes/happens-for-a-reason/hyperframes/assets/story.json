@@ -1,0 +1,1264 @@
+{
+  "id": "happens-for-a-reason",
+  "title": "Does Everything Really Happen for a Reason?",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 26.5,
+  "frames": 795,
+  "narrationSpeed": 1.1,
+  "revision": 3,
+  "openingQuestion": false,
+  "events": {
+    "witchAppear": 2.4792291666666664,
+    "wand": 7.475979166666667,
+    "bookAppear": 8.175979166666666,
+    "bookOpen": 8.405979166666667,
+    "empty": 8.705979166666667,
+    "brain": 12.524288,
+    "cloud": 13.704288,
+    "face": 14.229742000000002,
+    "connections": 15.506105999999999,
+    "noPattern": 16.863379,
+    "bus": 20.360020833333333,
+    "girlSmile": 20.410020833333334,
+    "eyeRoll": 24.139895833333334,
+    "loop": 26.32
+  },
+  "lines": [
+    {
+      "id": "missed-bus",
+      "speaker": "miko",
+      "text": "Why does this ALWAYS happen to ME?!",
+      "afterPause": 0.25,
+      "start": 0,
+      "end": 2.4092291666666665,
+      "duration": 2.4092291666666665,
+      "words": [
+        {
+          "text": "Why",
+          "start": 0,
+          "end": 0.188314,
+          "speaker": "miko",
+          "line": "missed-bus"
+        },
+        {
+          "text": "does",
+          "start": 0.188314,
+          "end": 0.406496,
+          "speaker": "miko",
+          "line": "missed-bus"
+        },
+        {
+          "text": "this",
+          "start": 0.406496,
+          "end": 0.679223,
+          "speaker": "miko",
+          "line": "missed-bus"
+        },
+        {
+          "text": "ALWAYS",
+          "start": 0.770133,
+          "end": 1.151951,
+          "speaker": "miko",
+          "line": "missed-bus"
+        },
+        {
+          "text": "happen",
+          "start": 1.151951,
+          "end": 1.533769,
+          "speaker": "miko",
+          "line": "missed-bus"
+        },
+        {
+          "text": "to",
+          "start": 1.551951,
+          "end": 1.788314,
+          "speaker": "miko",
+          "line": "missed-bus"
+        },
+        {
+          "text": "ME?!",
+          "start": 1.788314,
+          "end": 2.151951,
+          "speaker": "miko",
+          "line": "missed-bus"
+        }
+      ]
+    },
+    {
+      "id": "fate",
+      "speaker": "witch",
+      "text": "Because everything happens for a reason…",
+      "afterPause": 0.15,
+      "start": 2.6592291666666665,
+      "end": 6.062374999999999,
+      "duration": 3.4031458333333333,
+      "words": [
+        {
+          "text": "Because",
+          "start": 2.659229,
+          "end": 3.131956,
+          "speaker": "witch",
+          "line": "fate"
+        },
+        {
+          "text": "everything",
+          "start": 3.131956,
+          "end": 3.859229,
+          "speaker": "witch",
+          "line": "fate"
+        },
+        {
+          "text": "happens",
+          "start": 3.859229,
+          "end": 4.56832,
+          "speaker": "witch",
+          "line": "fate"
+        },
+        {
+          "text": "for",
+          "start": 4.56832,
+          "end": 5.150138,
+          "speaker": "witch",
+          "line": "fate"
+        },
+        {
+          "text": "a",
+          "start": 5.150138,
+          "end": 5.459229,
+          "speaker": "witch",
+          "line": "fate"
+        },
+        {
+          "text": "reason…",
+          "start": 5.459229,
+          "end": 5.822866,
+          "speaker": "witch",
+          "line": "fate"
+        }
+      ]
+    },
+    {
+      "id": "hope",
+      "speaker": "miko",
+      "text": "Really?! So what's the reason?",
+      "afterPause": 1.35,
+      "start": 6.212375,
+      "end": 8.325979166666666,
+      "duration": 2.1136041666666667,
+      "words": [
+        {
+          "text": "Really?!",
+          "start": 6.255803,
+          "end": 6.583076,
+          "speaker": "miko",
+          "line": "hope"
+        },
+        {
+          "text": "So",
+          "start": 7.183076,
+          "end": 7.32853,
+          "speaker": "miko",
+          "line": "hope"
+        },
+        {
+          "text": "what's",
+          "start": 7.32853,
+          "end": 7.601258,
+          "speaker": "miko",
+          "line": "hope"
+        },
+        {
+          "text": "the",
+          "start": 7.619439,
+          "end": 7.72853,
+          "speaker": "miko",
+          "line": "hope"
+        },
+        {
+          "text": "reason?",
+          "start": 7.72853,
+          "end": 8.001258,
+          "speaker": "miko",
+          "line": "hope"
+        }
+      ]
+    },
+    {
+      "id": "empty",
+      "speaker": "miko",
+      "text": "Excuse me?",
+      "afterPause": 0.3,
+      "start": 9.675979166666666,
+      "end": 10.406729166666667,
+      "duration": 0.73075,
+      "words": [
+        {
+          "text": "Excuse",
+          "start": 9.75918,
+          "end": 10.122816,
+          "speaker": "miko",
+          "line": "empty"
+        },
+        {
+          "text": "me?",
+          "start": 10.122816,
+          "end": 10.286453,
+          "speaker": "miko",
+          "line": "empty"
+        }
+      ]
+    },
+    {
+      "id": "afterwards",
+      "speaker": "witch",
+      "text": "You write the reason yourself.",
+      "afterPause": 0.06,
+      "start": 10.706729166666666,
+      "end": 12.18175,
+      "duration": 1.4750208333333332,
+      "words": [
+        {
+          "text": "You",
+          "start": 10.706729,
+          "end": 10.829778,
+          "speaker": "witch",
+          "line": "afterwards"
+        },
+        {
+          "text": "write",
+          "start": 10.829778,
+          "end": 10.993415,
+          "speaker": "witch",
+          "line": "afterwards"
+        },
+        {
+          "text": "the",
+          "start": 10.993415,
+          "end": 11.138869,
+          "speaker": "witch",
+          "line": "afterwards"
+        },
+        {
+          "text": "reason",
+          "start": 11.138869,
+          "end": 11.375233,
+          "speaker": "witch",
+          "line": "afterwards"
+        },
+        {
+          "text": "yourself.",
+          "start": 11.375233,
+          "end": 11.811597,
+          "speaker": "witch",
+          "line": "afterwards"
+        }
+      ]
+    },
+    {
+      "id": "patterns",
+      "speaker": "witch",
+      "text": "After all, your brain sees faces in clouds. It finds patterns even when there aren't any.",
+      "afterPause": 0.25,
+      "start": 12.24175,
+      "end": 17.620104166666668,
+      "duration": 5.378354166666667,
+      "words": [
+        {
+          "text": "After",
+          "start": 12.604288,
+          "end": 12.804288,
+          "speaker": "witch",
+          "line": "patterns"
+        },
+        {
+          "text": "all,",
+          "start": 12.804288,
+          "end": 13.02247,
+          "speaker": "witch",
+          "line": "patterns"
+        },
+        {
+          "text": "your",
+          "start": 13.331561,
+          "end": 13.367924,
+          "speaker": "witch",
+          "line": "patterns"
+        },
+        {
+          "text": "brain",
+          "start": 13.367924,
+          "end": 13.586106,
+          "speaker": "witch",
+          "line": "patterns"
+        },
+        {
+          "text": "sees",
+          "start": 13.586106,
+          "end": 13.804288,
+          "speaker": "witch",
+          "line": "patterns"
+        },
+        {
+          "text": "faces",
+          "start": 13.804288,
+          "end": 14.113379,
+          "speaker": "witch",
+          "line": "patterns"
+        },
+        {
+          "text": "in",
+          "start": 14.113379,
+          "end": 14.349742,
+          "speaker": "witch",
+          "line": "patterns"
+        },
+        {
+          "text": "clouds.",
+          "start": 14.349742,
+          "end": 14.677015,
+          "speaker": "witch",
+          "line": "patterns"
+        },
+        {
+          "text": "It",
+          "start": 15.22247,
+          "end": 15.313379,
+          "speaker": "witch",
+          "line": "patterns"
+        },
+        {
+          "text": "finds",
+          "start": 15.313379,
+          "end": 15.586106,
+          "speaker": "witch",
+          "line": "patterns"
+        },
+        {
+          "text": "patterns",
+          "start": 15.586106,
+          "end": 16.095197,
+          "speaker": "witch",
+          "line": "patterns"
+        },
+        {
+          "text": "even",
+          "start": 16.313379,
+          "end": 16.567924,
+          "speaker": "witch",
+          "line": "patterns"
+        },
+        {
+          "text": "when",
+          "start": 16.567924,
+          "end": 16.767924,
+          "speaker": "witch",
+          "line": "patterns"
+        },
+        {
+          "text": "there",
+          "start": 16.767924,
+          "end": 16.913379,
+          "speaker": "witch",
+          "line": "patterns"
+        },
+        {
+          "text": "aren't",
+          "start": 16.913379,
+          "end": 17.240652,
+          "speaker": "witch",
+          "line": "patterns"
+        },
+        {
+          "text": "any.",
+          "start": 17.240652,
+          "end": 17.367924,
+          "speaker": "witch",
+          "line": "patterns"
+        }
+      ]
+    },
+    {
+      "id": "even-me",
+      "speaker": "miko",
+      "text": "Even me?",
+      "afterPause": 0.15,
+      "start": 17.870104166666668,
+      "end": 18.600020833333335,
+      "duration": 0.7299166666666667,
+      "words": [
+        {
+          "text": "Even",
+          "start": 17.880369,
+          "end": 18.080369,
+          "speaker": "miko",
+          "line": "even-me"
+        },
+        {
+          "text": "me?",
+          "start": 18.080369,
+          "end": 18.425824,
+          "speaker": "miko",
+          "line": "even-me"
+        }
+      ]
+    },
+    {
+      "id": "everyone",
+      "speaker": "witch",
+      "text": "Even people who don't believe in fate.",
+      "afterPause": 0.95,
+      "start": 18.750020833333334,
+      "end": 20.320020833333334,
+      "duration": 1.57,
+      "words": [
+        {
+          "text": "Even",
+          "start": 18.750021,
+          "end": 18.959301,
+          "speaker": "witch",
+          "line": "everyone"
+        },
+        {
+          "text": "people",
+          "start": 18.959301,
+          "end": 19.25021,
+          "speaker": "witch",
+          "line": "everyone"
+        },
+        {
+          "text": "who",
+          "start": 19.25021,
+          "end": 19.413847,
+          "speaker": "witch",
+          "line": "everyone"
+        },
+        {
+          "text": "don't",
+          "start": 19.413847,
+          "end": 19.632028,
+          "speaker": "witch",
+          "line": "everyone"
+        },
+        {
+          "text": "believe",
+          "start": 19.632028,
+          "end": 19.813847,
+          "speaker": "witch",
+          "line": "everyone"
+        },
+        {
+          "text": "in",
+          "start": 19.813847,
+          "end": 20.013847,
+          "speaker": "witch",
+          "line": "everyone"
+        },
+        {
+          "text": "fate.",
+          "start": 20.013847,
+          "end": 20.232028,
+          "speaker": "witch",
+          "line": "everyone"
+        }
+      ]
+    },
+    {
+      "id": "girl",
+      "speaker": "miko",
+      "text": "Okay… so THAT was the reason.",
+      "afterPause": 0.24,
+      "start": 21.270020833333334,
+      "end": 23.759895833333335,
+      "duration": 2.489875,
+      "words": [
+        {
+          "text": "Okay…",
+          "start": 21.53629,
+          "end": 21.681744,
+          "speaker": "miko",
+          "line": "girl"
+        },
+        {
+          "text": "so",
+          "start": 22.227199,
+          "end": 22.390835,
+          "speaker": "miko",
+          "line": "girl"
+        },
+        {
+          "text": "THAT",
+          "start": 22.390835,
+          "end": 22.772653,
+          "speaker": "miko",
+          "line": "girl"
+        },
+        {
+          "text": "was",
+          "start": 22.772653,
+          "end": 23.099926,
+          "speaker": "miko",
+          "line": "girl"
+        },
+        {
+          "text": "the",
+          "start": 23.099926,
+          "end": 23.299926,
+          "speaker": "miko",
+          "line": "girl"
+        },
+        {
+          "text": "reason.",
+          "start": 23.299926,
+          "end": 23.499926,
+          "speaker": "miko",
+          "line": "girl"
+        }
+      ]
+    },
+    {
+      "id": "tag",
+      "speaker": "miko",
+      "text": "Tag someone who always says this.",
+      "afterPause": 0.65,
+      "start": 23.999895833333333,
+      "end": 25.848916666666668,
+      "duration": 1.8490208333333333,
+      "words": [
+        {
+          "text": "Tag",
+          "start": 24.360786,
+          "end": 24.433513,
+          "speaker": "miko",
+          "line": "tag"
+        },
+        {
+          "text": "someone",
+          "start": 24.433513,
+          "end": 24.706241,
+          "speaker": "miko",
+          "line": "tag"
+        },
+        {
+          "text": "who",
+          "start": 24.706241,
+          "end": 24.888059,
+          "speaker": "miko",
+          "line": "tag"
+        },
+        {
+          "text": "always",
+          "start": 24.888059,
+          "end": 25.269877,
+          "speaker": "miko",
+          "line": "tag"
+        },
+        {
+          "text": "says",
+          "start": 25.269877,
+          "end": 25.524422,
+          "speaker": "miko",
+          "line": "tag"
+        },
+        {
+          "text": "this.",
+          "start": 25.524422,
+          "end": 25.615331,
+          "speaker": "miko",
+          "line": "tag"
+        }
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "missed-bus",
+      "start": 0,
+      "duration": 2.6333333333333333,
+      "set": "fate-street",
+      "action": "stop",
+      "anchor": "Why does this",
+      "description": "A bus sweeps away through rain; Miko reaches after it."
+    },
+    {
+      "id": "witch",
+      "start": 2.6333333333333333,
+      "duration": 3.5333333333333337,
+      "set": "fate-street",
+      "action": "reveal",
+      "anchor": "Because everything",
+      "description": "Smoke gathers beside Miko and reveals the witch."
+    },
+    {
+      "id": "hope",
+      "start": 6.166666666666667,
+      "duration": 2.0333333333333323,
+      "set": "fate-street",
+      "action": "puzzle",
+      "anchor": "Really",
+      "description": "Miko leans toward the witch with a hopeful expression."
+    },
+    {
+      "id": "empty-book",
+      "start": 8.2,
+      "duration": 1.4333333333333336,
+      "set": "fate-book",
+      "action": "archive",
+      "anchor": "reason",
+      "description": "The book enters, opens and reveals two completely blank pages."
+    },
+    {
+      "id": "excuse",
+      "start": 9.633333333333333,
+      "duration": 1.0333333333333332,
+      "set": "fate-street",
+      "action": "puzzle",
+      "anchor": "Excuse me",
+      "description": "Close reaction to the empty book, with the witch beside it."
+    },
+    {
+      "id": "answer",
+      "start": 10.666666666666666,
+      "duration": 1.8666666666666671,
+      "set": "fate-street",
+      "action": "reveal",
+      "anchor": "You write",
+      "description": "The witch presents the empty book to Miko."
+    },
+    {
+      "id": "brain",
+      "start": 12.533333333333333,
+      "duration": 1.166666666666666,
+      "set": "fate-mind",
+      "action": "scan",
+      "anchor": "After all",
+      "description": "The book folds inward and gives way to a glowing brain as the explanation continues."
+    },
+    {
+      "id": "clouds",
+      "start": 13.7,
+      "duration": 1.4666666666666668,
+      "set": "fate-clouds",
+      "action": "specimen",
+      "anchor": "faces",
+      "description": "A natural cloud drifts past; a brief profile trace suggests a face, then fades."
+    },
+    {
+      "id": "patterns",
+      "start": 15.166666666666666,
+      "duration": 2.666666666666666,
+      "set": "fate-clouds",
+      "action": "scan",
+      "anchor": "It finds",
+      "description": "Dots briefly connect like a constellation; the lines release back into unrelated points."
+    },
+    {
+      "id": "even-me",
+      "start": 17.833333333333332,
+      "duration": 0.9000000000000021,
+      "set": "fate-street",
+      "action": "puzzle",
+      "anchor": "Even me",
+      "description": "Miko questions the explanation, looking directly toward the witch."
+    },
+    {
+      "id": "everyone",
+      "start": 18.733333333333334,
+      "duration": 1.6333333333333329,
+      "set": "fate-street",
+      "action": "reveal",
+      "anchor": "Even people",
+      "description": "The witch gives a calm answer and a knowing glance."
+    },
+    {
+      "id": "bus",
+      "start": 20.366666666666667,
+      "duration": 3.599999999999998,
+      "set": "fate-bus",
+      "action": "meet",
+      "anchor": "Okay",
+      "description": "Warm bus interior; the girl turns and smiles before Miko draws his conclusion."
+    },
+    {
+      "id": "eye-roll",
+      "start": 23.966666666666665,
+      "duration": 2.533333333333335,
+      "set": "fate-bus",
+      "action": "turn",
+      "anchor": "Tag someone",
+      "description": "The witch rolls her eyes through the window; a passing bus wipe returns to the opening."
+    }
+  ],
+  "assets": [
+    {
+      "id": "miko-wet",
+      "url": "assets/art/miko-wet-v1.png",
+      "width": 705,
+      "height": 941,
+      "worldHeight": 2.25,
+      "pivotX": 426,
+      "footY": 937
+    },
+    {
+      "id": "miko-hopeful",
+      "url": "assets/art/miko-hopeful-v1.png",
+      "width": 519,
+      "height": 933,
+      "worldHeight": 2.2308714133900107,
+      "pivotX": 218,
+      "footY": 929
+    },
+    {
+      "id": "miko-baffled",
+      "url": "assets/art/miko-baffled-v1.png",
+      "width": 606,
+      "height": 918,
+      "worldHeight": 2.1950053134962806,
+      "pivotX": 287,
+      "footY": 914
+    },
+    {
+      "id": "miko-seated",
+      "url": "assets/art/miko-seated-v1.png",
+      "width": 568,
+      "height": 874,
+      "worldHeight": 2.089798087141339,
+      "pivotX": 136,
+      "footY": 870
+    },
+    {
+      "id": "witch-idle",
+      "url": "assets/art/witch-idle-v1.png",
+      "width": 535,
+      "height": 927,
+      "worldHeight": 2.4,
+      "pivotX": 265,
+      "footY": 907
+    },
+    {
+      "id": "witch-cast",
+      "url": "assets/art/witch-cast-v1.png",
+      "width": 707,
+      "height": 881,
+      "worldHeight": 2.280906148867314,
+      "pivotX": 346,
+      "footY": 861
+    },
+    {
+      "id": "witch-present",
+      "url": "assets/art/witch-present-v1.png",
+      "width": 701,
+      "height": 910,
+      "worldHeight": 2.355987055016181,
+      "pivotX": 345,
+      "footY": 890
+    },
+    {
+      "id": "witch-eye-roll",
+      "url": "assets/art/witch-eye-roll-v1.png",
+      "width": 497,
+      "height": 906,
+      "worldHeight": 2.345631067961165,
+      "pivotX": 219,
+      "footY": 886
+    },
+    {
+      "id": "girl-idle",
+      "url": "assets/art/bus-girl-idle-v1.png",
+      "width": 385,
+      "height": 944,
+      "worldHeight": 2.25,
+      "pivotX": 171,
+      "footY": 924
+    },
+    {
+      "id": "girl-seated-curious",
+      "url": "assets/art/bus-girl-seated-curious-v1.png",
+      "width": 389,
+      "height": 799,
+      "worldHeight": 1.904396186440678,
+      "pivotX": 263,
+      "footY": 779
+    },
+    {
+      "id": "girl-seated-smile",
+      "url": "assets/art/bus-girl-seated-smile-v1.png",
+      "width": 462,
+      "height": 791,
+      "worldHeight": 1.8853283898305084,
+      "pivotX": 337,
+      "footY": 771
+    },
+    {
+      "id": "girl-gesture",
+      "url": "assets/art/bus-girl-gesture-v1.png",
+      "width": 485,
+      "height": 925,
+      "worldHeight": 2.2047139830508473,
+      "pivotX": 275,
+      "footY": 905
+    },
+    {
+      "id": "witch-cast-gif",
+      "url": "assets/art/witch-cast-atlas.png",
+      "width": 505,
+      "height": 740,
+      "worldHeight": 2.4,
+      "pivotX": 308,
+      "footY": 736,
+      "animation": {
+        "width": 3072,
+        "height": 2304,
+        "cellWidth": 768,
+        "cellHeight": 768,
+        "columns": 4,
+        "rows": 3,
+        "frameCount": 12,
+        "frameDurationMs": 100,
+        "crop": {
+          "x": 76,
+          "y": 22,
+          "width": 505,
+          "height": 740
+        },
+        "cells": [
+          {
+            "left": 202,
+            "right": 576,
+            "top": 26,
+            "bottom": 756,
+            "pixels": 157559
+          },
+          {
+            "left": 204,
+            "right": 572,
+            "top": 26,
+            "bottom": 756,
+            "pixels": 157539
+          },
+          {
+            "left": 207,
+            "right": 564,
+            "top": 28,
+            "bottom": 756,
+            "pixels": 157429
+          },
+          {
+            "left": 182,
+            "right": 564,
+            "top": 31,
+            "bottom": 756,
+            "pixels": 157266
+          },
+          {
+            "left": 183,
+            "right": 566,
+            "top": 31,
+            "bottom": 756,
+            "pixels": 156806
+          },
+          {
+            "left": 156,
+            "right": 564,
+            "top": 30,
+            "bottom": 756,
+            "pixels": 159979
+          },
+          {
+            "left": 80,
+            "right": 563,
+            "top": 29,
+            "bottom": 756,
+            "pixels": 165579
+          },
+          {
+            "left": 80,
+            "right": 563,
+            "top": 29,
+            "bottom": 756,
+            "pixels": 167091
+          },
+          {
+            "left": 82,
+            "right": 565,
+            "top": 28,
+            "bottom": 757,
+            "pixels": 167388
+          },
+          {
+            "left": 82,
+            "right": 564,
+            "top": 28,
+            "bottom": 756,
+            "pixels": 167116
+          },
+          {
+            "left": 81,
+            "right": 562,
+            "top": 28,
+            "bottom": 756,
+            "pixels": 167121
+          },
+          {
+            "left": 80,
+            "right": 563,
+            "top": 28,
+            "bottom": 756,
+            "pixels": 167299
+          }
+        ],
+        "nativeAnimation": true,
+        "playback": "once, then hold; no repeated character cycle"
+      }
+    },
+    {
+      "id": "girl-smile-gif",
+      "url": "assets/art/girl-smile-atlas.png",
+      "width": 350,
+      "height": 718,
+      "worldHeight": 1.88,
+      "pivotX": 183,
+      "footY": 714,
+      "animation": {
+        "width": 3072,
+        "height": 2304,
+        "cellWidth": 768,
+        "cellHeight": 768,
+        "columns": 4,
+        "rows": 3,
+        "frameCount": 12,
+        "frameDurationMs": 100,
+        "crop": {
+          "x": 201,
+          "y": 31,
+          "width": 350,
+          "height": 718
+        },
+        "cells": [
+          {
+            "left": 238,
+            "right": 546,
+            "top": 38,
+            "bottom": 744,
+            "pixels": 151592
+          },
+          {
+            "left": 235,
+            "right": 542,
+            "top": 38,
+            "bottom": 744,
+            "pixels": 150478
+          },
+          {
+            "left": 233,
+            "right": 540,
+            "top": 38,
+            "bottom": 744,
+            "pixels": 150610
+          },
+          {
+            "left": 234,
+            "right": 541,
+            "top": 38,
+            "bottom": 744,
+            "pixels": 150441
+          },
+          {
+            "left": 237,
+            "right": 542,
+            "top": 37,
+            "bottom": 742,
+            "pixels": 150655
+          },
+          {
+            "left": 236,
+            "right": 542,
+            "top": 37,
+            "bottom": 742,
+            "pixels": 150179
+          },
+          {
+            "left": 234,
+            "right": 540,
+            "top": 37,
+            "bottom": 742,
+            "pixels": 150732
+          },
+          {
+            "left": 234,
+            "right": 541,
+            "top": 37,
+            "bottom": 742,
+            "pixels": 150302
+          },
+          {
+            "left": 238,
+            "right": 542,
+            "top": 35,
+            "bottom": 742,
+            "pixels": 151795
+          },
+          {
+            "left": 205,
+            "right": 541,
+            "top": 35,
+            "bottom": 742,
+            "pixels": 155623
+          },
+          {
+            "left": 234,
+            "right": 540,
+            "top": 35,
+            "bottom": 742,
+            "pixels": 151925
+          },
+          {
+            "left": 234,
+            "right": 541,
+            "top": 35,
+            "bottom": 742,
+            "pixels": 150477
+          }
+        ],
+        "nativeAnimation": true,
+        "playback": "once, then hold; no repeated character cycle"
+      }
+    },
+    {
+      "id": "miko-wet-gif",
+      "url": "assets/art/miko-wet-atlas.png",
+      "width": 596,
+      "height": 714,
+      "worldHeight": 2.25,
+      "pivotX": 287,
+      "footY": 710,
+      "animation": {
+        "width": 3072,
+        "height": 2304,
+        "cellWidth": 768,
+        "cellHeight": 768,
+        "columns": 4,
+        "rows": 3,
+        "frameCount": 12,
+        "frameDurationMs": 100,
+        "crop": {
+          "x": 97,
+          "y": 24,
+          "width": 596,
+          "height": 714
+        },
+        "cells": [
+          {
+            "left": 101,
+            "right": 647,
+            "top": 29,
+            "bottom": 733,
+            "pixels": 163393
+          },
+          {
+            "left": 112,
+            "right": 651,
+            "top": 29,
+            "bottom": 733,
+            "pixels": 162591
+          },
+          {
+            "left": 121,
+            "right": 668,
+            "top": 29,
+            "bottom": 733,
+            "pixels": 161971
+          },
+          {
+            "left": 132,
+            "right": 688,
+            "top": 29,
+            "bottom": 733,
+            "pixels": 164024
+          },
+          {
+            "left": 118,
+            "right": 687,
+            "top": 28,
+            "bottom": 731,
+            "pixels": 165791
+          },
+          {
+            "left": 101,
+            "right": 667,
+            "top": 28,
+            "bottom": 732,
+            "pixels": 162955
+          },
+          {
+            "left": 102,
+            "right": 661,
+            "top": 28,
+            "bottom": 731,
+            "pixels": 162779
+          },
+          {
+            "left": 115,
+            "right": 660,
+            "top": 28,
+            "bottom": 731,
+            "pixels": 159900
+          },
+          {
+            "left": 119,
+            "right": 654,
+            "top": 28,
+            "bottom": 730,
+            "pixels": 160629
+          },
+          {
+            "left": 135,
+            "right": 651,
+            "top": 28,
+            "bottom": 731,
+            "pixels": 159314
+          },
+          {
+            "left": 150,
+            "right": 661,
+            "top": 28,
+            "bottom": 731,
+            "pixels": 158463
+          },
+          {
+            "left": 166,
+            "right": 665,
+            "top": 29,
+            "bottom": 731,
+            "pixels": 158208
+          }
+        ],
+        "nativeAnimation": true,
+        "playback": "once, then hold; no repeated character cycle"
+      }
+    },
+    {
+      "id": "witch-eye-roll-gif",
+      "url": "assets/art/witch-eye-roll-atlas.png",
+      "width": 389,
+      "height": 749,
+      "worldHeight": 2.4,
+      "pivotX": 214,
+      "footY": 745,
+      "animation": {
+        "width": 3072,
+        "height": 2304,
+        "cellWidth": 768,
+        "cellHeight": 768,
+        "columns": 4,
+        "rows": 3,
+        "frameCount": 12,
+        "frameDurationMs": 100,
+        "crop": {
+          "x": 170,
+          "y": 14,
+          "width": 389,
+          "height": 749
+        },
+        "cells": [
+          {
+            "left": 174,
+            "right": 554,
+            "top": 19,
+            "bottom": 758,
+            "pixels": 157051
+          },
+          {
+            "left": 176,
+            "right": 554,
+            "top": 19,
+            "bottom": 758,
+            "pixels": 155251
+          },
+          {
+            "left": 175,
+            "right": 554,
+            "top": 20,
+            "bottom": 758,
+            "pixels": 156224
+          },
+          {
+            "left": 175,
+            "right": 554,
+            "top": 19,
+            "bottom": 758,
+            "pixels": 155038
+          },
+          {
+            "left": 175,
+            "right": 554,
+            "top": 18,
+            "bottom": 757,
+            "pixels": 156355
+          },
+          {
+            "left": 176,
+            "right": 554,
+            "top": 18,
+            "bottom": 757,
+            "pixels": 156487
+          },
+          {
+            "left": 175,
+            "right": 554,
+            "top": 18,
+            "bottom": 757,
+            "pixels": 156649
+          },
+          {
+            "left": 175,
+            "right": 554,
+            "top": 18,
+            "bottom": 757,
+            "pixels": 156508
+          },
+          {
+            "left": 174,
+            "right": 554,
+            "top": 18,
+            "bottom": 757,
+            "pixels": 158274
+          },
+          {
+            "left": 176,
+            "right": 554,
+            "top": 18,
+            "bottom": 757,
+            "pixels": 157408
+          },
+          {
+            "left": 175,
+            "right": 554,
+            "top": 18,
+            "bottom": 757,
+            "pixels": 157481
+          },
+          {
+            "left": 175,
+            "right": 554,
+            "top": 18,
+            "bottom": 757,
+            "pixels": 156878
+          }
+        ],
+        "nativeAnimation": true,
+        "playback": "once, then hold; no repeated character cycle"
+      }
+    }
+  ],
+  "scenery": {
+    "street": "assets/art/rain-street-background-v1.png",
+    "sky": "assets/art/cloud-sky-background-v1.png"
+  },
+  "models": {
+    "book": "assets/models/book-v2.glb",
+    "brain": "assets/models/brain-v2.glb",
+    "cloud": "assets/models/cloud-v2.glb"
+  }
+}

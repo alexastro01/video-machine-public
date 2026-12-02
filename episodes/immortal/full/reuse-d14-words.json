@@ -1,0 +1,34 @@
+{
+  "sourceFile": "public/episodes/immortal/reuse-v1/d14.wav",
+  "sourceTake": 1,
+  "words": [
+    {
+      "text": "It's",
+      "start": 0.0,
+      "end": 0.070458,
+      "speaker": "witch",
+      "line": "d14"
+    },
+    {
+      "text": "a",
+      "start": 0.090458,
+      "end": 0.110458,
+      "speaker": "witch",
+      "line": "d14"
+    },
+    {
+      "text": "good",
+      "start": 0.142458,
+      "end": 0.270458,
+      "speaker": "witch",
+      "line": "d14"
+    },
+    {
+      "text": "listener.",
+      "start": 0.323458,
+      "end": 0.885146,
+      "speaker": "witch",
+      "line": "d14"
+    }
+  ]
+}

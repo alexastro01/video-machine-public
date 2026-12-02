@@ -1,0 +1,42 @@
+[
+  {
+    "index": 0,
+    "sourceBox": [
+      231,
+      44,
+      763,
+      1024
+    ],
+    "file": "public/episodes/restless-friend/art/kai-four-0.png"
+  },
+  {
+    "index": 1,
+    "sourceBox": [
+      142,
+      44,
+      642,
+      1024
+    ],
+    "file": "public/episodes/restless-friend/art/kai-four-1.png"
+  },
+  {
+    "index": 2,
+    "sourceBox": [
+      260,
+      0,
+      805,
+      939
+    ],
+    "file": "public/episodes/restless-friend/art/kai-four-2.png"
+  },
+  {
+    "index": 3,
+    "sourceBox": [
+      265,
+      0,
+      629,
+      950
+    ],
+    "file": "public/episodes/restless-friend/art/kai-four-3.png"
+  }
+]

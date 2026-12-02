@@ -1,0 +1,31 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 1.840000033378601,
+  "text": "The backflip works!",
+  "words": [
+    {
+      "word": "The",
+      "start": 0,
+      "end": 0.3400000035762787
+    },
+    {
+      "word": "backflip",
+      "start": 0.3400000035762787,
+      "end": 0.9599999785423279
+    },
+    {
+      "word": "works",
+      "start": 0.9599999785423279,
+      "end": 1.4600000381469727
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 2
+  },
+  "sourceFile": "public/episodes/astra-one-quick-test/source-astra-backflip-v2-take-2.mp3",
+  "model": "whisper-1",
+  "transcriptPrompt": null,
+  "sourceSha256": "08d22acce8d2d3d7fc04f89f052488f8c844a8837d04b156f816541d5fdd4534"
+}

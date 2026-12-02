@@ -1,0 +1,76 @@
+{
+  "words": [
+    {
+      "text": "your",
+      "start": 0.0,
+      "end": 0.36
+    },
+    {
+      "text": "brain",
+      "start": 0.36,
+      "end": 0.72
+    },
+    {
+      "text": "sees",
+      "start": 0.72,
+      "end": 1.08
+    },
+    {
+      "text": "faces",
+      "start": 1.08,
+      "end": 1.68
+    },
+    {
+      "text": "in",
+      "start": 1.68,
+      "end": 2.52
+    },
+    {
+      "text": "clouds.",
+      "start": 2.52,
+      "end": 3.24
+    },
+    {
+      "text": "It",
+      "start": 4.06,
+      "end": 4.24
+    },
+    {
+      "text": "finds",
+      "start": 4.24,
+      "end": 4.58
+    },
+    {
+      "text": "patterns",
+      "start": 4.58,
+      "end": 5.22
+    },
+    {
+      "text": "even",
+      "start": 5.22,
+      "end": 5.78
+    },
+    {
+      "text": "when",
+      "start": 5.78,
+      "end": 6.04
+    },
+    {
+      "text": "there",
+      "start": 6.04,
+      "end": 6.2
+    },
+    {
+      "text": "aren't",
+      "start": 6.2,
+      "end": 6.58
+    },
+    {
+      "text": "any.",
+      "start": 6.58,
+      "end": 6.82
+    }
+  ],
+  "source": "public/episodes/happens-for-a-reason/source-witch-patterns-take-4.mp3",
+  "model": "Whisper-small.en unprompted"
+}

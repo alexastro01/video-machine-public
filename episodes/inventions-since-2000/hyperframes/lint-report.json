@@ -1,0 +1,66 @@
+{
+  "ok": true,
+  "errorCount": 0,
+  "warningCount": 6,
+  "infoCount": 0,
+  "findings": [
+    {
+      "code": "gsap_timeline_set_initial_hide",
+      "severity": "warning",
+      "message": "Initial hidden state for \"#chatgpt-09-correct\" is set via tl.set(...) at position 0 inside the paused timeline. A zero-duration set at 0 does not render while the playhead sits exactly at 0, so frame 0 shows the un-hidden state.",
+      "selector": "#chatgpt-09-correct",
+      "fixHint": "Use gsap.set(...) (immediate, outside the timeline) for initial states, or author the hidden state directly in CSS/attributes.",
+      "snippet": "tl.set(\"#chatgpt-09-correct\", { opacity: 0 }, 0)",
+      "file": "/Users/robert/Documents/ChatGPT/video-machine/episodes/inventions-since-2000/hyperframes/compositions/chatgpt-09.html"
+    },
+    {
+      "code": "duplicate_media_discovery_risk",
+      "severity": "warning",
+      "message": "Detected 7 matching img entries with the same source/start/duration.",
+      "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation.",
+      "snippet": "img src=assets/art/science-item-0.png data-start= data-duration=",
+      "file": "/Users/robert/Documents/ChatGPT/video-machine/episodes/inventions-since-2000/hyperframes/compositions/crispr-10.html"
+    },
+    {
+      "code": "duplicate_media_discovery_risk",
+      "severity": "warning",
+      "message": "Detected 3 matching img entries with the same source/start/duration.",
+      "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation.",
+      "snippet": "img src=assets/art/science-item-1.png data-start= data-duration=",
+      "file": "/Users/robert/Documents/ChatGPT/video-machine/episodes/inventions-since-2000/hyperframes/compositions/crispr-11.html"
+    },
+    {
+      "code": "duplicate_media_discovery_risk",
+      "severity": "warning",
+      "message": "Detected 4 matching img entries with the same source/start/duration.",
+      "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation.",
+      "snippet": "img src=assets/art/science-item-0.png data-start= data-duration=",
+      "file": "/Users/robert/Documents/ChatGPT/video-machine/episodes/inventions-since-2000/hyperframes/compositions/crispr-11.html"
+    },
+    {
+      "code": "timeline_track_too_dense",
+      "severity": "warning",
+      "message": "Track 1 has 8 timed elements in this HTML file. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+      "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate.",
+      "file": "/Users/robert/Documents/ChatGPT/video-machine/episodes/inventions-since-2000/hyperframes/compositions/navigation.html"
+    },
+    {
+      "code": "duplicate_media_discovery_risk",
+      "severity": "warning",
+      "message": "Detected 2 matching img entries with the same source/start/duration.",
+      "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation.",
+      "snippet": "img src=assets/art/zoo.png data-start= data-duration=",
+      "file": "/Users/robert/Documents/ChatGPT/video-machine/episodes/inventions-since-2000/hyperframes/compositions/youtube-02.html"
+    }
+  ],
+  "filesScanned": 112,
+  "unmountedCompositions": [],
+  "_meta": {
+    "version": "0.9.23",
+    "latestVersion": "0.9.30",
+    "updateAvailable": true,
+    "checkedAt": "2026-11-10T15:19:58.993Z",
+    "skillsOutdated": 2,
+    "skillsMissing": 0
+  }
+}

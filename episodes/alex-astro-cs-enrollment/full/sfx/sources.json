@@ -1,0 +1,32 @@
+{
+  "scratch": {
+    "library": "FASTEDITOR",
+    "file": "450 cinematic sound effects/Transition Sound Effects/Sweep tape rewind rear to front to rear_BLASTWAVEFX_19204.mp3",
+    "start": 2.6,
+    "seconds": 0.98
+  },
+  "zip": {
+    "library": "FASTEDITOR",
+    "file": "450 cinematic sound effects/Swishes/Short whip.wav",
+    "start": 0.115,
+    "seconds": 0.49
+  },
+  "slam": {
+    "library": "FASTEDITOR",
+    "file": "230 mixed sound effcts/Minecraft Door (Open and Close) - Sound Effect (HD).mp3",
+    "start": 1.358,
+    "seconds": 0.47
+  },
+  "rush": {
+    "library": "FASTEDITOR",
+    "file": "450 cinematic sound effects/Epic Cinematic Trailer Impact - Pack 2/Epic Cinematic Trailer Impact - 01.wav",
+    "start": 1.39,
+    "seconds": 0.35
+  },
+  "blip": {
+    "library": "FASTEDITOR",
+    "file": "450 cinematic sound effects/mix/floraphonic-ui-pop-up-5-197889.mp3",
+    "start": 0,
+    "seconds": 0.35
+  }
+}

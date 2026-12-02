@@ -1,0 +1,169 @@
+{
+  "id": "ai-review-loop",
+  "title": "The AI Review Loop",
+  "aspectRatio": "9:16",
+  "fps": 60,
+  "style": "Apple-style motion graphics with free-standing pixel-art characters",
+  "fiction": true,
+  "lines": [
+    {
+      "id": "hook",
+      "speaker": "alex",
+      "text": "Opus, can you help me review Astra's code?",
+      "afterPause": 0.1
+    },
+    {
+      "id": "opus_first",
+      "speaker": "opus",
+      "text": "Too complicated. I'll simplify it.",
+      "afterPause": 0.1
+    },
+    {
+      "id": "gemini_request",
+      "speaker": "alex",
+      "text": "Gemini, check her fix.",
+      "afterPause": 0.1
+    },
+    {
+      "id": "gemini_first",
+      "speaker": "gemini",
+      "text": "Too simple. It needs a proper architecture.",
+      "afterPause": 0.1
+    },
+    {
+      "id": "astra_request",
+      "speaker": "alex",
+      "text": "Astra?",
+      "afterPause": 0.1
+    },
+    {
+      "id": "astra_first",
+      "speaker": "astra",
+      "text": "Overengineered. I'll clean it up.",
+      "afterPause": 0.17
+    },
+    {
+      "id": "again",
+      "speaker": "alex",
+      "text": "Opus. One more review.",
+      "afterPause": 0.1
+    },
+    {
+      "id": "simplify",
+      "speaker": "opus",
+      "text": "Let's simplify.",
+      "afterPause": 0.1
+    },
+    {
+      "id": "rebuild",
+      "speaker": "gemini",
+      "text": "Rebuild.",
+      "afterPause": 0.1
+    },
+    {
+      "id": "restart",
+      "speaker": "astra",
+      "text": "Start over.",
+      "afterPause": 0.31
+    },
+    {
+      "id": "compare",
+      "speaker": "alex",
+      "text": "Any change?",
+      "afterPause": 0.56
+    },
+    {
+      "id": "hours",
+      "speaker": "alex",
+      "text": "We've been here for three hours.",
+      "afterPause": 0.16
+    },
+    {
+      "id": "cleaner",
+      "speaker": "opus",
+      "text": "Much cleaner.",
+      "afterPause": 0.32
+    }
+  ],
+  "music": {
+    "source": "public/episodes/profile-checks/music-takes-v3/take-3.mp3",
+    "constant": true,
+    "rms": 0.019
+  },
+  "ui": {
+    "file": "formatPrice.ts",
+    "original": [
+      "function formatPrice(value) {",
+      "  return '\u00a3' + value.toFixed(2);",
+      "}"
+    ],
+    "simplified": [
+      "const formatPrice = value =>",
+      "  '\u00a3' + value.toFixed(2);"
+    ],
+    "modules": [
+      "PriceService",
+      "CurrencyFactory",
+      "FormatterProvider"
+    ],
+    "reviewNames": {
+      "opus": "Opus 5.5",
+      "gemini": "Gemini",
+      "astra": "Astra 6"
+    },
+    "originalLabel": "Original",
+    "finalLabel": "Final",
+    "zero": "0",
+    "changes": "changes",
+    "time": "3 hours",
+    "codeVersion": {
+      "original": "Astra",
+      "simplified": "Opus",
+      "architecture": "Gemini",
+      "restored": "Astra"
+    },
+    "input": "5",
+    "output": "\u00a35.00",
+    "merge": "Merge",
+    "moduleHero": "CurrencyFactory"
+  },
+  "castBlocking": {
+    "boxes": false,
+    "startingPair": [
+      "alex",
+      "opus"
+    ],
+    "reviewers": [
+      "opus",
+      "gemini",
+      "astra"
+    ],
+    "endingPair": [
+      "alex",
+      "opus"
+    ]
+  },
+  "approval": {
+    "productionRequestedByUser": true,
+    "finishedVideo": "pending"
+  },
+  "duration": 22.633333333333333,
+  "revision": 5,
+  "motion": {
+    "opening": "The working price preview is visible at first frame.",
+    "decision": "Alex approaches Merge, holds, and withdraws on review.",
+    "relay": "Each short verdict sends the same file to the next reviewer; the final card becomes the diff.",
+    "speakers": "A soft light follows the voice on each line. Listening characters recede. The stage clears for the zero and Opus holds the last highlight.",
+    "moduleWords": [
+      "needs",
+      "proper",
+      "architecture"
+    ],
+    "speakerColors": {
+      "alex": "#419b86",
+      "opus": "#ce7952",
+      "gemini": "#577dd0",
+      "astra": "#976bb8"
+    }
+  }
+}

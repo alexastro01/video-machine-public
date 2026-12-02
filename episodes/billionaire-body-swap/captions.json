@@ -1,0 +1,415 @@
+[
+  {
+    "text": "One",
+    "startMs": 0,
+    "endMs": 380,
+    "timestampMs": 0,
+    "confidence": null
+  },
+  {
+    "text": "handshake,",
+    "startMs": 380,
+    "endMs": 873,
+    "timestampMs": 380,
+    "confidence": null
+  },
+  {
+    "text": "and",
+    "startMs": 873,
+    "endMs": 1158,
+    "timestampMs": 873,
+    "confidence": null
+  },
+  {
+    "text": "you",
+    "startMs": 1158,
+    "endMs": 1424,
+    "timestampMs": 1158,
+    "confidence": null
+  },
+  {
+    "text": "swap",
+    "startMs": 1424,
+    "endMs": 1652,
+    "timestampMs": 1424,
+    "confidence": null
+  },
+  {
+    "text": "bodies",
+    "startMs": 1652,
+    "endMs": 1975,
+    "timestampMs": 1652,
+    "confidence": null
+  },
+  {
+    "text": "with",
+    "startMs": 1975,
+    "endMs": 2203,
+    "timestampMs": 1975,
+    "confidence": null
+  },
+  {
+    "text": "a",
+    "startMs": 2203,
+    "endMs": 2468,
+    "timestampMs": 2203,
+    "confidence": null
+  },
+  {
+    "text": "billionaire.",
+    "startMs": 2468,
+    "endMs": 2810,
+    "timestampMs": 2468,
+    "confidence": null
+  },
+  {
+    "text": "His",
+    "startMs": 3399,
+    "endMs": 3475,
+    "timestampMs": 3399,
+    "confidence": null
+  },
+  {
+    "text": "cars.",
+    "startMs": 3475,
+    "endMs": 3912,
+    "timestampMs": 3475,
+    "confidence": null
+  },
+  {
+    "text": "His",
+    "startMs": 4162,
+    "endMs": 4617,
+    "timestampMs": 4162,
+    "confidence": null
+  },
+  {
+    "text": "jet.",
+    "startMs": 4617,
+    "endMs": 4655,
+    "timestampMs": 4617,
+    "confidence": null
+  },
+  {
+    "text": "His",
+    "startMs": 4843,
+    "endMs": 5184,
+    "timestampMs": 4843,
+    "confidence": null
+  },
+  {
+    "text": "money.",
+    "startMs": 5184,
+    "endMs": 5450,
+    "timestampMs": 5184,
+    "confidence": null
+  },
+  {
+    "text": "All",
+    "startMs": 5847,
+    "endMs": 6132,
+    "timestampMs": 5847,
+    "confidence": null
+  },
+  {
+    "text": "yours.",
+    "startMs": 6132,
+    "endMs": 6588,
+    "timestampMs": 6132,
+    "confidence": null
+  },
+  {
+    "text": "14",
+    "startMs": 7000,
+    "endMs": 7560,
+    "timestampMs": 7000,
+    "confidence": null
+  },
+  {
+    "text": "meetings.",
+    "startMs": 7560,
+    "endMs": 8060,
+    "timestampMs": 7560,
+    "confidence": null
+  },
+  {
+    "text": "No",
+    "startMs": 8700,
+    "endMs": 8760,
+    "timestampMs": 8700,
+    "confidence": null
+  },
+  {
+    "text": "lunch",
+    "startMs": 8760,
+    "endMs": 9020,
+    "timestampMs": 8760,
+    "confidence": null
+  },
+  {
+    "text": "break.",
+    "startMs": 9020,
+    "endMs": 9320,
+    "timestampMs": 9020,
+    "confidence": null
+  },
+  {
+    "text": "I'm",
+    "startMs": 10067,
+    "endMs": 10427,
+    "timestampMs": 10067,
+    "confidence": null
+  },
+  {
+    "text": "the",
+    "startMs": 10427,
+    "endMs": 10707,
+    "timestampMs": 10427,
+    "confidence": null
+  },
+  {
+    "text": "boss!",
+    "startMs": 10707,
+    "endMs": 11867,
+    "timestampMs": 10707,
+    "confidence": null
+  },
+  {
+    "text": "Great.",
+    "startMs": 12777,
+    "endMs": 12917,
+    "timestampMs": 12777,
+    "confidence": null
+  },
+  {
+    "text": "They're",
+    "startMs": 13297,
+    "endMs": 13457,
+    "timestampMs": 13297,
+    "confidence": null
+  },
+  {
+    "text": "all",
+    "startMs": 13457,
+    "endMs": 13797,
+    "timestampMs": 13457,
+    "confidence": null
+  },
+  {
+    "text": "waiting",
+    "startMs": 13797,
+    "endMs": 13957,
+    "timestampMs": 13797,
+    "confidence": null
+  },
+  {
+    "text": "for",
+    "startMs": 13957,
+    "endMs": 14277,
+    "timestampMs": 13957,
+    "confidence": null
+  },
+  {
+    "text": "you.",
+    "startMs": 14277,
+    "endMs": 14457,
+    "timestampMs": 14277,
+    "confidence": null
+  },
+  {
+    "text": "You",
+    "startMs": 15570,
+    "endMs": 15910,
+    "timestampMs": 15570,
+    "confidence": null
+  },
+  {
+    "text": "sneak",
+    "startMs": 15910,
+    "endMs": 16050,
+    "timestampMs": 15910,
+    "confidence": null
+  },
+  {
+    "text": "out",
+    "startMs": 16050,
+    "endMs": 16470,
+    "timestampMs": 16050,
+    "confidence": null
+  },
+  {
+    "text": "and",
+    "startMs": 16470,
+    "endMs": 16830,
+    "timestampMs": 16470,
+    "confidence": null
+  },
+  {
+    "text": "go",
+    "startMs": 16830,
+    "endMs": 17070,
+    "timestampMs": 16830,
+    "confidence": null
+  },
+  {
+    "text": "home.",
+    "startMs": 17070,
+    "endMs": 17310,
+    "timestampMs": 17070,
+    "confidence": null
+  },
+  {
+    "text": "Can",
+    "startMs": 18033,
+    "endMs": 18433,
+    "timestampMs": 18033,
+    "confidence": null
+  },
+  {
+    "text": "I",
+    "startMs": 18433,
+    "endMs": 18693,
+    "timestampMs": 18433,
+    "confidence": null
+  },
+  {
+    "text": "help",
+    "startMs": 18693,
+    "endMs": 19033,
+    "timestampMs": 18693,
+    "confidence": null
+  },
+  {
+    "text": "you?",
+    "startMs": 19033,
+    "endMs": 19293,
+    "timestampMs": 19033,
+    "confidence": null
+  },
+  {
+    "text": "Mum,",
+    "startMs": 20083,
+    "endMs": 20183,
+    "timestampMs": 20083,
+    "confidence": null
+  },
+  {
+    "text": "it's",
+    "startMs": 20563,
+    "endMs": 20723,
+    "timestampMs": 20563,
+    "confidence": null
+  },
+  {
+    "text": "me.",
+    "startMs": 20723,
+    "endMs": 21363,
+    "timestampMs": 20723,
+    "confidence": null
+  },
+  {
+    "text": "My",
+    "startMs": 22343,
+    "endMs": 22523,
+    "timestampMs": 22343,
+    "confidence": null
+  },
+  {
+    "text": "son's",
+    "startMs": 22523,
+    "endMs": 22843,
+    "timestampMs": 22523,
+    "confidence": null
+  },
+  {
+    "text": "already",
+    "startMs": 22843,
+    "endMs": 23163,
+    "timestampMs": 22843,
+    "confidence": null
+  },
+  {
+    "text": "inside.",
+    "startMs": 23163,
+    "endMs": 23603,
+    "timestampMs": 23163,
+    "confidence": null
+  },
+  {
+    "text": "Deal's",
+    "startMs": 25047,
+    "endMs": 25247,
+    "timestampMs": 25047,
+    "confidence": null
+  },
+  {
+    "text": "off.",
+    "startMs": 25247,
+    "endMs": 25587,
+    "timestampMs": 25247,
+    "confidence": null
+  },
+  {
+    "text": "Shake",
+    "startMs": 26047,
+    "endMs": 26067,
+    "timestampMs": 26047,
+    "confidence": null
+  },
+  {
+    "text": "my",
+    "startMs": 26067,
+    "endMs": 26307,
+    "timestampMs": 26067,
+    "confidence": null
+  },
+  {
+    "text": "hand.",
+    "startMs": 26307,
+    "endMs": 26547,
+    "timestampMs": 26307,
+    "confidence": null
+  },
+  {
+    "text": "Keep",
+    "startMs": 27167,
+    "endMs": 27527,
+    "timestampMs": 27167,
+    "confidence": null
+  },
+  {
+    "text": "it.",
+    "startMs": 27527,
+    "endMs": 27787,
+    "timestampMs": 27527,
+    "confidence": null
+  },
+  {
+    "text": "Your",
+    "startMs": 27867,
+    "endMs": 28247,
+    "timestampMs": 27867,
+    "confidence": null
+  },
+  {
+    "text": "mum's",
+    "startMs": 28247,
+    "endMs": 28567,
+    "timestampMs": 28247,
+    "confidence": null
+  },
+  {
+    "text": "making",
+    "startMs": 28567,
+    "endMs": 28747,
+    "timestampMs": 28567,
+    "confidence": null
+  },
+  {
+    "text": "pancakes.",
+    "startMs": 28747,
+    "endMs": 29267,
+    "timestampMs": 28747,
+    "confidence": null
+  }
+]

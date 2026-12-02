@@ -1,0 +1,73 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 5.599999904632568,
+  "text": "I'm the boss. Mom, it's me. Deal's off. Shake my hand.",
+  "words": [
+    {
+      "word": "I'm",
+      "start": 0,
+      "end": 0.36000001430511475
+    },
+    {
+      "word": "the",
+      "start": 0.36000001430511475,
+      "end": 0.6399999856948853
+    },
+    {
+      "word": "boss",
+      "start": 0.6399999856948853,
+      "end": 1.7999999523162842
+    },
+    {
+      "word": "Mom",
+      "start": 2.0999999046325684,
+      "end": 2.200000047683716
+    },
+    {
+      "word": "it's",
+      "start": 2.5799999237060547,
+      "end": 2.740000009536743
+    },
+    {
+      "word": "me",
+      "start": 2.740000009536743,
+      "end": 3.380000114440918
+    },
+    {
+      "word": "Deal's",
+      "start": 3.940000057220459,
+      "end": 4.139999866485596
+    },
+    {
+      "word": "off",
+      "start": 4.139999866485596,
+      "end": 4.480000019073486
+    },
+    {
+      "word": "Shake",
+      "start": 4.940000057220459,
+      "end": 4.960000038146973
+    },
+    {
+      "word": "my",
+      "start": 4.960000038146973,
+      "end": 5.199999809265137
+    },
+    {
+      "word": "hand",
+      "start": 5.199999809265137,
+      "end": 5.440000057220459
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 6
+  },
+  "sourceFile": "public/episodes/billionaire-body-swap/source-rich-take-1.mp3",
+  "sourceSha256": "1536435a5924ede60d3e1dfd638ec46ea95f700e5a807b0c5742eb9d2dd24342",
+  "model": "whisper-1",
+  "requestId": "req_9e0e27f2c9514e74b8d993d2afe4e8f0",
+  "createdAt": "2026-11-13T20:26:38.483Z",
+  "automaticRetries": 0
+}
