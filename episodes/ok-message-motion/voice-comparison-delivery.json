@@ -1,0 +1,90 @@
+{
+  "requestedSpeed": 1.2,
+  "userApproved": false,
+  "versions": [
+    {
+      "completedAt": "2026-11-14T12:36:20.929216+00:00",
+      "output": "renders/ok-message-motion/ok-message-current-voice-1p2x-v1.mp4",
+      "sha256": "d669f2c59a2bb0f67d90d6f7daa9151203267bd252537ad5ff1f90bc46e5f26b",
+      "playbackRate": 1.2,
+      "pitchPreserved": true,
+      "pictureSeconds": 30.633333333333333,
+      "frames": 1838,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "technicalEvidence": "episodes/ok-message-motion/delivery-current-1p2x-check.json",
+      "speechVerification": {
+        "expected": 75,
+        "heard": 75,
+        "allWordsMatch": true,
+        "transcript": "transcript-current-1p2x.json",
+        "medianWordOnsetDifferenceSeconds": 0.02,
+        "maxWordOnsetDifferenceSeconds": 0.568
+      },
+      "userApproved": false
+    },
+    {
+      "completedAt": "2026-11-14T12:36:20.929216+00:00",
+      "output": "renders/ok-message-motion/ok-message-teen-boy-voice-1p2x-v2.mp4",
+      "sha256": "3411f98993549b0667c8febfa87d06173feb329c1886f8ef29b877a7ef308fd5",
+      "playbackRate": 1.2,
+      "pitchPreserved": true,
+      "pictureSeconds": 26.7,
+      "frames": 1602,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "technicalEvidence": "episodes/ok-message-motion-teen/delivery-teen-1p2x-check.json",
+      "speechVerification": {
+        "expected": 75,
+        "heard": 75,
+        "allWordsMatch": true,
+        "transcript": "transcript-final-1p2x.json",
+        "medianWordOnsetDifferenceSeconds": 0.016,
+        "maxWordOnsetDifferenceSeconds": 0.354
+      },
+      "userApproved": false
+    }
+  ],
+  "selectedVoice": "teen",
+  "voiceSelection": {
+    "recordedAt": "2026-11-14T12:47:02.874262+00:00",
+    "userApproved": true,
+    "scope": [
+      "Narrator for this video",
+      "Default narrator for future shorts"
+    ],
+    "voiceId": "S0ypc51SmsvcKXTWvjqJ",
+    "voiceName": "Kai - Energetic Anime Hero",
+    "modelId": "eleven_v4",
+    "sourceTake": 1,
+    "playbackRateForThisEpisode": 1.2,
+    "userInstruction": "I like the teenage boy voice, let's keep that one for this video and save it as our default for future shorts.",
+    "referenceExport": "renders/ok-message-motion/ok-message-teen-boy-voice-1p2x-v2.mp4"
+  },
+  "selectedDelivery": {
+    "completedAt": "2026-11-14T12:52:42.282155+00:00",
+    "output": "renders/ok-message-motion/ok-message-teen-boy-voice-1p2x-v3.mp4",
+    "sha256": "33e7edfcdc785e8e83da050395d5ba36f65421b8be627900aac6973c8d94ca34",
+    "playbackRate": 1.2,
+    "pitchPreserved": true,
+    "pictureSeconds": 26.7,
+    "frames": 1602,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "technicalEvidence": "episodes/ok-message-motion-teen/delivery-teen-1p2x-v3-check.json",
+    "speechVerification": {
+      "expected": 75,
+      "heard": 75,
+      "allWordsMatch": true,
+      "transcript": "transcript-final-1p2x-v3.json",
+      "selectedNarrationStemUnchanged": true,
+      "narrationSha256": "b17c7100ce628ae04e9c17e264d18b69f0287d5fb5ad02378f50d9fbca31ed6c"
+    },
+    "review": "episodes/ok-message-motion-teen/motion-review.md",
+    "userApproved": true
+  },
+  "styleApproved": true
+}

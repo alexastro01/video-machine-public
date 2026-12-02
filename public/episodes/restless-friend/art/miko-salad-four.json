@@ -1,0 +1,45 @@
+[
+  {
+    "index": 0,
+    "sourceBox": [
+      329,
+      40,
+      850,
+      1024
+    ],
+    "file": "public/episodes/restless-friend/art/miko-salad-four-0.png"
+  },
+  {
+    "index": 1,
+    "sourceBox": [
+      182,
+      57,
+      708,
+      1024
+    ],
+    "file": "public/episodes/restless-friend/art/miko-salad-four-1.png"
+  },
+  {
+    "index": 2,
+    "sourceBox": [
+      330,
+      0,
+      801,
+      877
+    ],
+    "file": "public/episodes/restless-friend/art/miko-salad-four-2.png",
+    "usable": false,
+    "reason": "Clipped hair at top source edge; retained for provenance only.",
+    "replacement": "public/episodes/restless-friend/art/miko-standing-complete-v2.png"
+  },
+  {
+    "index": 3,
+    "sourceBox": [
+      195,
+      0,
+      707,
+      834
+    ],
+    "file": "public/episodes/restless-friend/art/miko-salad-four-3.png"
+  }
+]

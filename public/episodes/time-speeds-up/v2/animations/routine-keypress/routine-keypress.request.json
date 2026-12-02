@@ -1,0 +1,19 @@
+{
+  "nativeAnimation": true,
+  "endpoint": "/v1/images/edits",
+  "request": {
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Animate the attached reference as ONE finite action with beginning and end, in exactly 12 coherent animation frames. Keep this exact illustrated/pixel-textured style, character identity, body proportions, clothing and geometry. Keep the camera and background registered and absolutely still. No text, labels, captions, camera zoom, cuts, flashes, morphing, duplicated body parts or scene changes. Preserve clean outlines. Only the hands act: the right index finger presses one laptop key and releases. Both hands stay anatomically coherent and naturally in contact with the keyboard. The bowl, screen, desk and every object stay fixed. Start and finish on the same resting hands, but perform the keypress once, no repeated tapping.\n",
+    "output_format": "gif",
+    "frame_count": 12,
+    "frame_duration_ms": 80,
+    "size": "512x912",
+    "quality": "medium",
+    "n": 1,
+    "background": "opaque"
+  },
+  "reference": "public/episodes/time-speeds-up/art/routine-laptop.png",
+  "referenceSHA256": "05a22c5563b4b8dd94bbd22ce08bc81f90221c1c9e275170dd859b40a6bf426c",
+  "startedAt": "2026-11-12T16:29:31.175Z",
+  "automaticRetries": 0
+}

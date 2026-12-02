@@ -1,0 +1,10 @@
+{
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "coral",
+  "input": "…It was a blog post.",
+  "response_format": "wav",
+  "instructions": "English, American. Opus is a bright young adult woman with a light warm clear voice in a dry anime office comedy. She is speaking to someone nearby. Use the supplied words exactly and stop. No introductory noises or other voices. She's bewildered by what she just did. Soft little stress on BLOG, a tiny breath of disbelief. Conversational, about 1.3 seconds.",
+  "requestId": "req_92535abba28a4fdeb09ea2a2ddcdbd0b",
+  "sha256": "af52158f6ee0e289b65a08fe3e05b11ae1186aeb09d2312e6f330e5399760015",
+  "file": "public/episodes/rip/voices/legal.wav"
+}

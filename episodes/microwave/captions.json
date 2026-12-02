@@ -1,0 +1,905 @@
+[
+  {
+    "text": "Your",
+    "startMs": 50,
+    "endMs": 167,
+    "timestampMs": 50,
+    "confidence": null
+  },
+  {
+    "text": " microwave",
+    "startMs": 167,
+    "endMs": 667,
+    "timestampMs": 167,
+    "confidence": null
+  },
+  {
+    "text": " heats",
+    "startMs": 667,
+    "endMs": 1000,
+    "timestampMs": 667,
+    "confidence": null
+  },
+  {
+    "text": " soup",
+    "startMs": 1117,
+    "endMs": 1250,
+    "timestampMs": 1117,
+    "confidence": null
+  },
+  {
+    "text": " fast.",
+    "startMs": 1250,
+    "endMs": 1333,
+    "timestampMs": 1250,
+    "confidence": null
+  },
+  {
+    "text": " But",
+    "startMs": 2178,
+    "endMs": 2278,
+    "timestampMs": 2178,
+    "confidence": null
+  },
+  {
+    "text": " ice?",
+    "startMs": 2278,
+    "endMs": 3102,
+    "timestampMs": 2278,
+    "confidence": null
+  },
+  {
+    "text": " Barely.",
+    "startMs": 3102,
+    "endMs": 3536,
+    "timestampMs": 3102,
+    "confidence": null
+  },
+  {
+    "text": " Let's",
+    "startMs": 3891,
+    "endMs": 3974,
+    "timestampMs": 3891,
+    "confidence": null
+  },
+  {
+    "text": " go",
+    "startMs": 3974,
+    "endMs": 4074,
+    "timestampMs": 3974,
+    "confidence": null
+  },
+  {
+    "text": " inside.",
+    "startMs": 4074,
+    "endMs": 4709,
+    "timestampMs": 4074,
+    "confidence": null
+  },
+  {
+    "text": " Behind",
+    "startMs": 4709,
+    "endMs": 4942,
+    "timestampMs": 4709,
+    "confidence": null
+  },
+  {
+    "text": " this",
+    "startMs": 4942,
+    "endMs": 5176,
+    "timestampMs": 4942,
+    "confidence": null
+  },
+  {
+    "text": " wall,",
+    "startMs": 5176,
+    "endMs": 5726,
+    "timestampMs": 5176,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 5726,
+    "endMs": 5792,
+    "timestampMs": 5726,
+    "confidence": null
+  },
+  {
+    "text": " magnetron",
+    "startMs": 5792,
+    "endMs": 6326,
+    "timestampMs": 5792,
+    "confidence": null
+  },
+  {
+    "text": " makes",
+    "startMs": 6326,
+    "endMs": 6592,
+    "timestampMs": 6326,
+    "confidence": null
+  },
+  {
+    "text": " microwaves.",
+    "startMs": 6592,
+    "endMs": 7126,
+    "timestampMs": 6592,
+    "confidence": null
+  },
+  {
+    "text": " Like",
+    "startMs": 7560,
+    "endMs": 7693,
+    "timestampMs": 7560,
+    "confidence": null
+  },
+  {
+    "text": " Wi-Fi,",
+    "startMs": 7693,
+    "endMs": 8376,
+    "timestampMs": 7693,
+    "confidence": null
+  },
+  {
+    "text": " with",
+    "startMs": 8376,
+    "endMs": 8493,
+    "timestampMs": 8376,
+    "confidence": null
+  },
+  {
+    "text": " far",
+    "startMs": 8726,
+    "endMs": 8910,
+    "timestampMs": 8726,
+    "confidence": null
+  },
+  {
+    "text": " more",
+    "startMs": 8910,
+    "endMs": 9126,
+    "timestampMs": 8910,
+    "confidence": null
+  },
+  {
+    "text": " power.",
+    "startMs": 9126,
+    "endMs": 9856,
+    "timestampMs": 9126,
+    "confidence": null
+  },
+  {
+    "text": " Water",
+    "startMs": 9856,
+    "endMs": 9989,
+    "timestampMs": 9856,
+    "confidence": null
+  },
+  {
+    "text": " molecules",
+    "startMs": 9989,
+    "endMs": 10439,
+    "timestampMs": 9989,
+    "confidence": null
+  },
+  {
+    "text": " have",
+    "startMs": 10439,
+    "endMs": 10739,
+    "timestampMs": 10439,
+    "confidence": null
+  },
+  {
+    "text": " positive",
+    "startMs": 10906,
+    "endMs": 11173,
+    "timestampMs": 10906,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 11173,
+    "endMs": 11489,
+    "timestampMs": 11173,
+    "confidence": null
+  },
+  {
+    "text": " negative",
+    "startMs": 11489,
+    "endMs": 11773,
+    "timestampMs": 11489,
+    "confidence": null
+  },
+  {
+    "text": " ends.",
+    "startMs": 11773,
+    "endMs": 12206,
+    "timestampMs": 11773,
+    "confidence": null
+  },
+  {
+    "text": " The",
+    "startMs": 12681,
+    "endMs": 12764,
+    "timestampMs": 12681,
+    "confidence": null
+  },
+  {
+    "text": " electric",
+    "startMs": 12764,
+    "endMs": 13064,
+    "timestampMs": 12764,
+    "confidence": null
+  },
+  {
+    "text": " field",
+    "startMs": 13247,
+    "endMs": 13431,
+    "timestampMs": 13247,
+    "confidence": null
+  },
+  {
+    "text": " oscillates",
+    "startMs": 13431,
+    "endMs": 13931,
+    "timestampMs": 13431,
+    "confidence": null
+  },
+  {
+    "text": " 2.45",
+    "startMs": 14097,
+    "endMs": 14947,
+    "timestampMs": 14097,
+    "confidence": null
+  },
+  {
+    "text": " billion",
+    "startMs": 14947,
+    "endMs": 15297,
+    "timestampMs": 14947,
+    "confidence": null
+  },
+  {
+    "text": " times",
+    "startMs": 15297,
+    "endMs": 15831,
+    "timestampMs": 15297,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 15831,
+    "endMs": 15997,
+    "timestampMs": 15831,
+    "confidence": null
+  },
+  {
+    "text": " second.",
+    "startMs": 15997,
+    "endMs": 16331,
+    "timestampMs": 15997,
+    "confidence": null
+  },
+  {
+    "text": " They",
+    "startMs": 16539,
+    "endMs": 16689,
+    "timestampMs": 16539,
+    "confidence": null
+  },
+  {
+    "text": " try",
+    "startMs": 16739,
+    "endMs": 16906,
+    "timestampMs": 16739,
+    "confidence": null
+  },
+  {
+    "text": " to",
+    "startMs": 16906,
+    "endMs": 17072,
+    "timestampMs": 16906,
+    "confidence": null
+  },
+  {
+    "text": " follow.",
+    "startMs": 17072,
+    "endMs": 17422,
+    "timestampMs": 17072,
+    "confidence": null
+  },
+  {
+    "text": " As",
+    "startMs": 17760,
+    "endMs": 17860,
+    "timestampMs": 17760,
+    "confidence": null
+  },
+  {
+    "text": " they",
+    "startMs": 17860,
+    "endMs": 18010,
+    "timestampMs": 17860,
+    "confidence": null
+  },
+  {
+    "text": " jostle",
+    "startMs": 18010,
+    "endMs": 18344,
+    "timestampMs": 18010,
+    "confidence": null
+  },
+  {
+    "text": " their",
+    "startMs": 18344,
+    "endMs": 18494,
+    "timestampMs": 18344,
+    "confidence": null
+  },
+  {
+    "text": " neighbours,",
+    "startMs": 18494,
+    "endMs": 18910,
+    "timestampMs": 18494,
+    "confidence": null
+  },
+  {
+    "text": " that",
+    "startMs": 19152,
+    "endMs": 19302,
+    "timestampMs": 19152,
+    "confidence": null
+  },
+  {
+    "text": " energy",
+    "startMs": 19369,
+    "endMs": 19652,
+    "timestampMs": 19369,
+    "confidence": null
+  },
+  {
+    "text": " becomes",
+    "startMs": 19652,
+    "endMs": 20102,
+    "timestampMs": 19652,
+    "confidence": null
+  },
+  {
+    "text": " heat.",
+    "startMs": 20102,
+    "endMs": 20186,
+    "timestampMs": 20102,
+    "confidence": null
+  },
+  {
+    "text": " The",
+    "startMs": 20751,
+    "endMs": 20834,
+    "timestampMs": 20751,
+    "confidence": null
+  },
+  {
+    "text": " soup",
+    "startMs": 20834,
+    "endMs": 21084,
+    "timestampMs": 20834,
+    "confidence": null
+  },
+  {
+    "text": " warms",
+    "startMs": 21084,
+    "endMs": 21434,
+    "timestampMs": 21084,
+    "confidence": null
+  },
+  {
+    "text": " first,",
+    "startMs": 21434,
+    "endMs": 21917,
+    "timestampMs": 21434,
+    "confidence": null
+  },
+  {
+    "text": " then",
+    "startMs": 22167,
+    "endMs": 22351,
+    "timestampMs": 22167,
+    "confidence": null
+  },
+  {
+    "text": " heats",
+    "startMs": 22351,
+    "endMs": 22617,
+    "timestampMs": 22351,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 22701,
+    "endMs": 22784,
+    "timestampMs": 22701,
+    "confidence": null
+  },
+  {
+    "text": " bowl.",
+    "startMs": 22784,
+    "endMs": 23017,
+    "timestampMs": 22784,
+    "confidence": null
+  },
+  {
+    "text": " But",
+    "startMs": 23234,
+    "endMs": 23300,
+    "timestampMs": 23234,
+    "confidence": null
+  },
+  {
+    "text": " ice",
+    "startMs": 23467,
+    "endMs": 23700,
+    "timestampMs": 23467,
+    "confidence": null
+  },
+  {
+    "text": " locks",
+    "startMs": 24050,
+    "endMs": 24134,
+    "timestampMs": 24050,
+    "confidence": null
+  },
+  {
+    "text": " those",
+    "startMs": 24134,
+    "endMs": 24367,
+    "timestampMs": 24134,
+    "confidence": null
+  },
+  {
+    "text": " molecules",
+    "startMs": 24367,
+    "endMs": 24700,
+    "timestampMs": 24367,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 24700,
+    "endMs": 24900,
+    "timestampMs": 24700,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 24984,
+    "endMs": 25067,
+    "timestampMs": 24984,
+    "confidence": null
+  },
+  {
+    "text": " crystal.",
+    "startMs": 25067,
+    "endMs": 25642,
+    "timestampMs": 25067,
+    "confidence": null
+  },
+  {
+    "text": " It",
+    "startMs": 25642,
+    "endMs": 25709,
+    "timestampMs": 25642,
+    "confidence": null
+  },
+  {
+    "text": " absorbs",
+    "startMs": 25709,
+    "endMs": 26026,
+    "timestampMs": 25709,
+    "confidence": null
+  },
+  {
+    "text": " much",
+    "startMs": 26026,
+    "endMs": 26392,
+    "timestampMs": 26026,
+    "confidence": null
+  },
+  {
+    "text": " less.",
+    "startMs": 26392,
+    "endMs": 27166,
+    "timestampMs": 26392,
+    "confidence": null
+  },
+  {
+    "text": " Defrost",
+    "startMs": 27166,
+    "endMs": 27533,
+    "timestampMs": 27166,
+    "confidence": null
+  },
+  {
+    "text": " often",
+    "startMs": 27533,
+    "endMs": 27899,
+    "timestampMs": 27533,
+    "confidence": null
+  },
+  {
+    "text": " pulses",
+    "startMs": 27899,
+    "endMs": 28299,
+    "timestampMs": 27899,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 28299,
+    "endMs": 28499,
+    "timestampMs": 28299,
+    "confidence": null
+  },
+  {
+    "text": " power,",
+    "startMs": 28499,
+    "endMs": 28883,
+    "timestampMs": 28499,
+    "confidence": null
+  },
+  {
+    "text": " giving",
+    "startMs": 29039,
+    "endMs": 29189,
+    "timestampMs": 29039,
+    "confidence": null
+  },
+  {
+    "text": " heat",
+    "startMs": 29189,
+    "endMs": 29472,
+    "timestampMs": 29189,
+    "confidence": null
+  },
+  {
+    "text": " time",
+    "startMs": 29472,
+    "endMs": 29722,
+    "timestampMs": 29472,
+    "confidence": null
+  },
+  {
+    "text": " to",
+    "startMs": 29722,
+    "endMs": 29889,
+    "timestampMs": 29722,
+    "confidence": null
+  },
+  {
+    "text": " spread",
+    "startMs": 29889,
+    "endMs": 30189,
+    "timestampMs": 29889,
+    "confidence": null
+  },
+  {
+    "text": " from",
+    "startMs": 30189,
+    "endMs": 30406,
+    "timestampMs": 30189,
+    "confidence": null
+  },
+  {
+    "text": " melted",
+    "startMs": 30406,
+    "endMs": 30689,
+    "timestampMs": 30406,
+    "confidence": null
+  },
+  {
+    "text": " patches.",
+    "startMs": 30689,
+    "endMs": 31122,
+    "timestampMs": 30689,
+    "confidence": null
+  },
+  {
+    "text": " The",
+    "startMs": 31461,
+    "endMs": 31544,
+    "timestampMs": 31461,
+    "confidence": null
+  },
+  {
+    "text": " door's",
+    "startMs": 31544,
+    "endMs": 31877,
+    "timestampMs": 31544,
+    "confidence": null
+  },
+  {
+    "text": " metal",
+    "startMs": 31877,
+    "endMs": 32127,
+    "timestampMs": 31877,
+    "confidence": null
+  },
+  {
+    "text": " mesh",
+    "startMs": 32127,
+    "endMs": 32477,
+    "timestampMs": 32127,
+    "confidence": null
+  },
+  {
+    "text": " blocks",
+    "startMs": 32477,
+    "endMs": 32794,
+    "timestampMs": 32477,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 32811,
+    "endMs": 33011,
+    "timestampMs": 32811,
+    "confidence": null
+  },
+  {
+    "text": " long",
+    "startMs": 33011,
+    "endMs": 33144,
+    "timestampMs": 33011,
+    "confidence": null
+  },
+  {
+    "text": " microwaves.",
+    "startMs": 33144,
+    "endMs": 34132,
+    "timestampMs": 33144,
+    "confidence": null
+  },
+  {
+    "text": " Tiny",
+    "startMs": 34132,
+    "endMs": 34215,
+    "timestampMs": 34132,
+    "confidence": null
+  },
+  {
+    "text": " light",
+    "startMs": 34215,
+    "endMs": 34482,
+    "timestampMs": 34215,
+    "confidence": null
+  },
+  {
+    "text": " waves",
+    "startMs": 34482,
+    "endMs": 34732,
+    "timestampMs": 34482,
+    "confidence": null
+  },
+  {
+    "text": " get",
+    "startMs": 34732,
+    "endMs": 34948,
+    "timestampMs": 34732,
+    "confidence": null
+  },
+  {
+    "text": " through.",
+    "startMs": 34948,
+    "endMs": 35486,
+    "timestampMs": 34948,
+    "confidence": null
+  },
+  {
+    "text": " Inside,",
+    "startMs": 35902,
+    "endMs": 36219,
+    "timestampMs": 35902,
+    "confidence": null
+  },
+  {
+    "text": " reflected",
+    "startMs": 36219,
+    "endMs": 36469,
+    "timestampMs": 36219,
+    "confidence": null
+  },
+  {
+    "text": " waves",
+    "startMs": 36469,
+    "endMs": 36952,
+    "timestampMs": 36469,
+    "confidence": null
+  },
+  {
+    "text": " make",
+    "startMs": 36952,
+    "endMs": 37152,
+    "timestampMs": 36952,
+    "confidence": null
+  },
+  {
+    "text": " hot",
+    "startMs": 37152,
+    "endMs": 37419,
+    "timestampMs": 37152,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 37419,
+    "endMs": 37636,
+    "timestampMs": 37419,
+    "confidence": null
+  },
+  {
+    "text": " cold",
+    "startMs": 37636,
+    "endMs": 37902,
+    "timestampMs": 37636,
+    "confidence": null
+  },
+  {
+    "text": " spots.",
+    "startMs": 37902,
+    "endMs": 38186,
+    "timestampMs": 37902,
+    "confidence": null
+  },
+  {
+    "text": " The",
+    "startMs": 38541,
+    "endMs": 38624,
+    "timestampMs": 38541,
+    "confidence": null
+  },
+  {
+    "text": " spinning",
+    "startMs": 38624,
+    "endMs": 38908,
+    "timestampMs": 38624,
+    "confidence": null
+  },
+  {
+    "text": " plate",
+    "startMs": 38908,
+    "endMs": 39174,
+    "timestampMs": 38908,
+    "confidence": null
+  },
+  {
+    "text": " moves",
+    "startMs": 39174,
+    "endMs": 39541,
+    "timestampMs": 39174,
+    "confidence": null
+  },
+  {
+    "text": " food",
+    "startMs": 39541,
+    "endMs": 39808,
+    "timestampMs": 39541,
+    "confidence": null
+  },
+  {
+    "text": " through",
+    "startMs": 39808,
+    "endMs": 40091,
+    "timestampMs": 39808,
+    "confidence": null
+  },
+  {
+    "text": " them,",
+    "startMs": 40091,
+    "endMs": 40308,
+    "timestampMs": 40091,
+    "confidence": null
+  },
+  {
+    "text": " helping",
+    "startMs": 40528,
+    "endMs": 40711,
+    "timestampMs": 40528,
+    "confidence": null
+  },
+  {
+    "text": " it",
+    "startMs": 40711,
+    "endMs": 40878,
+    "timestampMs": 40711,
+    "confidence": null
+  },
+  {
+    "text": " heat",
+    "startMs": 40945,
+    "endMs": 41061,
+    "timestampMs": 40945,
+    "confidence": null
+  },
+  {
+    "text": " more",
+    "startMs": 41061,
+    "endMs": 41261,
+    "timestampMs": 41061,
+    "confidence": null
+  },
+  {
+    "text": " evenly.",
+    "startMs": 41261,
+    "endMs": 42026,
+    "timestampMs": 41261,
+    "confidence": null
+  },
+  {
+    "text": " Ding.",
+    "startMs": 42092,
+    "endMs": 42409,
+    "timestampMs": 42092,
+    "confidence": null
+  },
+  {
+    "text": " Still",
+    "startMs": 42733,
+    "endMs": 42850,
+    "timestampMs": 42733,
+    "confidence": null
+  },
+  {
+    "text": " frozen",
+    "startMs": 42850,
+    "endMs": 43083,
+    "timestampMs": 42850,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 43083,
+    "endMs": 43300,
+    "timestampMs": 43083,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 43300,
+    "endMs": 43383,
+    "timestampMs": 43300,
+    "confidence": null
+  },
+  {
+    "text": " middle?",
+    "startMs": 43383,
+    "endMs": 43700,
+    "timestampMs": 43383,
+    "confidence": null
+  },
+  {
+    "text": " Now",
+    "startMs": 43900,
+    "endMs": 44117,
+    "timestampMs": 43900,
+    "confidence": null
+  },
+  {
+    "text": " you",
+    "startMs": 44117,
+    "endMs": 44283,
+    "timestampMs": 44117,
+    "confidence": null
+  },
+  {
+    "text": " know",
+    "startMs": 44283,
+    "endMs": 44400,
+    "timestampMs": 44283,
+    "confidence": null
+  },
+  {
+    "text": " why.",
+    "startMs": 44400,
+    "endMs": 44817,
+    "timestampMs": 44400,
+    "confidence": null
+  }
+]

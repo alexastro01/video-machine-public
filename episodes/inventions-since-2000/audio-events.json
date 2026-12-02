@@ -1,0 +1,805 @@
+{
+  "sampleRate": 48000,
+  "duration": 406.4,
+  "musicDucking": "18% additional attenuation during detected speech",
+  "events": [
+    {
+      "kind": "score",
+      "cue": "curiosity",
+      "start": 0,
+      "duration": 16.333333333333332,
+      "sourceOffset": 0.0,
+      "targetRmsDb": -30
+    },
+    {
+      "kind": "score",
+      "cue": "curiosity",
+      "start": 16.333333,
+      "duration": 51.46666666666667,
+      "sourceOffset": 16.333333333333332,
+      "targetRmsDb": -30
+    },
+    {
+      "kind": "score",
+      "cue": "city",
+      "start": 67.8,
+      "duration": 37.86666666666667,
+      "sourceOffset": 0.0,
+      "targetRmsDb": -30
+    },
+    {
+      "kind": "score",
+      "cue": "city",
+      "start": 105.666667,
+      "duration": 40.9,
+      "sourceOffset": 37.86666666666667,
+      "targetRmsDb": -30
+    },
+    {
+      "kind": "score",
+      "cue": "city",
+      "start": 146.566667,
+      "duration": 41.2,
+      "sourceOffset": 78.76666666666667,
+      "targetRmsDb": -30
+    },
+    {
+      "kind": "score",
+      "cue": "city",
+      "start": 187.766667,
+      "duration": 56.3,
+      "sourceOffset": 119.96666666666667,
+      "targetRmsDb": -30
+    },
+    {
+      "kind": "score",
+      "cue": "future",
+      "start": 244.066667,
+      "duration": 59.06666666666667,
+      "sourceOffset": 0.0,
+      "targetRmsDb": -30
+    },
+    {
+      "kind": "score",
+      "cue": "curiosity",
+      "start": 303.133333,
+      "duration": 43.2,
+      "sourceOffset": 67.8,
+      "targetRmsDb": -30
+    },
+    {
+      "kind": "score",
+      "cue": "future",
+      "start": 346.333333,
+      "duration": 45.86666666666667,
+      "sourceOffset": 59.06666666666667,
+      "targetRmsDb": -30
+    },
+    {
+      "kind": "score",
+      "cue": "curiosity",
+      "start": 392.2,
+      "duration": 14.2,
+      "sourceOffset": 111.0,
+      "targetRmsDb": -30
+    },
+    {
+      "kind": "foley",
+      "cue": "phone",
+      "start": 0,
+      "duration": 2.0,
+      "gain": 0.7
+    },
+    {
+      "kind": "foley",
+      "cue": "book",
+      "start": 16.333333,
+      "duration": 4.0,
+      "gain": 0.7
+    },
+    {
+      "kind": "foley",
+      "cue": "typing",
+      "start": 346.53333299999997,
+      "duration": 5.0,
+      "gain": 0.5
+    },
+    {
+      "kind": "foley",
+      "cue": "phone",
+      "start": 392.2,
+      "duration": 2.0,
+      "gain": 0.22
+    },
+    {
+      "kind": "cut-accent",
+      "start": 2.166667,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 6.466667,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "foley",
+      "cue": "phone",
+      "start": 6.566667,
+      "duration": 1.0,
+      "gain": 0.2
+    },
+    {
+      "kind": "cut-accent",
+      "start": 9.933333,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 14.966667,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "foley",
+      "cue": "book",
+      "start": 14.966667,
+      "duration": 1.2,
+      "gain": 0.25
+    },
+    {
+      "kind": "cut-accent",
+      "start": 16.333333,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "foley",
+      "cue": "book",
+      "start": 16.333333,
+      "duration": 1.2,
+      "gain": 0.25
+    },
+    {
+      "kind": "cut-accent",
+      "start": 21.933333,
+      "duration": 0.16,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 26.566667,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "foley",
+      "cue": "book",
+      "start": 26.566667,
+      "duration": 1.2,
+      "gain": 0.25
+    },
+    {
+      "kind": "cut-accent",
+      "start": 30.1,
+      "duration": 0.16,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 32.4,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "foley",
+      "cue": "book",
+      "start": 32.4,
+      "duration": 1.2,
+      "gain": 0.25
+    },
+    {
+      "kind": "cut-accent",
+      "start": 35.066667,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "foley",
+      "cue": "typing",
+      "start": 35.216667,
+      "duration": 2.0,
+      "gain": 0.25
+    },
+    {
+      "kind": "cut-accent",
+      "start": 38.333333,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 40.766667,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 46.1,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 48.566667,
+      "duration": 0.16,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 55.433333,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 58.333333,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 63.333333,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 67.8,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 72.266667,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 73.933333,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "foley",
+      "cue": "phone",
+      "start": 74.033333,
+      "duration": 1.0,
+      "gain": 0.2
+    },
+    {
+      "kind": "cut-accent",
+      "start": 77.466667,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 81.066667,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 83.466667,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "foley",
+      "cue": "phone",
+      "start": 83.566667,
+      "duration": 1.0,
+      "gain": 0.2
+    },
+    {
+      "kind": "cut-accent",
+      "start": 87.333333,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 92.566667,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 94.9,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 99.366667,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 101.966667,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 105.666667,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 109.733333,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 115.1,
+      "duration": 0.16,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 118.633333,
+      "duration": 0.16,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 123.9,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 125.6,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 130.4,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 131.9,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 134.633333,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 138.7,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 141.7,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 146.566667,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 157.033333,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 159.7,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 163.366667,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 169.7,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 175.7,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 176.966667,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 177.833333,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 179.766667,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 182.5,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 187.766667,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 195.166667,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 200.033333,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 207.166667,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 212.6,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 216.9,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 220.866667,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 225.166667,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 231.0,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 237.4,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 240.6,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 244.066667,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 248.633333,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 252.933333,
+      "duration": 0.16,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 258.133333,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 263.433333,
+      "duration": 0.16,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 265.9,
+      "duration": 0.16,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 267.433333,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 269.266667,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 272.4,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 277.833333,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 281.7,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 285.5,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 288.933333,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 292.233333,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 298.4,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 303.133333,
+      "duration": 0.16,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 309.066667,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 313.366667,
+      "duration": 0.16,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 316.0,
+      "duration": 0.16,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 322.5,
+      "duration": 0.16,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 325.333333,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 327.1,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 328.933333,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 336.5,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "foley",
+      "cue": "phone",
+      "start": 336.6,
+      "duration": 1.0,
+      "gain": 0.2
+    },
+    {
+      "kind": "cut-accent",
+      "start": 340.133333,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 344.1,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "foley",
+      "cue": "typing",
+      "start": 344.25,
+      "duration": 2.0,
+      "gain": 0.25
+    },
+    {
+      "kind": "cut-accent",
+      "start": 346.333333,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "foley",
+      "cue": "typing",
+      "start": 346.48333299999996,
+      "duration": 2.0,
+      "gain": 0.25
+    },
+    {
+      "kind": "cut-accent",
+      "start": 352.733333,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "foley",
+      "cue": "typing",
+      "start": 352.883333,
+      "duration": 2.0,
+      "gain": 0.25
+    },
+    {
+      "kind": "cut-accent",
+      "start": 355.066667,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 358.166667,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 365.8,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 369.366667,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 373.766667,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 378.266667,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 385.733333,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 387.533333,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 389.7,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 392.2,
+      "duration": 0.16,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 398.433333,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 401.0,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    },
+    {
+      "kind": "cut-accent",
+      "start": 404.533333,
+      "duration": 0.095,
+      "peakApproxDb": -32
+    }
+  ]
+}

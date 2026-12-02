@@ -1,0 +1,48 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 2.4000000953674316,
+  "text": "Keep it. You've got maths tomorrow.",
+  "words": [
+    {
+      "word": "Keep",
+      "start": 0,
+      "end": 0.36000001430511475
+    },
+    {
+      "word": "it",
+      "start": 0.36000001430511475,
+      "end": 0.6000000238418579
+    },
+    {
+      "word": "You've",
+      "start": 0.8799999952316284,
+      "end": 1.2000000476837158
+    },
+    {
+      "word": "got",
+      "start": 1.2000000476837158,
+      "end": 1.399999976158142
+    },
+    {
+      "word": "maths",
+      "start": 1.399999976158142,
+      "end": 1.659999966621399
+    },
+    {
+      "word": "tomorrow",
+      "start": 1.659999966621399,
+      "end": 2.0399999618530273
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 3
+  },
+  "sourceFile": "public/episodes/billionaire-body-swap-2/source-rich-take-1.mp3",
+  "sourceSha256": "5cab55cbe7386507f32f05bc614f231e80accdc84242ee156ca31be11e2d6df8",
+  "model": "whisper-1",
+  "requestId": "req_2e7da1e72c574586b335911254300095",
+  "createdAt": "2026-11-15T16:36:40.013Z",
+  "automaticRetries": 0
+}

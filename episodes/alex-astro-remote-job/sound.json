@@ -1,0 +1,36 @@
+{
+  "library": "FASTEDITOR / 450 cinematic sound effects",
+  "cues": [
+    {
+      "frame": 7,
+      "effect": "letter.wav",
+      "source": "Clicks/Click_02.wav",
+      "trimSeconds": [
+        0.0,
+        0.21
+      ],
+      "relativeRmsDb": -11
+    },
+    {
+      "frame": 137,
+      "effect": "award.wav",
+      "source": "Digital HUD Interface Sounds/Right (bells).wav",
+      "trimSeconds": [
+        0.0005,
+        0.64
+      ],
+      "relativeRmsDb": -11
+    },
+    {
+      "frame": 221,
+      "effect": "demo.mp3",
+      "source": "mix/floraphonic-ui-pop-up-5-197889.mp3",
+      "trimSeconds": [
+        0.02,
+        0.086
+      ],
+      "relativeRmsDb": -11
+    }
+  ],
+  "masterTargetLufs": -14
+}

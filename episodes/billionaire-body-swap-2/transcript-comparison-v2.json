@@ -1,0 +1,8 @@
+{
+  "expectedWords": 71,
+  "recognizedWordsAfterNumberNormalization": 71,
+  "normalizedWordsMatch": true,
+  "numberNormalization": "5,000 -> five thousand",
+  "wholeMixTranscript": "transcript-encoded-v2.json",
+  "differences": []
+}

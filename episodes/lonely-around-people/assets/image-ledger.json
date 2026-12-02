@@ -1,0 +1,28 @@
+{
+  "provider": "OpenAI built-in image_gen",
+  "mode": "reference-guided generation",
+  "sourceFile": "output/imagegen/lonely-around-people-v1/miko-four.png",
+  "sourceSize": [
+    1254,
+    1254
+  ],
+  "sha256": "bdcc3e55dcb37099f83fcd79cdc390035a765c2b22b32f0e90b226aee6f21bdb",
+  "reference": "public/episodes/paid-for-lying/art/miko-proud.png",
+  "promptFile": "episodes/lonely-around-people/art-prompt.txt",
+  "processing": "Preserved RGB, thresholded native alpha and kept the main connected silhouette. No colour replacement.",
+  "reportedCost": null,
+  "mia": {
+    "provider": "OpenAI built-in image_gen",
+    "mode": "reference-guided edit",
+    "sourceFile": "output/imagegen/lonely-around-people-v3/mia-two-poses.png",
+    "sourceSize": [
+      1774,
+      887
+    ],
+    "sha256": "d5f04faa08682013b1033744f397c509e7d6c0a114a0a229fc19d95cfa4c9df0",
+    "reference": "public/episodes/lonely-around-people/art/mia-smile.png (v2)",
+    "promptFile": "episodes/lonely-around-people/mia-art-prompt-v3.txt",
+    "correction": "Two arms and two hands in each pose, no phone, one finite bite.",
+    "reportedCost": null
+  }
+}

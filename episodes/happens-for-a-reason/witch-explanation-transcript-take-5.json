@@ -1,0 +1,210 @@
+{
+  "text": " You write the reason yourself. After all, your brain sees faces in clouds. It finds patterns, even when there aren't any.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 1.24,
+      "text": " You write the reason yourself.",
+      "tokens": [
+        50363,
+        921,
+        3551,
+        262,
+        1738,
+        3511,
+        13,
+        50463
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.1872113031499526,
+      "compression_ratio": 1.1634615384615385,
+      "no_speech_prob": 0.0031884938944131136,
+      "words": [
+        {
+          "word": " You",
+          "start": 0.0,
+          "end": 0.16,
+          "probability": 0.6054508686065674
+        },
+        {
+          "word": " write",
+          "start": 0.16,
+          "end": 0.34,
+          "probability": 0.9708367586135864
+        },
+        {
+          "word": " the",
+          "start": 0.34,
+          "end": 0.5,
+          "probability": 0.9969469904899597
+        },
+        {
+          "word": " reason",
+          "start": 0.5,
+          "end": 0.76,
+          "probability": 0.9900774955749512
+        },
+        {
+          "word": " yourself.",
+          "start": 0.76,
+          "end": 1.24,
+          "probability": 0.9936049580574036
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 2.04,
+      "end": 4.32,
+      "text": " After all, your brain sees faces in clouds.",
+      "tokens": [
+        50463,
+        2293,
+        477,
+        11,
+        534,
+        3632,
+        7224,
+        6698,
+        287,
+        15114,
+        13,
+        50607
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.1872113031499526,
+      "compression_ratio": 1.1634615384615385,
+      "no_speech_prob": 0.0031884938944131136,
+      "words": [
+        {
+          "word": " After",
+          "start": 2.04,
+          "end": 2.26,
+          "probability": 0.997588038444519
+        },
+        {
+          "word": " all,",
+          "start": 2.26,
+          "end": 2.5,
+          "probability": 0.9975117444992065
+        },
+        {
+          "word": " your",
+          "start": 2.84,
+          "end": 2.88,
+          "probability": 0.994170069694519
+        },
+        {
+          "word": " brain",
+          "start": 2.88,
+          "end": 3.12,
+          "probability": 0.9974652528762817
+        },
+        {
+          "word": " sees",
+          "start": 3.12,
+          "end": 3.36,
+          "probability": 0.981895923614502
+        },
+        {
+          "word": " faces",
+          "start": 3.36,
+          "end": 3.7,
+          "probability": 0.9992157220840454
+        },
+        {
+          "word": " in",
+          "start": 3.7,
+          "end": 3.96,
+          "probability": 0.6483420729637146
+        },
+        {
+          "word": " clouds.",
+          "start": 3.96,
+          "end": 4.32,
+          "probability": 0.997928261756897
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 4.92,
+      "end": 7.28,
+      "text": " It finds patterns, even when there aren't any.",
+      "tokens": [
+        50607,
+        632,
+        7228,
+        7572,
+        11,
+        772,
+        618,
+        612,
+        3588,
+        470,
+        597,
+        13,
+        50746
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.1872113031499526,
+      "compression_ratio": 1.1634615384615385,
+      "no_speech_prob": 0.0031884938944131136,
+      "words": [
+        {
+          "word": " It",
+          "start": 4.92,
+          "end": 5.02,
+          "probability": 0.9957572817802429
+        },
+        {
+          "word": " finds",
+          "start": 5.02,
+          "end": 5.32,
+          "probability": 0.9965724945068359
+        },
+        {
+          "word": " patterns,",
+          "start": 5.32,
+          "end": 5.88,
+          "probability": 0.9990099668502808
+        },
+        {
+          "word": " even",
+          "start": 6.12,
+          "end": 6.4,
+          "probability": 0.9988160133361816
+        },
+        {
+          "word": " when",
+          "start": 6.4,
+          "end": 6.62,
+          "probability": 0.9984855055809021
+        },
+        {
+          "word": " there",
+          "start": 6.62,
+          "end": 6.78,
+          "probability": 0.9955456256866455
+        },
+        {
+          "word": " aren't",
+          "start": 6.78,
+          "end": 7.14,
+          "probability": 0.998575747013092
+        },
+        {
+          "word": " any.",
+          "start": 7.14,
+          "end": 7.28,
+          "probability": 0.9983344674110413
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

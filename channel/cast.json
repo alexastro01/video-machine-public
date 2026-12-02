@@ -77,6 +77,7 @@
           }
         },
         "checklist-host": {
+          "userApproved": false,
           "poseManifest": "episodes/girlfriend-spy-test/assets/poses-v1.json",
           "animationManifest": "episodes/girlfriend-spy-test/assets/animations-v1.json",
           "poses": {
@@ -146,6 +147,7 @@
     "trousers": "#2F343E",
     "shoe": "#293339",
     "personality": "Mischievous and dryly amused. Lets Miko reach the conclusion before correcting him.",
+    "userApproved": true,
     "pixel": {
       "height": 2.4,
       "role": "witch",
@@ -173,11 +175,21 @@
       "expressionRule": "Naturally open, alert eyes in neutral held poses; a brief blink is fine."
     },
     "recurring": true,
+    "approvedOn": "2026-11-11",
     "approvalScope": [
       "character design",
       "Jessica voice",
       "reuse in future videos"
-    ]
+    ],
+    "voice": {
+      "provider": "ElevenLabs MCP",
+      "name": "Jessica - Playful, Bright, Warm",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "modelId": "eleven_v3",
+      "delivery": "Young, playful and energetic, with natural conversational phrasing. Avoid stretched syllables, all-caps emphasis and unnecessary pauses.",
+      "userApproved": true,
+      "approvedOn": "2026-11-11"
+    }
   },
   "bus-girl": {
     "name": "Bus girl",
@@ -188,6 +200,7 @@
     "trousers": "#2C3E53",
     "shoe": "#E4D4B6",
     "personality": "Friendly, confident and quietly amused. Meets Miko on the bus.",
+    "userApproved": false,
     "pixel": {
       "height": 2.15,
       "role": "bus-passenger",
@@ -211,6 +224,7 @@
     "trousers": "#2C3C46",
     "shoe": "#B6B5A4",
     "personality": "Awkwardly proud AI engineer with an overconfident sense of relief.",
+    "userApproved": false,
     "pixel": {
       "height": 2.27,
       "role": "girlfriend-spy-test",
@@ -240,6 +254,13 @@
           "nativeAnimation": true
         }
       }
+    },
+    "voice": {
+      "provider": "ElevenLabs MCP",
+      "name": "Chris - Charming, Down-to-Earth",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "modelId": "eleven_v3",
+      "userApproved": false
     }
   },
   "girlfriend": {
@@ -251,6 +272,7 @@
     "trousers": "#9B9F8A",
     "shoe": "#32343A",
     "personality": "Confident, charming and suddenly very interested in the graphics card.",
+    "userApproved": false,
     "pixel": {
       "height": 2.38,
       "role": "girlfriend-spy-test",
@@ -267,11 +289,19 @@
     "trousers": "#343A40",
     "shoe": "#6D4D34",
     "personality": "Warm, practical and amused by Norbert. His ageing makes their different lives visible.",
+    "userApproved": false,
     "pixel": {
       "height": 2.8,
       "role": "immortal-farmer",
       "poseManifest": "episodes/immortal/assets/poses-v1.json",
       "styleSheet": "output/imagegen/immortal-sample-v1/marcus-young-four.png"
+    },
+    "voice": {
+      "provider": "ElevenLabs MCP",
+      "name": "Chris - Charming, Down-to-Earth",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "modelId": "eleven_v3",
+      "userApproved": false
     }
   },
   "anna": {
@@ -287,6 +317,14 @@
     "pixel": {
       "styleSheet": "output/imagegen/immortal-film-v2/anna-four.png",
       "poseManifest": "episodes/immortal/assets/poses-v2.json"
+    },
+    "userApproved": false,
+    "voice": {
+      "provider": "ElevenLabs MCP",
+      "name": "Matilda",
+      "voiceId": "NihRgaLj2HWAjvZ5XNxl",
+      "modelId": "eleven_v3",
+      "userApproved": false
     }
   },
   "gate-kid": {
@@ -302,6 +340,14 @@
     "pixel": {
       "styleSheet": "output/imagegen/immortal-film-v2/gate-kid-four.png",
       "poseManifest": "episodes/immortal/assets/poses-v2.json"
+    },
+    "userApproved": false,
+    "voice": {
+      "provider": "ElevenLabs MCP",
+      "name": "VALF",
+      "voiceId": "loY1uopAz31XyhAEhNSa",
+      "modelId": "eleven_v3",
+      "userApproved": false
     }
   },
   "cashier": {
@@ -314,11 +360,19 @@
     "trousers": "#394453",
     "shoe": "#493a30",
     "personality": "Friendly and direct, with round glasses and an unmistakably lopsided haircut.",
+    "userApproved": false,
     "pixel": {
       "height": 2.35,
       "role": "corner-shop-cashier",
       "poses": "episodes/paid-for-lying/assets/poses.json",
       "styleSheet": "output/imagegen/paid-for-lying-v1/cashier-four-magenta.png"
+    },
+    "voice": {
+      "provider": "ElevenLabs MCP",
+      "name": "Chris",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "modelId": "eleven_v4",
+      "userApproved": false
     }
   },
   "billionaire": {
@@ -330,10 +384,18 @@
     "trousers": "#36404b",
     "shoe": "#2a3439",
     "personality": "Self-assured before the swap; the viewer in this body becomes surprised, indignant and anxious.",
+    "userApproved": false,
     "pixel": {
       "styleSheet": "output/imagegen/billionaire-swap-v1/rich-four-magenta.png",
       "poses": "episodes/billionaire-body-swap/assets/poses.json",
       "height": 2.55
+    },
+    "voice": {
+      "provider": "ElevenLabs MCP",
+      "name": "Chris",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "modelId": "eleven_v4",
+      "userApproved": false
     }
   },
   "mum": {
@@ -345,10 +407,18 @@
     "trousers": "#34595d",
     "shoe": "#78766a",
     "personality": "Warm and practical, politely cautious with an unfamiliar visitor.",
+    "userApproved": false,
     "pixel": {
       "styleSheet": "output/imagegen/billionaire-swap-v1/mum-four-magenta.png",
       "poses": "episodes/billionaire-body-swap/assets/poses.json",
       "height": 2.35
+    },
+    "voice": {
+      "provider": "ElevenLabs MCP",
+      "name": "Jessica",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "modelId": "eleven_v4",
+      "userApproved": false
     }
   },
   "mia": {
@@ -375,7 +445,15 @@
       "styleSheet": "output/imagegen/billionaire-swap-3/teacher-four.png",
       "poses": "episodes/billionaire-body-swap-3/assets/poses.json",
       "height": 2.35
-    }
+    },
+    "voice": {
+      "provider": "ElevenLabs MCP",
+      "name": "Alice - Clear, Engaging Educator",
+      "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+      "modelId": "eleven_v4",
+      "userApproved": false
+    },
+    "userApproved": false
   },
   "assistant": {
     "name": "Executive assistant",
@@ -390,6 +468,14 @@
       "styleSheet": "output/imagegen/billionaire-swap-3/assistant-four.png",
       "poses": "episodes/billionaire-body-swap-3/assets/poses.json",
       "height": 2.35
-    }
+    },
+    "voice": {
+      "provider": "ElevenLabs MCP",
+      "name": "Matilda - Knowledgable, Professional",
+      "voiceId": "XrExE9yKIg1WjnnlVkGX",
+      "modelId": "eleven_v4",
+      "userApproved": false
+    },
+    "userApproved": false
   }
 }

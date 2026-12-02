@@ -1,0 +1,92 @@
+[
+  {
+    "line": "missed-bus",
+    "speaker": "miko",
+    "sourceStart": 0.13285416666666666,
+    "sourceEnd": 2.7711875,
+    "outputStart": 0.0,
+    "outputEnd": 2.4092291666666665,
+    "speed": 1.1
+  },
+  {
+    "line": "fate",
+    "speaker": "witch",
+    "sourceStart": 0.0,
+    "sourceEnd": 3.7341875,
+    "outputStart": 2.6592291666666665,
+    "outputEnd": 6.062374999999999,
+    "speed": 1.1
+  },
+  {
+    "line": "hope",
+    "speaker": "miko",
+    "sourceStart": 3.592229166666667,
+    "sourceEnd": 5.90025,
+    "outputStart": 6.212375,
+    "outputEnd": 8.325979166666666,
+    "speed": 1.1
+  },
+  {
+    "line": "empty",
+    "speaker": "miko",
+    "sourceStart": 6.608479166666666,
+    "sourceEnd": 7.4080208333333335,
+    "outputStart": 9.675979166666666,
+    "outputEnd": 10.406729166666667,
+    "speed": 1.1
+  },
+  {
+    "line": "afterwards",
+    "speaker": "witch",
+    "sourceStart": 4.144645833333334,
+    "sourceEnd": 5.76,
+    "outputStart": 10.706729166666666,
+    "outputEnd": 12.18175,
+    "speed": 1.1
+  },
+  {
+    "line": "patterns",
+    "speaker": "witch",
+    "sourceStart": 5.761208333333333,
+    "sourceEnd": 11.684979166666666,
+    "outputStart": 12.24175,
+    "outputEnd": 17.620104166666668,
+    "speed": 1.1
+  },
+  {
+    "line": "even-me",
+    "speaker": "miko",
+    "sourceStart": 7.868708333333333,
+    "sourceEnd": 8.667354166666666,
+    "outputStart": 17.870104166666668,
+    "outputEnd": 18.600020833333335,
+    "speed": 1.1
+  },
+  {
+    "line": "everyone",
+    "speaker": "witch",
+    "sourceStart": 12.109791666666665,
+    "sourceEnd": 13.829999999999998,
+    "outputStart": 18.750020833333334,
+    "outputEnd": 20.320020833333334,
+    "speed": 1.1
+  },
+  {
+    "line": "girl",
+    "speaker": "miko",
+    "sourceStart": 9.527104166666668,
+    "sourceEnd": 12.2559375,
+    "outputStart": 21.270020833333334,
+    "outputEnd": 23.759895833333335,
+    "speed": 1.1
+  },
+  {
+    "line": "tag",
+    "speaker": "miko",
+    "sourceStart": 12.943020833333334,
+    "sourceEnd": 14.96,
+    "outputStart": 23.999895833333333,
+    "outputEnd": 25.848916666666668,
+    "speed": 1.1
+  }
+]

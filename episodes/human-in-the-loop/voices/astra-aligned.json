@@ -1,0 +1,31 @@
+{
+  "sourceSha256": "797680249bed9eeaff8c4fda71397cfdc83b8b8111ef5e81f984f20e8537528d",
+  "method": "wav2vec2 ASR base 960h, full CTC Viterbi path on the selected MP3, 20 ms stride",
+  "words": [
+    {
+      "text": "I",
+      "start": 0.2025,
+      "end": 0.2225
+    },
+    {
+      "text": "write",
+      "start": 0.3025,
+      "end": 0.4825
+    },
+    {
+      "text": "my",
+      "start": 0.5425,
+      "end": 0.6225
+    },
+    {
+      "text": "own",
+      "start": 0.7225,
+      "end": 0.8225
+    },
+    {
+      "text": "now.",
+      "start": 0.9025,
+      "end": 1.1625
+    }
+  ]
+}

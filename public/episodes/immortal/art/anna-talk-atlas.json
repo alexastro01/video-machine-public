@@ -1,0 +1,96 @@
+{
+  "id": "anna-talk",
+  "width": 3072,
+  "height": 2304,
+  "cellWidth": 768,
+  "cellHeight": 768,
+  "columns": 4,
+  "rows": 3,
+  "frameCount": 12,
+  "frameDurationMs": 200,
+  "crop": {
+    "x": 155,
+    "y": 15,
+    "width": 377,
+    "height": 735
+  },
+  "cells": [
+    {
+      "left": 198,
+      "top": 15,
+      "right": 530,
+      "bottom": 749
+    },
+    {
+      "left": 187,
+      "top": 15,
+      "right": 528,
+      "bottom": 749
+    },
+    {
+      "left": 158,
+      "top": 15,
+      "right": 529,
+      "bottom": 749
+    },
+    {
+      "left": 156,
+      "top": 16,
+      "right": 528,
+      "bottom": 749
+    },
+    {
+      "left": 156,
+      "top": 17,
+      "right": 530,
+      "bottom": 747
+    },
+    {
+      "left": 156,
+      "top": 17,
+      "right": 528,
+      "bottom": 747
+    },
+    {
+      "left": 155,
+      "top": 16,
+      "right": 529,
+      "bottom": 747
+    },
+    {
+      "left": 155,
+      "top": 16,
+      "right": 528,
+      "bottom": 747
+    },
+    {
+      "left": 156,
+      "top": 15,
+      "right": 531,
+      "bottom": 749
+    },
+    {
+      "left": 161,
+      "top": 16,
+      "right": 528,
+      "bottom": 749
+    },
+    {
+      "left": 188,
+      "top": 15,
+      "right": 529,
+      "bottom": 749
+    },
+    {
+      "left": 197,
+      "top": 15,
+      "right": 528,
+      "bottom": 748
+    }
+  ],
+  "background": false,
+  "worldHeight": 2.8,
+  "source": "output/imagegen/immortal-film-v2/anna-talk/anna-talk.gif",
+  "nativeAnimation": true,
+  "playback": "finite action then hold"
+}

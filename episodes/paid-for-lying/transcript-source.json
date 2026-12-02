@@ -1,0 +1,502 @@
+{
+  "sourceTake": 1,
+  "words": [
+    {
+      "text": "You",
+      "start": 0.0,
+      "end": 0.180303,
+      "speaker": "narrator",
+      "line": "premise"
+    },
+    {
+      "text": "get",
+      "start": 0.180303,
+      "end": 0.378636,
+      "speaker": "narrator",
+      "line": "premise"
+    },
+    {
+      "text": "paid",
+      "start": 0.378636,
+      "end": 0.631061,
+      "speaker": "narrator",
+      "line": "premise"
+    },
+    {
+      "text": "for",
+      "start": 0.631061,
+      "end": 1.20803,
+      "speaker": "narrator",
+      "line": "premise"
+    },
+    {
+      "text": "lying.",
+      "start": 1.20803,
+      "end": 1.224258,
+      "speaker": "narrator",
+      "line": "premise"
+    },
+    {
+      "text": "I",
+      "start": 1.4,
+      "end": 1.742576,
+      "speaker": "miko",
+      "line": "mondays"
+    },
+    {
+      "text": "love",
+      "start": 1.742576,
+      "end": 2.049091,
+      "speaker": "miko",
+      "line": "mondays"
+    },
+    {
+      "text": "Mondays!",
+      "start": 2.049091,
+      "end": 2.535909,
+      "speaker": "miko",
+      "line": "mondays"
+    },
+    {
+      "text": "I",
+      "start": 3.221818,
+      "end": 3.420151,
+      "speaker": "miko",
+      "line": "exams"
+    },
+    {
+      "text": "passed",
+      "start": 3.420151,
+      "end": 3.582424,
+      "speaker": "miko",
+      "line": "exams"
+    },
+    {
+      "text": "my",
+      "start": 3.582424,
+      "end": 3.870909,
+      "speaker": "miko",
+      "line": "exams"
+    },
+    {
+      "text": "exams!",
+      "start": 3.870909,
+      "end": 4.213485,
+      "speaker": "miko",
+      "line": "exams"
+    },
+    {
+      "text": "I",
+      "start": 4.948864,
+      "end": 5.093106,
+      "speaker": "miko",
+      "line": "debt"
+    },
+    {
+      "text": "have",
+      "start": 5.093106,
+      "end": 5.255379,
+      "speaker": "miko",
+      "line": "debt"
+    },
+    {
+      "text": "no",
+      "start": 5.255379,
+      "end": 5.670076,
+      "speaker": "miko",
+      "line": "debt"
+    },
+    {
+      "text": "debt!",
+      "start": 5.670076,
+      "end": 5.94053,
+      "speaker": "miko",
+      "line": "debt"
+    },
+    {
+      "text": "But",
+      "start": 7.1,
+      "end": 7.66,
+      "speaker": "narrator",
+      "line": "rule"
+    },
+    {
+      "text": "spend",
+      "start": 7.66,
+      "end": 7.92,
+      "speaker": "narrator",
+      "line": "rule"
+    },
+    {
+      "text": "it",
+      "start": 7.92,
+      "end": 8.14,
+      "speaker": "narrator",
+      "line": "rule"
+    },
+    {
+      "text": "all",
+      "start": 8.14,
+      "end": 8.52,
+      "speaker": "narrator",
+      "line": "rule"
+    },
+    {
+      "text": "in",
+      "start": 8.52,
+      "end": 8.8,
+      "speaker": "narrator",
+      "line": "rule"
+    },
+    {
+      "text": "five",
+      "start": 8.8,
+      "end": 9.14,
+      "speaker": "narrator",
+      "line": "rule"
+    },
+    {
+      "text": "minutes.",
+      "start": 9.14,
+      "end": 9.56,
+      "speaker": "narrator",
+      "line": "rule"
+    },
+    {
+      "text": "Leave",
+      "start": 10.2,
+      "end": 10.24,
+      "speaker": "narrator",
+      "line": "rule"
+    },
+    {
+      "text": "any,",
+      "start": 10.24,
+      "end": 10.66,
+      "speaker": "narrator",
+      "line": "rule"
+    },
+    {
+      "text": "and",
+      "start": 10.66,
+      "end": 11.02,
+      "speaker": "narrator",
+      "line": "rule"
+    },
+    {
+      "text": "everyone",
+      "start": 11.02,
+      "end": 11.58,
+      "speaker": "narrator",
+      "line": "rule"
+    },
+    {
+      "text": "you",
+      "start": 11.58,
+      "end": 11.84,
+      "speaker": "narrator",
+      "line": "rule"
+    },
+    {
+      "text": "lie",
+      "start": 11.84,
+      "end": 12.08,
+      "speaker": "narrator",
+      "line": "rule"
+    },
+    {
+      "text": "to",
+      "start": 12.08,
+      "end": 12.44,
+      "speaker": "narrator",
+      "line": "rule"
+    },
+    {
+      "text": "gets",
+      "start": 12.44,
+      "end": 12.62,
+      "speaker": "narrator",
+      "line": "rule"
+    },
+    {
+      "text": "the",
+      "start": 12.62,
+      "end": 12.92,
+      "speaker": "narrator",
+      "line": "rule"
+    },
+    {
+      "text": "truth.",
+      "start": 12.92,
+      "end": 13.26,
+      "speaker": "narrator",
+      "line": "rule"
+    },
+    {
+      "text": "I'll",
+      "start": 14.226667,
+      "end": 14.446666,
+      "speaker": "miko",
+      "line": "buy"
+    },
+    {
+      "text": "take",
+      "start": 14.446666,
+      "end": 14.546667,
+      "speaker": "miko",
+      "line": "buy"
+    },
+    {
+      "text": "it.",
+      "start": 14.546667,
+      "end": 14.966667,
+      "speaker": "miko",
+      "line": "buy"
+    },
+    {
+      "text": "Card",
+      "start": 15.366667,
+      "end": 15.806667,
+      "speaker": "cashier",
+      "line": "card"
+    },
+    {
+      "text": "only.",
+      "start": 15.806667,
+      "end": 16.246667,
+      "speaker": "cashier",
+      "line": "card"
+    },
+    {
+      "text": "By",
+      "start": 17.403333,
+      "end": 17.543334,
+      "speaker": "narrator",
+      "line": "rush"
+    },
+    {
+      "text": "the",
+      "start": 17.543334,
+      "end": 17.703334,
+      "speaker": "narrator",
+      "line": "rush"
+    },
+    {
+      "text": "time",
+      "start": 17.703334,
+      "end": 17.903333,
+      "speaker": "narrator",
+      "line": "rush"
+    },
+    {
+      "text": "you",
+      "start": 17.903333,
+      "end": 18.143333,
+      "speaker": "narrator",
+      "line": "rush"
+    },
+    {
+      "text": "find",
+      "start": 18.143333,
+      "end": 18.243333,
+      "speaker": "narrator",
+      "line": "rush"
+    },
+    {
+      "text": "a",
+      "start": 18.243333,
+      "end": 18.443333,
+      "speaker": "narrator",
+      "line": "rush"
+    },
+    {
+      "text": "shop",
+      "start": 18.443333,
+      "end": 18.603333,
+      "speaker": "narrator",
+      "line": "rush"
+    },
+    {
+      "text": "that",
+      "start": 18.603333,
+      "end": 18.843334,
+      "speaker": "narrator",
+      "line": "rush"
+    },
+    {
+      "text": "takes",
+      "start": 18.843334,
+      "end": 19.043334,
+      "speaker": "narrator",
+      "line": "rush"
+    },
+    {
+      "text": "cash,",
+      "start": 19.043334,
+      "end": 19.503334,
+      "speaker": "narrator",
+      "line": "rush"
+    },
+    {
+      "text": "you've",
+      "start": 19.743333,
+      "end": 19.883334,
+      "speaker": "narrator",
+      "line": "rush"
+    },
+    {
+      "text": "got",
+      "start": 19.883334,
+      "end": 20.143333,
+      "speaker": "narrator",
+      "line": "rush"
+    },
+    {
+      "text": "ten",
+      "start": 20.143333,
+      "end": 20.523333,
+      "speaker": "narrator",
+      "line": "rush"
+    },
+    {
+      "text": "seconds.",
+      "start": 20.523333,
+      "end": 20.823333,
+      "speaker": "narrator",
+      "line": "rush"
+    },
+    {
+      "text": "Keep",
+      "start": 21.643333,
+      "end": 21.723334,
+      "speaker": "miko",
+      "line": "change"
+    },
+    {
+      "text": "the",
+      "start": 21.723334,
+      "end": 21.903333,
+      "speaker": "miko",
+      "line": "change"
+    },
+    {
+      "text": "change.",
+      "start": 21.903333,
+      "end": 22.263333,
+      "speaker": "miko",
+      "line": "change"
+    },
+    {
+      "text": "That's",
+      "start": 23.8,
+      "end": 24.4,
+      "speaker": "pickup",
+      "line": "relief"
+    },
+    {
+      "text": "all",
+      "start": 24.4,
+      "end": 24.66,
+      "speaker": "pickup",
+      "line": "relief"
+    },
+    {
+      "text": "of",
+      "start": 24.66,
+      "end": 24.84,
+      "speaker": "pickup",
+      "line": "relief"
+    },
+    {
+      "text": "it.",
+      "start": 24.84,
+      "end": 25.28,
+      "speaker": "pickup",
+      "line": "relief"
+    },
+    {
+      "text": "Nice",
+      "start": 26.123333,
+      "end": 26.263333,
+      "speaker": "cashier",
+      "line": "compliment"
+    },
+    {
+      "text": "scarf.",
+      "start": 26.263333,
+      "end": 26.703333,
+      "speaker": "cashier",
+      "line": "compliment"
+    },
+    {
+      "text": "Thanks.",
+      "start": 27.48,
+      "end": 27.899999,
+      "speaker": "miko",
+      "line": "thanks"
+    },
+    {
+      "text": "Love",
+      "start": 28.52,
+      "end": 28.6,
+      "speaker": "miko",
+      "line": "thanks"
+    },
+    {
+      "text": "your",
+      "start": 28.6,
+      "end": 28.8,
+      "speaker": "miko",
+      "line": "thanks"
+    },
+    {
+      "text": "haircut.",
+      "start": 28.8,
+      "end": 29.12,
+      "speaker": "miko",
+      "line": "thanks"
+    },
+    {
+      "text": "No,",
+      "start": 29.676667,
+      "end": 29.896667,
+      "speaker": "pickup",
+      "line": "wait"
+    },
+    {
+      "text": "wait!",
+      "start": 30.036667,
+      "end": 30.376667,
+      "speaker": "pickup",
+      "line": "wait"
+    },
+    {
+      "text": "You",
+      "start": 30.866667,
+      "end": 31.206667,
+      "speaker": "mum",
+      "line": "mum"
+    },
+    {
+      "text": "FAILED",
+      "start": 31.206667,
+      "end": 31.706667,
+      "speaker": "mum",
+      "line": "mum"
+    },
+    {
+      "text": "your",
+      "start": 31.706667,
+      "end": 32.046667,
+      "speaker": "mum",
+      "line": "mum"
+    },
+    {
+      "text": "exams?",
+      "start": 32.046667,
+      "end": 32.466667,
+      "speaker": "mum",
+      "line": "mum"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "voices": {
+    "miko": {
+      "name": "ElevenLabs Charlie",
+      "source": "source-miko-take-1.mp3",
+      "words": "miko-independent.json"
+    },
+    "narrator": {
+      "name": "ElevenLabs Amara",
+      "source": "source-narrator-take-1.mp3",
+      "words": "narrator-independent.json"
+    },
+    "cashier": {
+      "name": "ElevenLabs Chris",
+      "source": "source-cashier-take-1.mp3",
+      "words": "cashier-independent.json"
+    },
+    "mum": {
+      "name": "ElevenLabs Jessica",
+      "source": "source-mum-take-1.mp3",
+      "words": "mum-independent.json"
+    },
+    "pickup": {
+      "name": "ElevenLabs Charlie",
+      "source": "source-pickup-take-1.mp3",
+      "words": "pickup-independent.json"
+    }
+  },
+  "music": {
+    "source": "public/episodes/girlfriend-spy-test/source-music.mp3",
+    "provenance": "episodes/girlfriend-spy-test/music-provenance.json",
+    "lufs": -25.5,
+    "fadeSeconds": 2.2
+  },
+  "openingPlaybackRate": 1.1092436974789914,
+  "globalNarrationSpeed": 1,
+  "review": "Exact take transcriptions, waveform handles and levels checked; not auditioned."
+}

@@ -1,0 +1,152 @@
+{
+  "fps": 60,
+  "frames": 2636,
+  "nativeDuration": 43.922,
+  "tempo": 1,
+  "islands": [
+    {
+      "take": "alex-hook",
+      "first": 0,
+      "last": 1,
+      "sourceStart": 0,
+      "sourceEnd": 1.0525,
+      "leadSilence": 0
+    },
+    {
+      "take": "alex-hook",
+      "first": 2,
+      "last": 8,
+      "sourceStart": 1.4125,
+      "sourceEnd": 3.0925,
+      "leadSilence": 0.055
+    },
+    {
+      "take": "opus-journey",
+      "first": 9,
+      "last": 9,
+      "sourceStart": 0.1025,
+      "sourceEnd": 0.6125,
+      "leadSilence": 0.105
+    },
+    {
+      "take": "opus-journey",
+      "first": 10,
+      "last": 17,
+      "sourceStart": 0.9125,
+      "sourceEnd": 3.6125,
+      "leadSilence": 0.055
+    },
+    {
+      "take": "opus-journey",
+      "first": 18,
+      "last": 27,
+      "sourceStart": 3.9925,
+      "sourceEnd": 8.2925,
+      "leadSilence": 0.055
+    },
+    {
+      "take": "opus-journey",
+      "first": 28,
+      "last": 39,
+      "sourceStart": 8.7125,
+      "sourceEnd": 12.0925,
+      "leadSilence": 0.055
+    },
+    {
+      "take": "opus-journey",
+      "first": 40,
+      "last": 49,
+      "sourceStart": 12.4925,
+      "sourceEnd": 15.5125,
+      "leadSilence": 0.375
+    },
+    {
+      "take": "opus-journey",
+      "first": 50,
+      "last": 60,
+      "sourceStart": 15.8925,
+      "sourceEnd": 18.4725,
+      "leadSilence": 0.225
+    },
+    {
+      "take": "opus-journey",
+      "first": 61,
+      "last": 69,
+      "sourceStart": 18.8925,
+      "sourceEnd": 21.6525,
+      "leadSilence": 0.415
+    },
+    {
+      "take": "opus-journey",
+      "first": 70,
+      "last": 80,
+      "sourceStart": 22.0125,
+      "sourceEnd": 24.2525,
+      "leadSilence": 0.195
+    },
+    {
+      "take": "opus-journey",
+      "first": 81,
+      "last": 87,
+      "sourceStart": 24.6725,
+      "sourceEnd": 27.2325,
+      "leadSilence": 0.415
+    },
+    {
+      "take": "opus-journey",
+      "first": 88,
+      "last": 96,
+      "sourceStart": 27.5725,
+      "sourceEnd": 30.2925,
+      "leadSilence": 0.225
+    },
+    {
+      "take": "opus-journey",
+      "first": 97,
+      "last": 112,
+      "sourceStart": 30.6325,
+      "sourceEnd": 35.9725,
+      "leadSilence": 0.435
+    },
+    {
+      "take": "alex-question",
+      "first": 113,
+      "last": 116,
+      "sourceStart": 0.1825,
+      "sourceEnd": 1.3725,
+      "leadSilence": 0.325
+    },
+    {
+      "take": "alex-question",
+      "first": 117,
+      "last": 119,
+      "sourceStart": 1.7725,
+      "sourceEnd": 3.3925,
+      "leadSilence": 0.165
+    },
+    {
+      "take": "opus-friend",
+      "first": 120,
+      "last": 123,
+      "sourceStart": 0.2425,
+      "sourceEnd": 1.3325,
+      "leadSilence": 0.33999999999999997
+    },
+    {
+      "take": "opus-friend",
+      "first": 124,
+      "last": 125,
+      "sourceStart": 1.7725,
+      "sourceEnd": 2.3325,
+      "leadSilence": 0.235
+    },
+    {
+      "take": "opus-friend",
+      "first": 126,
+      "last": 128,
+      "sourceStart": 2.6925,
+      "sourceEnd": 3.4325,
+      "leadSilence": 0.205
+    }
+  ]
+}

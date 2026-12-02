@@ -1,0 +1,918 @@
+[
+  {
+    "start": 0,
+    "end": 0.092,
+    "words": [
+      {
+        "text": "Is",
+        "startMs": 0,
+        "endMs": 44,
+        "timestampMs": 0,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 0.092,
+    "end": 0.284,
+    "words": [
+      {
+        "text": "Is",
+        "startMs": 0,
+        "endMs": 44,
+        "timestampMs": 0,
+        "confidence": null
+      },
+      {
+        "text": "your",
+        "startMs": 92,
+        "endMs": 284,
+        "timestampMs": 92,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 0.328,
+    "end": 0.844,
+    "words": [
+      {
+        "text": "girlfriend",
+        "startMs": 328,
+        "endMs": 764,
+        "timestampMs": 328,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 0.844,
+    "end": 0.924,
+    "words": [
+      {
+        "text": "girlfriend",
+        "startMs": 328,
+        "endMs": 764,
+        "timestampMs": 328,
+        "confidence": null
+      },
+      {
+        "text": "a",
+        "startMs": 844,
+        "endMs": 924,
+        "timestampMs": 844,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 0.984,
+    "end": 1.524,
+    "words": [
+      {
+        "text": "Chinese",
+        "startMs": 984,
+        "endMs": 1404,
+        "timestampMs": 984,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 1.524,
+    "end": 2.204,
+    "words": [
+      {
+        "text": "Chinese",
+        "startMs": 984,
+        "endMs": 1404,
+        "timestampMs": 984,
+        "confidence": null
+      },
+      {
+        "text": "spy?",
+        "startMs": 1524,
+        "endMs": 2204,
+        "timestampMs": 1524,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 2.337,
+    "end": 3.1,
+    "words": [
+      {
+        "text": "Quick",
+        "startMs": 2337,
+        "endMs": 3004,
+        "timestampMs": 2337,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 3.1,
+    "end": 3.485,
+    "words": [
+      {
+        "text": "Quick",
+        "startMs": 2337,
+        "endMs": 3004,
+        "timestampMs": 2337,
+        "confidence": null
+      },
+      {
+        "text": "test.",
+        "startMs": 3100,
+        "endMs": 3485,
+        "timestampMs": 3100,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 3.959,
+    "end": 4.499,
+    "words": [
+      {
+        "text": "Is",
+        "startMs": 3959,
+        "endMs": 4439,
+        "timestampMs": 3959,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 4.499,
+    "end": 4.679,
+    "words": [
+      {
+        "text": "Is",
+        "startMs": 3959,
+        "endMs": 4439,
+        "timestampMs": 3959,
+        "confidence": null
+      },
+      {
+        "text": "she",
+        "startMs": 4499,
+        "endMs": 4679,
+        "timestampMs": 4499,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 4.779,
+    "end": 5.139,
+    "words": [
+      {
+        "text": "way",
+        "startMs": 4779,
+        "endMs": 5079,
+        "timestampMs": 4779,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 5.139,
+    "end": 5.319,
+    "words": [
+      {
+        "text": "way",
+        "startMs": 4779,
+        "endMs": 5079,
+        "timestampMs": 4779,
+        "confidence": null
+      },
+      {
+        "text": "out",
+        "startMs": 5139,
+        "endMs": 5319,
+        "timestampMs": 5139,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 5.346,
+    "end": 5.431,
+    "words": [
+      {
+        "text": "of",
+        "startMs": 5346,
+        "endMs": 5399,
+        "timestampMs": 5346,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 5.431,
+    "end": 5.559,
+    "words": [
+      {
+        "text": "of",
+        "startMs": 5346,
+        "endMs": 5399,
+        "timestampMs": 5346,
+        "confidence": null
+      },
+      {
+        "text": "your",
+        "startMs": 5431,
+        "endMs": 5559,
+        "timestampMs": 5431,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 5.605,
+    "end": 6.093,
+    "words": [
+      {
+        "text": "league?",
+        "startMs": 5605,
+        "endMs": 6093,
+        "timestampMs": 5605,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 6.473,
+    "end": 6.763,
+    "words": [
+      {
+        "text": "Do",
+        "startMs": 6473,
+        "endMs": 6743,
+        "timestampMs": 6473,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 6.763,
+    "end": 6.823,
+    "words": [
+      {
+        "text": "Do",
+        "startMs": 6473,
+        "endMs": 6743,
+        "timestampMs": 6473,
+        "confidence": null
+      },
+      {
+        "text": "you",
+        "startMs": 6763,
+        "endMs": 6823,
+        "timestampMs": 6763,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 6.871,
+    "end": 7.09,
+    "words": [
+      {
+        "text": "work",
+        "startMs": 6871,
+        "endMs": 7063,
+        "timestampMs": 6871,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 7.09,
+    "end": 7.143,
+    "words": [
+      {
+        "text": "work",
+        "startMs": 6871,
+        "endMs": 7063,
+        "timestampMs": 6871,
+        "confidence": null
+      },
+      {
+        "text": "in",
+        "startMs": 7090,
+        "endMs": 7143,
+        "timestampMs": 7090,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 7.263,
+    "end": 7.876,
+    "words": [
+      {
+        "text": "AI?",
+        "startMs": 7263,
+        "endMs": 7876,
+        "timestampMs": 7263,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 8.196,
+    "end": 8.315,
+    "words": [
+      {
+        "text": "Does",
+        "startMs": 8196,
+        "endMs": 8295,
+        "timestampMs": 8196,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 8.315,
+    "end": 8.375,
+    "words": [
+      {
+        "text": "Does",
+        "startMs": 8196,
+        "endMs": 8295,
+        "timestampMs": 8196,
+        "confidence": null
+      },
+      {
+        "text": "she",
+        "startMs": 8315,
+        "endMs": 8375,
+        "timestampMs": 8315,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 8.407,
+    "end": 8.562,
+    "words": [
+      {
+        "text": "look",
+        "startMs": 8407,
+        "endMs": 8535,
+        "timestampMs": 8407,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 8.562,
+    "end": 8.615,
+    "words": [
+      {
+        "text": "look",
+        "startMs": 8407,
+        "endMs": 8535,
+        "timestampMs": 8407,
+        "confidence": null
+      },
+      {
+        "text": "at",
+        "startMs": 8562,
+        "endMs": 8615,
+        "timestampMs": 8562,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 8.647,
+    "end": 8.895,
+    "words": [
+      {
+        "text": "your",
+        "startMs": 8647,
+        "endMs": 8775,
+        "timestampMs": 8647,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 8.895,
+    "end": 9.415,
+    "words": [
+      {
+        "text": "your",
+        "startMs": 8647,
+        "endMs": 8775,
+        "timestampMs": 8647,
+        "confidence": null
+      },
+      {
+        "text": "GPU",
+        "startMs": 8895,
+        "endMs": 9415,
+        "timestampMs": 8895,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 9.435,
+    "end": 9.535,
+    "words": [
+      {
+        "text": "the",
+        "startMs": 9435,
+        "endMs": 9495,
+        "timestampMs": 9435,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 9.535,
+    "end": 9.655,
+    "words": [
+      {
+        "text": "the",
+        "startMs": 9435,
+        "endMs": 9495,
+        "timestampMs": 9435,
+        "confidence": null
+      },
+      {
+        "text": "way",
+        "startMs": 9535,
+        "endMs": 9655,
+        "timestampMs": 9535,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 9.715,
+    "end": 9.948,
+    "words": [
+      {
+        "text": "she",
+        "startMs": 9715,
+        "endMs": 9895,
+        "timestampMs": 9715,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 9.948,
+    "end": 10.215,
+    "words": [
+      {
+        "text": "she",
+        "startMs": 9715,
+        "endMs": 9895,
+        "timestampMs": 9715,
+        "confidence": null
+      },
+      {
+        "text": "never",
+        "startMs": 9948,
+        "endMs": 10215,
+        "timestampMs": 9948,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 10.255,
+    "end": 10.482,
+    "words": [
+      {
+        "text": "looks",
+        "startMs": 10255,
+        "endMs": 10455,
+        "timestampMs": 10255,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 10.482,
+    "end": 10.535,
+    "words": [
+      {
+        "text": "looks",
+        "startMs": 10255,
+        "endMs": 10455,
+        "timestampMs": 10255,
+        "confidence": null
+      },
+      {
+        "text": "at",
+        "startMs": 10482,
+        "endMs": 10535,
+        "timestampMs": 10482,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 10.615,
+    "end": 11.032,
+    "words": [
+      {
+        "text": "you?",
+        "startMs": 10615,
+        "endMs": 11032,
+        "timestampMs": 10615,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 11.382,
+    "end": 11.722,
+    "words": [
+      {
+        "text": "Did",
+        "startMs": 11382,
+        "endMs": 11702,
+        "timestampMs": 11382,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 11.722,
+    "end": 11.782,
+    "words": [
+      {
+        "text": "Did",
+        "startMs": 11382,
+        "endMs": 11702,
+        "timestampMs": 11382,
+        "confidence": null
+      },
+      {
+        "text": "you",
+        "startMs": 11722,
+        "endMs": 11782,
+        "timestampMs": 11722,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 11.83,
+    "end": 12.049,
+    "words": [
+      {
+        "text": "meet",
+        "startMs": 11830,
+        "endMs": 12022,
+        "timestampMs": 11830,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 12.049,
+    "end": 12.102,
+    "words": [
+      {
+        "text": "meet",
+        "startMs": 11830,
+        "endMs": 12022,
+        "timestampMs": 11830,
+        "confidence": null
+      },
+      {
+        "text": "in",
+        "startMs": 12049,
+        "endMs": 12102,
+        "timestampMs": 12049,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 12.182,
+    "end": 12.342,
+    "words": [
+      {
+        "text": "a",
+        "startMs": 12182,
+        "endMs": 12262,
+        "timestampMs": 12182,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 12.342,
+    "end": 12.582,
+    "words": [
+      {
+        "text": "a",
+        "startMs": 12182,
+        "endMs": 12262,
+        "timestampMs": 12182,
+        "confidence": null
+      },
+      {
+        "text": "bar",
+        "startMs": 12342,
+        "endMs": 12582,
+        "timestampMs": 12342,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 12.635,
+    "end": 12.833,
+    "words": [
+      {
+        "text": "in",
+        "startMs": 12635,
+        "endMs": 12742,
+        "timestampMs": 12635,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 12.833,
+    "end": 13.382,
+    "words": [
+      {
+        "text": "in",
+        "startMs": 12635,
+        "endMs": 12742,
+        "timestampMs": 12635,
+        "confidence": null
+      },
+      {
+        "text": "Taipei?",
+        "startMs": 12833,
+        "endMs": 13382,
+        "timestampMs": 12833,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 14.183,
+    "end": 15.074,
+    "words": [
+      {
+        "text": "Bro...",
+        "startMs": 14183,
+        "endMs": 15074,
+        "timestampMs": 14183,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 15.127,
+    "end": 15.294,
+    "words": [
+      {
+        "text": "if",
+        "startMs": 15127,
+        "endMs": 15234,
+        "timestampMs": 15127,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 15.294,
+    "end": 15.554,
+    "words": [
+      {
+        "text": "if",
+        "startMs": 15127,
+        "endMs": 15234,
+        "timestampMs": 15127,
+        "confidence": null
+      },
+      {
+        "text": "she's",
+        "startMs": 15294,
+        "endMs": 15554,
+        "timestampMs": 15294,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 15.654,
+    "end": 15.804,
+    "words": [
+      {
+        "text": "a",
+        "startMs": 15654,
+        "endMs": 15754,
+        "timestampMs": 15654,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 15.804,
+    "end": 16.274,
+    "words": [
+      {
+        "text": "a",
+        "startMs": 15654,
+        "endMs": 15754,
+        "timestampMs": 15654,
+        "confidence": null
+      },
+      {
+        "text": "10,",
+        "startMs": 15804,
+        "endMs": 16274,
+        "timestampMs": 15804,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 16.314,
+    "end": 16.567,
+    "words": [
+      {
+        "text": "you're",
+        "startMs": 16314,
+        "endMs": 16514,
+        "timestampMs": 16314,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 16.567,
+    "end": 16.674,
+    "words": [
+      {
+        "text": "you're",
+        "startMs": 16314,
+        "endMs": 16514,
+        "timestampMs": 16314,
+        "confidence": null
+      },
+      {
+        "text": "an",
+        "startMs": 16567,
+        "endMs": 16674,
+        "timestampMs": 16567,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 16.741,
+    "end": 17.234,
+    "words": [
+      {
+        "text": "asset.",
+        "startMs": 16741,
+        "endMs": 17234,
+        "timestampMs": 16741,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 17.694,
+    "end": 18.294,
+    "words": [
+      {
+        "text": "Relax.",
+        "startMs": 17694,
+        "endMs": 18294,
+        "timestampMs": 17694,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 18.334,
+    "end": 18.46,
+    "words": [
+      {
+        "text": "My",
+        "startMs": 18334,
+        "endMs": 18414,
+        "timestampMs": 18334,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 18.46,
+    "end": 18.734,
+    "words": [
+      {
+        "text": "My",
+        "startMs": 18334,
+        "endMs": 18414,
+        "timestampMs": 18334,
+        "confidence": null
+      },
+      {
+        "text": "laptop",
+        "startMs": 18460,
+        "endMs": 18734,
+        "timestampMs": 18460,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 18.794,
+    "end": 19.018,
+    "words": [
+      {
+        "text": "has",
+        "startMs": 18794,
+        "endMs": 18974,
+        "timestampMs": 18794,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 19.018,
+    "end": 19.454,
+    "words": [
+      {
+        "text": "has",
+        "startMs": 18794,
+        "endMs": 18974,
+        "timestampMs": 18794,
+        "confidence": null
+      },
+      {
+        "text": "integrated",
+        "startMs": 19018,
+        "endMs": 19454,
+        "timestampMs": 19018,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 19.507,
+    "end": 20.091,
+    "words": [
+      {
+        "text": "graphics.",
+        "startMs": 19507,
+        "endMs": 20091,
+        "timestampMs": 19507,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 21.291,
+    "end": 21.604,
+    "words": [
+      {
+        "text": "Test",
+        "startMs": 21291,
+        "endMs": 21551,
+        "timestampMs": 21291,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "start": 21.604,
+    "end": 22.268,
+    "words": [
+      {
+        "text": "Test",
+        "startMs": 21291,
+        "endMs": 21551,
+        "timestampMs": 21291,
+        "confidence": null
+      },
+      {
+        "text": "complete.",
+        "startMs": 21604,
+        "endMs": 22268,
+        "timestampMs": 21604,
+        "confidence": null
+      }
+    ]
+  }
+]

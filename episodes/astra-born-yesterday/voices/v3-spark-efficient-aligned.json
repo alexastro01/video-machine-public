@@ -1,0 +1,56 @@
+{
+  "sourceSha256": "a070121b2da2201cdfed17cab46c3145e13647ff2d026822806e1aa12c375865",
+  "method": "wav2vec2 ASR base 960h, full CTC Viterbi path on the selected WAV, 20 ms stride",
+  "words": [
+    {
+      "text": "I'm",
+      "start": 0.1425,
+      "end": 0.2025
+    },
+    {
+      "text": "not",
+      "start": 0.2625,
+      "end": 0.3625
+    },
+    {
+      "text": "lazy,",
+      "start": 0.4425,
+      "end": 0.8025
+    },
+    {
+      "text": "I'm",
+      "start": 0.9425,
+      "end": 1.0225
+    },
+    {
+      "text": "efficient!",
+      "start": 1.0825,
+      "end": 1.5825
+    },
+    {
+      "text": "Why",
+      "start": 1.6425,
+      "end": 1.7425
+    },
+    {
+      "text": "are",
+      "start": 1.8225,
+      "end": 1.9025
+    },
+    {
+      "text": "y'all",
+      "start": 1.9425,
+      "end": 2.0825
+    },
+    {
+      "text": "so",
+      "start": 2.1025,
+      "end": 2.2225
+    },
+    {
+      "text": "mean?",
+      "start": 2.3425,
+      "end": 2.8025
+    }
+  ]
+}

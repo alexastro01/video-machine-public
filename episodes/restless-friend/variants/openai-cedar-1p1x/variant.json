@@ -1,0 +1,9 @@
+{
+  "id": "openai-cedar-1p1x",
+  "voice": "OpenAI Cedar AI voice",
+  "provider": "OpenAI API",
+  "narrationPlaybackRate": 1.1,
+  "deliveryPlaybackRate": 1,
+  "sourceTake": 1,
+  "duration": 31.133333333333333
+}

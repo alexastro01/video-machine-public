@@ -1,0 +1,48 @@
+{
+  "sourceFile": "public/episodes/immortal/reuse-v1/d02.wav",
+  "sourceTake": 1,
+  "words": [
+    {
+      "text": "They've",
+      "start": 0.143999,
+      "end": 0.240001,
+      "speaker": "messenger",
+      "line": "d02"
+    },
+    {
+      "text": "overthrown",
+      "start": 0.287999,
+      "end": 0.72,
+      "speaker": "messenger",
+      "line": "d02"
+    },
+    {
+      "text": "the",
+      "start": 0.759999,
+      "end": 0.880001,
+      "speaker": "messenger",
+      "line": "d02"
+    },
+    {
+      "text": "emperor",
+      "start": 0.93,
+      "end": 1.28,
+      "speaker": "messenger",
+      "line": "d02"
+    },
+    {
+      "text": "in",
+      "start": 1.332999,
+      "end": 1.439999,
+      "speaker": "messenger",
+      "line": "d02"
+    },
+    {
+      "text": "Ravenna!",
+      "start": 1.5,
+      "end": 2.31675,
+      "speaker": "messenger",
+      "line": "d02"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "title": "How Does Claude Code Actually Handle All Your Work?",
+  "fps": 60,
+  "frames": 3030,
+  "sections": [
+    {
+      "id": "opening",
+      "start": 0,
+      "voice": "Let's design Claude Code. At first it sounds simple. You type 'fix this bug'… and it's fixed."
+    },
+    {
+      "id": "model",
+      "start": 5,
+      "voice": "But the model can't see your files. It can't run anything. It only writes text."
+    },
+    {
+      "id": "context",
+      "start": 9,
+      "voice": "So how does it find the bug? No index. It searches like you do. Search, open the file, read."
+    },
+    {
+      "id": "loop",
+      "start": 16,
+      "voice": "Then it asks your computer to run something. Tests fail? The error goes back. It tries again. Until it's green."
+    },
+    {
+      "id": "permissions",
+      "start": 24,
+      "voice": "But that's your machine. So before anything risky… it asks."
+    },
+    {
+      "id": "memory",
+      "start": 30,
+      "voice": "Every session starts fresh. So you leave it a note… and it leaves itself one too."
+    },
+    {
+      "id": "compact",
+      "start": 36,
+      "voice": "And when the chat gets too long, it summarizes itself and keeps going."
+    },
+    {
+      "id": "recap",
+      "start": 40,
+      "voice": "So, simplified: Claude Code is a loop. Read, act, check, repeat."
+    },
+    {
+      "id": "payoff",
+      "start": 44,
+      "voice": "That's how one sentence becomes working code."
+    },
+    {
+      "id": "send",
+      "start": 47,
+      "voice": "Send this to the friend who thinks it's just autocomplete."
+    }
+  ],
+  "ui": {
+    "prompt": "fix this bug",
+    "call": "add(\"2\", 3)",
+    "expected": "5",
+    "file": "src/math.js",
+    "testFile": "test/math.test.js",
+    "glob": "**/math.js",
+    "search": "function add",
+    "before": "return a - b;",
+    "attempt": "return a + b;",
+    "after": "return Number(a) + Number(b);",
+    "outputs": [
+      "-1",
+      "\"23\"",
+      "5"
+    ],
+    "permission": "Allow rm -rf?",
+    "projectNote": "Run npm test.",
+    "agentNote": "Inputs can be strings."
+  }
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "libraryFile": "Clicks/Click_07.wav",
+    "sourceIn": 0,
+    "sourceOut": 0.061354,
+    "sourceAccent": 0.005021,
+    "sha256": "cf7dd6f9e85c0101266b7b5868e7803cab5aa54c63a6f94e8ba838afc310fc03",
+    "action": "Allow Opus to edit 1 file?",
+    "frame": 1,
+    "peak": 0.23,
+    "outputStart": 0.011646,
+    "visualAccent": 0.016667
+  },
+  {
+    "libraryFile": "Clicks/Click_07.wav",
+    "sourceIn": 0,
+    "sourceOut": 0.061354,
+    "sourceAccent": 0.005021,
+    "sha256": "cf7dd6f9e85c0101266b7b5868e7803cab5aa54c63a6f94e8ba838afc310fc03",
+    "action": "Edit 14 files?",
+    "frame": 193,
+    "peak": 0.15,
+    "outputStart": 3.211646,
+    "visualAccent": 3.216667
+  },
+  {
+    "libraryFile": "Clicks/Click_07.wav",
+    "sourceIn": 0,
+    "sourceOut": 0.061354,
+    "sourceAccent": 0.005021,
+    "sha256": "cf7dd6f9e85c0101266b7b5868e7803cab5aa54c63a6f94e8ba838afc310fc03",
+    "action": "Edit 212 files?",
+    "frame": 263,
+    "peak": 0.15,
+    "outputStart": 4.378312,
+    "visualAccent": 4.383333
+  },
+  {
+    "libraryFile": "Clicks/Click_07.wav",
+    "sourceIn": 0,
+    "sourceOut": 0.061354,
+    "sourceAccent": 0.005021,
+    "sha256": "cf7dd6f9e85c0101266b7b5868e7803cab5aa54c63a6f94e8ba838afc310fc03",
+    "action": "Edit 212 files?",
+    "frame": 271,
+    "peak": 0.13,
+    "outputStart": 4.511646,
+    "visualAccent": 4.516667
+  },
+  {
+    "libraryFile": "Clicks/Click_07.wav",
+    "sourceIn": 0,
+    "sourceOut": 0.061354,
+    "sourceAccent": 0.005021,
+    "sha256": "cf7dd6f9e85c0101266b7b5868e7803cab5aa54c63a6f94e8ba838afc310fc03",
+    "action": "Run npm install?",
+    "frame": 345,
+    "peak": 0.16,
+    "outputStart": 5.744979,
+    "visualAccent": 5.75
+  },
+  {
+    "libraryFile": "Clicks/Click_07.wav",
+    "sourceIn": 0,
+    "sourceOut": 0.061354,
+    "sourceAccent": 0.005021,
+    "sha256": "cf7dd6f9e85c0101266b7b5868e7803cab5aa54c63a6f94e8ba838afc310fc03",
+    "action": "Delete production database?",
+    "frame": 607,
+    "peak": 0.23,
+    "outputStart": 10.111646,
+    "visualAccent": 10.116667
+  },
+  {
+    "libraryFile": "mix/floraphonic-ui-pop-up-5-197889.mp3",
+    "sourceIn": 0.01,
+    "sourceOut": 0.088,
+    "sourceAccent": 0.025,
+    "peak": 0.12,
+    "sha256": "eb83c3604f6501b4f16b9af9dfae04873e6c3ef38ba7e6bf963505f47ef190a3",
+    "action": "Opus reply",
+    "frame": 718,
+    "outputStart": 11.951667,
+    "visualAccent": 11.966667
+  },
+  {
+    "libraryFile": "mix/floraphonic-ui-pop-up-5-197889.mp3",
+    "sourceIn": 0.01,
+    "sourceOut": 0.088,
+    "sourceAccent": 0.025,
+    "peak": 0.12,
+    "sha256": "eb83c3604f6501b4f16b9af9dfae04873e6c3ef38ba7e6bf963505f47ef190a3",
+    "action": "Opus backup reply",
+    "frame": 856,
+    "outputStart": 14.251667,
+    "visualAccent": 14.266667
+  }
+]

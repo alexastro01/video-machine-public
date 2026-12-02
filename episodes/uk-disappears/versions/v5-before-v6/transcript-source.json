@@ -1,0 +1,420 @@
+{
+  "sourceTake": 2,
+  "words": [
+    {
+      "text": "[briskly]",
+      "start": 0,
+      "end": 0.069
+    },
+    {
+      "text": "You're",
+      "start": 0.08,
+      "end": 0.16
+    },
+    {
+      "text": "a",
+      "start": 0.2,
+      "end": 0.24
+    },
+    {
+      "text": "pilot,",
+      "start": 0.32,
+      "end": 0.92
+    },
+    {
+      "text": "10",
+      "start": 1.04,
+      "end": 1.2
+    },
+    {
+      "text": "minutes",
+      "start": 1.28,
+      "end": 1.52
+    },
+    {
+      "text": "from",
+      "start": 1.6,
+      "end": 1.68
+    },
+    {
+      "text": "Heathrow…",
+      "start": 1.76,
+      "end": 2.48
+    },
+    {
+      "text": "when",
+      "start": 2.72,
+      "end": 2.88
+    },
+    {
+      "text": "the",
+      "start": 2.92,
+      "end": 2.96
+    },
+    {
+      "text": "runway",
+      "start": 3.04,
+      "end": 3.52
+    },
+    {
+      "text": "disappears.",
+      "start": 3.6,
+      "end": 4.72
+    },
+    {
+      "text": "Ireland",
+      "start": 4.96,
+      "end": 5.36
+    },
+    {
+      "text": "wakes",
+      "start": 5.44,
+      "end": 5.68
+    },
+    {
+      "text": "up",
+      "start": 5.76,
+      "end": 5.92
+    },
+    {
+      "text": "with",
+      "start": 6,
+      "end": 6.08
+    },
+    {
+      "text": "a",
+      "start": 6.12,
+      "end": 6.16
+    },
+    {
+      "text": "new",
+      "start": 6.32,
+      "end": 6.48
+    },
+    {
+      "text": "northern",
+      "start": 6.64,
+      "end": 6.96
+    },
+    {
+      "text": "coast.",
+      "start": 7.04,
+      "end": 7.72
+    },
+    {
+      "text": "Calais",
+      "start": 7.92,
+      "end": 8.4
+    },
+    {
+      "text": "now",
+      "start": 8.48,
+      "end": 8.64
+    },
+    {
+      "text": "looks",
+      "start": 8.72,
+      "end": 8.96
+    },
+    {
+      "text": "out",
+      "start": 9.08,
+      "end": 9.2
+    },
+    {
+      "text": "at",
+      "start": 9.28,
+      "end": 9.36
+    },
+    {
+      "text": "open",
+      "start": 9.44,
+      "end": 9.76
+    },
+    {
+      "text": "Atlantic.",
+      "start": 10.08,
+      "end": 10.64
+    },
+    {
+      "text": "In",
+      "start": 10.88,
+      "end": 10.96
+    },
+    {
+      "text": "the",
+      "start": 11.04,
+      "end": 11.12
+    },
+    {
+      "text": "Channel",
+      "start": 11.2,
+      "end": 11.44
+    },
+    {
+      "text": "Tunnel,",
+      "start": 11.52,
+      "end": 12
+    },
+    {
+      "text": "the",
+      "start": 12.08,
+      "end": 12.16
+    },
+    {
+      "text": "train",
+      "start": 12.36,
+      "end": 12.56
+    },
+    {
+      "text": "slams",
+      "start": 12.8,
+      "end": 13.2
+    },
+    {
+      "text": "the",
+      "start": 13.24,
+      "end": 13.28
+    },
+    {
+      "text": "brakes.",
+      "start": 13.36,
+      "end": 14
+    },
+    {
+      "text": "The",
+      "start": 14.16,
+      "end": 14.24
+    },
+    {
+      "text": "tracks",
+      "start": 14.32,
+      "end": 14.72
+    },
+    {
+      "text": "just",
+      "start": 14.8,
+      "end": 15.04
+    },
+    {
+      "text": "end",
+      "start": 15.2,
+      "end": 15.44
+    },
+    {
+      "text": "in",
+      "start": 15.48,
+      "end": 15.52
+    },
+    {
+      "text": "the",
+      "start": 15.6,
+      "end": 15.68
+    },
+    {
+      "text": "sea.",
+      "start": 15.76,
+      "end": 16.4
+    },
+    {
+      "text": "The",
+      "start": 16.72,
+      "end": 16.8
+    },
+    {
+      "text": "pound",
+      "start": 16.88,
+      "end": 17.28
+    },
+    {
+      "text": "was",
+      "start": 17.36,
+      "end": 17.44
+    },
+    {
+      "text": "the",
+      "start": 17.52,
+      "end": 17.6
+    },
+    {
+      "text": "world's",
+      "start": 17.68,
+      "end": 18.08
+    },
+    {
+      "text": "fourth",
+      "start": 18.2,
+      "end": 18.4
+    },
+    {
+      "text": "most",
+      "start": 18.48,
+      "end": 18.72
+    },
+    {
+      "text": "traded",
+      "start": 18.8,
+      "end": 19.12
+    },
+    {
+      "text": "currency.",
+      "start": 19.2,
+      "end": 20
+    },
+    {
+      "text": "Overnight,",
+      "start": 20.24,
+      "end": 21
+    },
+    {
+      "text": "38",
+      "start": 21.2,
+      "end": 21.76
+    },
+    {
+      "text": "percent",
+      "start": 21.92,
+      "end": 22.32
+    },
+    {
+      "text": "of",
+      "start": 22.36,
+      "end": 22.4
+    },
+    {
+      "text": "global",
+      "start": 22.56,
+      "end": 22.88
+    },
+    {
+      "text": "currency",
+      "start": 22.96,
+      "end": 23.36
+    },
+    {
+      "text": "trading",
+      "start": 23.44,
+      "end": 23.84
+    },
+    {
+      "text": "goes",
+      "start": 23.92,
+      "end": 24.24
+    },
+    {
+      "text": "dark.",
+      "start": 24.32,
+      "end": 25
+    },
+    {
+      "text": "And",
+      "start": 25.28,
+      "end": 25.44
+    },
+    {
+      "text": "14",
+      "start": 25.52,
+      "end": 25.92
+    },
+    {
+      "text": "countries",
+      "start": 26,
+      "end": 26.48
+    },
+    {
+      "text": "wake",
+      "start": 26.64,
+      "end": 26.88
+    },
+    {
+      "text": "up",
+      "start": 26.96,
+      "end": 27.2
+    },
+    {
+      "text": "with",
+      "start": 27.28,
+      "end": 27.36
+    },
+    {
+      "text": "no",
+      "start": 27.52,
+      "end": 27.76
+    },
+    {
+      "text": "king.",
+      "start": 27.96,
+      "end": 28.48
+    },
+    {
+      "text": "So",
+      "start": 28.8,
+      "end": 28.88
+    },
+    {
+      "text": "which",
+      "start": 28.96,
+      "end": 29.12
+    },
+    {
+      "text": "country",
+      "start": 29.2,
+      "end": 29.52
+    },
+    {
+      "text": "vanishes",
+      "start": 29.6,
+      "end": 30
+    },
+    {
+      "text": "next?",
+      "start": 30.08,
+      "end": 30.72
+    },
+    {
+      "text": "Comment",
+      "start": 30.88,
+      "end": 31.12
+    },
+    {
+      "text": "below.",
+      "start": 31.32,
+      "end": 31.76
+    },
+    {
+      "text": "Because",
+      "start": 32,
+      "end": 32.24
+    },
+    {
+      "text": "tomorrow,",
+      "start": 32.32,
+      "end": 33.12
+    },
+    {
+      "text": "you",
+      "start": 33.36,
+      "end": 33.6
+    },
+    {
+      "text": "could",
+      "start": 33.68,
+      "end": 33.84
+    },
+    {
+      "text": "be",
+      "start": 33.88,
+      "end": 33.92
+    },
+    {
+      "text": "a",
+      "start": 34,
+      "end": 34.08
+    },
+    {
+      "text": "pilot…",
+      "start": 34.16,
+      "end": 34.86
+    }
+  ]
+}

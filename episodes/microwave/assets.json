@@ -1,0 +1,49 @@
+{
+  "characterSheet": {
+    "file": "public/pixel/microwave/miko-four-v1.png",
+    "provider": "OpenAI built-in imagegen",
+    "reference": "public/pixel/guitar-pickup/miko-four-v1.png",
+    "poses": [
+      "sweat and puzzle",
+      "explore",
+      "palms against door",
+      "turntable balance"
+    ],
+    "layout": "2x2, transparent, 1254x1254",
+    "metadata": "public/pixel/microwave/miko-four-v1.json",
+    "prompt": "public/pixel/microwave/miko-four-v1.prompt.txt",
+    "sha256": "cb377c1044651717c9f5eda1f957d1c21f3f02763130073c5d3f18b49eb26edd",
+    "model": "Not reported by the built-in tool"
+  },
+  "nativeAnimation": {
+    "file": "output/imagegen/miko-microwave-v1/brace.gif",
+    "atlas": "output/imagegen/miko-microwave-v1/brace-atlas.png",
+    "metadata": "output/imagegen/miko-microwave-v1/brace-atlas.json",
+    "prompt": "output/imagegen/miko-microwave-v1/prompt.txt",
+    "provenance": "output/imagegen/miko-microwave-v1/brace.provenance.json",
+    "frames": 12,
+    "frameDurationMs": 100,
+    "playback": "Once, then hold the settled frame. Deterministic atlas selection."
+  },
+  "reusedAnimations": [
+    "output/imagegen/miko-guitar-explore-v1/explore.gif",
+    "output/imagegen/miko-guitar-wind-v1/wind.gif"
+  ],
+  "geometry": {
+    "file": "blender/scripts/microwave_short_v1.py",
+    "type": "Original procedural Blender geometry",
+    "subjects": [
+      "kitchen",
+      "closed oven cutaway",
+      "turntable and soup",
+      "magnetron and waveguide",
+      "bent water molecules",
+      "ice lattice",
+      "metal door mesh",
+      "hot/cold field schematic"
+    ],
+    "externalModelsUsed": false
+  },
+  "fonts": "DM Sans, local OFL license in hyperframes/assets/fonts/",
+  "audioProvenance": "audio-sources.json"
+}

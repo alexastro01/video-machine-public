@@ -1,0 +1,87 @@
+{
+  "decodedFrames": 2206,
+  "frameSize": [
+    1080,
+    1920
+  ],
+  "fps": 60,
+  "minFrameStdDev": 14.849,
+  "blackFrames": 0,
+  "flatFrames": 0,
+  "lowestVarianceFrames": [
+    {
+      "frame": 736,
+      "time": 12.2667,
+      "std": 14.849
+    },
+    {
+      "frame": 749,
+      "time": 12.4833,
+      "std": 14.849
+    },
+    {
+      "frame": 748,
+      "time": 12.4667,
+      "std": 14.849
+    },
+    {
+      "frame": 747,
+      "time": 12.45,
+      "std": 14.849
+    },
+    {
+      "frame": 746,
+      "time": 12.4333,
+      "std": 14.849
+    },
+    {
+      "frame": 745,
+      "time": 12.4167,
+      "std": 14.849
+    },
+    {
+      "frame": 743,
+      "time": 12.3833,
+      "std": 14.849
+    },
+    {
+      "frame": 744,
+      "time": 12.4,
+      "std": 14.849
+    }
+  ],
+  "audioPreservedDuringClosingTypingCorrection": true,
+  "audioPacketHash": "SHA256=b201895fdd16377e369efc9e9930a6593d4317c35715a774a83da8c0ea2fee90",
+  "audioLoudnessSummary": "Summary:\n\n  Integrated loudness:\n    I:         -16.9 LUFS\n    Threshold: -27.2 LUFS\n\n  Loudness range:\n    LRA:         1.8 LU\n    Threshold: -37.1 LUFS\n    LRA low:   -17.9 LUFS\n    LRA high:  -16.1 LUFS\n\n  True peak:\n    Peak:       -4.7 dBFS\n[out#0/null @ 0x7a5020300] video:913KiB audio:6896KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nframe= 2206 fps=0.0 q=-0.0 Lsize=N/A time=00:00:36.76 bitrate=N/A speed= 137x elapsed=0:00:00.26    \n",
+  "metadata": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "r_frame_rate": "60/1",
+        "nb_frames": "2206"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "r_frame_rate": "0/0",
+        "nb_frames": "1726"
+      }
+    ],
+    "format": {
+      "duration": "36.779000"
+    }
+  },
+  "finalAudioTranscript": {
+    "file": "transcript-final-mix.json",
+    "expectedWords": 75,
+    "transcribedWords": 75,
+    "allWordsMatch": true
+  }
+}

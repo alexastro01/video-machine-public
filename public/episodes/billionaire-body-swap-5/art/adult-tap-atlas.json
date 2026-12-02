@@ -1,0 +1,201 @@
+{
+  "nativeModelMotion": true,
+  "processing": "Decoded native GIF; soft #ff00ff matte and despill; source RGB restored inside the 2px-eroded silhouette; no interpolation or motion synthesis. Disconnected matte residue removed without changing subject RGB or motion.",
+  "source": "adult-tap.gif",
+  "width": 2048,
+  "height": 2048,
+  "columns": 4,
+  "rows": 4,
+  "cellWidth": 512,
+  "cellHeight": 512,
+  "frameCount": 16,
+  "frameDurationMs": 100,
+  "durationSeconds": 1.6,
+  "crop": {
+    "x": 105,
+    "y": 26,
+    "width": 289,
+    "height": 465
+  },
+  "cells": [
+    {
+      "frame": 0,
+      "originX": 0,
+      "originY": 0,
+      "left": 109,
+      "top": 30,
+      "right": 390,
+      "bottom": 486,
+      "pixels": 71648,
+      "durationMs": 100
+    },
+    {
+      "frame": 1,
+      "originX": 512,
+      "originY": 0,
+      "left": 109,
+      "top": 30,
+      "right": 389,
+      "bottom": 486,
+      "pixels": 71768,
+      "durationMs": 100
+    },
+    {
+      "frame": 2,
+      "originX": 1024,
+      "originY": 0,
+      "left": 109,
+      "top": 30,
+      "right": 389,
+      "bottom": 486,
+      "pixels": 71753,
+      "durationMs": 100
+    },
+    {
+      "frame": 3,
+      "originX": 1536,
+      "originY": 0,
+      "left": 109,
+      "top": 30,
+      "right": 389,
+      "bottom": 486,
+      "pixels": 71761,
+      "durationMs": 100
+    },
+    {
+      "frame": 4,
+      "originX": 0,
+      "originY": 512,
+      "left": 109,
+      "top": 30,
+      "right": 390,
+      "bottom": 486,
+      "pixels": 71858,
+      "durationMs": 100
+    },
+    {
+      "frame": 5,
+      "originX": 512,
+      "originY": 512,
+      "left": 109,
+      "top": 30,
+      "right": 389,
+      "bottom": 486,
+      "pixels": 71825,
+      "durationMs": 100
+    },
+    {
+      "frame": 6,
+      "originX": 1024,
+      "originY": 512,
+      "left": 109,
+      "top": 30,
+      "right": 389,
+      "bottom": 486,
+      "pixels": 71761,
+      "durationMs": 100
+    },
+    {
+      "frame": 7,
+      "originX": 1536,
+      "originY": 512,
+      "left": 109,
+      "top": 30,
+      "right": 389,
+      "bottom": 486,
+      "pixels": 71775,
+      "durationMs": 100
+    },
+    {
+      "frame": 8,
+      "originX": 0,
+      "originY": 1024,
+      "left": 109,
+      "top": 30,
+      "right": 390,
+      "bottom": 485,
+      "pixels": 71744,
+      "durationMs": 100
+    },
+    {
+      "frame": 9,
+      "originX": 512,
+      "originY": 1024,
+      "left": 109,
+      "top": 29,
+      "right": 389,
+      "bottom": 485,
+      "pixels": 71666,
+      "durationMs": 100
+    },
+    {
+      "frame": 10,
+      "originX": 1024,
+      "originY": 1024,
+      "left": 109,
+      "top": 30,
+      "right": 389,
+      "bottom": 485,
+      "pixels": 71657,
+      "durationMs": 100
+    },
+    {
+      "frame": 11,
+      "originX": 1536,
+      "originY": 1024,
+      "left": 109,
+      "top": 30,
+      "right": 389,
+      "bottom": 485,
+      "pixels": 71620,
+      "durationMs": 100
+    },
+    {
+      "frame": 12,
+      "originX": 0,
+      "originY": 1536,
+      "left": 109,
+      "top": 29,
+      "right": 390,
+      "bottom": 485,
+      "pixels": 71686,
+      "durationMs": 100
+    },
+    {
+      "frame": 13,
+      "originX": 512,
+      "originY": 1536,
+      "left": 109,
+      "top": 29,
+      "right": 389,
+      "bottom": 485,
+      "pixels": 71706,
+      "durationMs": 100
+    },
+    {
+      "frame": 14,
+      "originX": 1024,
+      "originY": 1536,
+      "left": 109,
+      "top": 29,
+      "right": 389,
+      "bottom": 485,
+      "pixels": 71675,
+      "durationMs": 100
+    },
+    {
+      "frame": 15,
+      "originX": 1536,
+      "originY": 1536,
+      "left": 109,
+      "top": 29,
+      "right": 389,
+      "bottom": 485,
+      "pixels": 71696,
+      "durationMs": 100
+    }
+  ],
+  "clipping": [],
+  "minimumTopMargin": 29,
+  "minimumBottomMargin": 25
+}

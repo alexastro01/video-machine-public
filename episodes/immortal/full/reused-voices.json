@@ -1,0 +1,107 @@
+{
+  "reuse-a01": {
+    "take": 1,
+    "sourceFile": "public/episodes/immortal/reuse-v1/a01.wav",
+    "words": "full/reuse-a01-words.json",
+    "sourceTrimStart": 0,
+    "preserveLeadingAudio": true
+  },
+  "reuse-a02": {
+    "take": 1,
+    "sourceFile": "public/episodes/immortal/reuse-v1/a02.wav",
+    "words": "full/reuse-a02-words.json",
+    "sourceTrimStart": 0,
+    "preserveLeadingAudio": true
+  },
+  "reuse-a03": {
+    "take": 1,
+    "sourceFile": "public/episodes/immortal/reuse-v1/a03.wav",
+    "words": "full/reuse-a03-words.json",
+    "sourceTrimStart": 0,
+    "preserveLeadingAudio": true
+  },
+  "reuse-a04": {
+    "take": 1,
+    "sourceFile": "public/episodes/immortal/reuse-v1/a04.wav",
+    "words": "full/reuse-a04-words.json",
+    "sourceTrimStart": 0,
+    "preserveLeadingAudio": true
+  },
+  "reuse-d01": {
+    "take": 1,
+    "sourceFile": "public/episodes/immortal/reuse-v1/d01.wav",
+    "words": "full/reuse-d01-words.json",
+    "sourceTrimStart": 0,
+    "preserveLeadingAudio": true
+  },
+  "reuse-d02": {
+    "take": 1,
+    "sourceFile": "public/episodes/immortal/reuse-v1/d02.wav",
+    "words": "full/reuse-d02-words.json",
+    "sourceTrimStart": 0,
+    "preserveLeadingAudio": true
+  },
+  "reuse-d03": {
+    "take": 1,
+    "sourceFile": "public/episodes/immortal/reuse-v1/d03.wav",
+    "words": "full/reuse-d03-words.json",
+    "sourceTrimStart": 0,
+    "preserveLeadingAudio": true
+  },
+  "reuse-d06": {
+    "take": 1,
+    "sourceFile": "public/episodes/immortal/reuse-v1/d06.wav",
+    "words": "full/reuse-d06-words.json",
+    "sourceTrimStart": 0,
+    "preserveLeadingAudio": true
+  },
+  "reuse-d07": {
+    "take": 1,
+    "sourceFile": "public/episodes/immortal/reuse-v1/d07.wav",
+    "words": "full/reuse-d07-words.json",
+    "sourceTrimStart": 0,
+    "preserveLeadingAudio": true
+  },
+  "reuse-d08": {
+    "take": 1,
+    "sourceFile": "public/episodes/immortal/reuse-v1/d08.wav",
+    "words": "full/reuse-d08-words.json",
+    "sourceTrimStart": 0,
+    "preserveLeadingAudio": true
+  },
+  "reuse-d09": {
+    "take": 1,
+    "sourceFile": "public/episodes/immortal/reuse-v1/d09.wav",
+    "words": "full/reuse-d09-words.json",
+    "sourceTrimStart": 0,
+    "preserveLeadingAudio": true
+  },
+  "reuse-d10": {
+    "take": 1,
+    "sourceFile": "public/episodes/immortal/reuse-v1/d10.wav",
+    "words": "full/reuse-d10-words.json",
+    "sourceTrimStart": 0,
+    "preserveLeadingAudio": true
+  },
+  "reuse-d12": {
+    "take": 1,
+    "sourceFile": "public/episodes/immortal/reuse-v1/d12.wav",
+    "words": "full/reuse-d12-words.json",
+    "sourceTrimStart": 0,
+    "preserveLeadingAudio": true
+  },
+  "reuse-d13": {
+    "take": 1,
+    "sourceFile": "public/episodes/immortal/reuse-v1/d13.wav",
+    "words": "full/reuse-d13-words.json",
+    "sourceTrimStart": 0,
+    "preserveLeadingAudio": true
+  },
+  "reuse-d14": {
+    "take": 1,
+    "sourceFile": "public/episodes/immortal/reuse-v1/d14.wav",
+    "words": "full/reuse-d14-words.json",
+    "sourceTrimStart": 0,
+    "preserveLeadingAudio": true
+  }
+}

@@ -1,4 +1,8 @@
 import type { Caption } from "@remotion/captions";
+import cats from "../episodes/unlimited-pto-explained-by-cats/episode.json";
+import catCaptions from "../episodes/unlimited-pto-explained-by-cats/captions.json";
+import meatProxy from "../episodes/alex-astro-meat-proxy/episode.json";
+import meatProxyCaptions from "../episodes/alex-astro-meat-proxy/captions.json";
 import { EpisodeFilm } from "./EpisodeFilm";
 import { episodeSchema, type Episode } from "./engine/schema";
 import pilot from "../episodes/one-second-ahead/episode.json";
@@ -59,18 +63,34 @@ import beer from "../episodes/beer-feels-good/episode.json";
 import beerCaptions from "../episodes/beer-feels-good/captions.json";
 import nvidia from "../episodes/nvidia-four-trillion/episode.json";
 import nvidiaCaptions from "../episodes/nvidia-four-trillion/captions.json";
+import fourInterviewsOpening from "../episodes/alex-astro-four-interviews/opening/episode.json";
+import fourInterviewsOpeningCaptions from "../episodes/alex-astro-four-interviews/opening/captions.json";
+import fourInterviews from "../episodes/alex-astro-four-interviews/episode.json";
+import fourInterviewCaptions from "../episodes/alex-astro-four-interviews/captions.json";
 import finalRound from "../episodes/alex-astro-the-final-round/episode.json";
 import finalRoundCaptions from "../episodes/alex-astro-the-final-round/captions.json";
 import designFixes from "../episodes/alex-astro-ai-slop-three-fixes/episode.json";
 import designCaptions from "../episodes/alex-astro-ai-slop-three-fixes/captions.json";
 import designComment from "../episodes/alex-astro-ai-slop-three-fixes/variants/comment-design/episode.json";
 import commentCaptions from "../episodes/alex-astro-ai-slop-three-fixes/variants/comment-design/captions.json";
+import seniorDev from "../episodes/alex-astro-senior-dev-2026/episode.json";
+import seniorDevCaptions from "../episodes/alex-astro-senior-dev-2026/captions.json";
+import seniorDevOpening from "../episodes/alex-astro-senior-dev-2026/opening/episode.json";
+import seniorDevOpeningCaptions from "../episodes/alex-astro-senior-dev-2026/opening/captions.json";
+import originalVibeCoders from "../episodes/alex-astro-original-vibe-coders/episode.json";
+import originalVibeCodersCaptions from "../episodes/alex-astro-original-vibe-coders/captions.json";
+import rentIsDue from "../episodes/alex-astro-rent-is-due/episode.json";
+import rentIsDueCaptions from "../episodes/alex-astro-rent-is-due/captions.json";
+import rentIsDueOpening from "../episodes/alex-astro-rent-is-due/opening/episode.json";
+import rentIsDueOpeningCaptions from "../episodes/alex-astro-rent-is-due/opening/captions.json";
 import claudeDesign from "../episodes/alex-astro-how-claude-code-works/episode.json";
 import claudeCaptions from "../episodes/alex-astro-how-claude-code-works/captions.json";
 import instagramRpg from "../episodes/alex-astro-instagram-algorithm-rpg/episode.json";
 import jobMarket from "../episodes/alex-astro-job-market-hell/episode.json";
 import remoteJob from "../episodes/alex-astro-remote-job/episode.json";
 import remoteJobCaptions from "../episodes/alex-astro-remote-job/captions.json";
+import tierBoard from "../episodes/alex-astro-ai-models-tier-list-2026/episode.json";
+import tierBoardCaptions from "../episodes/alex-astro-ai-models-tier-list-2026/captions.json";
 import lectureHall from "../episodes/alex-astro-cs-enrollment/episode.json";
 import lectureOpening from "../episodes/alex-astro-cs-enrollment/opening/episode.json";
 import lectureOpeningCaptions from "../episodes/alex-astro-cs-enrollment/opening/captions.json";
@@ -82,10 +102,15 @@ import instagramCaptions from "../episodes/alex-astro-instagram-algorithm-rpg/ca
 import rpgOpening from "../episodes/alex-astro-instagram-algorithm-rpg/opening/episode.json";
 import rpgOpeningCaptions from "../episodes/alex-astro-instagram-algorithm-rpg/opening/captions.json";
 const episodes = {
+  "unlimited-pto-explained-by-cats": { episode: episodeSchema.parse(cats), captions: catCaptions },
+  "four-interviews-opening": { episode: episodeSchema.parse(fourInterviewsOpening), captions: fourInterviewsOpeningCaptions },
+  "alex-astro-four-interviews": { episode: episodeSchema.parse(fourInterviews), captions: fourInterviewCaptions },
+  "alex-astro-ai-models-tier-list-2026": { episode: episodeSchema.parse(tierBoard), captions: tierBoardCaptions },
   "norbert-explains-billionaire-income-tax": {
     episode: episodeSchema.parse(shareLedger),
     captions: shareLedgerCaptions,
   },
+  "alex-astro-meat-proxy": { episode: episodeSchema.parse(meatProxy), captions: meatProxyCaptions },
   "cs-enrollment-opening": {episode: episodeSchema.parse(lectureOpening), captions: lectureOpeningCaptions},
   "alex-astro-cs-enrollment": {episode: episodeSchema.parse(lectureHall), captions: lectureHallCaptions},
   "job-market-opening": { episode: episodeSchema.parse(jobMarketOpening), captions: jobMarketOpeningCaptions },
@@ -96,6 +121,11 @@ const episodes = {
   "alex-astro-how-claude-code-works": { episode: episodeSchema.parse(claudeDesign), captions: claudeCaptions },
   "alex-astro-design-comment-1p2x": { episode: episodeSchema.parse(designComment), captions: commentCaptions },
   "alex-astro-ai-slop-three-fixes": { episode: episodeSchema.parse(designFixes), captions: designCaptions },
+  "alex-astro-senior-dev-2026": { episode: episodeSchema.parse(seniorDev), captions: seniorDevCaptions },
+  "senior-dev-in-2026-opening": { episode: episodeSchema.parse(seniorDevOpening), captions: seniorDevOpeningCaptions },
+  "alex-astro-original-vibe-coders": { episode: episodeSchema.parse(originalVibeCoders), captions: originalVibeCodersCaptions },
+  "alex-astro-rent-is-due": { episode: episodeSchema.parse(rentIsDue), captions: rentIsDueCaptions },
+  "rent-is-due-opening": { episode: episodeSchema.parse(rentIsDueOpening), captions: rentIsDueOpeningCaptions },
   "alex-astro-the-final-round": { episode: episodeSchema.parse(finalRound), captions: finalRoundCaptions },
   rip: { episode: episodeSchema.parse(rip), captions: ripCaptions },
   "absolutely-right": { episode: episodeSchema.parse(absolutelyRight), captions: absolutelyRightCaptions },
@@ -183,9 +213,10 @@ const episodes = {
     captions: pilotCaptions,
   },
 };
+export type StudioEpisodeId = keyof typeof episodes;
 export const defaultEpisode = episodes["uk-disappears"].episode;
 export const getStudioEpisode = (id: string) =>
-  episodes[id as keyof typeof episodes];
+  episodes[id as StudioEpisodeId];
 export type StudioFilmProps = {
   episodeId: string;
   episode?: Episode;

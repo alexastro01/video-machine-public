@@ -1,0 +1,183 @@
+{
+  "width": 2048,
+  "height": 2048,
+  "columns": 2,
+  "rows": 2,
+  "cellWidth": 1024,
+  "cellHeight": 1024,
+  "crop": {
+    "x": 184,
+    "y": 68,
+    "width": 671,
+    "height": 891
+  },
+  "poses": {
+    "idle": 0,
+    "cast": 1,
+    "present": 2,
+    "eye-roll": 3
+  },
+  "cells": [
+    {
+      "left": 267,
+      "top": 70,
+      "right": 761,
+      "bottom": 956,
+      "originX": 0,
+      "originY": 0,
+      "pixels": 241617
+    },
+    {
+      "left": 186,
+      "top": 116,
+      "right": 852,
+      "bottom": 956,
+      "originX": 1024,
+      "originY": 0,
+      "pixels": 277511
+    },
+    {
+      "left": 187,
+      "top": 87,
+      "right": 847,
+      "bottom": 956,
+      "originX": 0,
+      "originY": 1024,
+      "pixels": 281219
+    },
+    {
+      "left": 313,
+      "top": 91,
+      "right": 769,
+      "bottom": 956,
+      "originX": 1024,
+      "originY": 1024,
+      "pixels": 238507
+    }
+  ],
+  "horizontalPivotCellX": 512,
+  "footBaselineMethod": "Packed opaque foot baseline at cell y=957, fixed lower-body horizontal pivot at cell x=512. Preserve native pose scale.",
+  "individualPoses": [
+    {
+      "id": "idle",
+      "index": 0,
+      "file": "pixel/cast/witch-idle-v1.png",
+      "size": [
+        535,
+        927
+      ],
+      "sourceCellCrop": [
+        247,
+        50,
+        782,
+        977
+      ],
+      "pivot": [
+        265,
+        907
+      ],
+      "cellFootBaseline": 957,
+      "opaqueBounds": {
+        "left": 267,
+        "top": 70,
+        "right": 761,
+        "bottom": 956,
+        "originX": 0,
+        "originY": 0,
+        "pixels": 241617
+      },
+      "completeSilhouette": true
+    },
+    {
+      "id": "cast",
+      "index": 1,
+      "file": "pixel/cast/witch-cast-v1.png",
+      "size": [
+        707,
+        881
+      ],
+      "sourceCellCrop": [
+        166,
+        96,
+        873,
+        977
+      ],
+      "pivot": [
+        346,
+        861
+      ],
+      "cellFootBaseline": 957,
+      "opaqueBounds": {
+        "left": 186,
+        "top": 116,
+        "right": 852,
+        "bottom": 956,
+        "originX": 1024,
+        "originY": 0,
+        "pixels": 277511
+      },
+      "completeSilhouette": true
+    },
+    {
+      "id": "present",
+      "index": 2,
+      "file": "pixel/cast/witch-present-v1.png",
+      "size": [
+        701,
+        910
+      ],
+      "sourceCellCrop": [
+        167,
+        67,
+        868,
+        977
+      ],
+      "pivot": [
+        345,
+        890
+      ],
+      "cellFootBaseline": 957,
+      "opaqueBounds": {
+        "left": 187,
+        "top": 87,
+        "right": 847,
+        "bottom": 956,
+        "originX": 0,
+        "originY": 1024,
+        "pixels": 281219
+      },
+      "completeSilhouette": true
+    },
+    {
+      "id": "eye-roll",
+      "index": 3,
+      "file": "pixel/cast/witch-eye-roll-v1.png",
+      "size": [
+        497,
+        906
+      ],
+      "sourceCellCrop": [
+        293,
+        71,
+        790,
+        977
+      ],
+      "pivot": [
+        219,
+        886
+      ],
+      "cellFootBaseline": 957,
+      "opaqueBounds": {
+        "left": 313,
+        "top": 91,
+        "right": 769,
+        "bottom": 956,
+        "originX": 1024,
+        "originY": 1024,
+        "pixels": 238507
+      },
+      "completeSilhouette": true
+    }
+  ],
+  "matteNote": "Original source colors and opaque alpha restored inside an eroded silhouette mask; soft despill retained only near boundaries. This avoids purple fabric being desaturated or made translucent."
+}

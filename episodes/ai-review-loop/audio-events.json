@@ -1,0 +1,149 @@
+[
+  {
+    "id": "file-arrives",
+    "sound": "swipe",
+    "start": 0,
+    "duration": 0.36,
+    "peakGain": 0.05
+  },
+  {
+    "id": "gemini_request-handoff",
+    "sound": "swipe",
+    "start": 5.209458333333334,
+    "duration": 0.22,
+    "peakGain": 0.029
+  },
+  {
+    "id": "astra_request-handoff",
+    "sound": "swipe",
+    "start": 9.66125,
+    "duration": 0.22,
+    "peakGain": 0.029
+  },
+  {
+    "id": "opusEdit-typing",
+    "sound": "typing",
+    "start": 3.078199,
+    "duration": 0.29,
+    "peakGain": 0.027
+  },
+  {
+    "id": "astraEdit-typing",
+    "sound": "typing",
+    "start": 11.839459,
+    "duration": 0.29,
+    "peakGain": 0.027
+  },
+  {
+    "id": "module-0",
+    "sound": "pop",
+    "start": 7.903823,
+    "duration": 0.16,
+    "peakGain": 0.029
+  },
+  {
+    "id": "module-1",
+    "sound": "pop",
+    "start": 8.260967,
+    "duration": 0.16,
+    "peakGain": 0.045
+  },
+  {
+    "id": "module-2",
+    "sound": "pop",
+    "start": 8.760967,
+    "duration": 0.16,
+    "peakGain": 0.029
+  },
+  {
+    "id": "merge-hover",
+    "sound": "swipe",
+    "start": 12.542033,
+    "duration": 0.12,
+    "peakGain": 0.015
+  },
+  {
+    "id": "merge-withdraw",
+    "sound": "swipe",
+    "start": 13.927748,
+    "duration": 0.16,
+    "peakGain": 0.021
+  },
+  {
+    "id": "fast-pass-0",
+    "sound": "swipe",
+    "start": 14.693452,
+    "duration": 0.19,
+    "peakGain": 0.029
+  },
+  {
+    "id": "fast-contact-0",
+    "sound": "tap",
+    "start": 15.153452000000001,
+    "duration": 0.08,
+    "peakGain": 0.036
+  },
+  {
+    "id": "fast-pass-1",
+    "sound": "swipe",
+    "start": 15.857794,
+    "duration": 0.19,
+    "peakGain": 0.029
+  },
+  {
+    "id": "fast-contact-1",
+    "sound": "tap",
+    "start": 16.217794,
+    "duration": 0.08,
+    "peakGain": 0.036
+  },
+  {
+    "id": "fast-pass-2",
+    "sound": "swipe",
+    "start": 16.712376,
+    "duration": 0.19,
+    "peakGain": 0.029
+  },
+  {
+    "id": "fast-contact-2",
+    "sound": "tap",
+    "start": 16.992376,
+    "duration": 0.08,
+    "peakGain": 0.036
+  },
+  {
+    "id": "time-passes",
+    "sound": "clock",
+    "start": 14.693452,
+    "duration": 2.7204375,
+    "peakGain": 0.019
+  },
+  {
+    "id": "comparison-settles",
+    "sound": "tap",
+    "start": 17.933895833333334,
+    "duration": 0.14,
+    "peakGain": 0.032
+  },
+  {
+    "id": "zero-changes",
+    "sound": "pop",
+    "start": 18.585895999999998,
+    "duration": 0.22,
+    "peakGain": 0.055
+  },
+  {
+    "id": "hours-count",
+    "sound": "tap",
+    "start": 20.060063,
+    "duration": 0.12,
+    "peakGain": 0.025
+  },
+  {
+    "id": "proud-settle",
+    "sound": "swipe",
+    "start": 21.114770833333335,
+    "duration": 0.15,
+    "peakGain": 0.018
+  }
+]

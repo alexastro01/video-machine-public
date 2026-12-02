@@ -233,7 +233,7 @@ GOAL: A handshake delivers an instant luxury upgrade, then the viewer discovers 
 LOOK: Crisp pixel cast and original Blender-authored lit 3D vehicles, props and environments. Warm luxury, cool office, warm kitchen. Main palette muted teal #41696a and gold #c3a96c; red scarf reserved for the viewer after the visible physical transfer.
 MOTION: Three luxury rewards and All yours complete by ${(plan as Plan & { luxuryMontageComplete: number }).luxuryMontageComplete}s. Pair handshake and scarf handoff are finite native GIF actions. Dialogue mouths follow selected-take word boundaries. End on the withheld handshake, occupied hands and one pancake bite.
 CAPTIONS: DM Sans 900, 86px, 10px dark outline, 1–2 words below the middle at 1240px. No duplicate heading.
-SOUND: Saved selected voices, episode-selected music and local assets from the local SFX library. Music placement, level and provenance are in audio-sources.json in the parent episode. No new sound-effect generation.
+SOUND: Saved selected voices, episode-selected music and local assets from Robert's SFX library. Music placement, level and provenance are in audio-sources.json in the parent episode. No new sound-effect generation.
 BANNED: Title cards, top banners, floating labels identifying the two minds, full-frame white flashes, stretched actors, cut-off hair, repetitive body bounce, a second ending after the pancake line.
 QA: Read the handshake; verify the scarf changes owners only once; car and jet must read as actual vehicles; phone balance readable; door reveals Mum; she points before the original body is revealed; offered hand stays empty; plate and fork prevent the return handshake; all faces and necessary props clear of captions.
 

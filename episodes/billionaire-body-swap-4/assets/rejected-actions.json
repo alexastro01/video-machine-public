@@ -1,0 +1,9 @@
+[
+  {
+    "id": "teacher-explain",
+    "source": "output/imagegen/billionaire-swap-4/teacher-explain/teacher-explain.gif",
+    "reason": "Generated feet touch the lower frame boundary in all 16 frames. Use the clean full-body seated pose and physical report-opening action instead.",
+    "generatedOnce": true,
+    "usedInFinal": false
+  }
+]

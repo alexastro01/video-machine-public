@@ -1,0 +1,68 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 3.9200000762939453,
+  "text": "I finished all your tasks! Someone has to click approve.",
+  "words": [
+    {
+      "word": "I",
+      "start": 0,
+      "end": 0.3199999928474426
+    },
+    {
+      "word": "finished",
+      "start": 0.3199999928474426,
+      "end": 0.6399999856948853
+    },
+    {
+      "word": "all",
+      "start": 0.6399999856948853,
+      "end": 0.9399999976158142
+    },
+    {
+      "word": "your",
+      "start": 0.9399999976158142,
+      "end": 1.1200000047683716
+    },
+    {
+      "word": "tasks",
+      "start": 1.1200000047683716,
+      "end": 1.6799999475479126
+    },
+    {
+      "word": "Someone",
+      "start": 2.2200000286102295,
+      "end": 2.4600000381469727
+    },
+    {
+      "word": "has",
+      "start": 2.4600000381469727,
+      "end": 2.759999990463257
+    },
+    {
+      "word": "to",
+      "start": 2.759999990463257,
+      "end": 2.9600000381469727
+    },
+    {
+      "word": "click",
+      "start": 2.9600000381469727,
+      "end": 3.119999885559082
+    },
+    {
+      "word": "approve",
+      "start": 3.119999885559082,
+      "end": 3.559999942779541
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 4
+  },
+  "sourceFile": "public/episodes/human-in-the-loop/source-opus-take-1.mp3",
+  "sourceSha256": "e7fc23f5c6297a6b79c8eb8d095e291d357f65cb6db00cb8596013c9e479ce65",
+  "model": "whisper-1",
+  "requestId": "req_83db0dbd0fa64f5396af8db1c6706056",
+  "createdAt": "2026-11-18T10:18:26.550Z",
+  "automaticRetries": 0
+}

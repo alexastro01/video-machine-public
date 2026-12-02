@@ -1,0 +1,142 @@
+[
+  {
+    "line": "premise",
+    "source": "public/episodes/paid-for-lying/source-narrator-take-1.mp3",
+    "sourceStart": 0,
+    "sourceEnd": 1.4399999976158142,
+    "outputStart": 0.0,
+    "outputEnd": 1.3002083333333334,
+    "playbackRate": 1.1092436974789914,
+    "trimBasis": "word boundaries with surrounding quiet handles; no amplitude-only word trimming"
+  },
+  {
+    "line": "mondays",
+    "source": "public/episodes/paid-for-lying/source-miko-take-1.mp3",
+    "sourceStart": 0,
+    "sourceEnd": 1.5799999833106995,
+    "outputStart": 1.4,
+    "outputEnd": 2.8318958333333333,
+    "playbackRate": 1.1092436974789914,
+    "trimBasis": "word boundaries with surrounding quiet handles; no amplitude-only word trimming"
+  },
+  {
+    "line": "exams",
+    "source": "public/episodes/paid-for-lying/source-miko-take-1.mp3",
+    "sourceStart": 1.5799999833106995,
+    "sourceEnd": 3.350000023841858,
+    "outputStart": 2.933333333333333,
+    "outputEnd": 4.5416875,
+    "playbackRate": 1.1092436974789914,
+    "trimBasis": "word boundaries with surrounding quiet handles; no amplitude-only word trimming"
+  },
+  {
+    "line": "debt",
+    "source": "public/episodes/paid-for-lying/source-miko-take-1.mp3",
+    "sourceStart": 3.350000023841858,
+    "sourceEnd": 5.1600000858306885,
+    "outputStart": 4.633333333333334,
+    "outputEnd": 6.2690625,
+    "playbackRate": 1.1092436974789914,
+    "trimBasis": "word boundaries with surrounding quiet handles; no amplitude-only word trimming"
+  },
+  {
+    "line": "rule",
+    "source": "public/episodes/paid-for-lying/source-narrator-take-1.mp3",
+    "sourceStart": 1.4399999976158142,
+    "sourceEnd": 7.96999979019165,
+    "outputStart": 7.0,
+    "outputEnd": 13.530000000000001,
+    "playbackRate": 1.0,
+    "trimBasis": "word boundaries with surrounding quiet handles; no amplitude-only word trimming"
+  },
+  {
+    "line": "buy",
+    "source": "public/episodes/paid-for-lying/source-miko-take-1.mp3",
+    "sourceStart": 5.1600000858306885,
+    "sourceEnd": 6.4700000286102295,
+    "outputStart": 13.866666666666667,
+    "outputEnd": 15.176666666666668,
+    "playbackRate": 1.0,
+    "trimBasis": "word boundaries with surrounding quiet handles; no amplitude-only word trimming"
+  },
+  {
+    "line": "card",
+    "source": "public/episodes/paid-for-lying/source-cashier-take-1.mp3",
+    "sourceStart": 0,
+    "sourceEnd": 1.3700000047683716,
+    "outputStart": 15.366666666666667,
+    "outputEnd": 16.736666666666668,
+    "playbackRate": 1.0,
+    "trimBasis": "word boundaries with surrounding quiet handles; no amplitude-only word trimming"
+  },
+  {
+    "line": "rush",
+    "source": "public/episodes/paid-for-lying/source-narrator-take-1.mp3",
+    "sourceStart": 7.96999979019165,
+    "sourceEnd": 12.08,
+    "outputStart": 17.133333333333333,
+    "outputEnd": 21.243333333333332,
+    "playbackRate": 1.0,
+    "trimBasis": "word boundaries with surrounding quiet handles; no amplitude-only word trimming"
+  },
+  {
+    "line": "change",
+    "source": "public/episodes/paid-for-lying/source-miko-take-1.mp3",
+    "sourceStart": 6.4700000286102295,
+    "sourceEnd": 7.680000305175781,
+    "outputStart": 21.433333333333334,
+    "outputEnd": 22.643333333333334,
+    "playbackRate": 1.0,
+    "trimBasis": "word boundaries with surrounding quiet handles; no amplitude-only word trimming"
+  },
+  {
+    "line": "relief",
+    "source": "public/episodes/paid-for-lying/source-pickup-take-1.mp3",
+    "sourceStart": 0,
+    "sourceEnd": 1.6899999976158142,
+    "outputStart": 23.8,
+    "outputEnd": 25.490000000000002,
+    "playbackRate": 1.0,
+    "trimBasis": "word boundaries with surrounding quiet handles; no amplitude-only word trimming"
+  },
+  {
+    "line": "compliment",
+    "source": "public/episodes/paid-for-lying/source-cashier-take-1.mp3",
+    "sourceStart": 1.3700000047683716,
+    "sourceEnd": 2.64,
+    "outputStart": 25.633333333333333,
+    "outputEnd": 26.903333333333332,
+    "playbackRate": 1.0,
+    "trimBasis": "word boundaries with surrounding quiet handles; no amplitude-only word trimming"
+  },
+  {
+    "line": "thanks",
+    "source": "public/episodes/paid-for-lying/source-miko-take-1.mp3",
+    "sourceStart": 7.680000305175781,
+    "sourceEnd": 9.92,
+    "outputStart": 27.1,
+    "outputEnd": 29.340000000000003,
+    "playbackRate": 1.0,
+    "trimBasis": "word boundaries with surrounding quiet handles; no amplitude-only word trimming"
+  },
+  {
+    "line": "wait",
+    "source": "public/episodes/paid-for-lying/source-pickup-take-1.mp3",
+    "sourceStart": 1.6899999976158142,
+    "sourceEnd": 2.88,
+    "outputStart": 29.466666666666665,
+    "outputEnd": 30.656666666666666,
+    "playbackRate": 1.0,
+    "trimBasis": "word boundaries with surrounding quiet handles; no amplitude-only word trimming"
+  },
+  {
+    "line": "mum",
+    "source": "public/episodes/paid-for-lying/source-mum-take-1.mp3",
+    "sourceStart": 0,
+    "sourceEnd": 2.08,
+    "outputStart": 30.866666666666667,
+    "outputEnd": 32.946666666666665,
+    "playbackRate": 1.0,
+    "trimBasis": "word boundaries with surrounding quiet handles; no amplitude-only word trimming"
+  }
+]

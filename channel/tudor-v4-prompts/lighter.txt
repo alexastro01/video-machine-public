@@ -1,0 +1,7 @@
+Use case: illustration-story
+Asset type: single transparent pixel-art story item for a vertical animated short.
+Primary request: one instantly recognizable modern disposable pocket cigarette lighter, unlit, upright at a gentle three-quarter view. Rounded rectangular muted teal plastic body, silver metal hood and a clearly readable dark spark wheel. No hand, no flame.
+Input image: style reference only. Match its crisp stepped pixel silhouette, thick dark navy outline, restrained two-to-three-tone material shading and warm highlights. Do not include the mask or tubing.
+Composition: one large isolated object centred, filling about 80% of a square canvas with breathing room on every side. True transparent background.
+Lighting and palette: muted teal body, cool steel top, restrained warm reflection. Clear silhouette at phone-screen size.
+Constraints: sharp pixel-art grid, clean outline, simple readable shapes, no soft blur, no tiny texture noise, no text, no logos, no labels, no extra objects, no ground shadow. This object will appear as an unavailable modern item; do not draw a prohibition sign.

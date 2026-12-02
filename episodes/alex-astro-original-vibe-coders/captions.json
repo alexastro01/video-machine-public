@@ -1,0 +1,191 @@
+[
+  {
+    "text": "Product managers",
+    "startMs": 115,
+    "timestampMs": 115,
+    "endMs": 830,
+    "confidence": null
+  },
+  {
+    "text": "were the original",
+    "startMs": 830,
+    "timestampMs": 830,
+    "endMs": 1710,
+    "confidence": null
+  },
+  {
+    "text": "vibe coders.",
+    "startMs": 1710,
+    "timestampMs": 1710,
+    "endMs": 2530,
+    "confidence": null
+  },
+  {
+    "text": "Hear me out.",
+    "startMs": 3070,
+    "timestampMs": 3070,
+    "endMs": 3590,
+    "confidence": null
+  },
+  {
+    "text": "Your PM drops a ticket.",
+    "startMs": 4260,
+    "timestampMs": 4260,
+    "endMs": 5880,
+    "confidence": null
+  },
+  {
+    "text": "“Can we get a dashboard?”",
+    "startMs": 5880,
+    "timestampMs": 5880,
+    "endMs": 7060,
+    "confidence": null
+  },
+  {
+    "text": "You build it.",
+    "startMs": 7400,
+    "timestampMs": 7400,
+    "endMs": 7940,
+    "confidence": null
+  },
+  {
+    "text": "They click around",
+    "startMs": 8590,
+    "timestampMs": 8590,
+    "endMs": 9070,
+    "confidence": null
+  },
+  {
+    "text": "for ten seconds",
+    "startMs": 9070,
+    "timestampMs": 9070,
+    "endMs": 9850,
+    "confidence": null
+  },
+  {
+    "text": "and go,",
+    "startMs": 9850,
+    "timestampMs": 9850,
+    "endMs": 10450,
+    "confidence": null
+  },
+  {
+    "text": "“The chart feels",
+    "startMs": 10650,
+    "timestampMs": 10650,
+    "endMs": 11310,
+    "confidence": null
+  },
+  {
+    "text": "a bit busy.”",
+    "startMs": 11310,
+    "timestampMs": 11310,
+    "endMs": 12230,
+    "confidence": null
+  },
+  {
+    "text": "You move the filters,",
+    "startMs": 13100,
+    "timestampMs": 13100,
+    "endMs": 14120,
+    "confidence": null
+  },
+  {
+    "text": "send a new link,",
+    "startMs": 14240,
+    "timestampMs": 14240,
+    "endMs": 15020,
+    "confidence": null
+  },
+  {
+    "text": "and wait.",
+    "startMs": 15200,
+    "timestampMs": 15200,
+    "endMs": 15720,
+    "confidence": null
+  },
+  {
+    "text": "They refresh.",
+    "startMs": 16100,
+    "timestampMs": 16100,
+    "endMs": 16760,
+    "confidence": null
+  },
+  {
+    "text": "“Looks good.",
+    "startMs": 17300,
+    "timestampMs": 17300,
+    "endMs": 17940,
+    "confidence": null
+  },
+  {
+    "text": "Can we get",
+    "startMs": 18240,
+    "timestampMs": 18240,
+    "endMs": 18460,
+    "confidence": null
+  },
+  {
+    "text": "the next one",
+    "startMs": 18460,
+    "timestampMs": 18460,
+    "endMs": 18880,
+    "confidence": null
+  },
+  {
+    "text": "by lunch?”",
+    "startMs": 18880,
+    "timestampMs": 18880,
+    "endMs": 19480,
+    "confidence": null
+  },
+  {
+    "text": "At no point",
+    "startMs": 19880,
+    "timestampMs": 19880,
+    "endMs": 20560,
+    "confidence": null
+  },
+  {
+    "text": "did they ask",
+    "startMs": 20560,
+    "timestampMs": 20560,
+    "endMs": 21100,
+    "confidence": null
+  },
+  {
+    "text": "to see the diff.",
+    "startMs": 21100,
+    "timestampMs": 21100,
+    "endMs": 22040,
+    "confidence": null
+  },
+  {
+    "text": "Anyway, this morning",
+    "startMs": 23000,
+    "timestampMs": 23000,
+    "endMs": 23720,
+    "confidence": null
+  },
+  {
+    "text": "I opened Claude Code",
+    "startMs": 23720,
+    "timestampMs": 23720,
+    "endMs": 24800,
+    "confidence": null
+  },
+  {
+    "text": "and typed,",
+    "startMs": 24800,
+    "timestampMs": 24800,
+    "endMs": 25280,
+    "confidence": null
+  },
+  {
+    "text": "“Can we get a dashboard?”",
+    "startMs": 25660,
+    "timestampMs": 25660,
+    "endMs": 26860,
+    "confidence": null
+  }
+]

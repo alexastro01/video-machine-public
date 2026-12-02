@@ -1,0 +1,16 @@
+{
+  "provider": "OpenAI API",
+  "endpoint": "/v1/audio/speech",
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "coral",
+  "input": "You’re absolutely right!",
+  "instructions": "An adult female English-language anime voice, brightly warm with a light, clear soprano. You are genuinely delighted someone has figured this out, completely sincere and conversational, with a small audible smile. One uninterrupted phrase. Say only the exact line, around one second, clearly enunciating 'right' at the end. No laughter, sighs, hesitation, extra words or sound effects.",
+  "response_format": "wav",
+  "speed": 1,
+  "createdAt": "2026-11-19T15:09:04.841Z",
+  "requestId": "req_699221e5b74e491ca0eeb892bfd756f0",
+  "sourceFile": "public/episodes/absolutely-right/voices/right.wav",
+  "automaticRetries": 0,
+  "disclosure": "Narration generated with OpenAI's coral AI voice.",
+  "documentation": "https://developers.openai.com/api/docs/guides/text-to-speech"
+}

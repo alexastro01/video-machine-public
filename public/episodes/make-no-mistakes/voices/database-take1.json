@@ -1,0 +1,27 @@
+{
+  "provider": "OpenAI",
+  "model": "gpt-live-1",
+  "voiceId": "voice_6afdd1643fa881918f7de7ec65518be3",
+  "voice": "Astra Spark",
+  "sessionId": "live_u1_ElsdAp3oNHWuxa5Qa8rFKDMLwlRG2pfZ",
+  "modelReturned": "gpt-live-1",
+  "returnedVoice": {
+    "id": "voice_6afdd1643fa881918f7de7ec65518be3"
+  },
+  "input": "Finally, your chat gets saved. In OpenAI's PostgreSQL setup, all the writes went to one main database on Azure.",
+  "direction": "Calm and precise. Pronounce PostgreSQL as Post-gres-Q-L, and Azure as AZH-er.",
+  "instructions": "Perform a line for a friendly vertical tech explainer. You are Astra Spark, the same young adult American anime narrator throughout this short. Her clear, light, warm bell-like soprano stays conversational, composed and close. Speak in flowing phrases at a brisk documentary pace, around 215 to 225 words per minute. Technical explanations are calm and precise. Dry asides are sotto voce. Keep pauses short, articulate whole words. Speak only the supplied line, word for word, once. Calm and precise. Pronounce PostgreSQL as Post-gres-Q-L, and Azure as AZH-er.",
+  "transcript": "Finally, your chat gets saved. In OpenAI's Postgres Q L setup, all the writes went to one main database on Azure.",
+  "createdAt": "2026-11-19T09:22:18.378Z",
+  "secondsCaptured": 10.48,
+  "usage": {
+    "seconds": 10
+  },
+  "events": {
+    "session.started": 1,
+    "session.output_audio.delta": 105,
+    "session.output_transcript.delta": 21,
+    "session.instructions.appended": 1,
+    "session.closed": 1
+  }
+}

@@ -1,0 +1,380 @@
+[
+  {
+    "id": "hook-why",
+    "start": 0.0,
+    "duration": 0.14,
+    "sound": "pop"
+  },
+  {
+    "id": "hook-do",
+    "start": 0.4399999976158142,
+    "duration": 0.14,
+    "sound": "pop"
+  },
+  {
+    "id": "hook-you",
+    "start": 0.5600000023841858,
+    "duration": 0.14,
+    "sound": "pop"
+  },
+  {
+    "id": "hook-feel",
+    "start": 0.7599999904632568,
+    "duration": 0.14,
+    "sound": "pop"
+  },
+  {
+    "id": "hook-alone",
+    "start": 1.0399999618530273,
+    "duration": 0.14,
+    "sound": "pop"
+  },
+  {
+    "id": "alone-shake-and-darken",
+    "start": 1.0399999618530273,
+    "duration": 0.32,
+    "sound": "swipe"
+  },
+  {
+    "id": "miko-dark-reveal",
+    "start": 1.0399999618530273,
+    "duration": 0.26,
+    "sound": "receive"
+  },
+  {
+    "id": "crowd-arrival-0",
+    "start": 1.0399999618530273,
+    "duration": 0.16,
+    "sound": "pop"
+  },
+  {
+    "id": "crowd-arrival-1",
+    "start": 1.0649999618530273,
+    "duration": 0.16,
+    "sound": "pop"
+  },
+  {
+    "id": "crowd-arrival-2",
+    "start": 1.0899999618530274,
+    "duration": 0.16,
+    "sound": "pop"
+  },
+  {
+    "id": "crowd-arrival-3",
+    "start": 1.1149999618530273,
+    "duration": 0.16,
+    "sound": "pop"
+  },
+  {
+    "id": "crowd-arrival-4",
+    "start": 1.1399999618530274,
+    "duration": 0.16,
+    "sound": "pop"
+  },
+  {
+    "id": "crowd-arrival-5",
+    "start": 1.1649999618530273,
+    "duration": 0.16,
+    "sound": "pop"
+  },
+  {
+    "id": "crowd-arrival-6",
+    "start": 1.1899999618530273,
+    "duration": 0.16,
+    "sound": "pop"
+  },
+  {
+    "id": "crowd-arrival-7",
+    "start": 1.2149999618530274,
+    "duration": 0.16,
+    "sound": "pop"
+  },
+  {
+    "id": "crowd-arrival-8",
+    "start": 1.2399999618530273,
+    "duration": 0.16,
+    "sound": "pop"
+  },
+  {
+    "id": "crowd-arrival-9",
+    "start": 1.2649999618530274,
+    "duration": 0.16,
+    "sound": "pop"
+  },
+  {
+    "id": "crowd-arrival-10",
+    "start": 1.2899999618530273,
+    "duration": 0.16,
+    "sound": "pop"
+  },
+  {
+    "id": "crowd-arrival-11",
+    "start": 1.3149999618530273,
+    "duration": 0.16,
+    "sound": "pop"
+  },
+  {
+    "id": "crowd-fold-and-background-return",
+    "start": 2.2,
+    "duration": 0.48,
+    "sound": "swipe"
+  },
+  {
+    "id": "message-form",
+    "start": 2.2,
+    "duration": 0.42,
+    "sound": "swipe"
+  },
+  {
+    "id": "message-settle",
+    "start": 2.62,
+    "duration": 0.12,
+    "sound": "pop"
+  },
+  {
+    "id": "message-to-connection",
+    "start": 5.593333333333334,
+    "duration": 0.54,
+    "sound": "swipe"
+  },
+  {
+    "id": "diagram-avatars",
+    "start": 5.733333333333333,
+    "duration": 0.3,
+    "sound": "receive"
+  },
+  {
+    "id": "connection-gap",
+    "start": 6.775351333333334,
+    "duration": 0.25,
+    "sound": "swipe"
+  },
+  {
+    "id": "felt-connection-shimmer",
+    "start": 9.175351333333335,
+    "duration": 1.3590653333333318,
+    "sound": "sparkle"
+  },
+  {
+    "id": "signal-travel-0",
+    "start": 6.855351333333334,
+    "duration": 0.48,
+    "sound": "swipe"
+  },
+  {
+    "id": "signal-travel-1",
+    "start": 7.555351333333334,
+    "duration": 0.48,
+    "sound": "swipe"
+  },
+  {
+    "id": "signal-travel-2",
+    "start": 8.255351333333333,
+    "duration": 0.48,
+    "sound": "swipe"
+  },
+  {
+    "id": "signal-travel-3",
+    "start": 8.955351333333333,
+    "duration": 0.48,
+    "sound": "swipe"
+  },
+  {
+    "id": "signal-travel-4",
+    "start": 9.655351333333334,
+    "duration": 0.48,
+    "sound": "swipe"
+  },
+  {
+    "id": "signal-travel-5",
+    "start": 10.355351333333335,
+    "duration": 0.48,
+    "sound": "swipe"
+  },
+  {
+    "id": "extra-person-0",
+    "start": 10.216666666666667,
+    "duration": 0.24,
+    "sound": "pop"
+  },
+  {
+    "id": "extra-person-1",
+    "start": 10.281666666666666,
+    "duration": 0.24,
+    "sound": "pop"
+  },
+  {
+    "id": "extra-person-2",
+    "start": 10.346666666666668,
+    "duration": 0.24,
+    "sound": "pop"
+  },
+  {
+    "id": "extra-person-3",
+    "start": 10.411666666666667,
+    "duration": 0.24,
+    "sound": "pop"
+  },
+  {
+    "id": "extra-person-4",
+    "start": 10.476666666666667,
+    "duration": 0.24,
+    "sound": "pop"
+  },
+  {
+    "id": "extra-person-5",
+    "start": 10.541666666666666,
+    "duration": 0.24,
+    "sound": "pop"
+  },
+  {
+    "id": "extra-person-6",
+    "start": 10.606666666666667,
+    "duration": 0.24,
+    "sound": "pop"
+  },
+  {
+    "id": "extra-person-7",
+    "start": 10.671666666666667,
+    "duration": 0.24,
+    "sound": "pop"
+  },
+  {
+    "id": "fold-into-fine",
+    "start": 12.85,
+    "duration": 0.4,
+    "sound": "swipe"
+  },
+  {
+    "id": "miko-invisible",
+    "start": 16.869909,
+    "duration": 0.3,
+    "sound": "swipe"
+  },
+  {
+    "id": "friend-chat-arrives",
+    "start": 17.25,
+    "duration": 0.4,
+    "sound": "receive"
+  },
+  {
+    "id": "honest-answer-and-send-button",
+    "start": 20.783333333333335,
+    "duration": 0.25,
+    "sound": "pop"
+  },
+  {
+    "id": "honest-word-0",
+    "start": 21.897913333333335,
+    "duration": 0.09,
+    "sound": "typing"
+  },
+  {
+    "id": "honest-word-1",
+    "start": 22.097913333333334,
+    "duration": 0.09,
+    "sound": "typing"
+  },
+  {
+    "id": "honest-word-2",
+    "start": 22.297913333333334,
+    "duration": 0.09,
+    "sound": "typing"
+  },
+  {
+    "id": "honest-word-3",
+    "start": 22.377913333333332,
+    "duration": 0.09,
+    "sound": "typing"
+  },
+  {
+    "id": "honest-word-4",
+    "start": 22.697913333333332,
+    "duration": 0.09,
+    "sound": "typing"
+  },
+  {
+    "id": "pointer-approach",
+    "start": 22.8170625,
+    "duration": 0.36,
+    "sound": "swipe"
+  },
+  {
+    "id": "send-contact",
+    "start": 23.177062499999998,
+    "duration": 0.09,
+    "sound": "tap"
+  },
+  {
+    "id": "send-flight",
+    "start": 23.177062499999998,
+    "duration": 0.42,
+    "sound": "swipe"
+  },
+  {
+    "id": "seated-pair-reveal",
+    "start": 23.5970625,
+    "duration": 0.3,
+    "sound": "pop"
+  },
+  {
+    "id": "friend-reply-arrives",
+    "start": 23.7,
+    "duration": 0.3,
+    "sound": "receive"
+  },
+  {
+    "id": "reply-word-0",
+    "start": 24.719999980926513,
+    "duration": 0.07,
+    "sound": "typing"
+  },
+  {
+    "id": "reply-word-1",
+    "start": 25.160000038146972,
+    "duration": 0.07,
+    "sound": "typing"
+  },
+  {
+    "id": "reply-word-2",
+    "start": 25.400000047683715,
+    "duration": 0.07,
+    "sound": "typing"
+  },
+  {
+    "id": "reply-word-3",
+    "start": 25.579999995231628,
+    "duration": 0.07,
+    "sound": "typing"
+  },
+  {
+    "id": "reply-word-4",
+    "start": 25.739999961853027,
+    "duration": 0.07,
+    "sound": "typing"
+  },
+  {
+    "id": "reply-word-5",
+    "start": 25.959999990463256,
+    "duration": 0.07,
+    "sound": "typing"
+  },
+  {
+    "id": "sandwich-bite",
+    "start": 26.49999988555908,
+    "duration": 0.24,
+    "sound": "bite"
+  },
+  {
+    "id": "sandwich-return",
+    "start": 27.07999988555908,
+    "duration": 0.1,
+    "sound": "swipe"
+  },
+  {
+    "id": "closing-bubble-settle",
+    "start": 26.71333333333333,
+    "duration": 0.42,
+    "sound": "swipe"
+  }
+]

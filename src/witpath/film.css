@@ -1,0 +1,108 @@
+.wit-film {
+  background: #142b30;
+  color: #f7efde;
+  isolation: isolate;
+  overflow: hidden;
+  font-family: "Witpath DM", "DM Sans", sans-serif;
+}
+.wit-film * { box-sizing: border-box; }
+.wit-dinner {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 1343px;
+  overflow: hidden;
+}
+.wit-dinner img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 54%;
+  transform-origin: 50% 46%;
+}
+.wit-screen {
+  position: absolute;
+  left: 32px;
+  top: 32px;
+  width: 1016px;
+  height: 1248px;
+  border-radius: 27px;
+  overflow: hidden;
+  background: #172c32;
+}
+.wit-source {
+  position: absolute;
+  width: 390px;
+  height: 844px;
+  transform-origin: 0 0;
+}
+.wit-source > img { width: 100%; height: 100%; display: block; }
+.wit-typing {
+  position: absolute;
+  top: 577px;
+  left: 47px;
+  width: 297px;
+  height: 30px;
+  padding: 4px 2px;
+  background: #17313c;
+  color: #fffaf0;
+  font: 600 14px/18px "Witpath DM", sans-serif;
+}
+.wit-typing i {
+  display: inline-block;
+  width: 1px;
+  height: 14px;
+  margin-left: 1px;
+  background: #ece7dc;
+  vertical-align: -2px;
+}
+.wit-tap {
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  border: 1.5px solid #f8e0b9;
+  border-radius: 50%;
+  background: #e8c59d30;
+}
+.wit-dialogue {
+  position: absolute;
+  left: 56px;
+  right: 58px;
+  top: 1330px;
+  bottom: 154px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+.wit-host {
+  position: relative;
+  flex: none;
+  overflow: hidden;
+  background: #a4dbaf;
+  border: 5px solid #f0d5af;
+  border-radius: 50%;
+}
+.wit-host-art, .wit-portrait, .wit-mouth {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.wit-mouth {
+  mask-image: radial-gradient(ellipse 10.2% 9% at 53% 58.5%, #000 75%, transparent 100%);
+}
+.wit-mouth-slice {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  overflow: hidden;
+}
+.wit-mouth-slice img { position: absolute; width: 100%; left: 0; }
+.wit-caption {
+  flex: 1;
+  min-width: 0;
+  font: 400 83px/.99 "Witpath Instrument", Georgia, serif;
+  letter-spacing: -.024em;
+  text-wrap: pretty;
+  overflow-wrap: break-word;
+}

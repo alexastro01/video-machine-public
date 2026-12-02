@@ -1,0 +1,220 @@
+[
+  {
+    "source": "output/imagegen/billionaire-swap-v1/rich-four-magenta.png",
+    "sha256": "ce675db7a370a6a18ad944d6a8e42955d12cd3103725325fcb7628dd43094c60",
+    "provider": "OpenAI Image API through bundled imagegen CLI",
+    "model": "gpt-image-2",
+    "quality": "high",
+    "prompt": "episodes/billionaire-body-swap/asset-prompts/rich-four.txt",
+    "reportedCost": null
+  },
+  {
+    "source": "output/imagegen/billionaire-swap-v1/miko-four-magenta.png",
+    "sha256": "439dd7527a6ad817a01064d45d41f34b8c9ce8d1635a5c2d5fa89da0f9c8f390",
+    "provider": "OpenAI Image API through bundled imagegen CLI",
+    "model": "gpt-image-2",
+    "quality": "high",
+    "prompt": "episodes/billionaire-body-swap/asset-prompts/miko-four.txt",
+    "reportedCost": null
+  },
+  {
+    "source": "output/imagegen/billionaire-swap-v1/mum-four-magenta.png",
+    "sha256": "2c3d64e5e1898dc10b1773bb878b368bdba90a12ce0e3ec62b3df7dfcb45a846",
+    "provider": "OpenAI Image API through bundled imagegen CLI",
+    "model": "gpt-image-2",
+    "quality": "high",
+    "prompt": "episodes/billionaire-body-swap/asset-prompts/mum-four.txt",
+    "reportedCost": null
+  },
+  {
+    "source": "output/imagegen/billionaire-swap-v1/handshake-pair-magenta.png",
+    "sha256": "b89dd30c26a467bc72530b737a3c184a8b718f38f335897178d9846f120ae46d",
+    "provider": "OpenAI Image API through bundled imagegen CLI",
+    "model": "gpt-image-2",
+    "quality": "high",
+    "prompt": "episodes/billionaire-body-swap/asset-prompts/handshake-pair.txt",
+    "reportedCost": null
+  },
+  {
+    "source": "output/imagegen/billionaire-swap-v1/handshake/handshake.gif",
+    "sha256": "9f5939184ac2e0a7ea6c5d0de0d03f672c560366213c61a770f2b8111654fb42",
+    "provider": "OpenAI Image API",
+    "model": "gpt-image-2.6-sunburst",
+    "quality": "high",
+    "nativeAnimation": true,
+    "frameCount": 12,
+    "frameDurationMs": 100,
+    "requestId": "req_b4ab7783141243f2a5851c90823707f1",
+    "provenance": "output/imagegen/billionaire-swap-v1/handshake/handshake.provenance.json",
+    "usage": {
+      "input_tokens": 1782,
+      "input_tokens_details": {
+        "image_tokens": 1536,
+        "text_tokens": 246
+      },
+      "output_tokens": 2223,
+      "output_tokens_details": {
+        "image_tokens": 2223,
+        "text_tokens": 0
+      },
+      "total_tokens": 4005
+    },
+    "reportedCost": null
+  },
+  {
+    "source": "output/imagegen/billionaire-swap-v1/scarf-transfer/scarf-transfer.gif",
+    "sha256": "8d0bfad22b34c07f3a85ca05d8ab7ccd80fd98cf955363c6d8430720066c597c",
+    "provider": "OpenAI Image API",
+    "model": "gpt-image-2.6-sunburst",
+    "quality": "high",
+    "nativeAnimation": true,
+    "frameCount": 16,
+    "frameDurationMs": 100,
+    "requestId": "req_d9c9a5f8b64440cfb3a3ff581d094ba6",
+    "provenance": "output/imagegen/billionaire-swap-v1/scarf-transfer/scarf-transfer.provenance.json",
+    "usage": {
+      "input_tokens": 1803,
+      "input_tokens_details": {
+        "image_tokens": 1536,
+        "text_tokens": 267
+      },
+      "output_tokens": 3568,
+      "output_tokens_details": {
+        "image_tokens": 3568,
+        "text_tokens": 0
+      },
+      "total_tokens": 5371
+    },
+    "reportedCost": null
+  },
+  {
+    "source": "output/imagegen/billionaire-swap-v1/rich-talk/rich-talk.gif",
+    "sha256": "2eab2bd613688043949ce388b8f8cb5ca9fe368c31d3559cd1ccf0214ca12b22",
+    "provider": "OpenAI Image API",
+    "model": "gpt-image-2.6-sunburst",
+    "quality": "high",
+    "nativeAnimation": true,
+    "frameCount": 12,
+    "frameDurationMs": 100,
+    "requestId": "req_3da6b6357d4a48bbb1f933601bd17cee",
+    "provenance": "output/imagegen/billionaire-swap-v1/rich-talk/rich-talk.provenance.json",
+    "usage": {
+      "input_tokens": 894,
+      "input_tokens_details": {
+        "image_tokens": 704,
+        "text_tokens": 190
+      },
+      "output_tokens": 2223,
+      "output_tokens_details": {
+        "image_tokens": 2223,
+        "text_tokens": 0
+      },
+      "total_tokens": 3117
+    },
+    "reportedCost": null
+  },
+  {
+    "source": "output/imagegen/billionaire-swap-v1/rich-reach/rich-reach.gif",
+    "sha256": "405a657266e6884dfa6a4e65b8377ec12ef55c8ac856e5cf74cf78a794b8372c",
+    "provider": "OpenAI Image API",
+    "model": "gpt-image-2.6-sunburst",
+    "quality": "high",
+    "nativeAnimation": true,
+    "frameCount": 12,
+    "frameDurationMs": 100,
+    "requestId": "req_5444aaca9c324af3b4ce01d66bfc4227",
+    "provenance": "output/imagegen/billionaire-swap-v1/rich-reach/rich-reach.provenance.json",
+    "usage": {
+      "input_tokens": 931,
+      "input_tokens_details": {
+        "image_tokens": 736,
+        "text_tokens": 195
+      },
+      "output_tokens": 2223,
+      "output_tokens_details": {
+        "image_tokens": 2223,
+        "text_tokens": 0
+      },
+      "total_tokens": 3154
+    },
+    "reportedCost": null
+  },
+  {
+    "source": "output/imagegen/billionaire-swap-v1/miko-pancakes/miko-pancakes.gif",
+    "sha256": "a47f61d5ef6e545a52737b13c4b8c23f94324f1f4db94332272bee35037aa07c",
+    "provider": "OpenAI Image API",
+    "model": "gpt-image-2.6-sunburst",
+    "quality": "high",
+    "nativeAnimation": true,
+    "frameCount": 16,
+    "frameDurationMs": 100,
+    "requestId": "req_8c63c141ec474ff9a9e3fbf8c0d6c5b3",
+    "provenance": "output/imagegen/billionaire-swap-v1/miko-pancakes/miko-pancakes.provenance.json",
+    "usage": {
+      "input_tokens": 766,
+      "input_tokens_details": {
+        "image_tokens": 544,
+        "text_tokens": 222
+      },
+      "output_tokens": 3568,
+      "output_tokens_details": {
+        "image_tokens": 3568,
+        "text_tokens": 0
+      },
+      "total_tokens": 4334
+    },
+    "reportedCost": null
+  },
+  {
+    "source": "output/imagegen/billionaire-swap-v1/mum-question/mum-question.gif",
+    "sha256": "887a43e3b59a9757a5367e87c6f790bf6e0c52899953fb5f2a878d1aafa8dd93",
+    "provider": "OpenAI Image API",
+    "model": "gpt-image-2.6-sunburst",
+    "quality": "high",
+    "nativeAnimation": true,
+    "frameCount": 12,
+    "frameDurationMs": 100,
+    "requestId": "req_0af7b47d6bce49afb1768f1f1c80d5d4",
+    "provenance": "output/imagegen/billionaire-swap-v1/mum-question/mum-question.provenance.json",
+    "usage": {
+      "input_tokens": 773,
+      "input_tokens_details": {
+        "image_tokens": 608,
+        "text_tokens": 165
+      },
+      "output_tokens": 2223,
+      "output_tokens_details": {
+        "image_tokens": 2223,
+        "text_tokens": 0
+      },
+      "total_tokens": 2996
+    },
+    "reportedCost": null
+  },
+  {
+    "source": "output/imagegen/billionaire-swap-v1/mum-point/mum-point.gif",
+    "sha256": "a030599733e2e8e1a9f0af57d6cbd65cae84b88dd7abb02daaac48ad54f7d3e1",
+    "provider": "OpenAI Image API",
+    "model": "gpt-image-2.6-sunburst",
+    "quality": "high",
+    "nativeAnimation": true,
+    "frameCount": 12,
+    "frameDurationMs": 100,
+    "requestId": "req_5af92e443b854457a3519e4475101095",
+    "provenance": "output/imagegen/billionaire-swap-v1/mum-point/mum-point.provenance.json",
+    "usage": {
+      "input_tokens": 806,
+      "input_tokens_details": {
+        "image_tokens": 640,
+        "text_tokens": 166
+      },
+      "output_tokens": 2223,
+      "output_tokens_details": {
+        "image_tokens": 2223,
+        "text_tokens": 0
+      },
+      "total_tokens": 3029
+    },
+    "reportedCost": null
+  }
+]

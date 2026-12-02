@@ -1,4 +1,11 @@
 {
+  "witpath": {
+    "name": "Witpath",
+    "profile": "channel/witpath/profile.json",
+    "styleGuide": "channel/witpath/style.md",
+    "cast": "channel/witpath/cast.json",
+    "legacyEpisodes": []
+  },
   "alex-astro": {
     "name": "Alex Astro",
     "profile": "channel/developer/profile.json",
@@ -17,6 +24,13 @@
       "make-no-mistakes-story",
       "rip"
     ]
+  },
+  "explained-by-cats": {
+    "name": "Explained by Cats",
+    "profile": "channel/cats/profile.json",
+    "styleGuide": "channel/cats/style.md",
+    "cast": "channel/cats/cast.json",
+    "legacyEpisodes": ["unlimited-pto-explained-by-cats"]
   },
   "norbert-explains": {
     "name": "Norbert Explains",

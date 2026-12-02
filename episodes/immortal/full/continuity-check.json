@@ -1,0 +1,48 @@
+{
+  "duration": 430.43333333333334,
+  "frames": 12913,
+  "shots": 131,
+  "wordCount": 895,
+  "captionPhrases": 206,
+  "captionTextExact": true,
+  "captionBoundsPass": true,
+  "quietHolds": [
+    {
+      "shot": "nobody-follows",
+      "start": 174.36666666666667,
+      "duration": 7.366666666666666,
+      "reason": "He waits by the lane entrance; the doorway remains empty."
+    },
+    {
+      "shot": "witch-waits",
+      "start": 181.73333333333332,
+      "duration": 3.2333333333333334,
+      "reason": "The witch asks softly; Norbert looks at the rock during the deliberate pause."
+    },
+    {
+      "shot": "ten-years",
+      "start": 265.6666666666667,
+      "duration": 2.3,
+      "reason": "Anna asks about their future; his smile fades."
+    },
+    {
+      "shot": "stopped-living",
+      "start": 403.03333333333336,
+      "duration": 5.533333333333333,
+      "reason": "A quiet serious seated admission, naturally open eyes and no camera drift."
+    },
+    {
+      "shot": "making-friends",
+      "start": 409.26666666666665,
+      "duration": 4.533333333333333,
+      "reason": "His answer is grounded in the child still sitting beside him."
+    },
+    {
+      "shot": "rock-blink",
+      "start": 428.0,
+      "duration": 2.433333333333333,
+      "reason": "The ordinary grey rock gives one unmistakable blink, then the music resolves."
+    }
+  ],
+  "sampleV1PreservedSha256": "843f897bc87a461ce7457893a4c0d2473a1d9d0869befb7ff47c275ebb280255"
+}

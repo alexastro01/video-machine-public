@@ -1,0 +1,43 @@
+{
+  "asset": "molecule",
+  "fps": 60,
+  "range": [
+    1,
+    120
+  ],
+  "worldUp": "+Z",
+  "characterRig": false,
+  "rootMotion": "Stationary prop; authored rotation. Bubble particles rise in local +Z.",
+  "samples": [
+    {
+      "frame": 1,
+      "cameraBounds": [
+        0.20274972915649414,
+        0.28986653685569763,
+        0.9233981370925903,
+        0.7022389769554138
+      ],
+      "insideFrame": true
+    },
+    {
+      "frame": 60,
+      "cameraBounds": [
+        0.048307016491889954,
+        0.2484423816204071,
+        0.7723877429962158,
+        0.7666483521461487
+      ],
+      "insideFrame": true
+    },
+    {
+      "frame": 120,
+      "cameraBounds": [
+        0.19949539005756378,
+        0.2846645712852478,
+        0.9235761165618896,
+        0.705899715423584
+      ],
+      "insideFrame": true
+    }
+  ]
+}

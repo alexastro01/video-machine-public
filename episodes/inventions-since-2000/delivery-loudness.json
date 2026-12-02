@@ -1,0 +1,27 @@
+{
+  "stemSha256": {
+    "public/episodes/inventions-since-2000/narration.wav": "a10dd737f305dbe0f9896ce9fed4f714ad85a0993e812d6c3fb4bb5717912202",
+    "public/episodes/inventions-since-2000/music.wav": "ced160d147481e84822813d559e75ce90c62a1c91f1a4f248a0c657fe2f45764",
+    "public/episodes/inventions-since-2000/effects.wav": "4c738bb74e94f350b4ebd76876b7f83fcf8fe73c4ee835937f152799beceed70"
+  },
+  "analysisBeforeMastering": {
+    "input_i": "-13.87",
+    "input_tp": "0.02",
+    "input_lra": "2.50",
+    "input_thresh": "-24.22",
+    "output_i": "-14.10",
+    "output_tp": "-1.50",
+    "output_lra": "2.40",
+    "output_thresh": "-24.44",
+    "normalization_type": "dynamic",
+    "target_offset": "0.10"
+  },
+  "target": {
+    "integratedLufs": -14,
+    "truePeakDbfs": -1.5,
+    "lra": 9
+  },
+  "duration": 406.4,
+  "master": "public/episodes/inventions-since-2000/delivery-mix.wav",
+  "method": "Two-pass loudnorm on the local three-stem mix; no speech retiming."
+}

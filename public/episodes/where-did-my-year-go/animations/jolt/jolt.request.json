@@ -1,0 +1,19 @@
+{
+  "nativeAnimation": true,
+  "endpoint": "/v1/images/edits",
+  "request": {
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Animate the attached keyframe as ONE finite character action in exactly 12 coherent frames. Keep the camera/background perfectly registered and the exact same Miko identity, anatomy, hair, blue clothing, red scarf and controlled illustrated pixel-art texture. No cuts, text, labels, camera moves, flashes, loops, floating feet, duplicated hands, new objects or outfit changes. Start already mid-scroll with the right index finger on the phone. Miko immediately jolts a little at an off-screen voice, stops scrolling and quickly looks LEFT toward the unseen friend. His eyebrows lift and his mouth briefly forms a small startled What shape, then closes as he waits. Keep exactly two hands and one phone held in his left hand throughout. No friend enters frame. End alert, uncertain and looking left, not grinning.\n",
+    "output_format": "gif",
+    "frame_count": 12,
+    "frame_duration_ms": 120,
+    "size": "512x912",
+    "quality": "medium",
+    "n": 1,
+    "background": "opaque"
+  },
+  "reference": "output/imagegen/where-did-my-year-go-v1/interruption.png",
+  "referenceSHA256": "04897605b3e439a242ae1452a6b012e57db80e2c9fe25d84f09dd3ceb85a6cf9",
+  "startedAt": "2026-11-12T17:01:43.623Z",
+  "automaticRetries": 0
+}

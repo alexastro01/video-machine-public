@@ -1,0 +1,1689 @@
+{
+  "id": "billionaire-body-swap",
+  "title": "What If You Swapped Bodies With a Billionaire?",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 30.833333333333332,
+  "events": {
+    "swap": 0,
+    "cars": 3.1333333333333333,
+    "jet": 4.066666666666666,
+    "money": 4.766666666666667,
+    "yours": 5.666666666666667,
+    "schedule": 7,
+    "boss": 10.066666666666666,
+    "waiting": 12.266666666666667,
+    "home": 15.2,
+    "help": 18.033333333333335,
+    "its-me": 19.933333333333334,
+    "inside": 21.933333333333334,
+    "hand": 24.766666666666666,
+    "pancakes": 27.166666666666668,
+    "swapMoment": 0.48,
+    "scarfStart": 1.05,
+    "scarfEnd": 2.7,
+    "doorOpen": 17.733333333333334,
+    "insideReveal": 23.113333,
+    "bite": 29.366667000000003,
+    "ending": 29.566666666666666
+  },
+  "lines": [
+    {
+      "id": "swap",
+      "speaker": "narrator",
+      "text": "One handshake, and you swap bodies with a billionaire.",
+      "start": 0,
+      "end": 3.083625,
+      "duration": 3.083625,
+      "words": [
+        {
+          "text": "One",
+          "start": 0,
+          "end": 0.379747,
+          "speaker": "narrator",
+          "line": "swap"
+        },
+        {
+          "text": "handshake,",
+          "start": 0.379747,
+          "end": 0.873418,
+          "speaker": "narrator",
+          "line": "swap"
+        },
+        {
+          "text": "and",
+          "start": 0.873418,
+          "end": 1.158228,
+          "speaker": "narrator",
+          "line": "swap"
+        },
+        {
+          "text": "you",
+          "start": 1.158228,
+          "end": 1.424051,
+          "speaker": "narrator",
+          "line": "swap"
+        },
+        {
+          "text": "swap",
+          "start": 1.424051,
+          "end": 1.651899,
+          "speaker": "narrator",
+          "line": "swap"
+        },
+        {
+          "text": "bodies",
+          "start": 1.651899,
+          "end": 1.974683,
+          "speaker": "narrator",
+          "line": "swap"
+        },
+        {
+          "text": "with",
+          "start": 1.974683,
+          "end": 2.202532,
+          "speaker": "narrator",
+          "line": "swap"
+        },
+        {
+          "text": "a",
+          "start": 2.202532,
+          "end": 2.468354,
+          "speaker": "narrator",
+          "line": "swap"
+        },
+        {
+          "text": "billionaire.",
+          "start": 2.468354,
+          "end": 2.810127,
+          "speaker": "narrator",
+          "line": "swap"
+        }
+      ]
+    },
+    {
+      "id": "cars",
+      "speaker": "narrator",
+      "text": "His cars.",
+      "start": 3.1333333333333333,
+      "end": 4.016229166666666,
+      "duration": 0.8828958333333333,
+      "words": [
+        {
+          "text": "His",
+          "start": 3.399156,
+          "end": 3.475105,
+          "speaker": "narrator",
+          "line": "cars"
+        },
+        {
+          "text": "cars.",
+          "start": 3.475105,
+          "end": 3.911814,
+          "speaker": "narrator",
+          "line": "cars"
+        }
+      ]
+    },
+    {
+      "id": "jet",
+      "speaker": "narrator",
+      "text": "His jet.",
+      "start": 4.066666666666666,
+      "end": 4.740916666666666,
+      "duration": 0.67425,
+      "words": [
+        {
+          "text": "His",
+          "start": 4.161604,
+          "end": 4.617299,
+          "speaker": "narrator",
+          "line": "jet"
+        },
+        {
+          "text": "jet.",
+          "start": 4.617299,
+          "end": 4.655274,
+          "speaker": "narrator",
+          "line": "jet"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "speaker": "narrator",
+      "text": "His money.",
+      "start": 4.766666666666667,
+      "end": 5.632770833333334,
+      "duration": 0.8661041666666667,
+      "words": [
+        {
+          "text": "His",
+          "start": 4.842616,
+          "end": 5.184388,
+          "speaker": "narrator",
+          "line": "money"
+        },
+        {
+          "text": "money.",
+          "start": 5.184388,
+          "end": 5.450211,
+          "speaker": "narrator",
+          "line": "money"
+        }
+      ]
+    },
+    {
+      "id": "yours",
+      "speaker": "narrator",
+      "text": "All yours.",
+      "start": 5.666666666666667,
+      "end": 6.941041666666667,
+      "duration": 1.274375,
+      "words": [
+        {
+          "text": "All",
+          "start": 5.847046,
+          "end": 6.131857,
+          "speaker": "narrator",
+          "line": "yours"
+        },
+        {
+          "text": "yours.",
+          "start": 6.131857,
+          "end": 6.587553,
+          "speaker": "narrator",
+          "line": "yours"
+        }
+      ]
+    },
+    {
+      "id": "schedule",
+      "speaker": "assistant",
+      "text": "Fourteen meetings. No lunch break.",
+      "start": 7,
+      "end": 9.83,
+      "duration": 2.83,
+      "words": [
+        {
+          "text": "Fourteen",
+          "start": 7,
+          "end": 7.56,
+          "speaker": "assistant",
+          "line": "schedule"
+        },
+        {
+          "text": "meetings.",
+          "start": 7.56,
+          "end": 8.06,
+          "speaker": "assistant",
+          "line": "schedule"
+        },
+        {
+          "text": "No",
+          "start": 8.7,
+          "end": 8.76,
+          "speaker": "assistant",
+          "line": "schedule"
+        },
+        {
+          "text": "lunch",
+          "start": 8.76,
+          "end": 9.02,
+          "speaker": "assistant",
+          "line": "schedule"
+        },
+        {
+          "text": "break.",
+          "start": 9.02,
+          "end": 9.32,
+          "speaker": "assistant",
+          "line": "schedule"
+        }
+      ]
+    },
+    {
+      "id": "boss",
+      "speaker": "rich",
+      "text": "I'm the boss!",
+      "start": 10.066666666666666,
+      "end": 12.016666666666666,
+      "duration": 1.95,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 10.066667,
+          "end": 10.426667,
+          "speaker": "rich",
+          "line": "boss"
+        },
+        {
+          "text": "the",
+          "start": 10.426667,
+          "end": 10.706667,
+          "speaker": "rich",
+          "line": "boss"
+        },
+        {
+          "text": "boss!",
+          "start": 10.706667,
+          "end": 11.866667,
+          "speaker": "rich",
+          "line": "boss"
+        }
+      ]
+    },
+    {
+      "id": "waiting",
+      "speaker": "assistant",
+      "text": "Great. They're all waiting for you.",
+      "start": 12.266666666666667,
+      "end": 14.796666666666667,
+      "duration": 2.53,
+      "words": [
+        {
+          "text": "Great.",
+          "start": 12.776667,
+          "end": 12.916667,
+          "speaker": "assistant",
+          "line": "waiting"
+        },
+        {
+          "text": "They're",
+          "start": 13.296667,
+          "end": 13.456667,
+          "speaker": "assistant",
+          "line": "waiting"
+        },
+        {
+          "text": "all",
+          "start": 13.456667,
+          "end": 13.796667,
+          "speaker": "assistant",
+          "line": "waiting"
+        },
+        {
+          "text": "waiting",
+          "start": 13.796667,
+          "end": 13.956667,
+          "speaker": "assistant",
+          "line": "waiting"
+        },
+        {
+          "text": "for",
+          "start": 13.956667,
+          "end": 14.276667,
+          "speaker": "assistant",
+          "line": "waiting"
+        },
+        {
+          "text": "you.",
+          "start": 14.276667,
+          "end": 14.456667,
+          "speaker": "assistant",
+          "line": "waiting"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "speaker": "narrator",
+      "text": "You sneak out and go home.",
+      "start": 15.2,
+      "end": 17.61,
+      "duration": 2.41,
+      "words": [
+        {
+          "text": "You",
+          "start": 15.57,
+          "end": 15.91,
+          "speaker": "narrator",
+          "line": "home"
+        },
+        {
+          "text": "sneak",
+          "start": 15.91,
+          "end": 16.05,
+          "speaker": "narrator",
+          "line": "home"
+        },
+        {
+          "text": "out",
+          "start": 16.05,
+          "end": 16.47,
+          "speaker": "narrator",
+          "line": "home"
+        },
+        {
+          "text": "and",
+          "start": 16.47,
+          "end": 16.83,
+          "speaker": "narrator",
+          "line": "home"
+        },
+        {
+          "text": "go",
+          "start": 16.83,
+          "end": 17.07,
+          "speaker": "narrator",
+          "line": "home"
+        },
+        {
+          "text": "home.",
+          "start": 17.07,
+          "end": 17.31,
+          "speaker": "narrator",
+          "line": "home"
+        }
+      ]
+    },
+    {
+      "id": "help",
+      "speaker": "mum",
+      "text": "Can I help you?",
+      "start": 18.033333333333335,
+      "end": 19.703333333333333,
+      "duration": 1.67,
+      "words": [
+        {
+          "text": "Can",
+          "start": 18.033333,
+          "end": 18.433333,
+          "speaker": "mum",
+          "line": "help"
+        },
+        {
+          "text": "I",
+          "start": 18.433333,
+          "end": 18.693333,
+          "speaker": "mum",
+          "line": "help"
+        },
+        {
+          "text": "help",
+          "start": 18.693333,
+          "end": 19.033333,
+          "speaker": "mum",
+          "line": "help"
+        },
+        {
+          "text": "you?",
+          "start": 19.033333,
+          "end": 19.293333,
+          "speaker": "mum",
+          "line": "help"
+        }
+      ]
+    },
+    {
+      "id": "its-me",
+      "speaker": "rich",
+      "text": "Mum, it's me.",
+      "start": 19.933333333333334,
+      "end": 21.643333333333334,
+      "duration": 1.71,
+      "words": [
+        {
+          "text": "Mum,",
+          "start": 20.083333,
+          "end": 20.183333,
+          "speaker": "rich",
+          "line": "its-me"
+        },
+        {
+          "text": "it's",
+          "start": 20.563333,
+          "end": 20.723333,
+          "speaker": "rich",
+          "line": "its-me"
+        },
+        {
+          "text": "me.",
+          "start": 20.723333,
+          "end": 21.363334,
+          "speaker": "rich",
+          "line": "its-me"
+        }
+      ]
+    },
+    {
+      "id": "inside",
+      "speaker": "mum",
+      "text": "My son's already inside.",
+      "start": 21.933333333333334,
+      "end": 24.023333333333333,
+      "duration": 2.09,
+      "words": [
+        {
+          "text": "My",
+          "start": 22.343333,
+          "end": 22.523333,
+          "speaker": "mum",
+          "line": "inside"
+        },
+        {
+          "text": "son's",
+          "start": 22.523333,
+          "end": 22.843333,
+          "speaker": "mum",
+          "line": "inside"
+        },
+        {
+          "text": "already",
+          "start": 22.843333,
+          "end": 23.163333,
+          "speaker": "mum",
+          "line": "inside"
+        },
+        {
+          "text": "inside.",
+          "start": 23.163333,
+          "end": 23.603333,
+          "speaker": "mum",
+          "line": "inside"
+        }
+      ]
+    },
+    {
+      "id": "hand",
+      "speaker": "rich",
+      "text": "Deal's off. Shake my hand.",
+      "start": 24.766666666666666,
+      "end": 26.706666666666667,
+      "duration": 1.94,
+      "words": [
+        {
+          "text": "Deal's",
+          "start": 25.046667,
+          "end": 25.246666,
+          "speaker": "rich",
+          "line": "hand"
+        },
+        {
+          "text": "off.",
+          "start": 25.246666,
+          "end": 25.586667,
+          "speaker": "rich",
+          "line": "hand"
+        },
+        {
+          "text": "Shake",
+          "start": 26.046667,
+          "end": 26.066667,
+          "speaker": "rich",
+          "line": "hand"
+        },
+        {
+          "text": "my",
+          "start": 26.066667,
+          "end": 26.306666,
+          "speaker": "rich",
+          "line": "hand"
+        },
+        {
+          "text": "hand.",
+          "start": 26.306666,
+          "end": 26.546667,
+          "speaker": "rich",
+          "line": "hand"
+        }
+      ]
+    },
+    {
+      "id": "pancakes",
+      "speaker": "miko",
+      "text": "Keep it. Your mum's making pancakes.",
+      "start": 27.166666666666668,
+      "end": 29.566666666666666,
+      "duration": 2.4,
+      "words": [
+        {
+          "text": "Keep",
+          "start": 27.166667,
+          "end": 27.526667,
+          "speaker": "miko",
+          "line": "pancakes"
+        },
+        {
+          "text": "it.",
+          "start": 27.526667,
+          "end": 27.786667,
+          "speaker": "miko",
+          "line": "pancakes"
+        },
+        {
+          "text": "Your",
+          "start": 27.866667,
+          "end": 28.246667,
+          "speaker": "miko",
+          "line": "pancakes"
+        },
+        {
+          "text": "mum's",
+          "start": 28.246667,
+          "end": 28.566667,
+          "speaker": "miko",
+          "line": "pancakes"
+        },
+        {
+          "text": "making",
+          "start": 28.566667,
+          "end": 28.746667,
+          "speaker": "miko",
+          "line": "pancakes"
+        },
+        {
+          "text": "pancakes.",
+          "start": 28.746667,
+          "end": 29.266667,
+          "speaker": "miko",
+          "line": "pancakes"
+        }
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "handshake",
+      "start": 0,
+      "duration": 1.0666666666666667,
+      "set": "swap-plaza",
+      "action": "meet",
+      "anchor": "One handshake",
+      "description": "Two different people are already shaking hands when the film begins."
+    },
+    {
+      "id": "scarf",
+      "start": 1.0666666666666667,
+      "duration": 2.0666666666666664,
+      "set": "swap-plaza",
+      "action": "handoff",
+      "anchor": "swap bodies",
+      "description": "The viewer in the suited body retrieves the red scarf; the young body gives it up."
+    },
+    {
+      "id": "cars",
+      "start": 3.1333333333333333,
+      "duration": 0.9333333333333331,
+      "set": "swap-garage",
+      "action": "reveal",
+      "anchor": "His cars",
+      "description": "A low three-quarter push reveals the pearl supercar, its tires, glass and lights."
+    },
+    {
+      "id": "jet",
+      "start": 4.066666666666666,
+      "duration": 0.7000000000000002,
+      "set": "swap-jet",
+      "action": "reveal",
+      "anchor": "His jet",
+      "description": "The private jet fills the background behind the delighted suited viewer."
+    },
+    {
+      "id": "money",
+      "start": 4.766666666666667,
+      "duration": 0.9000000000000004,
+      "set": "swap-office",
+      "action": "reveal",
+      "anchor": "His money",
+      "description": "A real phone on the desk reveals the fictional enormous bank balance."
+    },
+    {
+      "id": "yours",
+      "start": 5.666666666666667,
+      "duration": 1.333333333333333,
+      "set": "swap-office",
+      "action": "recover",
+      "anchor": "All yours",
+      "description": "The viewer enjoys the upgrade while the phone is still visible."
+    },
+    {
+      "id": "schedule",
+      "start": 7,
+      "duration": 3.0666666666666664,
+      "set": "swap-office",
+      "action": "warn",
+      "anchor": "Fourteen meetings",
+      "description": "The appointment folder lands and the phone vibrates at the start of the workday."
+    },
+    {
+      "id": "boss",
+      "start": 10.066666666666666,
+      "duration": 2.200000000000001,
+      "set": "swap-office",
+      "action": "wave",
+      "anchor": "I'm the boss",
+      "description": "The viewer points at his own chest and objects."
+    },
+    {
+      "id": "waiting",
+      "start": 12.266666666666667,
+      "duration": 2.933333333333332,
+      "set": "swap-office",
+      "action": "wait",
+      "anchor": "They're all waiting",
+      "description": "The phone keeps demanding attention; he spots the exit."
+    },
+    {
+      "id": "home",
+      "start": 15.2,
+      "duration": 2.8333333333333357,
+      "set": "swap-porch",
+      "action": "approach",
+      "anchor": "You sneak out",
+      "description": "A hard cut takes the suited viewer to his familiar front door."
+    },
+    {
+      "id": "help",
+      "start": 18.033333333333335,
+      "duration": 1.8999999999999986,
+      "set": "swap-porch",
+      "action": "meet",
+      "anchor": "Can I help",
+      "description": "Mum opens the door and gives the unfamiliar man a polite questioning look."
+    },
+    {
+      "id": "its-me",
+      "start": 19.933333333333334,
+      "duration": 2,
+      "set": "swap-porch",
+      "action": "wave",
+      "anchor": "Mum, it's me",
+      "description": "He hopefully points at himself; the unfamiliar body and voice explain her doubt."
+    },
+    {
+      "id": "point",
+      "start": 21.933333333333334,
+      "duration": 1.1666666666666679,
+      "set": "swap-porch",
+      "action": "reveal",
+      "anchor": "My son's",
+      "description": "Mum indicates the kitchen while the visitor waits."
+    },
+    {
+      "id": "inside",
+      "start": 23.1,
+      "duration": 1.6666666666666643,
+      "set": "swap-kitchen",
+      "action": "reveal",
+      "anchor": "already inside",
+      "description": "Reveal Miko without the scarf, seated with a pancake plate and fork."
+    },
+    {
+      "id": "hand",
+      "start": 24.766666666666666,
+      "duration": 2.400000000000002,
+      "set": "swap-kitchen",
+      "action": "handoff",
+      "anchor": "Deal's off",
+      "description": "The viewer offers a clear empty hand; the former billionaire keeps both hands occupied."
+    },
+    {
+      "id": "pancakes",
+      "start": 27.166666666666668,
+      "duration": 2.3999999999999986,
+      "set": "swap-kitchen",
+      "action": "recover",
+      "anchor": "Keep it",
+      "description": "The former billionaire replies, takes one bite and refuses the offered handshake."
+    },
+    {
+      "id": "reaction",
+      "start": 29.566666666666666,
+      "duration": 1.2666666666666657,
+      "set": "swap-kitchen",
+      "action": "recover",
+      "anchor": "pancakes",
+      "description": "Hold the unanswered handshake and contented pancake eater for the final reaction."
+    }
+  ],
+  "openingPlaybackRate": 1.0533333333333335,
+  "luxuryMontageComplete": 6.941041666666667,
+  "assets": [
+    {
+      "file": "episodes/billionaire-body-swap/art/rich-before.png",
+      "width": 547,
+      "height": 920,
+      "pivotX": 342.5,
+      "footY": 915,
+      "worldHeight": 2.55,
+      "sourceCrop": [
+        213,
+        36,
+        760,
+        956
+      ],
+      "id": "rich-before",
+      "url": "assets/art/rich-before.png"
+    },
+    {
+      "file": "episodes/billionaire-body-swap/art/rich-wow.png",
+      "width": 469,
+      "height": 921,
+      "pivotX": 202,
+      "footY": 916,
+      "worldHeight": 2.55,
+      "sourceCrop": [
+        247,
+        42,
+        716,
+        963
+      ],
+      "id": "rich-wow",
+      "url": "assets/art/rich-wow.png"
+    },
+    {
+      "file": "episodes/billionaire-body-swap/art/rich-talk.png",
+      "width": 598,
+      "height": 908,
+      "pivotX": 230,
+      "footY": 903,
+      "worldHeight": 2.55,
+      "sourceCrop": [
+        283,
+        29,
+        881,
+        937
+      ],
+      "id": "rich-talk",
+      "url": "assets/art/rich-talk.png"
+    },
+    {
+      "file": "episodes/billionaire-body-swap/art/rich-reach.png",
+      "width": 614,
+      "height": 903,
+      "pivotX": 195,
+      "footY": 898,
+      "worldHeight": 2.55,
+      "sourceCrop": [
+        209,
+        34,
+        823,
+        937
+      ],
+      "id": "rich-reach",
+      "url": "assets/art/rich-reach.png"
+    },
+    {
+      "file": "episodes/billionaire-body-swap/art/miko-bare.png",
+      "width": 553,
+      "height": 909,
+      "pivotX": 217.5,
+      "footY": 904,
+      "worldHeight": 2.48,
+      "sourceCrop": [
+        274,
+        23,
+        827,
+        932
+      ],
+      "id": "miko-bare",
+      "url": "assets/art/miko-bare.png"
+    },
+    {
+      "file": "episodes/billionaire-body-swap/art/miko-seated.png",
+      "width": 429,
+      "height": 864,
+      "pivotX": 281,
+      "footY": 859,
+      "worldHeight": 1.78,
+      "sourceCrop": [
+        272,
+        40,
+        701,
+        904
+      ],
+      "id": "miko-seated",
+      "url": "assets/art/miko-seated.png"
+    },
+    {
+      "file": "episodes/billionaire-body-swap/art/miko-talk.png",
+      "width": 411,
+      "height": 841,
+      "pivotX": 266,
+      "footY": 836,
+      "worldHeight": 1.78,
+      "sourceCrop": [
+        301,
+        31,
+        712,
+        872
+      ],
+      "id": "miko-talk",
+      "url": "assets/art/miko-talk.png"
+    },
+    {
+      "file": "episodes/billionaire-body-swap/art/miko-bite.png",
+      "width": 409,
+      "height": 843,
+      "pivotX": 265,
+      "footY": 838,
+      "worldHeight": 1.78,
+      "sourceCrop": [
+        257,
+        34,
+        666,
+        877
+      ],
+      "id": "miko-bite",
+      "url": "assets/art/miko-bite.png"
+    },
+    {
+      "file": "episodes/billionaire-body-swap/art/mum-door.png",
+      "width": 497,
+      "height": 886,
+      "pivotX": 335,
+      "footY": 881,
+      "worldHeight": 2.35,
+      "sourceCrop": [
+        174,
+        56,
+        671,
+        942
+      ],
+      "id": "mum-door",
+      "url": "assets/art/mum-door.png"
+    },
+    {
+      "file": "episodes/billionaire-body-swap/art/mum-question.png",
+      "width": 487,
+      "height": 894,
+      "pivotX": 309,
+      "footY": 889,
+      "worldHeight": 2.35,
+      "sourceCrop": [
+        166,
+        48,
+        653,
+        942
+      ],
+      "id": "mum-question",
+      "url": "assets/art/mum-question.png"
+    },
+    {
+      "file": "episodes/billionaire-body-swap/art/mum-point.png",
+      "width": 522,
+      "height": 902,
+      "pivotX": 187,
+      "footY": 897,
+      "worldHeight": 2.35,
+      "sourceCrop": [
+        318,
+        23,
+        840,
+        925
+      ],
+      "id": "mum-point",
+      "url": "assets/art/mum-point.png"
+    },
+    {
+      "file": "episodes/billionaire-body-swap/art/mum-serve.png",
+      "width": 339,
+      "height": 894,
+      "pivotX": 183.5,
+      "footY": 889,
+      "worldHeight": 2.35,
+      "sourceCrop": [
+        296,
+        23,
+        635,
+        917
+      ],
+      "id": "mum-serve",
+      "url": "assets/art/mum-serve.png"
+    },
+    {
+      "file": "episodes/billionaire-body-swap/art/handshake-pair.png",
+      "width": 801,
+      "height": 872,
+      "pivotX": 424.5,
+      "footY": 867,
+      "worldHeight": 2.55,
+      "id": "handshake-pair",
+      "url": "assets/art/handshake-pair.png"
+    },
+    {
+      "id": "handshake-gif",
+      "url": "assets/art/handshake-atlas.png",
+      "width": 416,
+      "height": 465,
+      "pivotX": 209,
+      "footY": 461,
+      "worldHeight": 2.55,
+      "animation": {
+        "width": 2048,
+        "height": 1536,
+        "cellWidth": 512,
+        "cellHeight": 512,
+        "columns": 4,
+        "frameCount": 12,
+        "frameDurationMs": 100,
+        "crop": {
+          "x": 47,
+          "y": 26,
+          "width": 416,
+          "height": 465
+        },
+        "cells": [
+          {
+            "left": 55,
+            "top": 32,
+            "right": 451,
+            "bottom": 486
+          },
+          {
+            "left": 54,
+            "top": 32,
+            "right": 451,
+            "bottom": 486
+          },
+          {
+            "left": 55,
+            "top": 32,
+            "right": 451,
+            "bottom": 485
+          },
+          {
+            "left": 55,
+            "top": 32,
+            "right": 451,
+            "bottom": 486
+          },
+          {
+            "left": 55,
+            "top": 31,
+            "right": 451,
+            "bottom": 485
+          },
+          {
+            "left": 54,
+            "top": 32,
+            "right": 451,
+            "bottom": 485
+          },
+          {
+            "left": 51,
+            "top": 31,
+            "right": 454,
+            "bottom": 485
+          },
+          {
+            "left": 51,
+            "top": 31,
+            "right": 457,
+            "bottom": 485
+          },
+          {
+            "left": 52,
+            "top": 30,
+            "right": 458,
+            "bottom": 485
+          },
+          {
+            "left": 52,
+            "top": 31,
+            "right": 456,
+            "bottom": 485
+          },
+          {
+            "left": 55,
+            "top": 31,
+            "right": 454,
+            "bottom": 485
+          },
+          {
+            "left": 55,
+            "top": 31,
+            "right": 451,
+            "bottom": 485
+          }
+        ],
+        "nativeAnimation": true
+      }
+    },
+    {
+      "id": "scarf-transfer-gif",
+      "url": "assets/art/scarf-transfer-atlas.png",
+      "width": 431,
+      "height": 454,
+      "pivotX": 204,
+      "footY": 450,
+      "worldHeight": 2.55,
+      "animation": {
+        "width": 2048,
+        "height": 2048,
+        "cellWidth": 512,
+        "cellHeight": 512,
+        "columns": 4,
+        "frameCount": 16,
+        "frameDurationMs": 100,
+        "crop": {
+          "x": 52,
+          "y": 29,
+          "width": 431,
+          "height": 454
+        },
+        "cells": [
+          {
+            "left": 56,
+            "top": 33,
+            "right": 462,
+            "bottom": 478
+          },
+          {
+            "left": 56,
+            "top": 33,
+            "right": 462,
+            "bottom": 478
+          },
+          {
+            "left": 56,
+            "top": 33,
+            "right": 462,
+            "bottom": 478
+          },
+          {
+            "left": 57,
+            "top": 33,
+            "right": 462,
+            "bottom": 478
+          },
+          {
+            "left": 60,
+            "top": 33,
+            "right": 462,
+            "bottom": 478
+          },
+          {
+            "left": 67,
+            "top": 33,
+            "right": 462,
+            "bottom": 478
+          },
+          {
+            "left": 73,
+            "top": 33,
+            "right": 462,
+            "bottom": 478
+          },
+          {
+            "left": 73,
+            "top": 33,
+            "right": 462,
+            "bottom": 478
+          },
+          {
+            "left": 73,
+            "top": 33,
+            "right": 462,
+            "bottom": 478
+          },
+          {
+            "left": 73,
+            "top": 33,
+            "right": 462,
+            "bottom": 478
+          },
+          {
+            "left": 73,
+            "top": 33,
+            "right": 462,
+            "bottom": 478
+          },
+          {
+            "left": 73,
+            "top": 33,
+            "right": 462,
+            "bottom": 478
+          },
+          {
+            "left": 73,
+            "top": 33,
+            "right": 471,
+            "bottom": 478
+          },
+          {
+            "left": 73,
+            "top": 33,
+            "right": 478,
+            "bottom": 478
+          },
+          {
+            "left": 73,
+            "top": 33,
+            "right": 478,
+            "bottom": 478
+          },
+          {
+            "left": 73,
+            "top": 33,
+            "right": 478,
+            "bottom": 478
+          }
+        ],
+        "nativeAnimation": true
+      }
+    },
+    {
+      "id": "rich-talk-gif",
+      "url": "assets/art/rich-talk-atlas.png",
+      "width": 301,
+      "height": 477,
+      "pivotX": 140,
+      "footY": 473,
+      "worldHeight": 2.55,
+      "animation": {
+        "width": 2048,
+        "height": 1536,
+        "cellWidth": 512,
+        "cellHeight": 512,
+        "columns": 4,
+        "frameCount": 12,
+        "frameDurationMs": 100,
+        "crop": {
+          "x": 116,
+          "y": 19,
+          "width": 301,
+          "height": 477
+        },
+        "cells": [
+          {
+            "left": 121,
+            "top": 24,
+            "right": 412,
+            "bottom": 491
+          },
+          {
+            "left": 120,
+            "top": 24,
+            "right": 408,
+            "bottom": 491
+          },
+          {
+            "left": 120,
+            "top": 24,
+            "right": 402,
+            "bottom": 491
+          },
+          {
+            "left": 121,
+            "top": 24,
+            "right": 397,
+            "bottom": 491
+          },
+          {
+            "left": 121,
+            "top": 24,
+            "right": 399,
+            "bottom": 490
+          },
+          {
+            "left": 120,
+            "top": 24,
+            "right": 398,
+            "bottom": 490
+          },
+          {
+            "left": 120,
+            "top": 24,
+            "right": 398,
+            "bottom": 490
+          },
+          {
+            "left": 120,
+            "top": 24,
+            "right": 398,
+            "bottom": 490
+          },
+          {
+            "left": 121,
+            "top": 23,
+            "right": 398,
+            "bottom": 489
+          },
+          {
+            "left": 120,
+            "top": 23,
+            "right": 398,
+            "bottom": 489
+          },
+          {
+            "left": 120,
+            "top": 23,
+            "right": 398,
+            "bottom": 489
+          },
+          {
+            "left": 120,
+            "top": 23,
+            "right": 398,
+            "bottom": 489
+          }
+        ],
+        "nativeAnimation": true
+      }
+    },
+    {
+      "id": "rich-reach-gif",
+      "url": "assets/art/rich-reach-atlas.png",
+      "width": 337,
+      "height": 495,
+      "pivotX": 148,
+      "footY": 491,
+      "worldHeight": 2.55,
+      "animation": {
+        "width": 2048,
+        "height": 1536,
+        "cellWidth": 512,
+        "cellHeight": 512,
+        "columns": 4,
+        "frameCount": 12,
+        "frameDurationMs": 100,
+        "crop": {
+          "x": 108,
+          "y": 12,
+          "width": 337,
+          "height": 495
+        },
+        "cells": [
+          {
+            "left": 112,
+            "top": 17,
+            "right": 399,
+            "bottom": 502
+          },
+          {
+            "left": 112,
+            "top": 17,
+            "right": 409,
+            "bottom": 502
+          },
+          {
+            "left": 112,
+            "top": 17,
+            "right": 415,
+            "bottom": 502
+          },
+          {
+            "left": 112,
+            "top": 17,
+            "right": 429,
+            "bottom": 502
+          },
+          {
+            "left": 113,
+            "top": 17,
+            "right": 433,
+            "bottom": 501
+          },
+          {
+            "left": 113,
+            "top": 17,
+            "right": 437,
+            "bottom": 501
+          },
+          {
+            "left": 113,
+            "top": 17,
+            "right": 440,
+            "bottom": 501
+          },
+          {
+            "left": 112,
+            "top": 17,
+            "right": 440,
+            "bottom": 501
+          },
+          {
+            "left": 112,
+            "top": 16,
+            "right": 440,
+            "bottom": 501
+          },
+          {
+            "left": 113,
+            "top": 18,
+            "right": 440,
+            "bottom": 501
+          },
+          {
+            "left": 112,
+            "top": 19,
+            "right": 440,
+            "bottom": 501
+          },
+          {
+            "left": 112,
+            "top": 20,
+            "right": 440,
+            "bottom": 501
+          }
+        ],
+        "nativeAnimation": true
+      }
+    },
+    {
+      "id": "miko-pancakes-gif",
+      "url": "assets/art/miko-pancakes-atlas.png",
+      "width": 266,
+      "height": 505,
+      "pivotX": 129,
+      "footY": 501,
+      "worldHeight": 1.78,
+      "animation": {
+        "width": 2048,
+        "height": 2048,
+        "cellWidth": 512,
+        "cellHeight": 512,
+        "columns": 4,
+        "frameCount": 16,
+        "frameDurationMs": 100,
+        "crop": {
+          "x": 127,
+          "y": 4,
+          "width": 266,
+          "height": 505
+        },
+        "cells": [
+          {
+            "left": 132,
+            "top": 8,
+            "right": 374,
+            "bottom": 504
+          },
+          {
+            "left": 132,
+            "top": 8,
+            "right": 373,
+            "bottom": 504
+          },
+          {
+            "left": 131,
+            "top": 9,
+            "right": 373,
+            "bottom": 504
+          },
+          {
+            "left": 132,
+            "top": 8,
+            "right": 373,
+            "bottom": 504
+          },
+          {
+            "left": 132,
+            "top": 9,
+            "right": 374,
+            "bottom": 503
+          },
+          {
+            "left": 132,
+            "top": 9,
+            "right": 380,
+            "bottom": 503
+          },
+          {
+            "left": 132,
+            "top": 9,
+            "right": 384,
+            "bottom": 503
+          },
+          {
+            "left": 132,
+            "top": 8,
+            "right": 388,
+            "bottom": 504
+          },
+          {
+            "left": 132,
+            "top": 9,
+            "right": 384,
+            "bottom": 504
+          },
+          {
+            "left": 132,
+            "top": 8,
+            "right": 376,
+            "bottom": 504
+          },
+          {
+            "left": 132,
+            "top": 9,
+            "right": 373,
+            "bottom": 504
+          },
+          {
+            "left": 132,
+            "top": 8,
+            "right": 373,
+            "bottom": 504
+          },
+          {
+            "left": 132,
+            "top": 9,
+            "right": 374,
+            "bottom": 503
+          },
+          {
+            "left": 132,
+            "top": 9,
+            "right": 373,
+            "bottom": 503
+          },
+          {
+            "left": 132,
+            "top": 9,
+            "right": 373,
+            "bottom": 503
+          },
+          {
+            "left": 132,
+            "top": 9,
+            "right": 373,
+            "bottom": 503
+          }
+        ],
+        "nativeAnimation": true
+      }
+    },
+    {
+      "id": "mum-question-gif",
+      "url": "assets/art/mum-question-atlas.png",
+      "width": 266,
+      "height": 478,
+      "pivotX": 154,
+      "footY": 474,
+      "worldHeight": 2.35,
+      "animation": {
+        "width": 2048,
+        "height": 1536,
+        "cellWidth": 512,
+        "cellHeight": 512,
+        "columns": 4,
+        "frameCount": 12,
+        "frameDurationMs": 100,
+        "crop": {
+          "x": 102,
+          "y": 18,
+          "width": 266,
+          "height": 478
+        },
+        "cells": [
+          {
+            "left": 121,
+            "top": 22,
+            "right": 363,
+            "bottom": 491
+          },
+          {
+            "left": 120,
+            "top": 22,
+            "right": 362,
+            "bottom": 491
+          },
+          {
+            "left": 116,
+            "top": 22,
+            "right": 362,
+            "bottom": 491
+          },
+          {
+            "left": 114,
+            "top": 22,
+            "right": 362,
+            "bottom": 491
+          },
+          {
+            "left": 112,
+            "top": 22,
+            "right": 363,
+            "bottom": 491
+          },
+          {
+            "left": 109,
+            "top": 22,
+            "right": 362,
+            "bottom": 491
+          },
+          {
+            "left": 107,
+            "top": 22,
+            "right": 362,
+            "bottom": 491
+          },
+          {
+            "left": 106,
+            "top": 22,
+            "right": 362,
+            "bottom": 491
+          },
+          {
+            "left": 106,
+            "top": 22,
+            "right": 362,
+            "bottom": 490
+          },
+          {
+            "left": 106,
+            "top": 22,
+            "right": 362,
+            "bottom": 490
+          },
+          {
+            "left": 106,
+            "top": 22,
+            "right": 362,
+            "bottom": 490
+          },
+          {
+            "left": 106,
+            "top": 22,
+            "right": 362,
+            "bottom": 490
+          }
+        ],
+        "nativeAnimation": true
+      }
+    },
+    {
+      "id": "mum-point-gif",
+      "url": "assets/art/mum-point-atlas.png",
+      "width": 266,
+      "height": 487,
+      "pivotX": 115,
+      "footY": 483,
+      "worldHeight": 2.35,
+      "animation": {
+        "width": 2048,
+        "height": 1536,
+        "cellWidth": 512,
+        "cellHeight": 512,
+        "columns": 4,
+        "frameCount": 12,
+        "frameDurationMs": 100,
+        "crop": {
+          "x": 141,
+          "y": 11,
+          "width": 266,
+          "height": 487
+        },
+        "cells": [
+          {
+            "left": 145,
+            "top": 15,
+            "right": 402,
+            "bottom": 493
+          },
+          {
+            "left": 145,
+            "top": 15,
+            "right": 402,
+            "bottom": 493
+          },
+          {
+            "left": 145,
+            "top": 15,
+            "right": 402,
+            "bottom": 493
+          },
+          {
+            "left": 145,
+            "top": 15,
+            "right": 402,
+            "bottom": 493
+          },
+          {
+            "left": 145,
+            "top": 15,
+            "right": 401,
+            "bottom": 492
+          },
+          {
+            "left": 145,
+            "top": 15,
+            "right": 399,
+            "bottom": 492
+          },
+          {
+            "left": 145,
+            "top": 15,
+            "right": 396,
+            "bottom": 492
+          },
+          {
+            "left": 145,
+            "top": 15,
+            "right": 392,
+            "bottom": 492
+          },
+          {
+            "left": 145,
+            "top": 15,
+            "right": 387,
+            "bottom": 492
+          },
+          {
+            "left": 145,
+            "top": 15,
+            "right": 382,
+            "bottom": 492
+          },
+          {
+            "left": 145,
+            "top": 15,
+            "right": 379,
+            "bottom": 492
+          },
+          {
+            "left": 145,
+            "top": 15,
+            "right": 369,
+            "bottom": 492
+          }
+        ],
+        "nativeAnimation": true
+      }
+    }
+  ],
+  "model": "assets/swap-stage-v1.glb"
+}

@@ -1,0 +1,425 @@
+{
+  "source": "public/episodes/alex-astro-rent-is-due/axolotl-master.wav",
+  "words": [
+    {
+      "text": "You",
+      "start": 0.08,
+      "end": 0.16
+    },
+    {
+      "text": "should",
+      "start": 0.16,
+      "end": 0.3
+    },
+    {
+      "text": "learn",
+      "start": 0.3,
+      "end": 0.42
+    },
+    {
+      "text": "to",
+      "start": 0.42,
+      "end": 0.52
+    },
+    {
+      "text": "code.",
+      "start": 0.52,
+      "end": 0.74
+    },
+    {
+      "text": "No,",
+      "start": 0.94282,
+      "end": 1.14282
+    },
+    {
+      "text": "actually,",
+      "start": 1.14282,
+      "end": 1.48282
+    },
+    {
+      "text": "use",
+      "start": 1.54282,
+      "end": 1.60283
+    },
+    {
+      "text": "ChatGPT.",
+      "start": 1.60283,
+      "end": 1.98282
+    },
+    {
+      "text": "Actually,",
+      "start": 2.5773,
+      "end": 2.7573
+    },
+    {
+      "text": "ChatGPT",
+      "start": 2.7573,
+      "end": 3.0973
+    },
+    {
+      "text": "is",
+      "start": 3.0973,
+      "end": 3.2973
+    },
+    {
+      "text": "dead.",
+      "start": 3.2973,
+      "end": 3.6773
+    },
+    {
+      "text": "Use",
+      "start": 3.7173,
+      "end": 3.7773
+    },
+    {
+      "text": "Claude.",
+      "start": 3.7773,
+      "end": 4.1173
+    },
+    {
+      "text": "Now",
+      "start": 4.3485,
+      "end": 4.3685
+    },
+    {
+      "text": "Claude",
+      "start": 4.3685,
+      "end": 4.5885
+    },
+    {
+      "text": "is",
+      "start": 4.5885,
+      "end": 4.7285
+    },
+    {
+      "text": "dead.",
+      "start": 4.7285,
+      "end": 4.8285
+    },
+    {
+      "text": "Use",
+      "start": 5.1085,
+      "end": 5.1485
+    },
+    {
+      "text": "ChatGPT",
+      "start": 5.1485,
+      "end": 5.6085
+    },
+    {
+      "text": "again.",
+      "start": 5.6085,
+      "end": 5.8685
+    },
+    {
+      "text": "Opus",
+      "start": 6.26447,
+      "end": 6.36447
+    },
+    {
+      "text": "5.5",
+      "start": 6.36447,
+      "end": 6.90447
+    },
+    {
+      "text": "dropped,",
+      "start": 6.90447,
+      "end": 7.24447
+    },
+    {
+      "text": "it",
+      "start": 7.249,
+      "end": 7.322
+    },
+    {
+      "text": "changes",
+      "start": 7.322,
+      "end": 7.48447
+    },
+    {
+      "text": "everything,",
+      "start": 7.48447,
+      "end": 8.06447
+    },
+    {
+      "text": "you",
+      "start": 8.10447,
+      "end": 8.14447
+    },
+    {
+      "text": "have",
+      "start": 8.14447,
+      "end": 8.36447
+    },
+    {
+      "text": "to",
+      "start": 8.36447,
+      "end": 8.50447
+    },
+    {
+      "text": "use",
+      "start": 8.50447,
+      "end": 8.62447
+    },
+    {
+      "text": "it.",
+      "start": 8.62447,
+      "end": 8.76447
+    },
+    {
+      "text": "You",
+      "start": 8.91126,
+      "end": 8.99126
+    },
+    {
+      "text": "should",
+      "start": 8.99126,
+      "end": 9.07126
+    },
+    {
+      "text": "get",
+      "start": 9.07126,
+      "end": 9.19126
+    },
+    {
+      "text": "a",
+      "start": 9.19126,
+      "end": 9.29126
+    },
+    {
+      "text": "job.",
+      "start": 9.29126,
+      "end": 9.45126
+    },
+    {
+      "text": "But",
+      "start": 9.6797,
+      "end": 9.7797
+    },
+    {
+      "text": "there",
+      "start": 9.7797,
+      "end": 9.9597
+    },
+    {
+      "text": "are",
+      "start": 9.9597,
+      "end": 10.0997
+    },
+    {
+      "text": "no",
+      "start": 10.0997,
+      "end": 10.1997
+    },
+    {
+      "text": "more",
+      "start": 10.1997,
+      "end": 10.3397
+    },
+    {
+      "text": "jobs.",
+      "start": 10.3397,
+      "end": 10.5597
+    },
+    {
+      "text": "There",
+      "start": 10.85398,
+      "end": 10.93398
+    },
+    {
+      "text": "are",
+      "start": 10.93398,
+      "end": 11.11398
+    },
+    {
+      "text": "jobs",
+      "start": 11.11398,
+      "end": 11.31398
+    },
+    {
+      "text": "if",
+      "start": 11.31398,
+      "end": 11.45398
+    },
+    {
+      "text": "you",
+      "start": 11.45398,
+      "end": 11.53398
+    },
+    {
+      "text": "know",
+      "start": 11.53398,
+      "end": 11.63398
+    },
+    {
+      "text": "how",
+      "start": 11.63398,
+      "end": 11.73398
+    },
+    {
+      "text": "to",
+      "start": 11.73398,
+      "end": 11.81398
+    },
+    {
+      "text": "use",
+      "start": 11.81398,
+      "end": 11.93398
+    },
+    {
+      "text": "AI.",
+      "start": 11.93398,
+      "end": 12.29398
+    },
+    {
+      "text": "But",
+      "start": 12.53431,
+      "end": 12.61431
+    },
+    {
+      "text": "actually,",
+      "start": 12.61431,
+      "end": 12.95431
+    },
+    {
+      "text": "we",
+      "start": 13.07431,
+      "end": 13.09431
+    },
+    {
+      "text": "are",
+      "start": 13.09431,
+      "end": 13.17431
+    },
+    {
+      "text": "going",
+      "start": 13.17431,
+      "end": 13.27431
+    },
+    {
+      "text": "to",
+      "start": 13.27431,
+      "end": 13.37431
+    },
+    {
+      "text": "automate",
+      "start": 13.37431,
+      "end": 13.59431
+    },
+    {
+      "text": "everything.",
+      "start": 13.59431,
+      "end": 14.05431
+    },
+    {
+      "text": "You",
+      "start": 14.32616,
+      "end": 14.42616
+    },
+    {
+      "text": "can",
+      "start": 14.42616,
+      "end": 14.54616
+    },
+    {
+      "text": "be",
+      "start": 14.54616,
+      "end": 14.64616
+    },
+    {
+      "text": "the",
+      "start": 14.64616,
+      "end": 14.72616
+    },
+    {
+      "text": "one",
+      "start": 14.72616,
+      "end": 14.84616
+    },
+    {
+      "text": "that",
+      "start": 14.84616,
+      "end": 14.94616
+    },
+    {
+      "text": "automates",
+      "start": 14.94616,
+      "end": 15.24616
+    },
+    {
+      "text": "stuff",
+      "start": 15.24616,
+      "end": 15.40616
+    },
+    {
+      "text": "now.",
+      "start": 15.40616,
+      "end": 15.76616
+    },
+    {
+      "text": "Did",
+      "start": 15.86846,
+      "end": 15.92846
+    },
+    {
+      "text": "you",
+      "start": 15.92846,
+      "end": 16.02846
+    },
+    {
+      "text": "know",
+      "start": 16.02846,
+      "end": 16.12846
+    },
+    {
+      "text": "Claude",
+      "start": 16.12846,
+      "end": 16.34846
+    },
+    {
+      "text": "can",
+      "start": 16.34846,
+      "end": 16.50846
+    },
+    {
+      "text": "generate",
+      "start": 16.50846,
+      "end": 16.72846
+    },
+    {
+      "text": "videos?",
+      "start": 16.72846,
+      "end": 17.20846
+    },
+    {
+      "text": "By",
+      "start": 17.50055,
+      "end": 17.58055
+    },
+    {
+      "text": "the",
+      "start": 17.58055,
+      "end": 17.68055
+    },
+    {
+      "text": "way,",
+      "start": 17.68055,
+      "end": 18.08055
+    },
+    {
+      "text": "rent",
+      "start": 18.12,
+      "end": 18.24
+    },
+    {
+      "text": "is",
+      "start": 18.24,
+      "end": 18.34055
+    },
+    {
+      "text": "due.",
+      "start": 18.34055,
+      "end": 18.44055
+    }
+  ]
+}

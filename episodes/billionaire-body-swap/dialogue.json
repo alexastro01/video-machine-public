@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "revision": 2,
+  "fps": 30,
+  "voices": {
+    "narrator": {
+      "name": "ElevenLabs Amara",
+      "voiceId": "Lp5SU1ckjyd2NepgKkhH",
+      "source": "source-narrator-take-1.mp3",
+      "words": "narrator-independent.json"
+    },
+    "rich": {
+      "name": "ElevenLabs Chris",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "source": "source-rich-take-1.mp3",
+      "words": "rich-independent.json"
+    },
+    "assistant": {
+      "name": "ElevenLabs Matilda",
+      "voiceId": "XrExE9yKIg1WjnnlVkGX",
+      "source": "source-assistant-take-1.mp3",
+      "words": "assistant-independent.json"
+    },
+    "mum": {
+      "name": "ElevenLabs Jessica",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "source-mum-take-1.mp3",
+      "words": "mum-independent.json"
+    },
+    "miko": {
+      "name": "ElevenLabs Charlie",
+      "voiceId": "IKne3meq5aSn9XLyUdCD",
+      "source": "source-miko-take-1.mp3",
+      "words": "miko-independent.json"
+    }
+  },
+  "lines": [
+    {
+      "id": "swap",
+      "speaker": "narrator",
+      "text": "One handshake, and you swap bodies with a billionaire."
+    },
+    {
+      "id": "cars",
+      "speaker": "narrator",
+      "text": "His cars."
+    },
+    {
+      "id": "jet",
+      "speaker": "narrator",
+      "text": "His jet."
+    },
+    {
+      "id": "money",
+      "speaker": "narrator",
+      "text": "His money."
+    },
+    {
+      "id": "yours",
+      "speaker": "narrator",
+      "text": "All yours."
+    },
+    {
+      "id": "schedule",
+      "speaker": "assistant",
+      "text": "Fourteen meetings. No lunch break."
+    },
+    {
+      "id": "boss",
+      "speaker": "rich",
+      "text": "I'm the boss!"
+    },
+    {
+      "id": "waiting",
+      "speaker": "assistant",
+      "text": "Great. They're all waiting for you."
+    },
+    {
+      "id": "home",
+      "speaker": "narrator",
+      "text": "You sneak out and go home."
+    },
+    {
+      "id": "help",
+      "speaker": "mum",
+      "text": "Can I help you?"
+    },
+    {
+      "id": "its-me",
+      "speaker": "rich",
+      "text": "Mum, it's me."
+    },
+    {
+      "id": "inside",
+      "speaker": "mum",
+      "text": "My son's already inside."
+    },
+    {
+      "id": "hand",
+      "speaker": "rich",
+      "text": "Deal's off. Shake my hand."
+    },
+    {
+      "id": "pancakes",
+      "speaker": "miko",
+      "text": "Keep it. Your mum's making pancakes."
+    }
+  ],
+  "music": {
+    "source": "public/episodes/billionaire-body-swap/source-mosquito-clip.wav",
+    "provenance": "episodes/billionaire-body-swap/assets/mosquito-source.json",
+    "lufs": -26,
+    "normalization": "constant-gain",
+    "fadeInSeconds": 0.005,
+    "fadeSeconds": 0.005,
+    "ducking": false,
+    "placement": "whole-video"
+  }
+}

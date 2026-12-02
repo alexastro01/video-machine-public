@@ -1,0 +1,48 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 2.880000114440918,
+  "text": "That's all of it. No! Wait!",
+  "words": [
+    {
+      "word": "That's",
+      "start": 0,
+      "end": 0.6000000238418579
+    },
+    {
+      "word": "all",
+      "start": 0.6000000238418579,
+      "end": 0.8600000143051147
+    },
+    {
+      "word": "of",
+      "start": 0.8600000143051147,
+      "end": 1.0399999618530273
+    },
+    {
+      "word": "it",
+      "start": 1.0399999618530273,
+      "end": 1.4800000190734863
+    },
+    {
+      "word": "No",
+      "start": 1.899999976158142,
+      "end": 2.119999885559082
+    },
+    {
+      "word": "Wait",
+      "start": 2.259999990463257,
+      "end": 2.5999999046325684
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 3
+  },
+  "sourceFile": "public/episodes/paid-for-lying/source-pickup-take-1.mp3",
+  "sourceSha256": "6ecca8ec80320112fcb188d7d98dfb0d84ffcea89136664702cec987f7b9410d",
+  "model": "whisper-1",
+  "requestId": "req_722081a1ebf44c8dba8a22284780ccea",
+  "createdAt": "2026-11-13T11:46:10.826Z",
+  "automaticRetries": 0
+}

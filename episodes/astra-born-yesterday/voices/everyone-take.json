@@ -1,0 +1,16 @@
+{
+  "provider": "OpenAI API",
+  "endpoint": "/v1/audio/speech",
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "coral",
+  "input": "I'm not the worst. I'm just… not for everyone.",
+  "instructions": "Astra is the same young woman, relieved but embarrassed. A small smile on 'I'm not the worst.' Then the voice drops and turns aside on 'I'm just… not for everyone.' Small hesitation after just, intimate and conversational, never grand. About three seconds.",
+  "response_format": "wav",
+  "speed": 1,
+  "createdAt": "2026-11-18T15:16:20.010Z",
+  "requestId": "req_81fdc86b218041e7b09599c4e50e428b",
+  "sourceFile": "public/episodes/astra-born-yesterday/voices/everyone.wav",
+  "automaticRetries": 0,
+  "disclosure": "Narration generated with OpenAI's coral AI voice.",
+  "documentation": "https://developers.openai.com/api/docs/guides/text-to-speech"
+}

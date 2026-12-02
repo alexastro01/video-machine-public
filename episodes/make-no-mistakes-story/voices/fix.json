@@ -1,0 +1,73 @@
+{
+  "source": "public/episodes/make-no-mistakes-story/voices/fix-take1.wav",
+  "sha256": "45c6e92119d7dddbb40768821d53055bb005c5b5e89b26f8905cbd9682d147e3",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "OPEN A U ST K T FIVE LAUNCH COAST SAYSN'T IT CAN WROTE YOU TO A THINKING MODEL",
+  "words": [
+    {
+      "text": "OpenAI's",
+      "start": 2.2825,
+      "end": 2.7025
+    },
+    {
+      "text": "GPT-5",
+      "start": 2.7425,
+      "end": 3.3825
+    },
+    {
+      "text": "launch",
+      "start": 3.4425,
+      "end": 3.6625
+    },
+    {
+      "text": "post",
+      "start": 3.7225,
+      "end": 3.9425
+    },
+    {
+      "text": "says",
+      "start": 4.1025,
+      "end": 4.2825
+    },
+    {
+      "text": "that",
+      "start": 4.3425,
+      "end": 4.4425
+    },
+    {
+      "text": "can",
+      "start": 4.4625,
+      "end": 4.5625
+    },
+    {
+      "text": "route",
+      "start": 4.6625,
+      "end": 4.8425
+    },
+    {
+      "text": "you",
+      "start": 4.8825,
+      "end": 4.9625
+    },
+    {
+      "text": "to",
+      "start": 5.0225,
+      "end": 5.0825
+    },
+    {
+      "text": "a",
+      "start": 5.1625,
+      "end": 5.1825
+    },
+    {
+      "text": "thinking",
+      "start": 5.2225,
+      "end": 5.4825
+    },
+    {
+      "text": "model.",
+      "start": 5.5425,
+      "end": 5.7625
+    }
+  ]
+}

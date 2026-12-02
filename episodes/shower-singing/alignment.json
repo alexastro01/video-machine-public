@@ -1,0 +1,210 @@
+{
+  "silences": [
+    {
+      "start": 0.0978005,
+      "end": 0.176032
+    },
+    {
+      "start": 1.83898,
+      "end": 2.285147
+    },
+    {
+      "start": 2.554875,
+      "end": 3.016054
+    },
+    {
+      "start": 3.607664,
+      "end": 4.027166
+    },
+    {
+      "start": 5.580476,
+      "end": 6.245193
+    },
+    {
+      "start": 7.115714,
+      "end": 7.304195
+    },
+    {
+      "start": 8.416712,
+      "end": 8.489161
+    },
+    {
+      "start": 8.973537,
+      "end": 9.072086
+    },
+    {
+      "start": 9.390703,
+      "end": 9.475238
+    },
+    {
+      "start": 9.659161,
+      "end": 10.15517
+    },
+    {
+      "start": 11.427891,
+      "end": 11.50644
+    },
+    {
+      "start": 11.541882,
+      "end": 11.655714
+    },
+    {
+      "start": 12.348821,
+      "end": 12.43737
+    },
+    {
+      "start": 14.074966,
+      "end": 14.626848
+    },
+    {
+      "start": 17.193265,
+      "end": 17.522449
+    },
+    {
+      "start": 17.580748,
+      "end": 17.707732
+    },
+    {
+      "start": 18.188844,
+      "end": 18.272086
+    },
+    {
+      "start": 18.866463,
+      "end": 18.941882
+    },
+    {
+      "start": 19.900499,
+      "end": 19.988163
+    },
+    {
+      "start": 20.113923,
+      "end": 20.428707
+    },
+    {
+      "start": 22.167868,
+      "end": 22.237324
+    },
+    {
+      "start": 22.568571,
+      "end": 22.650544
+    },
+    {
+      "start": 22.872812,
+      "end": 22.952086
+    },
+    {
+      "start": 22.960998,
+      "end": 23.401156
+    },
+    {
+      "start": 24.187098,
+      "end": 24.418526
+    },
+    {
+      "start": 25.081837,
+      "end": 25.562494
+    },
+    {
+      "start": 25.724762,
+      "end": 25.851429
+    },
+    {
+      "start": 27.710091,
+      "end": 27.92
+    }
+  ],
+  "boundaries": [
+    {
+      "start": 1.83898,
+      "end": 2.285147
+    },
+    {
+      "start": 3.607664,
+      "end": 4.027166
+    },
+    {
+      "start": 5.580476,
+      "end": 6.245193
+    },
+    {
+      "start": 9.659161,
+      "end": 10.15517
+    },
+    {
+      "start": 14.074966,
+      "end": 14.626848
+    },
+    {
+      "start": 17.193265,
+      "end": 17.522449
+    },
+    {
+      "start": 20.113923,
+      "end": 20.428707
+    },
+    {
+      "start": 22.960998,
+      "end": 23.401156
+    },
+    {
+      "start": 25.081837,
+      "end": 25.562494
+    }
+  ],
+  "adjustments": [
+    {
+      "text": "Oh",
+      "asrStart": 2.359999895095825,
+      "alignedStart": 2.285147,
+      "basis": "measured recorded pause"
+    },
+    {
+      "text": "It's",
+      "asrStart": 4,
+      "alignedStart": 4.027166,
+      "basis": "measured recorded pause"
+    },
+    {
+      "text": "In",
+      "asrStart": 6.380000114440918,
+      "alignedStart": 6.245193,
+      "basis": "measured recorded pause"
+    },
+    {
+      "text": "The",
+      "asrStart": 10.15999984741211,
+      "alignedStart": 10.15517,
+      "basis": "measured recorded pause"
+    },
+    {
+      "text": "That",
+      "asrStart": 14.34000015258789,
+      "alignedStart": 14.626848,
+      "basis": "measured recorded pause"
+    },
+    {
+      "text": "Now",
+      "asrStart": 17.719999313354492,
+      "alignedStart": 17.522449,
+      "basis": "measured recorded pause"
+    },
+    {
+      "text": "They",
+      "asrStart": 20.31999969482422,
+      "alignedStart": 20.428707,
+      "basis": "measured recorded pause"
+    },
+    {
+      "text": "Same",
+      "asrStart": 23.520000457763672,
+      "alignedStart": 23.401156,
+      "basis": "measured recorded pause"
+    },
+    {
+      "text": "My",
+      "asrStart": 25.440000534057617,
+      "alignedStart": 25.562494,
+      "basis": "measured recorded pause"
+    }
+  ]
+}

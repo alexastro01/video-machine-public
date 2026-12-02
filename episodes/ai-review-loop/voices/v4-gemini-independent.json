@@ -1,0 +1,48 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 3.0399999618530273,
+  "text": "Too simple. This needs a factory.",
+  "words": [
+    {
+      "word": "Too",
+      "start": 0,
+      "end": 0.4399999976158142
+    },
+    {
+      "word": "simple",
+      "start": 0.4399999976158142,
+      "end": 0.9399999976158142
+    },
+    {
+      "word": "This",
+      "start": 1.1799999475479126,
+      "end": 1.7200000286102295
+    },
+    {
+      "word": "needs",
+      "start": 1.7200000286102295,
+      "end": 1.9600000381469727
+    },
+    {
+      "word": "a",
+      "start": 1.9600000381469727,
+      "end": 2.240000009536743
+    },
+    {
+      "word": "factory",
+      "start": 2.240000009536743,
+      "end": 2.6600000858306885
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 4
+  },
+  "sourceFile": "public/episodes/ai-review-loop/source-v4-gemini-take-1.mp3",
+  "sourceSha256": "2e1b4e603757ba419b4102a2eb152e68eaf55d324c559d100f1d8913ab625468",
+  "model": "whisper-1",
+  "requestId": "req_ad51bbd966614ee9ad44e37c423c1e38",
+  "createdAt": "2026-11-17T19:19:52.077Z",
+  "automaticRetries": 0
+}

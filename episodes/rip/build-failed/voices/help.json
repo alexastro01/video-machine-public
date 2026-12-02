@@ -1,0 +1,33 @@
+{
+  "source": "public/episodes/rip/build-failed/voices/help.wav",
+  "sha256": "cac736006be9d2bb6044048be107b99f5413dbd37e5977be5ed468afa6b90d90",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "I SAID IT COULD HELP",
+  "words": [
+    {
+      "text": "I",
+      "start": 1.5225,
+      "end": 1.5425
+    },
+    {
+      "text": "said",
+      "start": 1.6025,
+      "end": 1.7425
+    },
+    {
+      "text": "it",
+      "start": 2.0025,
+      "end": 2.0425
+    },
+    {
+      "text": "could",
+      "start": 2.1825,
+      "end": 2.4625
+    },
+    {
+      "text": "help!",
+      "start": 2.6025,
+      "end": 2.8225
+    }
+  ]
+}

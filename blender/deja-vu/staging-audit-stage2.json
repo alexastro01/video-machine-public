@@ -1,0 +1,179 @@
+{
+  "resolution": [
+    1080,
+    1920
+  ],
+  "samples": 8,
+  "frames": 360,
+  "cafeObjects": 137,
+  "ghostLayout": 62,
+  "ghostDetail": 15,
+  "layoutSlots": [
+    "window",
+    "door",
+    "counter/dresser",
+    "table/dining table",
+    "table/armchair",
+    "pendants/fringe shades",
+    "plant/clock",
+    "shelf/picture frames"
+  ],
+  "contact": "Opaque soles anchored per frame; common pixel scale per cast member; upright yaw-only planes.",
+  "shots": [
+    {
+      "frame": 0,
+      "time": 0.0,
+      "shot": "freeze",
+      "camera": [
+        -0.35,
+        -4.55,
+        1.55
+      ],
+      "target": [
+        -0.7,
+        0.4,
+        1.15
+      ],
+      "lens": 38,
+      "actors": {
+        "miko-freeze": 0
+      }
+    },
+    {
+      "frame": 90,
+      "time": 3.0,
+      "shot": "reveal",
+      "camera": [
+        -0.05,
+        -5.2,
+        1.6
+      ],
+      "target": [
+        -0.1,
+        0.5,
+        1.12
+      ],
+      "lens": 33,
+      "actors": {
+        "miko-freeze": 11
+      }
+    },
+    {
+      "frame": 118,
+      "time": 3.933,
+      "shot": "really",
+      "camera": [
+        -0.72,
+        -3.35,
+        1.5
+      ],
+      "target": [
+        -0.8,
+        -0.8,
+        1.28
+      ],
+      "lens": 38,
+      "actors": {
+        "miko-really": 2
+      }
+    },
+    {
+      "frame": 134,
+      "time": 4.467,
+      "shot": "no",
+      "camera": [
+        0.62,
+        -3.35,
+        1.62
+      ],
+      "target": [
+        0.55,
+        -0.62,
+        1.4
+      ],
+      "lens": 38,
+      "actors": {
+        "witch-tease": 7,
+        "miko-really": 7
+      }
+    },
+    {
+      "frame": 150,
+      "time": 5.0,
+      "shot": "layout",
+      "camera": [
+        0.1,
+        -5.4,
+        2.5
+      ],
+      "target": [
+        0.0,
+        0.8,
+        1.05
+      ],
+      "lens": 25,
+      "actors": {
+        "miko-really": 9,
+        "witch-cast": 0
+      }
+    },
+    {
+      "frame": 204,
+      "time": 6.8,
+      "shot": "equation",
+      "camera": [
+        -2.6,
+        -5.0,
+        1.35
+      ],
+      "target": [
+        0.6,
+        1.6,
+        1.25
+      ],
+      "lens": 27,
+      "actors": {
+        "miko-freeze": 6,
+        "witch-cast": 9
+      }
+    },
+    {
+      "frame": 295,
+      "time": 9.833,
+      "shot": "walkin",
+      "camera": [
+        1.6,
+        -4.7,
+        1.6
+      ],
+      "target": [
+        -2.4,
+        0.1,
+        1.1
+      ],
+      "lens": 30,
+      "actors": {
+        "miko-walk": 3
+      }
+    },
+    {
+      "frame": 359,
+      "time": 11.967,
+      "shot": "walkin",
+      "camera": [
+        1.6,
+        -4.7,
+        1.6
+      ],
+      "target": [
+        -0.9010541647701411,
+        -0.2997188893946291,
+        1.1499648611743285
+      ],
+      "lens": 30,
+      "actors": {
+        "miko-walk": 0
+      }
+    }
+  ]
+}

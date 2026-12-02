@@ -1,0 +1,58 @@
+[
+  {
+    "id": "eye",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/eye.svg",
+    "file": "public/episodes/profile-checks/icons/eye.svg",
+    "license": "public/episodes/profile-checks/icons/LICENSE-Lucide.txt",
+    "sha256": "5bf90197dd7629cad64a2e48d1186a71559deb6121207d10e3dc5b19ebaffdcf"
+  },
+  {
+    "id": "bell",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/bell.svg",
+    "file": "public/episodes/profile-checks/icons/bell.svg",
+    "license": "public/episodes/profile-checks/icons/LICENSE-Lucide.txt",
+    "sha256": "394889e9631fe3a9a63be9a479a95b451b708e432d895978d21d9130b5ee5dbe"
+  },
+  {
+    "id": "x",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/x.svg",
+    "file": "public/episodes/profile-checks/icons/x.svg",
+    "license": "public/episodes/profile-checks/icons/LICENSE-Lucide.txt",
+    "sha256": "4a9cdab38fbb96162e7dace28e33f4ca0e49d8963a6162abc3d4691b7d675117"
+  },
+  {
+    "id": "delete",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/delete.svg",
+    "file": "public/episodes/profile-checks/icons/delete.svg",
+    "license": "public/episodes/profile-checks/icons/LICENSE-Lucide.txt",
+    "sha256": "a83d9f3d624827c94d41dceff4df530728e502989fceb415d72203bf934aa0df"
+  },
+  {
+    "id": "plane",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/plane.svg",
+    "file": "public/episodes/profile-checks/icons/plane.svg",
+    "license": "public/episodes/profile-checks/icons/LICENSE-Lucide.txt",
+    "sha256": "4c775a62a524be78fe20aed8544933d4bd3802c5eca17cd6923509f87671d6d6"
+  },
+  {
+    "id": "image",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/image.svg",
+    "file": "public/episodes/profile-checks/icons/image.svg",
+    "license": "public/episodes/profile-checks/icons/LICENSE-Lucide.txt",
+    "sha256": "619c9db58c879dce6250376ba67d9c9102ca6dbb3b1efb9294c9f180e22273a5"
+  },
+  {
+    "id": "heart",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/heart.svg",
+    "file": "public/episodes/profile-checks/icons/heart.svg",
+    "license": "public/episodes/profile-checks/icons/LICENSE-Lucide.txt",
+    "sha256": "70af5f30be9fcb500b852556b38dcdf8c04a4ba81fd262534fb0336bd39b3b52"
+  },
+  {
+    "id": "arrow-up-right",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/arrow-up-right.svg",
+    "file": "public/episodes/profile-checks/icons/arrow-up-right.svg",
+    "license": "public/episodes/profile-checks/icons/LICENSE-Lucide.txt",
+    "sha256": "50b2503b9d11881142255466b7e3461d022b919735841c321d72003ac9959fe1"
+  }
+]

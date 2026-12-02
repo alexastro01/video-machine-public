@@ -1,0 +1,70 @@
+{
+  "text": " I'm a senior developer. This is my whole job. Approve. Approve. Approve. Approve.",
+  "words": [
+    {
+      "word": " I'm",
+      "start": 0.14,
+      "end": 0.28
+    },
+    {
+      "word": " a",
+      "start": 0.28,
+      "end": 0.42
+    },
+    {
+      "word": " senior",
+      "start": 0.42,
+      "end": 0.62
+    },
+    {
+      "word": " developer.",
+      "start": 0.62,
+      "end": 1.1
+    },
+    {
+      "word": " This",
+      "start": 1.92,
+      "end": 2.04
+    },
+    {
+      "word": " is",
+      "start": 2.08,
+      "end": 2.18
+    },
+    {
+      "word": " my",
+      "start": 2.18,
+      "end": 2.36
+    },
+    {
+      "word": " whole",
+      "start": 2.36,
+      "end": 2.68
+    },
+    {
+      "word": " job.",
+      "start": 2.68,
+      "end": 3.02
+    },
+    {
+      "word": " Approve.",
+      "start": 4.02,
+      "end": 4.26
+    },
+    {
+      "word": " Approve.",
+      "start": 5.16,
+      "end": 5.28
+    },
+    {
+      "word": " Approve.",
+      "start": 6.02,
+      "end": 6.38
+    },
+    {
+      "word": " Approve.",
+      "start": 7.04,
+      "end": 7.38
+    }
+  ]
+}

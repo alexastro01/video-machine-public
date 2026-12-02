@@ -1,0 +1,243 @@
+{
+  "model": "eleven_scribe_v1",
+  "sourceGeneration": "DAii1uVPVr3F8NLWx40D",
+  "generationId": "tv2WO22rHVt0B4HASEkc",
+  "text": "[matter-of-fact] One bug left. [curious] Oh, a new model dropped.\n\n[dry] Number one on a benchmark I've never heard of. One quick test.\n\n[casual] Make a cube do a backflip.\n\n[impressed] This changes everything.\n\n[matter-of-fact] Okay, now fix the Pay button.\n\n[skeptical] Can it take a payment?",
+  "words": [
+    {
+      "text": "[matter-of-fact]",
+      "start": 0,
+      "end": 0.194
+    },
+    {
+      "text": "One",
+      "start": 0.217,
+      "end": 0.24
+    },
+    {
+      "text": "bug",
+      "start": 0.32,
+      "end": 0.48
+    },
+    {
+      "text": "left.",
+      "start": 0.56,
+      "end": 1.12
+    },
+    {
+      "text": "[curious]",
+      "start": 1.28,
+      "end": 1.413
+    },
+    {
+      "text": "Oh,",
+      "start": 1.44,
+      "end": 1.84
+    },
+    {
+      "text": "a",
+      "start": 2,
+      "end": 2.04
+    },
+    {
+      "text": "new",
+      "start": 2.08,
+      "end": 2.24
+    },
+    {
+      "text": "model",
+      "start": 2.32,
+      "end": 2.56
+    },
+    {
+      "text": "dropped.",
+      "start": 2.64,
+      "end": 3.16
+    },
+    {
+      "text": "[dry]",
+      "start": 3.36,
+      "end": 3.42
+    },
+    {
+      "text": "Number",
+      "start": 3.44,
+      "end": 3.68
+    },
+    {
+      "text": "one",
+      "start": 3.84,
+      "end": 3.92
+    },
+    {
+      "text": "on",
+      "start": 4,
+      "end": 4.08
+    },
+    {
+      "text": "a",
+      "start": 4.16,
+      "end": 4.24
+    },
+    {
+      "text": "benchmark",
+      "start": 4.48,
+      "end": 4.72
+    },
+    {
+      "text": "I've",
+      "start": 4.8,
+      "end": 5.04
+    },
+    {
+      "text": "never",
+      "start": 5.12,
+      "end": 5.36
+    },
+    {
+      "text": "heard",
+      "start": 5.44,
+      "end": 5.52
+    },
+    {
+      "text": "of.",
+      "start": 5.6,
+      "end": 6.24
+    },
+    {
+      "text": "One",
+      "start": 6.32,
+      "end": 6.4
+    },
+    {
+      "text": "quick",
+      "start": 6.48,
+      "end": 6.64
+    },
+    {
+      "text": "test.",
+      "start": 6.72,
+      "end": 7.36
+    },
+    {
+      "text": "[casual]",
+      "start": 7.373,
+      "end": 7.427
+    },
+    {
+      "text": "Make",
+      "start": 7.44,
+      "end": 7.52
+    },
+    {
+      "text": "a",
+      "start": 7.6,
+      "end": 7.68
+    },
+    {
+      "text": "cube",
+      "start": 7.76,
+      "end": 8
+    },
+    {
+      "text": "do",
+      "start": 8.04,
+      "end": 8.08
+    },
+    {
+      "text": "a",
+      "start": 8.16,
+      "end": 8.24
+    },
+    {
+      "text": "backflip.",
+      "start": 8.36,
+      "end": 9.12
+    },
+    {
+      "text": "[impressed]",
+      "start": 9.133,
+      "end": 9.187
+    },
+    {
+      "text": "This",
+      "start": 9.2,
+      "end": 9.44
+    },
+    {
+      "text": "changes",
+      "start": 9.52,
+      "end": 10
+    },
+    {
+      "text": "everything.",
+      "start": 10.16,
+      "end": 11.209
+    },
+    {
+      "text": "[matter-of-fact]",
+      "start": 11.218,
+      "end": 11.271
+    },
+    {
+      "text": "Okay,",
+      "start": 11.28,
+      "end": 11.72
+    },
+    {
+      "text": "now",
+      "start": 11.76,
+      "end": 12
+    },
+    {
+      "text": "fix",
+      "start": 12.08,
+      "end": 12.16
+    },
+    {
+      "text": "the",
+      "start": 12.24,
+      "end": 12.32
+    },
+    {
+      "text": "Pay",
+      "start": 12.4,
+      "end": 12.56
+    },
+    {
+      "text": "button.",
+      "start": 12.64,
+      "end": 13.32
+    },
+    {
+      "text": "[skeptical]",
+      "start": 13.36,
+      "end": 13.413
+    },
+    {
+      "text": "Can",
+      "start": 13.427,
+      "end": 13.44
+    },
+    {
+      "text": "it",
+      "start": 13.52,
+      "end": 13.6
+    },
+    {
+      "text": "take",
+      "start": 13.68,
+      "end": 13.76
+    },
+    {
+      "text": "a",
+      "start": 13.92,
+      "end": 14.053
+    },
+    {
+      "text": "payment?",
+      "start": 14.187,
+      "end": 14.64
+    }
+  ]
+}

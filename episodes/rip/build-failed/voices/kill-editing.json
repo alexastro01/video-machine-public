@@ -1,0 +1,28 @@
+{
+  "source": "public/episodes/rip/build-failed/voices/kill-editing.wav",
+  "sha256": "38d065c0d319dc81e2ccc30d2e8dba74eb27ade8fed702374fd6ae172ee11877",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "CLAD KILLED VIDIO EDDING",
+  "words": [
+    {
+      "text": "Claude",
+      "start": 1.5225,
+      "end": 1.7825
+    },
+    {
+      "text": "killed",
+      "start": 1.9025,
+      "end": 2.2025
+    },
+    {
+      "text": "video",
+      "start": 2.5425,
+      "end": 2.8625
+    },
+    {
+      "text": "editing.",
+      "start": 3.0025,
+      "end": 3.2225
+    }
+  ]
+}

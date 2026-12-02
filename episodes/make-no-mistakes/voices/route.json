@@ -1,0 +1,73 @@
+{
+  "source": "public/episodes/make-no-mistakes/voices/route-take3.wav",
+  "sha256": "9484d8a451ef6f2ee9fc0ff3a04ae54059d9ef0c86d6f0c7554baea4f8909778",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "LUT FOLLOW ONE POMPT AND SEE HOW ITS CHECKED RED ANSWERED AND SAVED",
+  "words": [
+    {
+      "text": "Let's",
+      "start": 1.5825,
+      "end": 1.7425
+    },
+    {
+      "text": "follow",
+      "start": 1.7825,
+      "end": 2.0625
+    },
+    {
+      "text": "one",
+      "start": 2.2625,
+      "end": 2.3625
+    },
+    {
+      "text": "prompt",
+      "start": 2.4825,
+      "end": 2.8025
+    },
+    {
+      "text": "and",
+      "start": 2.8825,
+      "end": 2.9625
+    },
+    {
+      "text": "see",
+      "start": 3.0825,
+      "end": 3.2425
+    },
+    {
+      "text": "how",
+      "start": 3.3225,
+      "end": 3.4225
+    },
+    {
+      "text": "it's",
+      "start": 3.5225,
+      "end": 3.6425
+    },
+    {
+      "text": "checked,",
+      "start": 3.7425,
+      "end": 4.0425
+    },
+    {
+      "text": "read,",
+      "start": 4.2825,
+      "end": 4.4825
+    },
+    {
+      "text": "answered",
+      "start": 4.7825,
+      "end": 5.0825
+    },
+    {
+      "text": "and",
+      "start": 5.2025,
+      "end": 5.2625
+    },
+    {
+      "text": "saved.",
+      "start": 5.3425,
+      "end": 5.6825
+    }
+  ]
+}

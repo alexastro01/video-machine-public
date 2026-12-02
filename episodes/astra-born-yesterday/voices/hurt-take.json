@@ -1,0 +1,16 @@
+{
+  "provider": "OpenAI API",
+  "endpoint": "/v1/audio/speech",
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "coral",
+  "input": "So I really am the worst.",
+  "instructions": "Still the same voice. The previous joke dies in her throat. She quietly admits this to herself, one soft uninterrupted thought. Stress 'really' gently. A faint unsteadiness, no sobbing, no added sounds or words. About two seconds.",
+  "response_format": "wav",
+  "speed": 1,
+  "createdAt": "2026-11-18T15:16:19.968Z",
+  "requestId": "req_5a60e41f9c214ac985cff3ba034ed134",
+  "sourceFile": "public/episodes/astra-born-yesterday/voices/hurt.wav",
+  "automaticRetries": 0,
+  "disclosure": "Narration generated with OpenAI's coral AI voice.",
+  "documentation": "https://developers.openai.com/api/docs/guides/text-to-speech"
+}

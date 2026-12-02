@@ -1,0 +1,16 @@
+{
+  "teacher-phone": {
+    "source": "output/imagegen/billionaire-swap-3/teacher-phone/teacher-phone.gif",
+    "selected": false,
+    "reason": "Unwanted shape under the hip hand; do not use this native take."
+  },
+  "teacher-phone-v2": {
+    "source": "output/imagegen/billionaire-swap-3/teacher-phone-v2/teacher-phone-v2.gif",
+    "selected": false,
+    "reason": "Added a conspicuous pink object beside the hip hand."
+  },
+  "replacement": {
+    "asset": "public/episodes/billionaire-body-swap-3/art/teacher-phone.png",
+    "reason": "Clean two-hand pose from the four-pose reference sheet. Camera and physical phone handoff carry the action."
+  }
+}

@@ -1,0 +1,457 @@
+[
+  {
+    "text": "Unplug",
+    "startMs": 0,
+    "endMs": 467,
+    "timestampMs": 0,
+    "confidence": null
+  },
+  {
+    "text": " an",
+    "startMs": 467,
+    "endMs": 750,
+    "timestampMs": 467,
+    "confidence": null
+  },
+  {
+    "text": " electric",
+    "startMs": 750,
+    "endMs": 1117,
+    "timestampMs": 750,
+    "confidence": null
+  },
+  {
+    "text": " guitar.",
+    "startMs": 1117,
+    "endMs": 2283,
+    "timestampMs": 1117,
+    "confidence": null
+  },
+  {
+    "text": " Barely",
+    "startMs": 2283,
+    "endMs": 2517,
+    "timestampMs": 2283,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 2517,
+    "endMs": 2633,
+    "timestampMs": 2517,
+    "confidence": null
+  },
+  {
+    "text": " plink.",
+    "startMs": 2633,
+    "endMs": 3467,
+    "timestampMs": 2633,
+    "confidence": null
+  },
+  {
+    "text": " Where's",
+    "startMs": 3467,
+    "endMs": 3667,
+    "timestampMs": 3467,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 3683,
+    "endMs": 3800,
+    "timestampMs": 3683,
+    "confidence": null
+  },
+  {
+    "text": " roar?",
+    "startMs": 3800,
+    "endMs": 4117,
+    "timestampMs": 3800,
+    "confidence": null
+  },
+  {
+    "text": " This",
+    "startMs": 4767,
+    "endMs": 4833,
+    "timestampMs": 4767,
+    "confidence": null
+  },
+  {
+    "text": " steel",
+    "startMs": 4833,
+    "endMs": 5133,
+    "timestampMs": 4833,
+    "confidence": null
+  },
+  {
+    "text": " string",
+    "startMs": 5133,
+    "endMs": 5450,
+    "timestampMs": 5133,
+    "confidence": null
+  },
+  {
+    "text": " vibrates",
+    "startMs": 5450,
+    "endMs": 5983,
+    "timestampMs": 5450,
+    "confidence": null
+  },
+  {
+    "text": " 82",
+    "startMs": 6317,
+    "endMs": 6400,
+    "timestampMs": 6317,
+    "confidence": null
+  },
+  {
+    "text": " times",
+    "startMs": 6400,
+    "endMs": 6750,
+    "timestampMs": 6400,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 6750,
+    "endMs": 6933,
+    "timestampMs": 6750,
+    "confidence": null
+  },
+  {
+    "text": " second.",
+    "startMs": 6933,
+    "endMs": 7067,
+    "timestampMs": 6933,
+    "confidence": null
+  },
+  {
+    "text": " Below:",
+    "startMs": 7850,
+    "endMs": 8617,
+    "timestampMs": 7850,
+    "confidence": null
+  },
+  {
+    "text": " magnets",
+    "startMs": 8617,
+    "endMs": 8833,
+    "timestampMs": 8617,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 8833,
+    "endMs": 9183,
+    "timestampMs": 8833,
+    "confidence": null
+  },
+  {
+    "text": " thousands",
+    "startMs": 9333,
+    "endMs": 9500,
+    "timestampMs": 9333,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 9500,
+    "endMs": 9800,
+    "timestampMs": 9500,
+    "confidence": null
+  },
+  {
+    "text": " copper",
+    "startMs": 9867,
+    "endMs": 10067,
+    "timestampMs": 9867,
+    "confidence": null
+  },
+  {
+    "text": " loops.",
+    "startMs": 10067,
+    "endMs": 10250,
+    "timestampMs": 10067,
+    "confidence": null
+  },
+  {
+    "text": " The",
+    "startMs": 11067,
+    "endMs": 11167,
+    "timestampMs": 11067,
+    "confidence": null
+  },
+  {
+    "text": " magnets",
+    "startMs": 11167,
+    "endMs": 11550,
+    "timestampMs": 11167,
+    "confidence": null
+  },
+  {
+    "text": " magnetise",
+    "startMs": 11900,
+    "endMs": 12450,
+    "timestampMs": 11900,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 12450,
+    "endMs": 12617,
+    "timestampMs": 12450,
+    "confidence": null
+  },
+  {
+    "text": " string.",
+    "startMs": 12617,
+    "endMs": 12950,
+    "timestampMs": 12617,
+    "confidence": null
+  },
+  {
+    "text": " Its",
+    "startMs": 13500,
+    "endMs": 13583,
+    "timestampMs": 13500,
+    "confidence": null
+  },
+  {
+    "text": " movement",
+    "startMs": 13583,
+    "endMs": 13867,
+    "timestampMs": 13583,
+    "confidence": null
+  },
+  {
+    "text": " changes",
+    "startMs": 13867,
+    "endMs": 14317,
+    "timestampMs": 13867,
+    "confidence": null
+  },
+  {
+    "text": " magnetic",
+    "startMs": 14317,
+    "endMs": 14700,
+    "timestampMs": 14317,
+    "confidence": null
+  },
+  {
+    "text": " flux",
+    "startMs": 14700,
+    "endMs": 15017,
+    "timestampMs": 14700,
+    "confidence": null
+  },
+  {
+    "text": " through",
+    "startMs": 15200,
+    "endMs": 15283,
+    "timestampMs": 15200,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 15283,
+    "endMs": 15417,
+    "timestampMs": 15283,
+    "confidence": null
+  },
+  {
+    "text": " coil,",
+    "startMs": 15417,
+    "endMs": 16200,
+    "timestampMs": 15417,
+    "confidence": null
+  },
+  {
+    "text": " generating",
+    "startMs": 16200,
+    "endMs": 16517,
+    "timestampMs": 16200,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 16517,
+    "endMs": 16817,
+    "timestampMs": 16517,
+    "confidence": null
+  },
+  {
+    "text": " tiny",
+    "startMs": 16817,
+    "endMs": 17050,
+    "timestampMs": 16817,
+    "confidence": null
+  },
+  {
+    "text": " voltage.",
+    "startMs": 17050,
+    "endMs": 17283,
+    "timestampMs": 17050,
+    "confidence": null
+  },
+  {
+    "text": " Nylon?",
+    "startMs": 18150,
+    "endMs": 18650,
+    "timestampMs": 18150,
+    "confidence": null
+  },
+  {
+    "text": " No",
+    "startMs": 18983,
+    "endMs": 19183,
+    "timestampMs": 18983,
+    "confidence": null
+  },
+  {
+    "text": " magnetic",
+    "startMs": 19183,
+    "endMs": 19533,
+    "timestampMs": 19183,
+    "confidence": null
+  },
+  {
+    "text": " response.",
+    "startMs": 19533,
+    "endMs": 19917,
+    "timestampMs": 19533,
+    "confidence": null
+  },
+  {
+    "text": " No",
+    "startMs": 20450,
+    "endMs": 20650,
+    "timestampMs": 20450,
+    "confidence": null
+  },
+  {
+    "text": " signal.",
+    "startMs": 20650,
+    "endMs": 21000,
+    "timestampMs": 20650,
+    "confidence": null
+  },
+  {
+    "text": " The",
+    "startMs": 21500,
+    "endMs": 21700,
+    "timestampMs": 21500,
+    "confidence": null
+  },
+  {
+    "text": " cable",
+    "startMs": 21750,
+    "endMs": 21950,
+    "timestampMs": 21750,
+    "confidence": null
+  },
+  {
+    "text": " carries",
+    "startMs": 21950,
+    "endMs": 22250,
+    "timestampMs": 21950,
+    "confidence": null
+  },
+  {
+    "text": " it.",
+    "startMs": 22250,
+    "endMs": 22467,
+    "timestampMs": 22250,
+    "confidence": null
+  },
+  {
+    "text": " The",
+    "startMs": 22800,
+    "endMs": 22883,
+    "timestampMs": 22800,
+    "confidence": null
+  },
+  {
+    "text": " amp",
+    "startMs": 22883,
+    "endMs": 23117,
+    "timestampMs": 22883,
+    "confidence": null
+  },
+  {
+    "text": " boosts",
+    "startMs": 23117,
+    "endMs": 23367,
+    "timestampMs": 23117,
+    "confidence": null
+  },
+  {
+    "text": " it.",
+    "startMs": 23367,
+    "endMs": 23650,
+    "timestampMs": 23367,
+    "confidence": null
+  },
+  {
+    "text": " The",
+    "startMs": 24117,
+    "endMs": 24200,
+    "timestampMs": 24117,
+    "confidence": null
+  },
+  {
+    "text": " speaker",
+    "startMs": 24200,
+    "endMs": 24533,
+    "timestampMs": 24200,
+    "confidence": null
+  },
+  {
+    "text": " pushes",
+    "startMs": 24533,
+    "endMs": 24900,
+    "timestampMs": 24533,
+    "confidence": null
+  },
+  {
+    "text": " air.",
+    "startMs": 24983,
+    "endMs": 25750,
+    "timestampMs": 24983,
+    "confidence": null
+  },
+  {
+    "text": " Plug",
+    "startMs": 25750,
+    "endMs": 25850,
+    "timestampMs": 25750,
+    "confidence": null
+  },
+  {
+    "text": " in…",
+    "startMs": 26550,
+    "endMs": 26633,
+    "timestampMs": 26550,
+    "confidence": null
+  },
+  {
+    "text": " hear",
+    "startMs": 26633,
+    "endMs": 26717,
+    "timestampMs": 26633,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 26717,
+    "endMs": 26883,
+    "timestampMs": 26717,
+    "confidence": null
+  },
+  {
+    "text": " difference.",
+    "startMs": 26883,
+    "endMs": 27283,
+    "timestampMs": 26883,
+    "confidence": null
+  }
+]

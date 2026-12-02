@@ -1,0 +1,27 @@
+{
+  "provider": "OpenAI",
+  "model": "gpt-live-1",
+  "voiceId": "voice_6afdd1643fa881918f7de7ec65518be3",
+  "voice": "Astra Spark",
+  "sessionId": "live_u2_ElscPp3oN8sg0rVJ61kXTl8VmXn3jekU",
+  "modelReturned": "gpt-live-1",
+  "returnedVoice": {
+    "id": "voice_6afdd1643fa881918f7de7ec65518be3"
+  },
+  "input": "Nearly 50 read copies around the world handle the reading, and a pooler called PgBouncer cut connection time from 50 milliseconds to 5.",
+  "direction": "Say read as reed and PgBouncer as pee gee bouncer. State the two times crisply.",
+  "instructions": "Perform a line for a friendly vertical tech explainer. You are Astra Spark, the same young adult American anime narrator throughout this short. Her clear, light, warm bell-like soprano stays conversational, composed and close. Speak in flowing phrases at a brisk documentary pace, around 215 to 225 words per minute. Technical explanations are calm and precise. Dry asides are sotto voce. Keep pauses short, articulate whole words. Speak only the supplied line, word for word, once. Say read as reed and PgBouncer as pee gee bouncer. State the two times crisply.",
+  "transcript": "Nearly 50 reed copies around the world handle the reading, and a pooler called pee gee bouncer cut connection time from 50 milliseconds to 5.",
+  "createdAt": "2026-11-19T09:21:35.696Z",
+  "secondsCaptured": 14.72,
+  "usage": {
+    "seconds": 14
+  },
+  "events": {
+    "session.started": 1,
+    "session.output_audio.delta": 148,
+    "session.instructions.appended": 1,
+    "session.output_transcript.delta": 26,
+    "session.closed": 1
+  }
+}

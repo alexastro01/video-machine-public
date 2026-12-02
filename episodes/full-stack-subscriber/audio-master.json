@@ -1,0 +1,22 @@
+{
+  "premixMeasurement": {
+    "input_i": "-17.10",
+    "input_tp": "-3.99",
+    "input_lra": "3.90",
+    "input_thresh": "-28.28",
+    "output_i": "-16.99",
+    "output_tp": "-3.77",
+    "output_lra": "2.30",
+    "output_thresh": "-27.89",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.01"
+  },
+  "mixGainDb": 0.10000000000000142,
+  "rawNarrationHeadroomGain": 0.73220406999943,
+  "maximumLinearWaveformError": 3.0517453961986796e-05,
+  "quantizationTolerance": 3.0617578125e-05,
+  "master": "public/episodes/full-stack-subscriber/mix.wav",
+  "constantMusicGain": true,
+  "speechSpeed": 1,
+  "sha256": "7fc21a3016bf1e0a4189407bcf9666d09b83009209101fce69c045e9f2b857a0"
+}

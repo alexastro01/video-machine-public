@@ -1,0 +1,203 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 16.239999771118164,
+  "text": "Ask my assistant, she remembers everything. Titan, it was definitely Titan. Did you try all capitals? He had an office, a shoebox, a wheel. More exercise than my board. Oh, Mr Nibbles! He was head of security.",
+  "words": [
+    {
+      "word": "Ask",
+      "start": 0,
+      "end": 0.30000001192092896
+    },
+    {
+      "word": "my",
+      "start": 0.30000001192092896,
+      "end": 0.6000000238418579
+    },
+    {
+      "word": "assistant",
+      "start": 0.6000000238418579,
+      "end": 0.8999999761581421
+    },
+    {
+      "word": "she",
+      "start": 1.2200000286102295,
+      "end": 1.5199999809265137
+    },
+    {
+      "word": "remembers",
+      "start": 1.5199999809265137,
+      "end": 1.8600000143051147
+    },
+    {
+      "word": "everything",
+      "start": 1.8600000143051147,
+      "end": 2.700000047683716
+    },
+    {
+      "word": "Titan",
+      "start": 3.4800000190734863,
+      "end": 3.5199999809265137
+    },
+    {
+      "word": "it",
+      "start": 4,
+      "end": 4.119999885559082
+    },
+    {
+      "word": "was",
+      "start": 4.119999885559082,
+      "end": 4.460000038146973
+    },
+    {
+      "word": "definitely",
+      "start": 4.460000038146973,
+      "end": 5.139999866485596
+    },
+    {
+      "word": "Titan",
+      "start": 5.139999866485596,
+      "end": 5.519999980926514
+    },
+    {
+      "word": "Did",
+      "start": 6.239999771118164,
+      "end": 6.28000020980835
+    },
+    {
+      "word": "you",
+      "start": 6.28000020980835,
+      "end": 6.420000076293945
+    },
+    {
+      "word": "try",
+      "start": 6.420000076293945,
+      "end": 6.679999828338623
+    },
+    {
+      "word": "all",
+      "start": 6.679999828338623,
+      "end": 6.980000019073486
+    },
+    {
+      "word": "capitals",
+      "start": 6.980000019073486,
+      "end": 7.300000190734863
+    },
+    {
+      "word": "He",
+      "start": 7.900000095367432,
+      "end": 8.020000457763672
+    },
+    {
+      "word": "had",
+      "start": 8.020000457763672,
+      "end": 8.199999809265137
+    },
+    {
+      "word": "an",
+      "start": 8.199999809265137,
+      "end": 8.720000267028809
+    },
+    {
+      "word": "office",
+      "start": 8.720000267028809,
+      "end": 8.720000267028809
+    },
+    {
+      "word": "a",
+      "start": 9.180000305175781,
+      "end": 9.460000038146973
+    },
+    {
+      "word": "shoebox",
+      "start": 9.460000038146973,
+      "end": 9.9399995803833
+    },
+    {
+      "word": "a",
+      "start": 10.279999732971191,
+      "end": 10.760000228881836
+    },
+    {
+      "word": "wheel",
+      "start": 10.760000228881836,
+      "end": 10.760000228881836
+    },
+    {
+      "word": "More",
+      "start": 11.300000190734863,
+      "end": 11.420000076293945
+    },
+    {
+      "word": "exercise",
+      "start": 11.420000076293945,
+      "end": 11.899999618530273
+    },
+    {
+      "word": "than",
+      "start": 11.899999618530273,
+      "end": 12.079999923706055
+    },
+    {
+      "word": "my",
+      "start": 12.079999923706055,
+      "end": 12.5600004196167
+    },
+    {
+      "word": "board",
+      "start": 12.5600004196167,
+      "end": 12.680000305175781
+    },
+    {
+      "word": "Oh",
+      "start": 13.100000381469727,
+      "end": 13.479999542236328
+    },
+    {
+      "word": "Mr",
+      "start": 13.619999885559082,
+      "end": 13.899999618530273
+    },
+    {
+      "word": "Nibbles",
+      "start": 13.899999618530273,
+      "end": 14.34000015258789
+    },
+    {
+      "word": "He",
+      "start": 14.760000228881836,
+      "end": 14.9399995803833
+    },
+    {
+      "word": "was",
+      "start": 14.9399995803833,
+      "end": 15.199999809265137
+    },
+    {
+      "word": "head",
+      "start": 15.199999809265137,
+      "end": 15.359999656677246
+    },
+    {
+      "word": "of",
+      "start": 15.359999656677246,
+      "end": 15.779999732971191
+    },
+    {
+      "word": "security",
+      "start": 15.779999732971191,
+      "end": 15.960000038146973
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 17
+  },
+  "sourceFile": "public/episodes/billionaire-body-swap-5/source-young-take-1.mp3",
+  "sourceSha256": "0a78d8ae4eda400da0f2b05496898e666c810c70a3bc09a4182bbaeb23f03f4c",
+  "model": "whisper-1",
+  "requestId": "req_3ba5738e8c85448e8f5b64c598d99b9c",
+  "createdAt": "2026-11-16T10:47:14.551Z",
+  "automaticRetries": 0
+}

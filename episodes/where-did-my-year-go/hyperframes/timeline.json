@@ -1,0 +1,1144 @@
+{
+  "id": "where-did-my-year-go",
+  "duration": 39.6,
+  "fps": 30,
+  "frames": 1188,
+  "shots": [
+    {
+      "id": "interruption",
+      "template": "actor",
+      "start": 0,
+      "set": "time-bedroom",
+      "action": "recall",
+      "description": "Mid-scroll. The off-screen command lands, Miko jolts, then asks What.",
+      "background": "animation:jolt:last",
+      "clips": [
+        {
+          "id": "jolt-action",
+          "animation": "jolt",
+          "start": 0,
+          "sourceStart": 0,
+          "duration": 1.44
+        }
+      ],
+      "stills": [
+        {
+          "id": "what-mouth",
+          "source": "animation:jolt:what",
+          "start": 1.9,
+          "duration": 0.45
+        }
+      ],
+      "camera": {
+        "scale": 1.22,
+        "y": -155
+      },
+      "duration": 2.66
+    },
+    {
+      "id": "question",
+      "template": "actor",
+      "start": 2.66,
+      "set": "time-bedroom",
+      "action": "recall",
+      "description": "The friend asks. Miko starts I and stalls; a restrained reframe brings us closer.",
+      "background": "animation:jolt:last",
+      "camera": {
+        "scale": 1.22,
+        "y": -155
+      },
+      "cameraMove": {
+        "at": 2.28,
+        "duration": 0.34,
+        "scale": 1.3,
+        "y": -190
+      },
+      "duration": 3.3
+    },
+    {
+      "id": "empty-year",
+      "template": "shelf",
+      "start": 5.96,
+      "set": "time-shelf",
+      "action": "save-memory",
+      "description": "A YEAR. One WORK jar, otherwise empty. The label carries Worked.",
+      "background": "art:shelf",
+      "heading": "A YEAR",
+      "jars": [
+        {
+          "label": "WORK",
+          "picture": "reused:work",
+          "x": 500
+        }
+      ],
+      "assemble": false,
+      "duration": 1.48
+    },
+    {
+      "id": "sad-realization",
+      "template": "actor",
+      "start": 7.44,
+      "set": "time-bedroom",
+      "action": "recall",
+      "description": "Sad and discouraged, Miko admits all he does is work and that time is passing too fast. His phone remains held until the following decision.",
+      "background": "animation:admission-v2:last",
+      "clips": [
+        {
+          "id": "sad-admission",
+          "animation": "admission-v2",
+          "start": 0,
+          "sourceStart": 0,
+          "duration": 3
+        }
+      ],
+      "camera": {
+        "scale": 1.06,
+        "y": -20
+      },
+      "cameraMove": {
+        "at": 2.28,
+        "duration": 0.34,
+        "scale": 1.14,
+        "y": -45
+      },
+      "duration": 5.1
+    },
+    {
+      "id": "decision",
+      "template": "actor",
+      "start": 12.54,
+      "set": "time-bedroom",
+      "action": "renew",
+      "description": "He puts the phone down, releases it and looks up before the thought ends.",
+      "background": "animation:set-down:last",
+      "clips": [
+        {
+          "id": "phone-down",
+          "animation": "set-down",
+          "start": 0,
+          "sourceStart": 0,
+          "duration": 1.68
+        }
+      ],
+      "camera": {
+        "scale": 1.06,
+        "y": -20
+      },
+      "duration": 2.26
+    },
+    {
+      "id": "preview-route",
+      "template": "actor",
+      "start": 14.8,
+      "set": "time-city",
+      "action": "step",
+      "description": "A different left turn begins, with no lost outcome yet.",
+      "background": "animation:turn:last",
+      "clips": [
+        {
+          "id": "choose-left",
+          "animation": "turn",
+          "start": 0,
+          "sourceStart": 0,
+          "duration": 2.04
+        }
+      ],
+      "camera": {
+        "scale": 1,
+        "y": 0
+      },
+      "duration": 2.4
+    },
+    {
+      "id": "preview-food",
+      "template": "actor",
+      "start": 17.2,
+      "set": "time-city",
+      "action": "eat",
+      "description": "He inspects unfamiliar soup. Stop before the taste or grimace.",
+      "background": "animation:soup-taste:early",
+      "clips": [
+        {
+          "id": "soup-curiosity",
+          "animation": "soup-taste",
+          "start": 0,
+          "sourceStart": 0,
+          "duration": 0.3
+        }
+      ],
+      "camera": {
+        "scale": 1,
+        "y": 0
+      },
+      "captionTop": 170,
+      "duration": 1.3
+    },
+    {
+      "id": "preview-call",
+      "template": "actor",
+      "start": 18.5,
+      "set": "time-city",
+      "action": "renew",
+      "description": "A tap and a raised receiver connect the call. No laughter or success yet.",
+      "background": "animation:connect:last",
+      "clips": [
+        {
+          "id": "connect-call",
+          "animation": "connect",
+          "start": 0,
+          "sourceStart": 0,
+          "duration": 1.99
+        }
+      ],
+      "camera": {
+        "scale": 1,
+        "y": 0
+      },
+      "duration": 1.99
+    },
+    {
+      "id": "apparent-failure",
+      "template": "actor",
+      "start": 20.49,
+      "set": "time-bedroom",
+      "action": "recall",
+      "description": "Sunday still arrives. The disappointed pose holds; Then I thought back motivates his turn.",
+      "background": "animation:recall:last",
+      "clips": [
+        {
+          "id": "letdown",
+          "animation": "recall",
+          "start": 0,
+          "sourceStart": 0,
+          "duration": 1.44
+        },
+        {
+          "id": "thought-turn",
+          "animation": "recall",
+          "start": 4.08,
+          "sourceStart": 1.44,
+          "duration": 0.72
+        }
+      ],
+      "stills": [
+        {
+          "id": "quiet-failure",
+          "source": "animation:recall:down",
+          "start": 1.44,
+          "duration": 2.64
+        }
+      ],
+      "camera": {
+        "scale": 1,
+        "y": 0
+      },
+      "cameraMove": {
+        "at": 2.26,
+        "duration": 0.32,
+        "scale": 1.04,
+        "y": -10
+      },
+      "duration": 5.9
+    },
+    {
+      "id": "monday-lost",
+      "template": "actor",
+      "start": 26.39,
+      "set": "time-city",
+      "action": "recall",
+      "description": "New information: he is lost, looking between the map and the wrong alley.",
+      "background": "animation:lost:last",
+      "clips": [
+        {
+          "id": "check-map",
+          "animation": "lost",
+          "start": 0,
+          "sourceStart": 0,
+          "duration": 1.56
+        }
+      ],
+      "camera": {
+        "scale": 1,
+        "y": 0
+      },
+      "duration": 2.16
+    },
+    {
+      "id": "tuesday-soup",
+      "template": "actor",
+      "start": 28.55,
+      "set": "time-city",
+      "action": "eat",
+      "description": "New information: one taste, then a brief unmistakable bad-soup grimace.",
+      "background": "animation:soup-taste:last",
+      "clips": [
+        {
+          "id": "bad-soup",
+          "animation": "soup-taste",
+          "start": 0,
+          "sourceStart": 0,
+          "duration": 2.16
+        }
+      ],
+      "camera": {
+        "scale": 1,
+        "y": 0
+      },
+      "captionTop": 170,
+      "duration": 2.38
+    },
+    {
+      "id": "wednesday-call",
+      "template": "actor",
+      "start": 30.93,
+      "set": "time-city",
+      "action": "renew",
+      "description": "New information: he warms as Grandma laughs at her own joke.",
+      "background": "animation:call-laughs:last",
+      "stills": [
+        {
+          "id": "waiting-listen",
+          "source": "animation:call-laughs:first",
+          "start": 0,
+          "duration": 0.7
+        }
+      ],
+      "clips": [
+        {
+          "id": "grandma-reaction",
+          "animation": "call-laughs",
+          "start": 0.7,
+          "sourceStart": 0,
+          "duration": 1.68
+        }
+      ],
+      "camera": {
+        "scale": 1.12,
+        "y": -100
+      },
+      "duration": 3.37
+    },
+    {
+      "id": "week-shelf",
+      "template": "shelf",
+      "start": 34.3,
+      "set": "time-shelf",
+      "action": "save-memory",
+      "description": "THIS WEEK: ROUTE, FOOD and CALL settle quickly, using the recollection frames.",
+      "background": "art:shelf",
+      "heading": "THIS WEEK",
+      "jars": [
+        {
+          "label": "ROUTE",
+          "picture": "animation:lost:last",
+          "x": 225
+        },
+        {
+          "label": "FOOD",
+          "picture": "animation:soup-taste:grimace",
+          "x": 500
+        },
+        {
+          "label": "CALL",
+          "picture": "animation:call-laughs:last",
+          "x": 775
+        }
+      ],
+      "assemble": true,
+      "duration": 2.16
+    },
+    {
+      "id": "rooftop",
+      "template": "actor",
+      "start": 36.46,
+      "set": "time-roof",
+      "action": "renew",
+      "description": "Warm morning light and a relaxed Miko. The final sentence lands, then a 0.74s hold ends cleanly.",
+      "background": "animation:sunrise:last",
+      "clips": [
+        {
+          "id": "quiet-sunrise",
+          "animation": "sunrise",
+          "start": 0,
+          "sourceStart": 0,
+          "duration": 2.16
+        }
+      ],
+      "camera": {
+        "scale": 1,
+        "y": 0
+      },
+      "captionTop": 1200,
+      "duration": 3.14
+    }
+  ],
+  "words": [
+    {
+      "text": "PUT",
+      "start": 0.04,
+      "end": 0.18,
+      "source": "friend",
+      "sourceIndex": 0,
+      "speaker": "friend",
+      "part": "command"
+    },
+    {
+      "text": "THE",
+      "start": 0.18,
+      "end": 0.36,
+      "source": "friend",
+      "sourceIndex": 1,
+      "speaker": "friend",
+      "part": "command"
+    },
+    {
+      "text": "PHONE",
+      "start": 0.52,
+      "end": 0.86,
+      "source": "friend",
+      "sourceIndex": 2,
+      "speaker": "friend",
+      "part": "command"
+    },
+    {
+      "text": "DOWN.",
+      "start": 0.86,
+      "end": 1.5,
+      "source": "friend",
+      "sourceIndex": 3,
+      "speaker": "friend",
+      "part": "command"
+    },
+    {
+      "text": "What?",
+      "start": 1.98,
+      "end": 2.3,
+      "source": "miko",
+      "sourceIndex": 0,
+      "speaker": "miko",
+      "part": "what"
+    },
+    {
+      "text": "Tell",
+      "start": 2.87,
+      "end": 2.97,
+      "source": "friend",
+      "sourceIndex": 4,
+      "speaker": "friend",
+      "part": "question"
+    },
+    {
+      "text": "me",
+      "start": 2.97,
+      "end": 3.11,
+      "source": "friend",
+      "sourceIndex": 5,
+      "speaker": "friend",
+      "part": "question"
+    },
+    {
+      "text": "one",
+      "start": 3.11,
+      "end": 3.45,
+      "source": "friend",
+      "sourceIndex": 6,
+      "speaker": "friend",
+      "part": "question"
+    },
+    {
+      "text": "thing",
+      "start": 3.45,
+      "end": 3.69,
+      "source": "friend",
+      "sourceIndex": 7,
+      "speaker": "friend",
+      "part": "question"
+    },
+    {
+      "text": "you",
+      "start": 3.69,
+      "end": 3.87,
+      "source": "friend",
+      "sourceIndex": 8,
+      "speaker": "friend",
+      "part": "question"
+    },
+    {
+      "text": "did",
+      "start": 3.87,
+      "end": 4.01,
+      "source": "friend",
+      "sourceIndex": 9,
+      "speaker": "friend",
+      "part": "question"
+    },
+    {
+      "text": "this",
+      "start": 4.01,
+      "end": 4.23,
+      "source": "friend",
+      "sourceIndex": 10,
+      "speaker": "friend",
+      "part": "question"
+    },
+    {
+      "text": "year.",
+      "start": 4.23,
+      "end": 4.33,
+      "source": "friend",
+      "sourceIndex": 11,
+      "speaker": "friend",
+      "part": "question"
+    },
+    {
+      "text": "I…",
+      "start": 5.12,
+      "end": 5.5,
+      "source": "miko",
+      "sourceIndex": 1,
+      "speaker": "miko",
+      "part": "hesitation"
+    },
+    {
+      "text": "Worked.",
+      "start": 6.32,
+      "end": 6.7,
+      "source": "miko",
+      "sourceIndex": 2,
+      "speaker": "miko",
+      "part": "worked"
+    },
+    {
+      "text": "All",
+      "start": 7.6,
+      "end": 7.76,
+      "source": "realization",
+      "sourceIndex": 0,
+      "speaker": "miko",
+      "part": "sad-realization"
+    },
+    {
+      "text": "I",
+      "start": 7.76,
+      "end": 7.96,
+      "source": "realization",
+      "sourceIndex": 1,
+      "speaker": "miko",
+      "part": "sad-realization"
+    },
+    {
+      "text": "do",
+      "start": 7.96,
+      "end": 8.2,
+      "source": "realization",
+      "sourceIndex": 2,
+      "speaker": "miko",
+      "part": "sad-realization"
+    },
+    {
+      "text": "is",
+      "start": 8.2,
+      "end": 8.4,
+      "source": "realization",
+      "sourceIndex": 3,
+      "speaker": "miko",
+      "part": "sad-realization"
+    },
+    {
+      "text": "work…",
+      "start": 8.4,
+      "end": 9.72,
+      "source": "realization",
+      "sourceIndex": 4,
+      "speaker": "miko",
+      "part": "sad-realization"
+    },
+    {
+      "text": "I",
+      "start": 9.72,
+      "end": 9.9,
+      "source": "realization",
+      "sourceIndex": 5,
+      "speaker": "miko",
+      "part": "sad-realization"
+    },
+    {
+      "text": "feel",
+      "start": 10.04,
+      "end": 10.14,
+      "source": "realization",
+      "sourceIndex": 6,
+      "speaker": "miko",
+      "part": "sad-realization"
+    },
+    {
+      "text": "like",
+      "start": 10.14,
+      "end": 10.34,
+      "source": "realization",
+      "sourceIndex": 7,
+      "speaker": "miko",
+      "part": "sad-realization"
+    },
+    {
+      "text": "time",
+      "start": 10.4,
+      "end": 10.64,
+      "source": "realization",
+      "sourceIndex": 8,
+      "speaker": "miko",
+      "part": "sad-realization"
+    },
+    {
+      "text": "is",
+      "start": 10.64,
+      "end": 10.86,
+      "source": "realization",
+      "sourceIndex": 9,
+      "speaker": "miko",
+      "part": "sad-realization"
+    },
+    {
+      "text": "passing",
+      "start": 10.86,
+      "end": 11.2,
+      "source": "realization",
+      "sourceIndex": 10,
+      "speaker": "miko",
+      "part": "sad-realization"
+    },
+    {
+      "text": "by",
+      "start": 11.2,
+      "end": 11.5,
+      "source": "realization",
+      "sourceIndex": 11,
+      "speaker": "miko",
+      "part": "sad-realization"
+    },
+    {
+      "text": "too",
+      "start": 11.5,
+      "end": 11.72,
+      "source": "realization",
+      "sourceIndex": 12,
+      "speaker": "miko",
+      "part": "sad-realization"
+    },
+    {
+      "text": "fast.",
+      "start": 11.72,
+      "end": 12.16,
+      "source": "realization",
+      "sourceIndex": 13,
+      "speaker": "miko",
+      "part": "sad-realization"
+    },
+    {
+      "text": "So",
+      "start": 12.79,
+      "end": 13.13,
+      "source": "miko",
+      "sourceIndex": 3,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "I",
+      "start": 13.13,
+      "end": 13.53,
+      "source": "miko",
+      "sourceIndex": 4,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "tried",
+      "start": 13.61,
+      "end": 13.87,
+      "source": "miko",
+      "sourceIndex": 5,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "to",
+      "start": 13.87,
+      "end": 14.09,
+      "source": "miko",
+      "sourceIndex": 6,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "make",
+      "start": 14.09,
+      "end": 14.23,
+      "source": "miko",
+      "sourceIndex": 7,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "one",
+      "start": 14.23,
+      "end": 14.57,
+      "source": "miko",
+      "sourceIndex": 8,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "week",
+      "start": 14.65,
+      "end": 14.83,
+      "source": "miko",
+      "sourceIndex": 9,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "feel",
+      "start": 14.99,
+      "end": 15.09,
+      "source": "miko",
+      "sourceIndex": 10,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "longer.",
+      "start": 15.09,
+      "end": 15.47,
+      "source": "miko",
+      "sourceIndex": 11,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "New",
+      "start": 16.29,
+      "end": 16.47,
+      "source": "miko",
+      "sourceIndex": 12,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "route.",
+      "start": 16.47,
+      "end": 16.77,
+      "source": "miko",
+      "sourceIndex": 13,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "New",
+      "start": 17.31,
+      "end": 17.47,
+      "source": "miko",
+      "sourceIndex": 14,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "food.",
+      "start": 17.47,
+      "end": 17.93,
+      "source": "miko",
+      "sourceIndex": 15,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "Finally",
+      "start": 18.57,
+      "end": 18.83,
+      "source": "miko",
+      "sourceIndex": 16,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "called",
+      "start": 18.83,
+      "end": 19.31,
+      "source": "miko",
+      "sourceIndex": 17,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "Grandma.",
+      "start": 19.31,
+      "end": 20.49,
+      "source": "miko",
+      "sourceIndex": 18,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "Sunday",
+      "start": 20.49,
+      "end": 20.73,
+      "source": "miko",
+      "sourceIndex": 19,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "came",
+      "start": 20.73,
+      "end": 21.11,
+      "source": "miko",
+      "sourceIndex": 20,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "just",
+      "start": 21.11,
+      "end": 21.49,
+      "source": "miko",
+      "sourceIndex": 21,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "as",
+      "start": 21.49,
+      "end": 21.75,
+      "source": "miko",
+      "sourceIndex": 22,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "fast.",
+      "start": 21.75,
+      "end": 22.61,
+      "source": "miko",
+      "sourceIndex": 23,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "I",
+      "start": 22.75,
+      "end": 22.83,
+      "source": "miko",
+      "sourceIndex": 24,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "thought",
+      "start": 22.97,
+      "end": 23.07,
+      "source": "miko",
+      "sourceIndex": 25,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "it",
+      "start": 23.07,
+      "end": 23.23,
+      "source": "miko",
+      "sourceIndex": 26,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "hadn’t",
+      "start": 23.23,
+      "end": 23.53,
+      "source": "miko",
+      "sourceIndex": 27,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "worked.",
+      "start": 23.53,
+      "end": 23.81,
+      "source": "miko",
+      "sourceIndex": 28,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "Then",
+      "start": 24.57,
+      "end": 24.73,
+      "source": "miko",
+      "sourceIndex": 29,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "I",
+      "start": 24.73,
+      "end": 25.07,
+      "source": "miko",
+      "sourceIndex": 30,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "thought",
+      "start": 25.19,
+      "end": 25.29,
+      "source": "miko",
+      "sourceIndex": 31,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "back.",
+      "start": 25.29,
+      "end": 25.67,
+      "source": "miko",
+      "sourceIndex": 32,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "Monday:",
+      "start": 26.39,
+      "end": 26.77,
+      "source": "miko",
+      "sourceIndex": 33,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "I",
+      "start": 27.13,
+      "end": 27.31,
+      "source": "miko",
+      "sourceIndex": 34,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "got",
+      "start": 27.33,
+      "end": 27.43,
+      "source": "miko",
+      "sourceIndex": 35,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "lost.",
+      "start": 27.43,
+      "end": 28.03,
+      "source": "miko",
+      "sourceIndex": 36,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "Tuesday:",
+      "start": 28.55,
+      "end": 28.95,
+      "source": "miko",
+      "sourceIndex": 37,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "terrible",
+      "start": 29.55,
+      "end": 29.85,
+      "source": "miko",
+      "sourceIndex": 38,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "soup.",
+      "start": 29.85,
+      "end": 29.95,
+      "source": "miko",
+      "sourceIndex": 39,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "Wednesday:",
+      "start": 30.93,
+      "end": 31.13,
+      "source": "miko",
+      "sourceIndex": 40,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "Grandma",
+      "start": 31.85,
+      "end": 32.21,
+      "source": "miko",
+      "sourceIndex": 41,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "laughing",
+      "start": 32.21,
+      "end": 32.55,
+      "source": "miko",
+      "sourceIndex": 42,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "at",
+      "start": 32.55,
+      "end": 32.87,
+      "source": "miko",
+      "sourceIndex": 43,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "her",
+      "start": 32.87,
+      "end": 33.01,
+      "source": "miko",
+      "sourceIndex": 44,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "own",
+      "start": 33.01,
+      "end": 33.21,
+      "source": "miko",
+      "sourceIndex": 45,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "joke.",
+      "start": 33.21,
+      "end": 33.63,
+      "source": "miko",
+      "sourceIndex": 46,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "The",
+      "start": 34.44,
+      "end": 34.56,
+      "source": "pickup",
+      "sourceIndex": 0,
+      "speaker": "miko",
+      "part": "week-pickup"
+    },
+    {
+      "text": "week",
+      "start": 34.56,
+      "end": 34.84,
+      "source": "pickup",
+      "sourceIndex": 1,
+      "speaker": "miko",
+      "part": "week-pickup"
+    },
+    {
+      "text": "still",
+      "start": 34.84,
+      "end": 35.3,
+      "source": "pickup",
+      "sourceIndex": 2,
+      "speaker": "miko",
+      "part": "week-pickup"
+    },
+    {
+      "text": "flew.",
+      "start": 35.3,
+      "end": 36.06,
+      "source": "pickup",
+      "sourceIndex": 3,
+      "speaker": "miko",
+      "part": "week-pickup"
+    },
+    {
+      "text": "But",
+      "start": 36.66,
+      "end": 36.78,
+      "source": "miko",
+      "sourceIndex": 51,
+      "speaker": "miko",
+      "part": "last-line"
+    },
+    {
+      "text": "this",
+      "start": 36.88,
+      "end": 37.02,
+      "source": "miko",
+      "sourceIndex": 52,
+      "speaker": "miko",
+      "part": "last-line"
+    },
+    {
+      "text": "time,",
+      "start": 37.02,
+      "end": 37.42,
+      "source": "miko",
+      "sourceIndex": 53,
+      "speaker": "miko",
+      "part": "last-line"
+    },
+    {
+      "text": "I",
+      "start": 37.82,
+      "end": 37.92,
+      "source": "miko",
+      "sourceIndex": 54,
+      "speaker": "miko",
+      "part": "last-line"
+    },
+    {
+      "text": "remembered",
+      "start": 37.92,
+      "end": 38.3,
+      "source": "miko",
+      "sourceIndex": 55,
+      "speaker": "miko",
+      "part": "last-line"
+    },
+    {
+      "text": "where",
+      "start": 38.32,
+      "end": 38.64,
+      "source": "miko",
+      "sourceIndex": 56,
+      "speaker": "miko",
+      "part": "last-line"
+    },
+    {
+      "text": "it",
+      "start": 38.64,
+      "end": 38.76,
+      "source": "miko",
+      "sourceIndex": 57,
+      "speaker": "miko",
+      "part": "last-line"
+    },
+    {
+      "text": "went.",
+      "start": 38.76,
+      "end": 38.86,
+      "source": "miko",
+      "sourceIndex": 58,
+      "speaker": "miko",
+      "part": "last-line"
+    }
+  ],
+  "lastSpokenWordEnd": 38.86,
+  "endingHoldSeconds": 0.74
+}

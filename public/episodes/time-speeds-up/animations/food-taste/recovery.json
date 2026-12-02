@@ -1,0 +1,15 @@
+{
+  "originalPreserved": true,
+  "method": "Reassemble each group of four horizontal returned windows and reslice at the actual 512px image-cell boundaries. No generated motion or interpolated frames added.",
+  "requestedContainerSize": [
+    576,
+    1024
+  ],
+  "recoveredCellSize": [
+    512,
+    1024
+  ],
+  "columns": 4,
+  "rows": 3,
+  "frames": 12
+}

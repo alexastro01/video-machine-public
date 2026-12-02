@@ -1,0 +1,30 @@
+{
+  "source": "public/episodes/profile-checks/music-takes-v3/take-3.mp3",
+  "sourceProvenance": "episodes/profile-checks/assets/music-original-v3.json",
+  "sourceOffset": 0,
+  "selection": {
+    "title": "Caught Checking",
+    "type": "original instrumental",
+    "provider": "ElevenLabs Creative Studio",
+    "modelId": "eleven_music_v2",
+    "generationId": "uBqEHX14cZ94aSK2PI52",
+    "sourceFile": "public/episodes/profile-checks/music-takes-v3/take-3.mp3",
+    "sourceOffset": 0,
+    "targetRms": 0.024,
+    "preserveStereo": true,
+    "gainAutomation": "none",
+    "provenance": "episodes/profile-checks/assets/music-original-v3.json",
+    "exportName": "profile-checks-v3-original-music",
+    "recordName": "music-remix-v3",
+    "userRequestedNewGeneration": true,
+    "finishedVersionApproved": false
+  },
+  "channels": 2,
+  "continuous": true,
+  "duration": 24.3,
+  "targetRms": 0.024,
+  "fixedGainDb": -18.318875430424683,
+  "gainAutomation": "none",
+  "edgeDeclickMilliseconds": 4,
+  "minimumHalfSecondRms": 0.01777668669819832
+}

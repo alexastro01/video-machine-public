@@ -1,0 +1,33 @@
+{
+  "source": "public/episodes/make-no-mistakes/voices/homework-take1.wav",
+  "sha256": "546a0900d9b68ccaec77b6d1ff538f0da0bbc7f40b57f32eb3bafcd81df0bbc8",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "ONE DAY TO BASE DOING EVERY ONE'S HOME WORK",
+  "words": [
+    {
+      "text": "One",
+      "start": 1.3425,
+      "end": 1.4225
+    },
+    {
+      "text": "database,",
+      "start": 1.4625,
+      "end": 1.9425
+    },
+    {
+      "text": "doing",
+      "start": 2.2425,
+      "end": 2.4625
+    },
+    {
+      "text": "everyone's",
+      "start": 2.6025,
+      "end": 3.0025
+    },
+    {
+      "text": "homework.",
+      "start": 3.0425,
+      "end": 3.3825
+    }
+  ]
+}

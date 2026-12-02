@@ -1,0 +1,54 @@
+[
+  {
+    "id": "pop",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/mix/floraphonic-ui-pop-up-5-197889.mp3",
+    "file": "public/episodes/start-the-task/sfx/pop.mp3",
+    "sha256": "eb83c3604f6501b4f16b9af9dfae04873e6c3ef38ba7e6bf963505f47ef190a3",
+    "provider": "Robert local SFX library",
+    "licenseDocument": null,
+    "copiedFrom": "public/episodes/ok-message-motion/sfx/pop.mp3"
+  },
+  {
+    "id": "swipe",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/mix/Fast whip.wav",
+    "file": "public/episodes/start-the-task/sfx/swipe.wav",
+    "sha256": "0db450b4b4da9cfa51bb8042a3cc2a8be736baeb3225cff83cd0ed69a17977af",
+    "provider": "Robert local SFX library",
+    "licenseDocument": null,
+    "copiedFrom": "public/episodes/ok-message-motion/sfx/swipe.wav"
+  },
+  {
+    "id": "tap",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/Clicks/Click_02.wav",
+    "file": "public/episodes/start-the-task/sfx/tap.wav",
+    "sha256": "74de383e54b0a830327b8870560efa288e4f0c1133f3c63417e9c4465552ea4f",
+    "provider": "Robert local SFX library",
+    "licenseDocument": null,
+    "copiedFrom": "public/episodes/ok-message-motion/sfx/tap.wav"
+  },
+  {
+    "id": "typing",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/336 SFX/MIX/typing_keyboard.mp3",
+    "file": "public/episodes/start-the-task/sfx/typing.mp3",
+    "sha256": "e4530ddd5f37de522a922a5d60ffce2964933063651cbd013875d939111ed80b",
+    "provider": "Robert local SFX library",
+    "licenseDocument": null,
+    "copiedFrom": "public/episodes/ok-message-motion/sfx/typing.mp3"
+  },
+  {
+    "id": "scrape",
+    "file": "public/episodes/start-the-task/sfx/scrape.mp3",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/mix/giridharani-knife-drag-on-wood-soft-scrape-asmr-428875.mp3",
+    "sha256": "53e4c0e4b70c49ac844520efdea16581935f47bdadb40bb0507c40c0a200e94f",
+    "provider": "Robert local SFX library",
+    "licenseDocument": null
+  },
+  {
+    "id": "done",
+    "file": "public/episodes/start-the-task/sfx/done.mp3",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/336 SFX/memes/Done Bell.mp3",
+    "sha256": "538ef76eeb7db761e6d5e256f2ac3a687e7b4c776053740a46a74cafeb6f55fe",
+    "provider": "Robert local SFX library",
+    "licenseDocument": null
+  }
+]

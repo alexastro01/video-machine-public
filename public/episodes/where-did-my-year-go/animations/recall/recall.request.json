@@ -1,0 +1,19 @@
+{
+  "nativeAnimation": true,
+  "endpoint": "/v1/images/edits",
+  "request": {
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Animate the attached keyframe as ONE finite character action in exactly 12 coherent frames. Keep the camera/background perfectly registered and the exact same Miko identity, anatomy, hair, blue clothing, red scarf and controlled illustrated pixel-art texture. No cuts, text, labels, camera moves, flashes, loops, floating feet, duplicated hands, new objects or outfit changes. For the first half, Miko exhales softly and looks at his empty hands, disappointed, keeping both hands resting on his thighs. In the second half, he has a small realization: lifts his gaze and turns his head toward the LEFT, as if remembering something on a shelf. Eyes open, natural small eyebrow lift. No huge grin, no phone handling, no rocking torso or repeated bounce. The phone stays on the bed.\n",
+    "output_format": "gif",
+    "frame_count": 12,
+    "frame_duration_ms": 180,
+    "size": "512x912",
+    "quality": "medium",
+    "n": 1,
+    "background": "opaque"
+  },
+  "reference": "output/imagegen/where-did-my-year-go-v1/sunday.png",
+  "referenceSHA256": "37f274a20155cb3c9b2cd1596fe7e64a5f40ec02274b7e09f0be6fd96d8c06d8",
+  "startedAt": "2026-11-12T17:04:41.080Z",
+  "automaticRetries": 0
+}

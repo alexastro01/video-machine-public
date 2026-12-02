@@ -1,0 +1,38 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 1.600000023841858,
+  "text": "We review each other.",
+  "words": [
+    {
+      "word": "We",
+      "start": 0,
+      "end": 0.2800000011920929
+    },
+    {
+      "word": "review",
+      "start": 0.2800000011920929,
+      "end": 0.6600000262260437
+    },
+    {
+      "word": "each",
+      "start": 0.6600000262260437,
+      "end": 0.8799999952316284
+    },
+    {
+      "word": "other",
+      "start": 0.8799999952316284,
+      "end": 1.2000000476837158
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 2
+  },
+  "sourceFile": "public/episodes/human-in-the-loop/source-gemini-take-1.mp3",
+  "sourceSha256": "f5e5a621a7e2e4018a11fc562c49351b0f66df8ffcf3878382d2b44ca73d5bae",
+  "model": "whisper-1",
+  "requestId": "req_e76aad1dbb0c44a8b15db011e5682bdb",
+  "createdAt": "2026-11-18T10:18:26.499Z",
+  "automaticRetries": 0
+}

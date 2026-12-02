@@ -1,0 +1,30 @@
+{
+  "provider": "OpenAI",
+  "voice": "Astra Spark",
+  "voiceId": "voice_6afdd1643fa881918f7de7ec65518be3",
+  "model": "gpt-live-1",
+  "input": "Claude killed accounting.",
+  "kind": "edited source WAV",
+  "segments": [
+    {
+      "id": "kill-finance",
+      "session": "live_u0_Em2unp3oMvI7KsUDr0cgpbELlepo0X4Y",
+      "wav": "public/episodes/rip/build-failed/voices/kill-finance.wav",
+      "receipt": "episodes/rip/build-failed/voices/kill-finance-source.json",
+      "sourceStart": 0,
+      "sourceEnd": 1.958
+    },
+    {
+      "silence": 0.058
+    },
+    {
+      "id": "kill-ledger",
+      "session": "live_u0_Em31up3oMvI7tZwNh7u6SGEGmMk48nOV",
+      "wav": "public/episodes/rip/build-failed/voices/kill-ledger.wav",
+      "receipt": "episodes/rip/build-failed/voices/kill-ledger-source.json",
+      "sourceStart": 2.037
+    }
+  ],
+  "edgeFadeSamples": 95,
+  "sampleRate": 24000
+}

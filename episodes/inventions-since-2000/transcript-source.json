@@ -1,0 +1,4411 @@
+{
+  "sourceTake": 0,
+  "source": "Chapter-assembled exact selected takes, natural 1.0x playback",
+  "words": [
+    {
+      "text": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "the",
+      "start": 0.16,
+      "end": 0.24
+    },
+    {
+      "text": "last",
+      "start": 0.4,
+      "end": 0.56
+    },
+    {
+      "text": "25",
+      "start": 0.72,
+      "end": 1.2
+    },
+    {
+      "text": "years,",
+      "start": 1.28,
+      "end": 1.96
+    },
+    {
+      "text": "eight",
+      "start": 2.16,
+      "end": 2.32
+    },
+    {
+      "text": "inventions",
+      "start": 2.4,
+      "end": 3.2
+    },
+    {
+      "text": "quietly",
+      "start": 3.36,
+      "end": 3.84
+    },
+    {
+      "text": "rewired",
+      "start": 4.0,
+      "end": 4.4
+    },
+    {
+      "text": "your",
+      "start": 4.48,
+      "end": 4.64
+    },
+    {
+      "text": "entire",
+      "start": 4.88,
+      "end": 5.44
+    },
+    {
+      "text": "life.",
+      "start": 5.92,
+      "end": 6.427
+    },
+    {
+      "text": "You've",
+      "start": 6.453,
+      "end": 6.64
+    },
+    {
+      "text": "probably",
+      "start": 6.84,
+      "end": 7.04
+    },
+    {
+      "text": "used",
+      "start": 7.12,
+      "end": 7.36
+    },
+    {
+      "text": "four",
+      "start": 7.44,
+      "end": 7.6
+    },
+    {
+      "text": "of",
+      "start": 7.68,
+      "end": 7.76
+    },
+    {
+      "text": "them",
+      "start": 7.84,
+      "end": 7.92
+    },
+    {
+      "text": "today",
+      "start": 8.0,
+      "end": 8.32
+    },
+    {
+      "text": "without",
+      "start": 8.48,
+      "end": 8.64
+    },
+    {
+      "text": "even",
+      "start": 8.76,
+      "end": 8.88
+    },
+    {
+      "text": "noticing.",
+      "start": 9.0,
+      "end": 9.88
+    },
+    {
+      "text": "And",
+      "start": 9.92,
+      "end": 10.24
+    },
+    {
+      "text": "number",
+      "start": 10.4,
+      "end": 10.56
+    },
+    {
+      "text": "one?",
+      "start": 10.68,
+      "end": 11.2
+    },
+    {
+      "text": "It's",
+      "start": 11.28,
+      "end": 11.52
+    },
+    {
+      "text": "changing",
+      "start": 11.76,
+      "end": 12.0
+    },
+    {
+      "text": "the",
+      "start": 12.08,
+      "end": 12.16
+    },
+    {
+      "text": "world",
+      "start": 12.4,
+      "end": 12.64
+    },
+    {
+      "text": "right",
+      "start": 12.72,
+      "end": 12.96
+    },
+    {
+      "text": "now,",
+      "start": 13.24,
+      "end": 13.6
+    },
+    {
+      "text": "while",
+      "start": 13.68,
+      "end": 13.76
+    },
+    {
+      "text": "you",
+      "start": 13.8,
+      "end": 13.84
+    },
+    {
+      "text": "watch",
+      "start": 13.92,
+      "end": 14.16
+    },
+    {
+      "text": "this.",
+      "start": 14.52,
+      "end": 14.92
+    },
+    {
+      "text": "Let's",
+      "start": 14.96,
+      "end": 15.12
+    },
+    {
+      "text": "count",
+      "start": 15.2,
+      "end": 15.36
+    },
+    {
+      "text": "them",
+      "start": 15.44,
+      "end": 15.52
+    },
+    {
+      "text": "down.",
+      "start": 15.6,
+      "end": 16.08
+    },
+    {
+      "text": "Before",
+      "start": 16.333,
+      "end": 16.653
+    },
+    {
+      "text": "2001,",
+      "start": 16.733,
+      "end": 17.973
+    },
+    {
+      "text": "if",
+      "start": 18.173,
+      "end": 18.333
+    },
+    {
+      "text": "you",
+      "start": 18.413,
+      "end": 18.493
+    },
+    {
+      "text": "wanted",
+      "start": 18.653,
+      "end": 18.813
+    },
+    {
+      "text": "to",
+      "start": 18.853,
+      "end": 18.893
+    },
+    {
+      "text": "know",
+      "start": 19.053,
+      "end": 19.213
+    },
+    {
+      "text": "something,",
+      "start": 19.373,
+      "end": 20.053
+    },
+    {
+      "text": "you",
+      "start": 20.253,
+      "end": 20.333
+    },
+    {
+      "text": "needed",
+      "start": 20.413,
+      "end": 20.653
+    },
+    {
+      "text": "a",
+      "start": 20.733,
+      "end": 20.813
+    },
+    {
+      "text": "library,",
+      "start": 20.973,
+      "end": 21.733
+    },
+    {
+      "text": "or",
+      "start": 21.933,
+      "end": 22.013
+    },
+    {
+      "text": "a",
+      "start": 22.093,
+      "end": 22.253
+    },
+    {
+      "text": "32-volume",
+      "start": 22.333,
+      "end": 23.373
+    },
+    {
+      "text": "encyclopedia",
+      "start": 23.533,
+      "end": 24.413
+    },
+    {
+      "text": "that",
+      "start": 24.533,
+      "end": 24.653
+    },
+    {
+      "text": "cost",
+      "start": 24.813,
+      "end": 24.973
+    },
+    {
+      "text": "a",
+      "start": 25.053,
+      "end": 25.293
+    },
+    {
+      "text": "fortune.",
+      "start": 25.373,
+      "end": 26.533
+    },
+    {
+      "text": "Then",
+      "start": 26.573,
+      "end": 27.053
+    },
+    {
+      "text": "on",
+      "start": 27.133,
+      "end": 27.373
+    },
+    {
+      "text": "January",
+      "start": 27.573,
+      "end": 27.773
+    },
+    {
+      "text": "15,",
+      "start": 27.853,
+      "end": 28.573
+    },
+    {
+      "text": "2001,",
+      "start": 28.653,
+      "end": 30.013
+    },
+    {
+      "text": "Jimmy",
+      "start": 30.093,
+      "end": 30.333
+    },
+    {
+      "text": "Wales",
+      "start": 30.413,
+      "end": 30.813
+    },
+    {
+      "text": "and",
+      "start": 30.893,
+      "end": 31.053
+    },
+    {
+      "text": "Larry",
+      "start": 31.213,
+      "end": 31.373
+    },
+    {
+      "text": "Sanger",
+      "start": 31.453,
+      "end": 31.933
+    },
+    {
+      "text": "launched",
+      "start": 32.013,
+      "end": 32.333
+    },
+    {
+      "text": "a",
+      "start": 32.413,
+      "end": 32.493
+    },
+    {
+      "text": "website",
+      "start": 32.733,
+      "end": 32.973
+    },
+    {
+      "text": "that",
+      "start": 33.053,
+      "end": 33.373
+    },
+    {
+      "text": "anyone",
+      "start": 33.573,
+      "end": 33.933
+    },
+    {
+      "text": "could",
+      "start": 34.013,
+      "end": 34.093
+    },
+    {
+      "text": "edit.",
+      "start": 34.173,
+      "end": 34.973
+    },
+    {
+      "text": "Literally",
+      "start": 35.053,
+      "end": 35.773
+    },
+    {
+      "text": "anyone.",
+      "start": 35.853,
+      "end": 36.733
+    },
+    {
+      "text": "Including",
+      "start": 37.013,
+      "end": 37.293
+    },
+    {
+      "text": "you.",
+      "start": 37.373,
+      "end": 38.093
+    },
+    {
+      "text": "Everyone",
+      "start": 38.333,
+      "end": 38.573
+    },
+    {
+      "text": "thought",
+      "start": 38.653,
+      "end": 38.893
+    },
+    {
+      "text": "it",
+      "start": 38.973,
+      "end": 39.053
+    },
+    {
+      "text": "would",
+      "start": 39.133,
+      "end": 39.213
+    },
+    {
+      "text": "be",
+      "start": 39.293,
+      "end": 39.373
+    },
+    {
+      "text": "chaos.",
+      "start": 39.453,
+      "end": 40.493
+    },
+    {
+      "text": "Instead,",
+      "start": 40.773,
+      "end": 41.373
+    },
+    {
+      "text": "volunteers",
+      "start": 41.453,
+      "end": 42.093
+    },
+    {
+      "text": "wrote",
+      "start": 42.173,
+      "end": 42.413
+    },
+    {
+      "text": "more",
+      "start": 42.493,
+      "end": 42.573
+    },
+    {
+      "text": "than",
+      "start": 42.653,
+      "end": 42.973
+    },
+    {
+      "text": "7",
+      "start": 43.053,
+      "end": 43.373
+    },
+    {
+      "text": "million",
+      "start": 43.613,
+      "end": 44.013
+    },
+    {
+      "text": "articles",
+      "start": 44.093,
+      "end": 44.653
+    },
+    {
+      "text": "in",
+      "start": 44.733,
+      "end": 44.813
+    },
+    {
+      "text": "English",
+      "start": 44.893,
+      "end": 45.213
+    },
+    {
+      "text": "alone,",
+      "start": 45.293,
+      "end": 46.013
+    },
+    {
+      "text": "for",
+      "start": 46.093,
+      "end": 46.253
+    },
+    {
+      "text": "free,",
+      "start": 46.333,
+      "end": 47.053
+    },
+    {
+      "text": "with",
+      "start": 47.133,
+      "end": 47.213
+    },
+    {
+      "text": "no",
+      "start": 47.293,
+      "end": 47.533
+    },
+    {
+      "text": "ads.",
+      "start": 47.613,
+      "end": 48.493
+    },
+    {
+      "text": "In",
+      "start": 48.573,
+      "end": 48.653
+    },
+    {
+      "text": "2012,",
+      "start": 48.733,
+      "end": 49.693
+    },
+    {
+      "text": "Encyclopaedia",
+      "start": 49.853,
+      "end": 50.573
+    },
+    {
+      "text": "Britannica",
+      "start": 50.653,
+      "end": 51.293
+    },
+    {
+      "text": "stopped",
+      "start": 51.373,
+      "end": 51.773
+    },
+    {
+      "text": "printing",
+      "start": 52.013,
+      "end": 52.253
+    },
+    {
+      "text": "after",
+      "start": 52.333,
+      "end": 52.733
+    },
+    {
+      "text": "244",
+      "start": 52.813,
+      "end": 53.053
+    },
+    {
+      "text": "years.",
+      "start": 53.093,
+      "end": 55.32
+    },
+    {
+      "text": "Every",
+      "start": 55.426,
+      "end": 55.533
+    },
+    {
+      "text": "school",
+      "start": 55.693,
+      "end": 55.853
+    },
+    {
+      "text": "project,",
+      "start": 56.133,
+      "end": 56.653
+    },
+    {
+      "text": "every",
+      "start": 56.733,
+      "end": 56.973
+    },
+    {
+      "text": "pub",
+      "start": 57.053,
+      "end": 57.293
+    },
+    {
+      "text": "argument,",
+      "start": 57.373,
+      "end": 58.253
+    },
+    {
+      "text": "every",
+      "start": 58.333,
+      "end": 58.653
+    },
+    {
+      "text": "3am",
+      "start": 58.773,
+      "end": 59.213
+    },
+    {
+      "text": "rabbit",
+      "start": 59.293,
+      "end": 59.533
+    },
+    {
+      "text": "hole",
+      "start": 59.613,
+      "end": 59.773
+    },
+    {
+      "text": "you've",
+      "start": 59.813,
+      "end": 60.013
+    },
+    {
+      "text": "ever",
+      "start": 60.093,
+      "end": 60.253
+    },
+    {
+      "text": "been",
+      "start": 60.333,
+      "end": 60.493
+    },
+    {
+      "text": "down?",
+      "start": 60.853,
+      "end": 61.293
+    },
+    {
+      "text": "That",
+      "start": 61.373,
+      "end": 61.773
+    },
+    {
+      "text": "was",
+      "start": 61.853,
+      "end": 62.013
+    },
+    {
+      "text": "Wikipedia.",
+      "start": 62.053,
+      "end": 63.266
+    },
+    {
+      "text": "But",
+      "start": 63.32,
+      "end": 63.373
+    },
+    {
+      "text": "knowing",
+      "start": 63.453,
+      "end": 63.773
+    },
+    {
+      "text": "things",
+      "start": 63.853,
+      "end": 64.173
+    },
+    {
+      "text": "is",
+      "start": 64.253,
+      "end": 64.413
+    },
+    {
+      "text": "one",
+      "start": 64.493,
+      "end": 64.733
+    },
+    {
+      "text": "thing.",
+      "start": 65.053,
+      "end": 65.453
+    },
+    {
+      "text": "Getting",
+      "start": 65.533,
+      "end": 65.853
+    },
+    {
+      "text": "somewhere",
+      "start": 65.933,
+      "end": 66.573
+    },
+    {
+      "text": "is",
+      "start": 66.653,
+      "end": 66.733
+    },
+    {
+      "text": "another…",
+      "start": 66.973,
+      "end": 67.533
+    },
+    {
+      "text": "The",
+      "start": 67.8,
+      "end": 67.96
+    },
+    {
+      "text": "story",
+      "start": 68.16,
+      "end": 68.36
+    },
+    {
+      "text": "goes",
+      "start": 68.52,
+      "end": 68.92
+    },
+    {
+      "text": "that",
+      "start": 69.0,
+      "end": 69.24
+    },
+    {
+      "text": "on",
+      "start": 69.32,
+      "end": 69.4
+    },
+    {
+      "text": "a",
+      "start": 69.48,
+      "end": 69.56
+    },
+    {
+      "text": "cold",
+      "start": 69.64,
+      "end": 69.96
+    },
+    {
+      "text": "night",
+      "start": 70.04,
+      "end": 70.28
+    },
+    {
+      "text": "in",
+      "start": 70.36,
+      "end": 70.44
+    },
+    {
+      "text": "Paris,",
+      "start": 70.52,
+      "end": 71.4
+    },
+    {
+      "text": "Garrett",
+      "start": 71.48,
+      "end": 71.8
+    },
+    {
+      "text": "Camp",
+      "start": 71.88,
+      "end": 72.2
+    },
+    {
+      "text": "couldn't",
+      "start": 72.28,
+      "end": 72.6
+    },
+    {
+      "text": "get",
+      "start": 72.64,
+      "end": 72.68
+    },
+    {
+      "text": "a",
+      "start": 72.76,
+      "end": 72.84
+    },
+    {
+      "text": "taxi.",
+      "start": 73.04,
+      "end": 73.88
+    },
+    {
+      "text": "So",
+      "start": 73.92,
+      "end": 73.96
+    },
+    {
+      "text": "he",
+      "start": 74.04,
+      "end": 74.2
+    },
+    {
+      "text": "thought:",
+      "start": 74.36,
+      "end": 74.92
+    },
+    {
+      "text": "what",
+      "start": 75.0,
+      "end": 75.16
+    },
+    {
+      "text": "if",
+      "start": 75.24,
+      "end": 75.32
+    },
+    {
+      "text": "you",
+      "start": 75.36,
+      "end": 75.4
+    },
+    {
+      "text": "could",
+      "start": 75.48,
+      "end": 75.64
+    },
+    {
+      "text": "just",
+      "start": 75.72,
+      "end": 76.04
+    },
+    {
+      "text": "press",
+      "start": 76.16,
+      "end": 76.28
+    },
+    {
+      "text": "a",
+      "start": 76.36,
+      "end": 76.44
+    },
+    {
+      "text": "button?",
+      "start": 76.64,
+      "end": 77.4
+    },
+    {
+      "text": "In",
+      "start": 77.48,
+      "end": 77.56
+    },
+    {
+      "text": "2010,",
+      "start": 77.72,
+      "end": 78.68
+    },
+    {
+      "text": "Uber",
+      "start": 78.76,
+      "end": 79.0
+    },
+    {
+      "text": "launched",
+      "start": 79.08,
+      "end": 79.4
+    },
+    {
+      "text": "in",
+      "start": 79.48,
+      "end": 79.64
+    },
+    {
+      "text": "San",
+      "start": 79.72,
+      "end": 79.8
+    },
+    {
+      "text": "Francisco.",
+      "start": 79.88,
+      "end": 81.0
+    },
+    {
+      "text": "You",
+      "start": 81.08,
+      "end": 81.16
+    },
+    {
+      "text": "tap,",
+      "start": 81.36,
+      "end": 81.88
+    },
+    {
+      "text": "a",
+      "start": 81.92,
+      "end": 81.96
+    },
+    {
+      "text": "car",
+      "start": 82.04,
+      "end": 82.28
+    },
+    {
+      "text": "comes",
+      "start": 82.4,
+      "end": 82.52
+    },
+    {
+      "text": "to",
+      "start": 82.6,
+      "end": 82.68
+    },
+    {
+      "text": "you.",
+      "start": 82.76,
+      "end": 83.4
+    },
+    {
+      "text": "Later",
+      "start": 83.48,
+      "end": 83.88
+    },
+    {
+      "text": "came",
+      "start": 83.96,
+      "end": 84.28
+    },
+    {
+      "text": "upfront",
+      "start": 84.4,
+      "end": 84.76
+    },
+    {
+      "text": "prices,",
+      "start": 85.04,
+      "end": 85.56
+    },
+    {
+      "text": "before",
+      "start": 85.72,
+      "end": 85.88
+    },
+    {
+      "text": "you",
+      "start": 85.96,
+      "end": 86.04
+    },
+    {
+      "text": "even",
+      "start": 86.16,
+      "end": 86.28
+    },
+    {
+      "text": "get",
+      "start": 86.36,
+      "end": 86.52
+    },
+    {
+      "text": "in.",
+      "start": 86.6,
+      "end": 87.24
+    },
+    {
+      "text": "One",
+      "start": 87.32,
+      "end": 87.4
+    },
+    {
+      "text": "of",
+      "start": 87.48,
+      "end": 87.56
+    },
+    {
+      "text": "the",
+      "start": 87.68,
+      "end": 87.8
+    },
+    {
+      "text": "biggest",
+      "start": 87.88,
+      "end": 88.2
+    },
+    {
+      "text": "transport",
+      "start": 88.44,
+      "end": 88.68
+    },
+    {
+      "text": "companies",
+      "start": 88.76,
+      "end": 89.16
+    },
+    {
+      "text": "in",
+      "start": 89.24,
+      "end": 89.32
+    },
+    {
+      "text": "the",
+      "start": 89.4,
+      "end": 89.48
+    },
+    {
+      "text": "world",
+      "start": 89.56,
+      "end": 90.12
+    },
+    {
+      "text": "doesn't",
+      "start": 90.24,
+      "end": 90.52
+    },
+    {
+      "text": "own",
+      "start": 90.6,
+      "end": 90.84
+    },
+    {
+      "text": "most",
+      "start": 90.96,
+      "end": 91.08
+    },
+    {
+      "text": "of",
+      "start": 91.12,
+      "end": 91.16
+    },
+    {
+      "text": "the",
+      "start": 91.24,
+      "end": 91.32
+    },
+    {
+      "text": "cars.",
+      "start": 91.76,
+      "end": 92.387
+    },
+    {
+      "text": "Drivers",
+      "start": 92.573,
+      "end": 92.76
+    },
+    {
+      "text": "and",
+      "start": 92.88,
+      "end": 93.0
+    },
+    {
+      "text": "fleet",
+      "start": 93.16,
+      "end": 93.32
+    },
+    {
+      "text": "partners",
+      "start": 93.56,
+      "end": 93.8
+    },
+    {
+      "text": "supply",
+      "start": 94.0,
+      "end": 94.2
+    },
+    {
+      "text": "them.",
+      "start": 94.28,
+      "end": 94.867
+    },
+    {
+      "text": "And",
+      "start": 94.893,
+      "end": 94.92
+    },
+    {
+      "text": "the",
+      "start": 95.0,
+      "end": 95.16
+    },
+    {
+      "text": "same",
+      "start": 95.24,
+      "end": 95.48
+    },
+    {
+      "text": "app",
+      "start": 95.56,
+      "end": 95.72
+    },
+    {
+      "text": "habit",
+      "start": 95.8,
+      "end": 96.12
+    },
+    {
+      "text": "spread",
+      "start": 96.2,
+      "end": 96.44
+    },
+    {
+      "text": "to",
+      "start": 96.52,
+      "end": 96.76
+    },
+    {
+      "text": "food,",
+      "start": 96.96,
+      "end": 97.4
+    },
+    {
+      "text": "groceries",
+      "start": 97.48,
+      "end": 98.04
+    },
+    {
+      "text": "and",
+      "start": 98.12,
+      "end": 98.28
+    },
+    {
+      "text": "packages.",
+      "start": 98.8,
+      "end": 99.347
+    },
+    {
+      "text": "'I'll",
+      "start": 99.373,
+      "end": 99.48
+    },
+    {
+      "text": "just",
+      "start": 99.56,
+      "end": 99.72
+    },
+    {
+      "text": "order",
+      "start": 99.8,
+      "end": 100.04
+    },
+    {
+      "text": "it'",
+      "start": 100.12,
+      "end": 100.52
+    },
+    {
+      "text": "became",
+      "start": 100.6,
+      "end": 100.92
+    },
+    {
+      "text": "normal.",
+      "start": 101.12,
+      "end": 101.8
+    },
+    {
+      "text": "But",
+      "start": 101.96,
+      "end": 102.12
+    },
+    {
+      "text": "how",
+      "start": 102.2,
+      "end": 102.36
+    },
+    {
+      "text": "did",
+      "start": 102.44,
+      "end": 102.6
+    },
+    {
+      "text": "that",
+      "start": 102.72,
+      "end": 102.84
+    },
+    {
+      "text": "car",
+      "start": 102.92,
+      "end": 103.16
+    },
+    {
+      "text": "know",
+      "start": 103.24,
+      "end": 103.4
+    },
+    {
+      "text": "exactly",
+      "start": 103.48,
+      "end": 104.2
+    },
+    {
+      "text": "where",
+      "start": 104.28,
+      "end": 104.36
+    },
+    {
+      "text": "you",
+      "start": 104.4,
+      "end": 104.44
+    },
+    {
+      "text": "were",
+      "start": 104.52,
+      "end": 104.6
+    },
+    {
+      "text": "standing?",
+      "start": 104.68,
+      "end": 105.4
+    },
+    {
+      "text": "Before",
+      "start": 105.667,
+      "end": 105.987
+    },
+    {
+      "text": "2005,",
+      "start": 106.147,
+      "end": 107.547
+    },
+    {
+      "text": "getting",
+      "start": 107.747,
+      "end": 107.987
+    },
+    {
+      "text": "lost",
+      "start": 108.067,
+      "end": 108.307
+    },
+    {
+      "text": "was",
+      "start": 108.387,
+      "end": 108.547
+    },
+    {
+      "text": "normal.",
+      "start": 108.707,
+      "end": 109.467
+    },
+    {
+      "text": "Paper",
+      "start": 109.747,
+      "end": 110.067
+    },
+    {
+      "text": "maps,",
+      "start": 110.147,
+      "end": 110.707
+    },
+    {
+      "text": "printed",
+      "start": 110.787,
+      "end": 111.107
+    },
+    {
+      "text": "directions,",
+      "start": 111.427,
+      "end": 111.907
+    },
+    {
+      "text": "and",
+      "start": 112.147,
+      "end": 112.307
+    },
+    {
+      "text": "a",
+      "start": 112.387,
+      "end": 112.467
+    },
+    {
+      "text": "lot",
+      "start": 112.787,
+      "end": 113.107
+    },
+    {
+      "text": "of",
+      "start": 113.187,
+      "end": 113.267
+    },
+    {
+      "text": "arguing",
+      "start": 113.347,
+      "end": 113.827
+    },
+    {
+      "text": "in",
+      "start": 113.867,
+      "end": 113.907
+    },
+    {
+      "text": "the",
+      "start": 113.987,
+      "end": 114.067
+    },
+    {
+      "text": "car.",
+      "start": 114.147,
+      "end": 114.787
+    },
+    {
+      "text": "In",
+      "start": 115.107,
+      "end": 115.267
+    },
+    {
+      "text": "2005,",
+      "start": 115.347,
+      "end": 116.467
+    },
+    {
+      "text": "Google",
+      "start": 116.627,
+      "end": 116.947
+    },
+    {
+      "text": "launched",
+      "start": 117.027,
+      "end": 117.427
+    },
+    {
+      "text": "Maps.",
+      "start": 117.587,
+      "end": 118.347
+    },
+    {
+      "text": "Two",
+      "start": 118.627,
+      "end": 118.707
+    },
+    {
+      "text": "years",
+      "start": 118.787,
+      "end": 119.027
+    },
+    {
+      "text": "later",
+      "start": 119.107,
+      "end": 119.427
+    },
+    {
+      "text": "came",
+      "start": 119.587,
+      "end": 119.827
+    },
+    {
+      "text": "Street",
+      "start": 119.907,
+      "end": 120.227
+    },
+    {
+      "text": "View,",
+      "start": 120.307,
+      "end": 120.867
+    },
+    {
+      "text": "bringing",
+      "start": 120.947,
+      "end": 121.267
+    },
+    {
+      "text": "street-level",
+      "start": 121.467,
+      "end": 121.907
+    },
+    {
+      "text": "images",
+      "start": 122.067,
+      "end": 122.467
+    },
+    {
+      "text": "to",
+      "start": 122.547,
+      "end": 122.627
+    },
+    {
+      "text": "your",
+      "start": 122.707,
+      "end": 122.787
+    },
+    {
+      "text": "screen.",
+      "start": 122.867,
+      "end": 123.627
+    },
+    {
+      "text": "That",
+      "start": 123.907,
+      "end": 124.067
+    },
+    {
+      "text": "red",
+      "start": 124.187,
+      "end": 124.307
+    },
+    {
+      "text": "traffic",
+      "start": 124.467,
+      "end": 124.627
+    },
+    {
+      "text": "line?",
+      "start": 124.707,
+      "end": 125.307
+    },
+    {
+      "text": "It",
+      "start": 125.587,
+      "end": 125.667
+    },
+    {
+      "text": "uses",
+      "start": 125.827,
+      "end": 126.067
+    },
+    {
+      "text": "information",
+      "start": 126.147,
+      "end": 126.787
+    },
+    {
+      "text": "including",
+      "start": 126.867,
+      "end": 127.347
+    },
+    {
+      "text": "aggregated",
+      "start": 127.507,
+      "end": 128.067
+    },
+    {
+      "text": "location",
+      "start": 128.147,
+      "end": 128.627
+    },
+    {
+      "text": "data",
+      "start": 128.707,
+      "end": 129.027
+    },
+    {
+      "text": "from",
+      "start": 129.107,
+      "end": 129.187
+    },
+    {
+      "text": "phones,",
+      "start": 129.347,
+      "end": 130.147
+    },
+    {
+      "text": "possibly",
+      "start": 130.387,
+      "end": 130.627
+    },
+    {
+      "text": "including",
+      "start": 130.827,
+      "end": 131.027
+    },
+    {
+      "text": "yours,",
+      "start": 131.107,
+      "end": 131.827
+    },
+    {
+      "text": "to",
+      "start": 131.907,
+      "end": 131.987
+    },
+    {
+      "text": "estimate",
+      "start": 132.067,
+      "end": 132.547
+    },
+    {
+      "text": "how",
+      "start": 132.627,
+      "end": 132.867
+    },
+    {
+      "text": "traffic",
+      "start": 132.947,
+      "end": 133.347
+    },
+    {
+      "text": "is",
+      "start": 133.427,
+      "end": 133.507
+    },
+    {
+      "text": "moving.",
+      "start": 133.587,
+      "end": 134.307
+    },
+    {
+      "text": "Over",
+      "start": 134.627,
+      "end": 135.027
+    },
+    {
+      "text": "2",
+      "start": 135.107,
+      "end": 135.347
+    },
+    {
+      "text": "billion",
+      "start": 135.667,
+      "end": 135.987
+    },
+    {
+      "text": "people",
+      "start": 136.147,
+      "end": 136.547
+    },
+    {
+      "text": "use",
+      "start": 136.627,
+      "end": 136.787
+    },
+    {
+      "text": "Maps",
+      "start": 136.947,
+      "end": 137.267
+    },
+    {
+      "text": "each",
+      "start": 137.427,
+      "end": 137.667
+    },
+    {
+      "text": "month.",
+      "start": 137.827,
+      "end": 138.427
+    },
+    {
+      "text": "Getting",
+      "start": 138.707,
+      "end": 138.947
+    },
+    {
+      "text": "lost",
+      "start": 139.027,
+      "end": 139.347
+    },
+    {
+      "text": "became",
+      "start": 139.427,
+      "end": 139.827
+    },
+    {
+      "text": "a",
+      "start": 139.867,
+      "end": 139.907
+    },
+    {
+      "text": "lot",
+      "start": 140.147,
+      "end": 140.387
+    },
+    {
+      "text": "less",
+      "start": 140.507,
+      "end": 140.627
+    },
+    {
+      "text": "normal.",
+      "start": 140.707,
+      "end": 141.667
+    },
+    {
+      "text": "And",
+      "start": 141.707,
+      "end": 141.747
+    },
+    {
+      "text": "while",
+      "start": 141.827,
+      "end": 141.987
+    },
+    {
+      "text": "you",
+      "start": 142.067,
+      "end": 142.147
+    },
+    {
+      "text": "were",
+      "start": 142.227,
+      "end": 142.307
+    },
+    {
+      "text": "finding",
+      "start": 142.387,
+      "end": 142.707
+    },
+    {
+      "text": "your",
+      "start": 142.787,
+      "end": 142.867
+    },
+    {
+      "text": "way,",
+      "start": 142.947,
+      "end": 143.507
+    },
+    {
+      "text": "the",
+      "start": 143.587,
+      "end": 143.747
+    },
+    {
+      "text": "world",
+      "start": 143.827,
+      "end": 144.147
+    },
+    {
+      "text": "started",
+      "start": 144.387,
+      "end": 144.627
+    },
+    {
+      "text": "filming",
+      "start": 144.707,
+      "end": 145.347
+    },
+    {
+      "text": "everything…",
+      "start": 145.427,
+      "end": 146.307
+    },
+    {
+      "text": "April",
+      "start": 146.567,
+      "end": 146.887
+    },
+    {
+      "text": "23,",
+      "start": 147.047,
+      "end": 147.967
+    },
+    {
+      "text": "2005.",
+      "start": 148.087,
+      "end": 149.487
+    },
+    {
+      "text": "A",
+      "start": 149.767,
+      "end": 149.847
+    },
+    {
+      "text": "guy",
+      "start": 149.927,
+      "end": 150.167
+    },
+    {
+      "text": "named",
+      "start": 150.247,
+      "end": 150.487
+    },
+    {
+      "text": "Jawed",
+      "start": 150.647,
+      "end": 151.047
+    },
+    {
+      "text": "Karim",
+      "start": 151.207,
+      "end": 151.607
+    },
+    {
+      "text": "uploads",
+      "start": 151.687,
+      "end": 152.087
+    },
+    {
+      "text": "a",
+      "start": 152.167,
+      "end": 152.327
+    },
+    {
+      "text": "short",
+      "start": 152.447,
+      "end": 152.567
+    },
+    {
+      "text": "video",
+      "start": 152.727,
+      "end": 152.967
+    },
+    {
+      "text": "of",
+      "start": 153.047,
+      "end": 153.127
+    },
+    {
+      "text": "himself",
+      "start": 153.247,
+      "end": 153.607
+    },
+    {
+      "text": "at",
+      "start": 153.687,
+      "end": 153.767
+    },
+    {
+      "text": "a",
+      "start": 153.847,
+      "end": 154.007
+    },
+    {
+      "text": "zoo,",
+      "start": 154.047,
+      "end": 154.527
+    },
+    {
+      "text": "talking",
+      "start": 154.727,
+      "end": 154.967
+    },
+    {
+      "text": "about",
+      "start": 155.047,
+      "end": 155.287
+    },
+    {
+      "text": "elephants'",
+      "start": 155.367,
+      "end": 155.927
+    },
+    {
+      "text": "trunks.",
+      "start": 156.007,
+      "end": 156.807
+    },
+    {
+      "text": "It's",
+      "start": 157.047,
+      "end": 157.207
+    },
+    {
+      "text": "called",
+      "start": 157.287,
+      "end": 157.607
+    },
+    {
+      "text": "'Me",
+      "start": 157.927,
+      "end": 158.247
+    },
+    {
+      "text": "at",
+      "start": 158.407,
+      "end": 158.487
+    },
+    {
+      "text": "the",
+      "start": 158.567,
+      "end": 158.647
+    },
+    {
+      "text": "zoo'.",
+      "start": 158.727,
+      "end": 159.047
+    },
+    {
+      "text": "That",
+      "start": 159.687,
+      "end": 159.927
+    },
+    {
+      "text": "was",
+      "start": 160.007,
+      "end": 160.087
+    },
+    {
+      "text": "the",
+      "start": 160.167,
+      "end": 160.327
+    },
+    {
+      "text": "first",
+      "start": 160.487,
+      "end": 160.807
+    },
+    {
+      "text": "video",
+      "start": 160.887,
+      "end": 161.207
+    },
+    {
+      "text": "ever",
+      "start": 161.527,
+      "end": 161.927
+    },
+    {
+      "text": "on",
+      "start": 162.007,
+      "end": 162.167
+    },
+    {
+      "text": "YouTube.",
+      "start": 162.247,
+      "end": 163.047
+    },
+    {
+      "text": "A",
+      "start": 163.367,
+      "end": 163.447
+    },
+    {
+      "text": "year",
+      "start": 163.527,
+      "end": 163.687
+    },
+    {
+      "text": "and",
+      "start": 163.767,
+      "end": 163.847
+    },
+    {
+      "text": "a",
+      "start": 163.887,
+      "end": 163.927
+    },
+    {
+      "text": "half",
+      "start": 164.047,
+      "end": 164.167
+    },
+    {
+      "text": "later,",
+      "start": 164.247,
+      "end": 164.847
+    },
+    {
+      "text": "Google",
+      "start": 165.047,
+      "end": 165.367
+    },
+    {
+      "text": "bought",
+      "start": 165.447,
+      "end": 165.607
+    },
+    {
+      "text": "the",
+      "start": 165.687,
+      "end": 165.767
+    },
+    {
+      "text": "site",
+      "start": 165.847,
+      "end": 166.087
+    },
+    {
+      "text": "for",
+      "start": 166.167,
+      "end": 166.407
+    },
+    {
+      "text": "1.65",
+      "start": 166.487,
+      "end": 166.887
+    },
+    {
+      "text": "billion",
+      "start": 167.127,
+      "end": 168.327
+    },
+    {
+      "text": "dollars.",
+      "start": 168.487,
+      "end": 169.327
+    },
+    {
+      "text": "YouTube",
+      "start": 169.687,
+      "end": 170.007
+    },
+    {
+      "text": "has",
+      "start": 170.087,
+      "end": 170.167
+    },
+    {
+      "text": "reported",
+      "start": 170.447,
+      "end": 170.727
+    },
+    {
+      "text": "more",
+      "start": 170.807,
+      "end": 170.887
+    },
+    {
+      "text": "than",
+      "start": 170.967,
+      "end": 171.207
+    },
+    {
+      "text": "500",
+      "start": 171.287,
+      "end": 171.847
+    },
+    {
+      "text": "hours",
+      "start": 172.007,
+      "end": 172.247
+    },
+    {
+      "text": "of",
+      "start": 172.327,
+      "end": 172.407
+    },
+    {
+      "text": "video",
+      "start": 172.487,
+      "end": 172.807
+    },
+    {
+      "text": "uploaded",
+      "start": 172.887,
+      "end": 173.447
+    },
+    {
+      "text": "every",
+      "start": 173.607,
+      "end": 174.007
+    },
+    {
+      "text": "single",
+      "start": 174.167,
+      "end": 174.487
+    },
+    {
+      "text": "minute.",
+      "start": 174.647,
+      "end": 175.367
+    },
+    {
+      "text": "You",
+      "start": 175.687,
+      "end": 175.767
+    },
+    {
+      "text": "learned",
+      "start": 175.847,
+      "end": 176.007
+    },
+    {
+      "text": "to",
+      "start": 176.087,
+      "end": 176.167
+    },
+    {
+      "text": "cook,",
+      "start": 176.247,
+      "end": 176.767
+    },
+    {
+      "text": "fix",
+      "start": 176.967,
+      "end": 177.207
+    },
+    {
+      "text": "a",
+      "start": 177.247,
+      "end": 177.287
+    },
+    {
+      "text": "bike",
+      "start": 177.367,
+      "end": 177.687
+    },
+    {
+      "text": "and",
+      "start": 177.847,
+      "end": 178.007
+    },
+    {
+      "text": "pass",
+      "start": 178.087,
+      "end": 178.327
+    },
+    {
+      "text": "exams",
+      "start": 178.407,
+      "end": 178.887
+    },
+    {
+      "text": "here.",
+      "start": 179.047,
+      "end": 179.487
+    },
+    {
+      "text": "You",
+      "start": 179.767,
+      "end": 179.847
+    },
+    {
+      "text": "might",
+      "start": 179.927,
+      "end": 180.007
+    },
+    {
+      "text": "be",
+      "start": 180.087,
+      "end": 180.167
+    },
+    {
+      "text": "watching",
+      "start": 180.287,
+      "end": 180.487
+    },
+    {
+      "text": "this",
+      "start": 180.567,
+      "end": 180.727
+    },
+    {
+      "text": "on",
+      "start": 180.767,
+      "end": 180.807
+    },
+    {
+      "text": "it",
+      "start": 180.887,
+      "end": 180.967
+    },
+    {
+      "text": "right",
+      "start": 181.127,
+      "end": 181.367
+    },
+    {
+      "text": "now.",
+      "start": 181.567,
+      "end": 182.127
+    },
+    {
+      "text": "And",
+      "start": 182.487,
+      "end": 182.567
+    },
+    {
+      "text": "then",
+      "start": 182.647,
+      "end": 182.887
+    },
+    {
+      "text": "someone",
+      "start": 182.967,
+      "end": 183.287
+    },
+    {
+      "text": "asked:",
+      "start": 183.367,
+      "end": 184.087
+    },
+    {
+      "text": "what",
+      "start": 184.407,
+      "end": 184.567
+    },
+    {
+      "text": "if",
+      "start": 184.647,
+      "end": 184.807
+    },
+    {
+      "text": "videos",
+      "start": 185.047,
+      "end": 185.287
+    },
+    {
+      "text": "were",
+      "start": 185.407,
+      "end": 185.527
+    },
+    {
+      "text": "only",
+      "start": 185.607,
+      "end": 185.927
+    },
+    {
+      "text": "a",
+      "start": 186.007,
+      "end": 186.167
+    },
+    {
+      "text": "few",
+      "start": 186.247,
+      "end": 186.407
+    },
+    {
+      "text": "seconds",
+      "start": 186.487,
+      "end": 186.887
+    },
+    {
+      "text": "long…",
+      "start": 186.967,
+      "end": 187.527
+    },
+    {
+      "text": "In",
+      "start": 187.767,
+      "end": 187.794
+    },
+    {
+      "text": "2016,",
+      "start": 187.874,
+      "end": 189.194
+    },
+    {
+      "text": "a",
+      "start": 189.394,
+      "end": 189.474
+    },
+    {
+      "text": "Chinese",
+      "start": 189.554,
+      "end": 189.954
+    },
+    {
+      "text": "company",
+      "start": 190.034,
+      "end": 190.434
+    },
+    {
+      "text": "called",
+      "start": 190.514,
+      "end": 190.834
+    },
+    {
+      "text": "ByteDance",
+      "start": 190.994,
+      "end": 191.714
+    },
+    {
+      "text": "launched",
+      "start": 191.874,
+      "end": 192.194
+    },
+    {
+      "text": "a",
+      "start": 192.274,
+      "end": 192.434
+    },
+    {
+      "text": "short-video",
+      "start": 192.514,
+      "end": 193.154
+    },
+    {
+      "text": "app",
+      "start": 193.234,
+      "end": 193.474
+    },
+    {
+      "text": "called",
+      "start": 193.634,
+      "end": 193.794
+    },
+    {
+      "text": "Douyin.",
+      "start": 193.954,
+      "end": 194.834
+    },
+    {
+      "text": "A",
+      "start": 195.154,
+      "end": 195.234
+    },
+    {
+      "text": "year",
+      "start": 195.314,
+      "end": 195.474
+    },
+    {
+      "text": "later,",
+      "start": 195.554,
+      "end": 196.354
+    },
+    {
+      "text": "TikTok",
+      "start": 196.434,
+      "end": 196.914
+    },
+    {
+      "text": "launched",
+      "start": 196.994,
+      "end": 197.314
+    },
+    {
+      "text": "internationally",
+      "start": 197.394,
+      "end": 198.274
+    },
+    {
+      "text": "as",
+      "start": 198.354,
+      "end": 198.434
+    },
+    {
+      "text": "a",
+      "start": 198.514,
+      "end": 198.594
+    },
+    {
+      "text": "separate",
+      "start": 198.714,
+      "end": 199.074
+    },
+    {
+      "text": "app.",
+      "start": 199.234,
+      "end": 199.954
+    },
+    {
+      "text": "In",
+      "start": 200.034,
+      "end": 200.114
+    },
+    {
+      "text": "2018",
+      "start": 200.274,
+      "end": 200.434
+    },
+    {
+      "text": "it",
+      "start": 200.514,
+      "end": 200.674
+    },
+    {
+      "text": "merged",
+      "start": 201.314,
+      "end": 201.874
+    },
+    {
+      "text": "with",
+      "start": 201.954,
+      "end": 202.114
+    },
+    {
+      "text": "Musical.ly,",
+      "start": 202.234,
+      "end": 203.474
+    },
+    {
+      "text": "the",
+      "start": 203.514,
+      "end": 203.554
+    },
+    {
+      "text": "lip-sync",
+      "start": 203.634,
+      "end": 204.034
+    },
+    {
+      "text": "app,",
+      "start": 204.114,
+      "end": 204.674
+    },
+    {
+      "text": "and",
+      "start": 204.834,
+      "end": 204.994
+    },
+    {
+      "text": "it",
+      "start": 205.074,
+      "end": 205.314
+    },
+    {
+      "text": "exploded.",
+      "start": 205.394,
+      "end": 207.074
+    },
+    {
+      "text": "By",
+      "start": 207.154,
+      "end": 207.234
+    },
+    {
+      "text": "2021",
+      "start": 207.314,
+      "end": 207.554
+    },
+    {
+      "text": "it",
+      "start": 207.634,
+      "end": 208.674
+    },
+    {
+      "text": "had",
+      "start": 208.754,
+      "end": 208.994
+    },
+    {
+      "text": "more",
+      "start": 209.114,
+      "end": 209.234
+    },
+    {
+      "text": "than",
+      "start": 209.314,
+      "end": 209.394
+    },
+    {
+      "text": "a",
+      "start": 209.514,
+      "end": 209.634
+    },
+    {
+      "text": "billion",
+      "start": 209.714,
+      "end": 210.114
+    },
+    {
+      "text": "users",
+      "start": 210.194,
+      "end": 210.754
+    },
+    {
+      "text": "every",
+      "start": 210.834,
+      "end": 211.154
+    },
+    {
+      "text": "month.",
+      "start": 211.234,
+      "end": 212.114
+    },
+    {
+      "text": "TikTok",
+      "start": 212.594,
+      "end": 213.074
+    },
+    {
+      "text": "says",
+      "start": 213.234,
+      "end": 213.394
+    },
+    {
+      "text": "follower",
+      "start": 213.554,
+      "end": 213.874
+    },
+    {
+      "text": "count",
+      "start": 213.954,
+      "end": 214.274
+    },
+    {
+      "text": "isn't",
+      "start": 214.434,
+      "end": 214.754
+    },
+    {
+      "text": "a",
+      "start": 214.794,
+      "end": 214.834
+    },
+    {
+      "text": "direct",
+      "start": 214.914,
+      "end": 215.314
+    },
+    {
+      "text": "ranking",
+      "start": 215.474,
+      "end": 215.794
+    },
+    {
+      "text": "factor.",
+      "start": 215.874,
+      "end": 216.834
+    },
+    {
+      "text": "Watching,",
+      "start": 216.914,
+      "end": 217.634
+    },
+    {
+      "text": "skipping",
+      "start": 217.714,
+      "end": 218.194
+    },
+    {
+      "text": "and",
+      "start": 218.274,
+      "end": 218.354
+    },
+    {
+      "text": "sharing",
+      "start": 218.514,
+      "end": 218.994
+    },
+    {
+      "text": "help",
+      "start": 219.074,
+      "end": 219.314
+    },
+    {
+      "text": "shape",
+      "start": 219.394,
+      "end": 219.634
+    },
+    {
+      "text": "your",
+      "start": 219.754,
+      "end": 219.874
+    },
+    {
+      "text": "feed.",
+      "start": 220.034,
+      "end": 220.754
+    },
+    {
+      "text": "That's",
+      "start": 220.874,
+      "end": 221.074
+    },
+    {
+      "text": "why",
+      "start": 221.194,
+      "end": 221.314
+    },
+    {
+      "text": "a",
+      "start": 221.394,
+      "end": 221.554
+    },
+    {
+      "text": "brand-new",
+      "start": 221.714,
+      "end": 222.034
+    },
+    {
+      "text": "account",
+      "start": 222.114,
+      "end": 222.514
+    },
+    {
+      "text": "can",
+      "start": 222.594,
+      "end": 222.754
+    },
+    {
+      "text": "reach",
+      "start": 222.834,
+      "end": 223.074
+    },
+    {
+      "text": "people",
+      "start": 223.234,
+      "end": 223.394
+    },
+    {
+      "text": "who",
+      "start": 223.514,
+      "end": 223.634
+    },
+    {
+      "text": "don't",
+      "start": 223.714,
+      "end": 223.954
+    },
+    {
+      "text": "follow",
+      "start": 224.074,
+      "end": 224.194
+    },
+    {
+      "text": "it.",
+      "start": 224.274,
+      "end": 224.834
+    },
+    {
+      "text": "In",
+      "start": 225.154,
+      "end": 225.314
+    },
+    {
+      "text": "2020,",
+      "start": 225.474,
+      "end": 226.514
+    },
+    {
+      "text": "Instagram",
+      "start": 226.834,
+      "end": 227.154
+    },
+    {
+      "text": "launched",
+      "start": 227.234,
+      "end": 227.554
+    },
+    {
+      "text": "Reels",
+      "start": 227.714,
+      "end": 228.194
+    },
+    {
+      "text": "and",
+      "start": 228.274,
+      "end": 228.434
+    },
+    {
+      "text": "YouTube",
+      "start": 228.594,
+      "end": 228.994
+    },
+    {
+      "text": "began",
+      "start": 229.074,
+      "end": 229.394
+    },
+    {
+      "text": "testing",
+      "start": 229.474,
+      "end": 229.794
+    },
+    {
+      "text": "Shorts.",
+      "start": 229.954,
+      "end": 230.714
+    },
+    {
+      "text": "Short",
+      "start": 230.994,
+      "end": 231.234
+    },
+    {
+      "text": "videos",
+      "start": 231.314,
+      "end": 231.714
+    },
+    {
+      "text": "already",
+      "start": 231.794,
+      "end": 232.194
+    },
+    {
+      "text": "existed,",
+      "start": 232.274,
+      "end": 233.154
+    },
+    {
+      "text": "but",
+      "start": 233.274,
+      "end": 233.394
+    },
+    {
+      "text": "TikTok",
+      "start": 233.434,
+      "end": 233.954
+    },
+    {
+      "text": "helped",
+      "start": 234.074,
+      "end": 234.274
+    },
+    {
+      "text": "make",
+      "start": 234.354,
+      "end": 234.514
+    },
+    {
+      "text": "the",
+      "start": 234.594,
+      "end": 234.754
+    },
+    {
+      "text": "endless",
+      "start": 234.834,
+      "end": 235.234
+    },
+    {
+      "text": "vertical",
+      "start": 235.314,
+      "end": 235.714
+    },
+    {
+      "text": "feed",
+      "start": 235.874,
+      "end": 236.114
+    },
+    {
+      "text": "normal.",
+      "start": 236.274,
+      "end": 237.074
+    },
+    {
+      "text": "But",
+      "start": 237.394,
+      "end": 237.554
+    },
+    {
+      "text": "everything",
+      "start": 237.634,
+      "end": 238.114
+    },
+    {
+      "text": "so",
+      "start": 238.194,
+      "end": 238.354
+    },
+    {
+      "text": "far",
+      "start": 238.514,
+      "end": 238.754
+    },
+    {
+      "text": "fits",
+      "start": 238.914,
+      "end": 239.154
+    },
+    {
+      "text": "in",
+      "start": 239.234,
+      "end": 239.274
+    },
+    {
+      "text": "your",
+      "start": 239.314,
+      "end": 239.394
+    },
+    {
+      "text": "pocket.",
+      "start": 239.554,
+      "end": 240.314
+    },
+    {
+      "text": "Number",
+      "start": 240.594,
+      "end": 240.834
+    },
+    {
+      "text": "three",
+      "start": 240.914,
+      "end": 241.314
+    },
+    {
+      "text": "fits",
+      "start": 241.794,
+      "end": 242.114
+    },
+    {
+      "text": "inside",
+      "start": 242.274,
+      "end": 242.674
+    },
+    {
+      "text": "your",
+      "start": 242.754,
+      "end": 242.914
+    },
+    {
+      "text": "cells.",
+      "start": 243.074,
+      "end": 243.794
+    },
+    {
+      "text": "Your",
+      "start": 244.067,
+      "end": 244.307
+    },
+    {
+      "text": "DNA",
+      "start": 244.387,
+      "end": 245.027
+    },
+    {
+      "text": "is",
+      "start": 245.107,
+      "end": 245.187
+    },
+    {
+      "text": "a",
+      "start": 245.267,
+      "end": 245.427
+    },
+    {
+      "text": "3-billion-letter",
+      "start": 245.507,
+      "end": 246.787
+    },
+    {
+      "text": "instruction",
+      "start": 247.107,
+      "end": 247.427
+    },
+    {
+      "text": "manual.",
+      "start": 247.507,
+      "end": 248.307
+    },
+    {
+      "text": "One",
+      "start": 248.627,
+      "end": 248.867
+    },
+    {
+      "text": "wrong",
+      "start": 248.947,
+      "end": 249.107
+    },
+    {
+      "text": "letter",
+      "start": 249.187,
+      "end": 249.507
+    },
+    {
+      "text": "can",
+      "start": 249.587,
+      "end": 249.667
+    },
+    {
+      "text": "cause",
+      "start": 249.747,
+      "end": 249.987
+    },
+    {
+      "text": "a",
+      "start": 250.027,
+      "end": 250.067
+    },
+    {
+      "text": "disease",
+      "start": 250.147,
+      "end": 250.547
+    },
+    {
+      "text": "you",
+      "start": 250.627,
+      "end": 250.707
+    },
+    {
+      "text": "carry",
+      "start": 250.787,
+      "end": 251.107
+    },
+    {
+      "text": "your",
+      "start": 251.227,
+      "end": 251.347
+    },
+    {
+      "text": "whole",
+      "start": 251.427,
+      "end": 251.747
+    },
+    {
+      "text": "life.",
+      "start": 251.827,
+      "end": 252.627
+    },
+    {
+      "text": "In",
+      "start": 252.947,
+      "end": 253.107
+    },
+    {
+      "text": "2012,",
+      "start": 253.267,
+      "end": 254.227
+    },
+    {
+      "text": "Jennifer",
+      "start": 254.307,
+      "end": 254.627
+    },
+    {
+      "text": "Doudna,",
+      "start": 254.707,
+      "end": 255.507
+    },
+    {
+      "text": "Emmanuelle",
+      "start": 255.587,
+      "end": 255.987
+    },
+    {
+      "text": "Charpentier",
+      "start": 256.067,
+      "end": 256.867
+    },
+    {
+      "text": "and",
+      "start": 256.947,
+      "end": 257.107
+    },
+    {
+      "text": "their",
+      "start": 257.187,
+      "end": 257.267
+    },
+    {
+      "text": "colleagues",
+      "start": 257.347,
+      "end": 257.827
+    },
+    {
+      "text": "turned",
+      "start": 258.147,
+      "end": 258.387
+    },
+    {
+      "text": "a",
+      "start": 258.427,
+      "end": 258.467
+    },
+    {
+      "text": "bacterial",
+      "start": 258.507,
+      "end": 259.107
+    },
+    {
+      "text": "defence",
+      "start": 259.187,
+      "end": 259.587
+    },
+    {
+      "text": "system",
+      "start": 259.827,
+      "end": 260.067
+    },
+    {
+      "text": "into",
+      "start": 260.147,
+      "end": 260.387
+    },
+    {
+      "text": "a",
+      "start": 260.467,
+      "end": 260.547
+    },
+    {
+      "text": "programmable",
+      "start": 260.787,
+      "end": 261.347
+    },
+    {
+      "text": "DNA-cutting",
+      "start": 261.507,
+      "end": 262.387
+    },
+    {
+      "text": "tool.",
+      "start": 262.547,
+      "end": 263.107
+    },
+    {
+      "text": "A",
+      "start": 263.427,
+      "end": 263.507
+    },
+    {
+      "text": "guide",
+      "start": 263.587,
+      "end": 263.987
+    },
+    {
+      "text": "finds",
+      "start": 264.067,
+      "end": 264.347
+    },
+    {
+      "text": "a",
+      "start": 264.387,
+      "end": 264.427
+    },
+    {
+      "text": "matching",
+      "start": 264.467,
+      "end": 264.787
+    },
+    {
+      "text": "sequence.",
+      "start": 264.867,
+      "end": 265.507
+    },
+    {
+      "text": "Cas9",
+      "start": 265.907,
+      "end": 266.467
+    },
+    {
+      "text": "cuts.",
+      "start": 266.627,
+      "end": 267.107
+    },
+    {
+      "text": "The",
+      "start": 267.427,
+      "end": 267.507
+    },
+    {
+      "text": "cell",
+      "start": 267.587,
+      "end": 267.907
+    },
+    {
+      "text": "repairs.",
+      "start": 268.067,
+      "end": 268.787
+    },
+    {
+      "text": "They",
+      "start": 269.267,
+      "end": 269.347
+    },
+    {
+      "text": "won",
+      "start": 269.427,
+      "end": 269.587
+    },
+    {
+      "text": "the",
+      "start": 269.667,
+      "end": 269.747
+    },
+    {
+      "text": "Nobel",
+      "start": 269.827,
+      "end": 270.147
+    },
+    {
+      "text": "Prize",
+      "start": 270.307,
+      "end": 270.627
+    },
+    {
+      "text": "in",
+      "start": 270.707,
+      "end": 270.787
+    },
+    {
+      "text": "2020.",
+      "start": 270.867,
+      "end": 272.307
+    },
+    {
+      "text": "In",
+      "start": 272.387,
+      "end": 272.467
+    },
+    {
+      "text": "2023,",
+      "start": 272.587,
+      "end": 273.827
+    },
+    {
+      "text": "the",
+      "start": 273.907,
+      "end": 273.987
+    },
+    {
+      "text": "first",
+      "start": 274.067,
+      "end": 274.307
+    },
+    {
+      "text": "CRISPR",
+      "start": 274.467,
+      "end": 274.867
+    },
+    {
+      "text": "treatment",
+      "start": 274.907,
+      "end": 275.267
+    },
+    {
+      "text": "was",
+      "start": 275.347,
+      "end": 275.427
+    },
+    {
+      "text": "approved,",
+      "start": 275.707,
+      "end": 276.147
+    },
+    {
+      "text": "for",
+      "start": 276.187,
+      "end": 276.227
+    },
+    {
+      "text": "sickle",
+      "start": 276.307,
+      "end": 276.547
+    },
+    {
+      "text": "cell",
+      "start": 276.627,
+      "end": 276.787
+    },
+    {
+      "text": "disease.",
+      "start": 276.867,
+      "end": 277.427
+    },
+    {
+      "text": "It",
+      "start": 277.827,
+      "end": 277.987
+    },
+    {
+      "text": "edits",
+      "start": 278.067,
+      "end": 278.387
+    },
+    {
+      "text": "blood",
+      "start": 278.467,
+      "end": 278.707
+    },
+    {
+      "text": "stem",
+      "start": 278.787,
+      "end": 279.027
+    },
+    {
+      "text": "cells",
+      "start": 279.107,
+      "end": 279.427
+    },
+    {
+      "text": "to",
+      "start": 279.507,
+      "end": 279.587
+    },
+    {
+      "text": "boost",
+      "start": 279.747,
+      "end": 279.987
+    },
+    {
+      "text": "fetal",
+      "start": 280.147,
+      "end": 280.467
+    },
+    {
+      "text": "haemoglobin,",
+      "start": 280.507,
+      "end": 281.587
+    },
+    {
+      "text": "helping",
+      "start": 281.707,
+      "end": 281.987
+    },
+    {
+      "text": "prevent",
+      "start": 282.187,
+      "end": 282.387
+    },
+    {
+      "text": "severe",
+      "start": 282.507,
+      "end": 282.867
+    },
+    {
+      "text": "pain",
+      "start": 282.947,
+      "end": 283.187
+    },
+    {
+      "text": "crises",
+      "start": 283.267,
+      "end": 283.747
+    },
+    {
+      "text": "in",
+      "start": 283.827,
+      "end": 284.067
+    },
+    {
+      "text": "many",
+      "start": 284.187,
+      "end": 284.307
+    },
+    {
+      "text": "patients.",
+      "start": 284.387,
+      "end": 285.027
+    },
+    {
+      "text": "It's",
+      "start": 285.507,
+      "end": 285.627
+    },
+    {
+      "text": "a",
+      "start": 285.667,
+      "end": 285.707
+    },
+    {
+      "text": "demanding",
+      "start": 285.747,
+      "end": 286.307
+    },
+    {
+      "text": "treatment,",
+      "start": 286.387,
+      "end": 287.187
+    },
+    {
+      "text": "not",
+      "start": 287.267,
+      "end": 287.427
+    },
+    {
+      "text": "an",
+      "start": 287.467,
+      "end": 287.507
+    },
+    {
+      "text": "instant",
+      "start": 287.587,
+      "end": 287.987
+    },
+    {
+      "text": "fix,",
+      "start": 288.067,
+      "end": 288.867
+    },
+    {
+      "text": "and",
+      "start": 288.947,
+      "end": 289.027
+    },
+    {
+      "text": "these",
+      "start": 289.107,
+      "end": 289.347
+    },
+    {
+      "text": "edits",
+      "start": 289.427,
+      "end": 289.747
+    },
+    {
+      "text": "aren't",
+      "start": 289.907,
+      "end": 290.147
+    },
+    {
+      "text": "inherited",
+      "start": 290.227,
+      "end": 290.787
+    },
+    {
+      "text": "by",
+      "start": 290.867,
+      "end": 290.947
+    },
+    {
+      "text": "your",
+      "start": 291.027,
+      "end": 291.107
+    },
+    {
+      "text": "children.",
+      "start": 291.187,
+      "end": 291.947
+    },
+    {
+      "text": "It",
+      "start": 292.227,
+      "end": 292.307
+    },
+    {
+      "text": "hasn't",
+      "start": 292.387,
+      "end": 292.707
+    },
+    {
+      "text": "touched",
+      "start": 292.747,
+      "end": 293.027
+    },
+    {
+      "text": "everyone's",
+      "start": 293.107,
+      "end": 293.587
+    },
+    {
+      "text": "life",
+      "start": 293.667,
+      "end": 293.907
+    },
+    {
+      "text": "yet.",
+      "start": 294.067,
+      "end": 294.307
+    },
+    {
+      "text": "But",
+      "start": 294.787,
+      "end": 295.027
+    },
+    {
+      "text": "it",
+      "start": 295.187,
+      "end": 295.347
+    },
+    {
+      "text": "could",
+      "start": 295.427,
+      "end": 295.667
+    },
+    {
+      "text": "change",
+      "start": 295.747,
+      "end": 296.067
+    },
+    {
+      "text": "which",
+      "start": 296.227,
+      "end": 296.387
+    },
+    {
+      "text": "diseases",
+      "start": 296.467,
+      "end": 296.947
+    },
+    {
+      "text": "we",
+      "start": 297.027,
+      "end": 297.107
+    },
+    {
+      "text": "can",
+      "start": 297.187,
+      "end": 297.347
+    },
+    {
+      "text": "treat.",
+      "start": 297.427,
+      "end": 298.307
+    },
+    {
+      "text": "And",
+      "start": 298.387,
+      "end": 298.467
+    },
+    {
+      "text": "one",
+      "start": 298.627,
+      "end": 298.787
+    },
+    {
+      "text": "invention",
+      "start": 298.867,
+      "end": 299.427
+    },
+    {
+      "text": "put",
+      "start": 299.507,
+      "end": 299.747
+    },
+    {
+      "text": "almost",
+      "start": 299.987,
+      "end": 300.227
+    },
+    {
+      "text": "everything",
+      "start": 300.307,
+      "end": 300.787
+    },
+    {
+      "text": "else",
+      "start": 300.867,
+      "end": 301.027
+    },
+    {
+      "text": "on",
+      "start": 301.107,
+      "end": 301.187
+    },
+    {
+      "text": "this",
+      "start": 301.307,
+      "end": 301.427
+    },
+    {
+      "text": "list",
+      "start": 301.507,
+      "end": 301.827
+    },
+    {
+      "text": "in",
+      "start": 301.907,
+      "end": 301.987
+    },
+    {
+      "text": "your",
+      "start": 302.107,
+      "end": 302.227
+    },
+    {
+      "text": "hand…",
+      "start": 302.427,
+      "end": 302.867
+    },
+    {
+      "text": "January",
+      "start": 303.133,
+      "end": 303.533
+    },
+    {
+      "text": "9,",
+      "start": 303.693,
+      "end": 304.253
+    },
+    {
+      "text": "2007.",
+      "start": 304.333,
+      "end": 305.933
+    },
+    {
+      "text": "Steve",
+      "start": 306.093,
+      "end": 306.253
+    },
+    {
+      "text": "Jobs",
+      "start": 306.333,
+      "end": 306.653
+    },
+    {
+      "text": "says",
+      "start": 306.813,
+      "end": 306.973
+    },
+    {
+      "text": "he's",
+      "start": 307.013,
+      "end": 307.213
+    },
+    {
+      "text": "launching",
+      "start": 307.373,
+      "end": 307.773
+    },
+    {
+      "text": "three",
+      "start": 307.853,
+      "end": 308.013
+    },
+    {
+      "text": "things:",
+      "start": 308.173,
+      "end": 308.973
+    },
+    {
+      "text": "an",
+      "start": 309.053,
+      "end": 309.133
+    },
+    {
+      "text": "iPod,",
+      "start": 309.213,
+      "end": 310.013
+    },
+    {
+      "text": "a",
+      "start": 310.053,
+      "end": 310.093
+    },
+    {
+      "text": "phone",
+      "start": 310.253,
+      "end": 310.653
+    },
+    {
+      "text": "and",
+      "start": 310.893,
+      "end": 311.133
+    },
+    {
+      "text": "an",
+      "start": 311.213,
+      "end": 311.373
+    },
+    {
+      "text": "internet",
+      "start": 311.453,
+      "end": 311.853
+    },
+    {
+      "text": "communicator.",
+      "start": 311.933,
+      "end": 313.213
+    },
+    {
+      "text": "Then",
+      "start": 313.373,
+      "end": 313.533
+    },
+    {
+      "text": "he",
+      "start": 313.613,
+      "end": 313.773
+    },
+    {
+      "text": "reveals",
+      "start": 313.893,
+      "end": 314.253
+    },
+    {
+      "text": "it's",
+      "start": 314.333,
+      "end": 314.653
+    },
+    {
+      "text": "one",
+      "start": 314.733,
+      "end": 314.893
+    },
+    {
+      "text": "device.",
+      "start": 314.973,
+      "end": 315.933
+    },
+    {
+      "text": "A",
+      "start": 316.013,
+      "end": 316.093
+    },
+    {
+      "text": "camera,",
+      "start": 316.173,
+      "end": 316.893
+    },
+    {
+      "text": "music,",
+      "start": 316.973,
+      "end": 317.693
+    },
+    {
+      "text": "maps,",
+      "start": 317.773,
+      "end": 318.493
+    },
+    {
+      "text": "the",
+      "start": 318.573,
+      "end": 318.653
+    },
+    {
+      "text": "internet.",
+      "start": 318.733,
+      "end": 319.693
+    },
+    {
+      "text": "Everything",
+      "start": 320.053,
+      "end": 320.413
+    },
+    {
+      "text": "in",
+      "start": 320.493,
+      "end": 320.733
+    },
+    {
+      "text": "one",
+      "start": 320.853,
+      "end": 320.973
+    },
+    {
+      "text": "piece",
+      "start": 321.053,
+      "end": 321.213
+    },
+    {
+      "text": "of",
+      "start": 321.293,
+      "end": 321.373
+    },
+    {
+      "text": "glass.",
+      "start": 321.453,
+      "end": 322.413
+    },
+    {
+      "text": "The",
+      "start": 322.493,
+      "end": 322.573
+    },
+    {
+      "text": "first",
+      "start": 322.653,
+      "end": 322.893
+    },
+    {
+      "text": "iPhone",
+      "start": 322.973,
+      "end": 323.453
+    },
+    {
+      "text": "couldn't",
+      "start": 323.533,
+      "end": 323.693
+    },
+    {
+      "text": "even",
+      "start": 323.853,
+      "end": 324.013
+    },
+    {
+      "text": "copy",
+      "start": 324.173,
+      "end": 324.333
+    },
+    {
+      "text": "and",
+      "start": 324.413,
+      "end": 324.493
+    },
+    {
+      "text": "paste.",
+      "start": 324.733,
+      "end": 325.293
+    },
+    {
+      "text": "And",
+      "start": 325.333,
+      "end": 325.373
+    },
+    {
+      "text": "it",
+      "start": 325.453,
+      "end": 325.533
+    },
+    {
+      "text": "had",
+      "start": 325.653,
+      "end": 325.773
+    },
+    {
+      "text": "no",
+      "start": 325.853,
+      "end": 326.093
+    },
+    {
+      "text": "App",
+      "start": 326.173,
+      "end": 326.253
+    },
+    {
+      "text": "Store.",
+      "start": 326.333,
+      "end": 326.973
+    },
+    {
+      "text": "That",
+      "start": 327.093,
+      "end": 327.213
+    },
+    {
+      "text": "came",
+      "start": 327.333,
+      "end": 327.453
+    },
+    {
+      "text": "a",
+      "start": 327.506,
+      "end": 327.56
+    },
+    {
+      "text": "year",
+      "start": 327.613,
+      "end": 327.773
+    },
+    {
+      "text": "later.",
+      "start": 327.973,
+      "end": 328.733
+    },
+    {
+      "text": "Alongside",
+      "start": 328.933,
+      "end": 329.373
+    },
+    {
+      "text": "Android",
+      "start": 329.453,
+      "end": 329.933
+    },
+    {
+      "text": "and",
+      "start": 330.013,
+      "end": 330.093
+    },
+    {
+      "text": "other",
+      "start": 330.173,
+      "end": 330.333
+    },
+    {
+      "text": "smartphones,",
+      "start": 330.413,
+      "end": 331.293
+    },
+    {
+      "text": "it",
+      "start": 331.373,
+      "end": 331.453
+    },
+    {
+      "text": "helped",
+      "start": 331.573,
+      "end": 331.853
+    },
+    {
+      "text": "Uber,",
+      "start": 331.933,
+      "end": 332.573
+    },
+    {
+      "text": "Maps,",
+      "start": 332.773,
+      "end": 333.213
+    },
+    {
+      "text": "YouTube",
+      "start": 333.293,
+      "end": 333.693
+    },
+    {
+      "text": "and",
+      "start": 333.853,
+      "end": 334.093
+    },
+    {
+      "text": "TikTok",
+      "start": 334.173,
+      "end": 334.653
+    },
+    {
+      "text": "become",
+      "start": 334.733,
+      "end": 335.053
+    },
+    {
+      "text": "daily",
+      "start": 335.133,
+      "end": 335.453
+    },
+    {
+      "text": "habits.",
+      "start": 335.573,
+      "end": 336.413
+    },
+    {
+      "text": "You",
+      "start": 336.493,
+      "end": 336.573
+    },
+    {
+      "text": "probably",
+      "start": 336.653,
+      "end": 336.973
+    },
+    {
+      "text": "checked",
+      "start": 337.053,
+      "end": 337.293
+    },
+    {
+      "text": "a",
+      "start": 337.373,
+      "end": 337.453
+    },
+    {
+      "text": "phone",
+      "start": 337.573,
+      "end": 337.693
+    },
+    {
+      "text": "before",
+      "start": 337.773,
+      "end": 338.013
+    },
+    {
+      "text": "you",
+      "start": 338.053,
+      "end": 338.093
+    },
+    {
+      "text": "got",
+      "start": 338.173,
+      "end": 338.253
+    },
+    {
+      "text": "out",
+      "start": 338.333,
+      "end": 338.413
+    },
+    {
+      "text": "of",
+      "start": 338.493,
+      "end": 338.653
+    },
+    {
+      "text": "bed",
+      "start": 338.733,
+      "end": 338.813
+    },
+    {
+      "text": "this",
+      "start": 338.893,
+      "end": 339.053
+    },
+    {
+      "text": "morning.",
+      "start": 339.133,
+      "end": 340.013
+    },
+    {
+      "text": "So",
+      "start": 340.133,
+      "end": 340.253
+    },
+    {
+      "text": "what",
+      "start": 340.573,
+      "end": 340.733
+    },
+    {
+      "text": "could",
+      "start": 340.813,
+      "end": 341.053
+    },
+    {
+      "text": "possibly",
+      "start": 341.133,
+      "end": 341.613
+    },
+    {
+      "text": "beat",
+      "start": 341.773,
+      "end": 342.013
+    },
+    {
+      "text": "the",
+      "start": 342.093,
+      "end": 342.173
+    },
+    {
+      "text": "thing",
+      "start": 342.293,
+      "end": 342.413
+    },
+    {
+      "text": "that",
+      "start": 342.493,
+      "end": 342.573
+    },
+    {
+      "text": "runs",
+      "start": 342.693,
+      "end": 342.813
+    },
+    {
+      "text": "your",
+      "start": 342.893,
+      "end": 342.973
+    },
+    {
+      "text": "life?",
+      "start": 343.053,
+      "end": 344.013
+    },
+    {
+      "text": "Something",
+      "start": 344.093,
+      "end": 344.573
+    },
+    {
+      "text": "that",
+      "start": 344.653,
+      "end": 344.733
+    },
+    {
+      "text": "can",
+      "start": 344.813,
+      "end": 345.053
+    },
+    {
+      "text": "answer",
+      "start": 345.133,
+      "end": 345.453
+    },
+    {
+      "text": "back.",
+      "start": 345.533,
+      "end": 346.093
+    },
+    {
+      "text": "November",
+      "start": 346.333,
+      "end": 346.813
+    },
+    {
+      "text": "30,",
+      "start": 347.053,
+      "end": 348.013
+    },
+    {
+      "text": "2022.",
+      "start": 348.173,
+      "end": 349.133
+    },
+    {
+      "text": "OpenAI",
+      "start": 349.773,
+      "end": 350.573
+    },
+    {
+      "text": "releases",
+      "start": 350.653,
+      "end": 351.133
+    },
+    {
+      "text": "ChatGPT,",
+      "start": 351.293,
+      "end": 352.653
+    },
+    {
+      "text": "a",
+      "start": 352.733,
+      "end": 352.813
+    },
+    {
+      "text": "chatbot",
+      "start": 352.893,
+      "end": 353.373
+    },
+    {
+      "text": "you",
+      "start": 353.453,
+      "end": 353.533
+    },
+    {
+      "text": "can",
+      "start": 353.613,
+      "end": 353.693
+    },
+    {
+      "text": "just",
+      "start": 353.813,
+      "end": 353.933
+    },
+    {
+      "text": "talk",
+      "start": 354.093,
+      "end": 354.253
+    },
+    {
+      "text": "to.",
+      "start": 354.373,
+      "end": 354.773
+    },
+    {
+      "text": "A",
+      "start": 355.053,
+      "end": 355.133
+    },
+    {
+      "text": "million",
+      "start": 355.373,
+      "end": 355.773
+    },
+    {
+      "text": "users",
+      "start": 355.933,
+      "end": 356.333
+    },
+    {
+      "text": "in",
+      "start": 356.413,
+      "end": 356.653
+    },
+    {
+      "text": "5",
+      "start": 356.733,
+      "end": 357.053
+    },
+    {
+      "text": "days.",
+      "start": 357.213,
+      "end": 357.933
+    },
+    {
+      "text": "Analysts",
+      "start": 358.173,
+      "end": 358.653
+    },
+    {
+      "text": "estimated",
+      "start": 358.733,
+      "end": 359.373
+    },
+    {
+      "text": "100",
+      "start": 359.533,
+      "end": 359.693
+    },
+    {
+      "text": "million",
+      "start": 359.773,
+      "end": 360.573
+    },
+    {
+      "text": "monthly",
+      "start": 360.733,
+      "end": 361.133
+    },
+    {
+      "text": "users",
+      "start": 361.213,
+      "end": 361.613
+    },
+    {
+      "text": "in",
+      "start": 361.693,
+      "end": 361.733
+    },
+    {
+      "text": "about",
+      "start": 361.773,
+      "end": 362.093
+    },
+    {
+      "text": "2",
+      "start": 362.173,
+      "end": 362.253
+    },
+    {
+      "text": "months,",
+      "start": 362.413,
+      "end": 363.133
+    },
+    {
+      "text": "a",
+      "start": 363.213,
+      "end": 363.293
+    },
+    {
+      "text": "record-breaking",
+      "start": 363.453,
+      "end": 364.253
+    },
+    {
+      "text": "launch",
+      "start": 364.333,
+      "end": 364.573
+    },
+    {
+      "text": "at",
+      "start": 364.613,
+      "end": 364.653
+    },
+    {
+      "text": "the",
+      "start": 364.733,
+      "end": 364.813
+    },
+    {
+      "text": "time.",
+      "start": 364.893,
+      "end": 365.773
+    },
+    {
+      "text": "The",
+      "start": 365.813,
+      "end": 365.853
+    },
+    {
+      "text": "'T'",
+      "start": 366.013,
+      "end": 366.493
+    },
+    {
+      "text": "in",
+      "start": 366.573,
+      "end": 366.733
+    },
+    {
+      "text": "GPT",
+      "start": 366.813,
+      "end": 367.533
+    },
+    {
+      "text": "stands",
+      "start": 367.613,
+      "end": 367.933
+    },
+    {
+      "text": "for",
+      "start": 368.013,
+      "end": 368.093
+    },
+    {
+      "text": "Transformer,",
+      "start": 368.173,
+      "end": 369.293
+    },
+    {
+      "text": "an",
+      "start": 369.373,
+      "end": 369.453
+    },
+    {
+      "text": "architecture",
+      "start": 369.533,
+      "end": 370.173
+    },
+    {
+      "text": "introduced",
+      "start": 370.253,
+      "end": 370.733
+    },
+    {
+      "text": "by",
+      "start": 370.813,
+      "end": 370.893
+    },
+    {
+      "text": "Google",
+      "start": 371.053,
+      "end": 371.293
+    },
+    {
+      "text": "researchers",
+      "start": 371.373,
+      "end": 371.933
+    },
+    {
+      "text": "in",
+      "start": 372.013,
+      "end": 372.093
+    },
+    {
+      "text": "2017.",
+      "start": 372.173,
+      "end": 373.693
+    },
+    {
+      "text": "Google",
+      "start": 373.773,
+      "end": 374.093
+    },
+    {
+      "text": "came",
+      "start": 374.173,
+      "end": 374.333
+    },
+    {
+      "text": "up",
+      "start": 374.413,
+      "end": 374.493
+    },
+    {
+      "text": "with",
+      "start": 374.573,
+      "end": 374.653
+    },
+    {
+      "text": "the",
+      "start": 374.733,
+      "end": 374.813
+    },
+    {
+      "text": "key",
+      "start": 374.893,
+      "end": 375.053
+    },
+    {
+      "text": "idea,",
+      "start": 375.333,
+      "end": 375.773
+    },
+    {
+      "text": "and",
+      "start": 375.893,
+      "end": 376.013
+    },
+    {
+      "text": "someone",
+      "start": 376.173,
+      "end": 376.333
+    },
+    {
+      "text": "else",
+      "start": 376.413,
+      "end": 376.653
+    },
+    {
+      "text": "made",
+      "start": 376.733,
+      "end": 376.893
+    },
+    {
+      "text": "it",
+      "start": 376.973,
+      "end": 377.053
+    },
+    {
+      "text": "famous.",
+      "start": 377.093,
+      "end": 378.013
+    },
+    {
+      "text": "Hundreds",
+      "start": 378.253,
+      "end": 378.493
+    },
+    {
+      "text": "of",
+      "start": 378.573,
+      "end": 378.733
+    },
+    {
+      "text": "millions",
+      "start": 378.893,
+      "end": 379.293
+    },
+    {
+      "text": "of",
+      "start": 379.373,
+      "end": 379.453
+    },
+    {
+      "text": "people",
+      "start": 379.653,
+      "end": 379.853
+    },
+    {
+      "text": "now",
+      "start": 379.933,
+      "end": 380.173
+    },
+    {
+      "text": "use",
+      "start": 380.253,
+      "end": 380.413
+    },
+    {
+      "text": "it",
+      "start": 380.533,
+      "end": 380.653
+    },
+    {
+      "text": "every",
+      "start": 380.733,
+      "end": 381.053
+    },
+    {
+      "text": "week,",
+      "start": 381.133,
+      "end": 381.693
+    },
+    {
+      "text": "for",
+      "start": 381.773,
+      "end": 381.853
+    },
+    {
+      "text": "homework,",
+      "start": 381.933,
+      "end": 382.733
+    },
+    {
+      "text": "code,",
+      "start": 382.813,
+      "end": 383.533
+    },
+    {
+      "text": "emails",
+      "start": 383.813,
+      "end": 384.093
+    },
+    {
+      "text": "and",
+      "start": 384.173,
+      "end": 384.333
+    },
+    {
+      "text": "life",
+      "start": 384.413,
+      "end": 384.653
+    },
+    {
+      "text": "advice.",
+      "start": 384.733,
+      "end": 385.613
+    },
+    {
+      "text": "Its",
+      "start": 385.733,
+      "end": 385.853
+    },
+    {
+      "text": "answers",
+      "start": 386.093,
+      "end": 386.333
+    },
+    {
+      "text": "can",
+      "start": 386.413,
+      "end": 386.653
+    },
+    {
+      "text": "be",
+      "start": 386.733,
+      "end": 386.893
+    },
+    {
+      "text": "wrong,",
+      "start": 387.053,
+      "end": 387.373
+    },
+    {
+      "text": "so",
+      "start": 387.533,
+      "end": 387.693
+    },
+    {
+      "text": "checking",
+      "start": 387.933,
+      "end": 388.173
+    },
+    {
+      "text": "still",
+      "start": 388.253,
+      "end": 388.573
+    },
+    {
+      "text": "matters.",
+      "start": 388.733,
+      "end": 389.533
+    },
+    {
+      "text": "And",
+      "start": 389.693,
+      "end": 389.853
+    },
+    {
+      "text": "it's",
+      "start": 389.933,
+      "end": 390.173
+    },
+    {
+      "text": "still",
+      "start": 390.413,
+      "end": 390.653
+    },
+    {
+      "text": "only",
+      "start": 390.813,
+      "end": 391.053
+    },
+    {
+      "text": "the",
+      "start": 391.133,
+      "end": 391.173
+    },
+    {
+      "text": "beginning.",
+      "start": 391.213,
+      "end": 391.933
+    },
+    {
+      "text": "Eight",
+      "start": 392.2,
+      "end": 392.44
+    },
+    {
+      "text": "inventions,",
+      "start": 392.52,
+      "end": 393.72
+    },
+    {
+      "text": "25",
+      "start": 393.88,
+      "end": 394.6
+    },
+    {
+      "text": "years,",
+      "start": 394.84,
+      "end": 395.52
+    },
+    {
+      "text": "and",
+      "start": 395.72,
+      "end": 395.88
+    },
+    {
+      "text": "your",
+      "start": 396.0,
+      "end": 396.12
+    },
+    {
+      "text": "whole",
+      "start": 396.2,
+      "end": 396.44
+    },
+    {
+      "text": "life",
+      "start": 396.6,
+      "end": 396.92
+    },
+    {
+      "text": "looks",
+      "start": 397.0,
+      "end": 397.16
+    },
+    {
+      "text": "different.",
+      "start": 397.24,
+      "end": 398.08
+    },
+    {
+      "text": "So",
+      "start": 398.44,
+      "end": 398.68
+    },
+    {
+      "text": "which",
+      "start": 399.0,
+      "end": 399.16
+    },
+    {
+      "text": "invention",
+      "start": 399.24,
+      "end": 399.72
+    },
+    {
+      "text": "would",
+      "start": 399.84,
+      "end": 399.96
+    },
+    {
+      "text": "you",
+      "start": 400.04,
+      "end": 400.12
+    },
+    {
+      "text": "add?",
+      "start": 400.2,
+      "end": 400.76
+    },
+    {
+      "text": "And",
+      "start": 401.0,
+      "end": 401.16
+    },
+    {
+      "text": "which",
+      "start": 401.32,
+      "end": 401.56
+    },
+    {
+      "text": "one",
+      "start": 401.64,
+      "end": 401.8
+    },
+    {
+      "text": "will",
+      "start": 401.88,
+      "end": 401.96
+    },
+    {
+      "text": "be",
+      "start": 402.0,
+      "end": 402.04
+    },
+    {
+      "text": "number",
+      "start": 402.12,
+      "end": 402.36
+    },
+    {
+      "text": "one",
+      "start": 402.6,
+      "end": 402.84
+    },
+    {
+      "text": "in",
+      "start": 402.92,
+      "end": 403.08
+    },
+    {
+      "text": "2050?",
+      "start": 403.24,
+      "end": 404.24
+    },
+    {
+      "text": "Tell",
+      "start": 404.52,
+      "end": 404.68
+    },
+    {
+      "text": "me",
+      "start": 404.72,
+      "end": 404.76
+    },
+    {
+      "text": "in",
+      "start": 404.84,
+      "end": 404.92
+    },
+    {
+      "text": "the",
+      "start": 404.96,
+      "end": 405.0
+    },
+    {
+      "text": "comments.",
+      "start": 405.08,
+      "end": 405.72
+    }
+  ]
+}

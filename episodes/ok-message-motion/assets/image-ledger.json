@@ -1,0 +1,13 @@
+[
+  {
+    "provider": "OpenAI Image API through bundled imagegen CLI",
+    "requestedModel": "gpt-image-2",
+    "quality": "high",
+    "sourceFile": "output/imagegen/ok-message-motion-v1/mia-sandwich-four.png",
+    "sha256": "0b7124456b2913fd057bcd2743c8ee78ef5ade2b4295f1a03c63a6bb46fe24cb",
+    "reference": "public/pixel/cast/bus-girl-idle-v1.png",
+    "prompt": "episodes/ok-message-motion/mia-prompt.txt",
+    "reportedCost": null,
+    "use": "smile, bite and catch poses only; typing pose excluded after hand review"
+  }
+]

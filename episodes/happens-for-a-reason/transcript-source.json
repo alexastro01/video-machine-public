@@ -1,0 +1,442 @@
+{
+  "sourceTake": {
+    "miko": 1,
+    "witch": 5
+  },
+  "words": [
+    {
+      "text": "Why",
+      "start": 0.0,
+      "end": 0.188314,
+      "speaker": "miko",
+      "line": "missed-bus"
+    },
+    {
+      "text": "does",
+      "start": 0.188314,
+      "end": 0.406496,
+      "speaker": "miko",
+      "line": "missed-bus"
+    },
+    {
+      "text": "this",
+      "start": 0.406496,
+      "end": 0.679223,
+      "speaker": "miko",
+      "line": "missed-bus"
+    },
+    {
+      "text": "ALWAYS",
+      "start": 0.770133,
+      "end": 1.151951,
+      "speaker": "miko",
+      "line": "missed-bus"
+    },
+    {
+      "text": "happen",
+      "start": 1.151951,
+      "end": 1.533769,
+      "speaker": "miko",
+      "line": "missed-bus"
+    },
+    {
+      "text": "to",
+      "start": 1.551951,
+      "end": 1.788314,
+      "speaker": "miko",
+      "line": "missed-bus"
+    },
+    {
+      "text": "ME?!",
+      "start": 1.788314,
+      "end": 2.151951,
+      "speaker": "miko",
+      "line": "missed-bus"
+    },
+    {
+      "text": "Because",
+      "start": 2.659229,
+      "end": 3.131956,
+      "speaker": "witch",
+      "line": "fate"
+    },
+    {
+      "text": "everything",
+      "start": 3.131956,
+      "end": 3.859229,
+      "speaker": "witch",
+      "line": "fate"
+    },
+    {
+      "text": "happens",
+      "start": 3.859229,
+      "end": 4.56832,
+      "speaker": "witch",
+      "line": "fate"
+    },
+    {
+      "text": "for",
+      "start": 4.56832,
+      "end": 5.150138,
+      "speaker": "witch",
+      "line": "fate"
+    },
+    {
+      "text": "a",
+      "start": 5.150138,
+      "end": 5.459229,
+      "speaker": "witch",
+      "line": "fate"
+    },
+    {
+      "text": "reason\u2026",
+      "start": 5.459229,
+      "end": 5.822866,
+      "speaker": "witch",
+      "line": "fate"
+    },
+    {
+      "text": "Really?!",
+      "start": 6.255803,
+      "end": 6.583076,
+      "speaker": "miko",
+      "line": "hope"
+    },
+    {
+      "text": "So",
+      "start": 7.183076,
+      "end": 7.32853,
+      "speaker": "miko",
+      "line": "hope"
+    },
+    {
+      "text": "what's",
+      "start": 7.32853,
+      "end": 7.601258,
+      "speaker": "miko",
+      "line": "hope"
+    },
+    {
+      "text": "the",
+      "start": 7.619439,
+      "end": 7.72853,
+      "speaker": "miko",
+      "line": "hope"
+    },
+    {
+      "text": "reason?",
+      "start": 7.72853,
+      "end": 8.001258,
+      "speaker": "miko",
+      "line": "hope"
+    },
+    {
+      "text": "Excuse",
+      "start": 9.75918,
+      "end": 10.122816,
+      "speaker": "miko",
+      "line": "empty"
+    },
+    {
+      "text": "me?",
+      "start": 10.122816,
+      "end": 10.286453,
+      "speaker": "miko",
+      "line": "empty"
+    },
+    {
+      "text": "You",
+      "start": 10.706729,
+      "end": 10.829778,
+      "speaker": "witch",
+      "line": "afterwards"
+    },
+    {
+      "text": "write",
+      "start": 10.829778,
+      "end": 10.993415,
+      "speaker": "witch",
+      "line": "afterwards"
+    },
+    {
+      "text": "the",
+      "start": 10.993415,
+      "end": 11.138869,
+      "speaker": "witch",
+      "line": "afterwards"
+    },
+    {
+      "text": "reason",
+      "start": 11.138869,
+      "end": 11.375233,
+      "speaker": "witch",
+      "line": "afterwards"
+    },
+    {
+      "text": "yourself.",
+      "start": 11.375233,
+      "end": 11.811597,
+      "speaker": "witch",
+      "line": "afterwards"
+    },
+    {
+      "text": "After",
+      "start": 12.604288,
+      "end": 12.804288,
+      "speaker": "witch",
+      "line": "patterns"
+    },
+    {
+      "text": "all,",
+      "start": 12.804288,
+      "end": 13.02247,
+      "speaker": "witch",
+      "line": "patterns"
+    },
+    {
+      "text": "your",
+      "start": 13.331561,
+      "end": 13.367924,
+      "speaker": "witch",
+      "line": "patterns"
+    },
+    {
+      "text": "brain",
+      "start": 13.367924,
+      "end": 13.586106,
+      "speaker": "witch",
+      "line": "patterns"
+    },
+    {
+      "text": "sees",
+      "start": 13.586106,
+      "end": 13.804288,
+      "speaker": "witch",
+      "line": "patterns"
+    },
+    {
+      "text": "faces",
+      "start": 13.804288,
+      "end": 14.113379,
+      "speaker": "witch",
+      "line": "patterns"
+    },
+    {
+      "text": "in",
+      "start": 14.113379,
+      "end": 14.349742,
+      "speaker": "witch",
+      "line": "patterns"
+    },
+    {
+      "text": "clouds.",
+      "start": 14.349742,
+      "end": 14.677015,
+      "speaker": "witch",
+      "line": "patterns"
+    },
+    {
+      "text": "It",
+      "start": 15.22247,
+      "end": 15.313379,
+      "speaker": "witch",
+      "line": "patterns"
+    },
+    {
+      "text": "finds",
+      "start": 15.313379,
+      "end": 15.586106,
+      "speaker": "witch",
+      "line": "patterns"
+    },
+    {
+      "text": "patterns",
+      "start": 15.586106,
+      "end": 16.095197,
+      "speaker": "witch",
+      "line": "patterns"
+    },
+    {
+      "text": "even",
+      "start": 16.313379,
+      "end": 16.567924,
+      "speaker": "witch",
+      "line": "patterns"
+    },
+    {
+      "text": "when",
+      "start": 16.567924,
+      "end": 16.767924,
+      "speaker": "witch",
+      "line": "patterns"
+    },
+    {
+      "text": "there",
+      "start": 16.767924,
+      "end": 16.913379,
+      "speaker": "witch",
+      "line": "patterns"
+    },
+    {
+      "text": "aren't",
+      "start": 16.913379,
+      "end": 17.240652,
+      "speaker": "witch",
+      "line": "patterns"
+    },
+    {
+      "text": "any.",
+      "start": 17.240652,
+      "end": 17.367924,
+      "speaker": "witch",
+      "line": "patterns"
+    },
+    {
+      "text": "Even",
+      "start": 17.880369,
+      "end": 18.080369,
+      "speaker": "miko",
+      "line": "even-me"
+    },
+    {
+      "text": "me?",
+      "start": 18.080369,
+      "end": 18.425824,
+      "speaker": "miko",
+      "line": "even-me"
+    },
+    {
+      "text": "Even",
+      "start": 18.750021,
+      "end": 18.959301,
+      "speaker": "witch",
+      "line": "everyone"
+    },
+    {
+      "text": "people",
+      "start": 18.959301,
+      "end": 19.25021,
+      "speaker": "witch",
+      "line": "everyone"
+    },
+    {
+      "text": "who",
+      "start": 19.25021,
+      "end": 19.413847,
+      "speaker": "witch",
+      "line": "everyone"
+    },
+    {
+      "text": "don't",
+      "start": 19.413847,
+      "end": 19.632028,
+      "speaker": "witch",
+      "line": "everyone"
+    },
+    {
+      "text": "believe",
+      "start": 19.632028,
+      "end": 19.813847,
+      "speaker": "witch",
+      "line": "everyone"
+    },
+    {
+      "text": "in",
+      "start": 19.813847,
+      "end": 20.013847,
+      "speaker": "witch",
+      "line": "everyone"
+    },
+    {
+      "text": "fate.",
+      "start": 20.013847,
+      "end": 20.232028,
+      "speaker": "witch",
+      "line": "everyone"
+    },
+    {
+      "text": "Okay\u2026",
+      "start": 21.53629,
+      "end": 21.681744,
+      "speaker": "miko",
+      "line": "girl"
+    },
+    {
+      "text": "so",
+      "start": 22.227199,
+      "end": 22.390835,
+      "speaker": "miko",
+      "line": "girl"
+    },
+    {
+      "text": "THAT",
+      "start": 22.390835,
+      "end": 22.772653,
+      "speaker": "miko",
+      "line": "girl"
+    },
+    {
+      "text": "was",
+      "start": 22.772653,
+      "end": 23.099926,
+      "speaker": "miko",
+      "line": "girl"
+    },
+    {
+      "text": "the",
+      "start": 23.099926,
+      "end": 23.299926,
+      "speaker": "miko",
+      "line": "girl"
+    },
+    {
+      "text": "reason.",
+      "start": 23.299926,
+      "end": 23.499926,
+      "speaker": "miko",
+      "line": "girl"
+    },
+    {
+      "text": "Tag",
+      "start": 24.360786,
+      "end": 24.433513,
+      "speaker": "miko",
+      "line": "tag"
+    },
+    {
+      "text": "someone",
+      "start": 24.433513,
+      "end": 24.706241,
+      "speaker": "miko",
+      "line": "tag"
+    },
+    {
+      "text": "who",
+      "start": 24.706241,
+      "end": 24.888059,
+      "speaker": "miko",
+      "line": "tag"
+    },
+    {
+      "text": "always",
+      "start": 24.888059,
+      "end": 25.269877,
+      "speaker": "miko",
+      "line": "tag"
+    },
+    {
+      "text": "says",
+      "start": 25.269877,
+      "end": 25.524422,
+      "speaker": "miko",
+      "line": "tag"
+    },
+    {
+      "text": "this.",
+      "start": 25.524422,
+      "end": 25.615331,
+      "speaker": "miko",
+      "line": "tag"
+    }
+  ]
+}

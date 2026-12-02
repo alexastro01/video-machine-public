@@ -1,0 +1,16 @@
+{
+  "provider": "OpenAI API",
+  "endpoint": "/v1/audio/speech",
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "ash",
+  "input": "Really?!",
+  "instructions": "Young man, wide-eyed, thrilled and hopeful. Say the single word \"Really?!\" exactly once, quick and excited, then stop. Start immediately with no breath before it.",
+  "response_format": "wav",
+  "speed": 1,
+  "createdAt": "2026-11-11T11:16:12.384Z",
+  "requestId": "req_98f0e40dfcb749a493dbc794cc52caca",
+  "sourceFile": "public/episodes/deja-vu/lines/04-miko-take-2.wav",
+  "automaticRetries": 0,
+  "disclosure": "Narration generated with OpenAI's ash AI voice.",
+  "documentation": "https://developers.openai.com/api/docs/guides/text-to-speech"
+}

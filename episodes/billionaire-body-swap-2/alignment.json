@@ -1,0 +1,274 @@
+{
+  "narrator-original": {
+    "role": "narrator",
+    "source": "public/episodes/billionaire-body-swap-2/source-narrator-take-1.mp3",
+    "silences": [
+      {
+        "start": 0.0,
+        "end": 0.068322
+      },
+      {
+        "start": 0.646916,
+        "end": 0.701224
+      },
+      {
+        "start": 0.771633,
+        "end": 0.837029
+      },
+      {
+        "start": 1.557506,
+        "end": 1.632902
+      },
+      {
+        "start": 2.402472,
+        "end": 2.830385
+      },
+      {
+        "start": 3.559161,
+        "end": 3.692698
+      },
+      {
+        "start": 3.980249,
+        "end": 4.008798
+      },
+      {
+        "start": 4.17415,
+        "end": 4.32
+      }
+    ],
+    "sourceSha256": "dac3e1d20725d7ce9296eb751d9365da3150e7060ab766ea39ea7ebd14bd0b1f",
+    "alignmentTranscript": "voices/narrator-independent.json"
+  },
+  "mum-original": {
+    "role": "mum",
+    "source": "public/episodes/billionaire-body-swap-2/source-mum-take-1.mp3",
+    "silences": [
+      {
+        "start": 0.0,
+        "end": 0.07678
+      },
+      {
+        "start": 1.019274,
+        "end": 1.287506
+      },
+      {
+        "start": 1.787528,
+        "end": 2.102404
+      },
+      {
+        "start": 2.444535,
+        "end": 2.506349
+      },
+      {
+        "start": 2.598617,
+        "end": 2.80737
+      },
+      {
+        "start": 3.304399,
+        "end": 3.466213
+      },
+      {
+        "start": 4.027506,
+        "end": 4.26093
+      },
+      {
+        "start": 5.593288,
+        "end": 5.84
+      }
+    ],
+    "sourceSha256": "aa3bca9062cff8d6574e0cae517b0af649ef0706445a5ec78f37e115e23e5074",
+    "alignmentTranscript": "voices/mum-scribe.json"
+  },
+  "miko-original": {
+    "role": "miko",
+    "source": "public/episodes/billionaire-body-swap-2/source-miko-take-1.mp3",
+    "silences": [
+      {
+        "start": 0.0,
+        "end": 0.0563039
+      },
+      {
+        "start": 0.215986,
+        "end": 0.333401
+      },
+      {
+        "start": 1.394512,
+        "end": 1.666939
+      },
+      {
+        "start": 2.079728,
+        "end": 2.176644
+      },
+      {
+        "start": 2.507528,
+        "end": 2.536463
+      },
+      {
+        "start": 2.536485,
+        "end": 2.802426
+      },
+      {
+        "start": 3.053265,
+        "end": 3.094399
+      },
+      {
+        "start": 3.585442,
+        "end": 3.76
+      }
+    ],
+    "sourceSha256": "b88ad3c281a40206593d755a50a3ba245523b6ed8d3b9f0d91cef0091d315baf",
+    "alignmentTranscript": "voices/miko-independent.json"
+  },
+  "rich-original": {
+    "role": "rich",
+    "source": "public/episodes/billionaire-body-swap-2/source-rich-take-1.mp3",
+    "silences": [
+      {
+        "start": 0.0,
+        "end": 0.112063
+      },
+      {
+        "start": 0.301837,
+        "end": 0.33839
+      },
+      {
+        "start": 0.452358,
+        "end": 0.482562
+      },
+      {
+        "start": 0.680272,
+        "end": 0.990703
+      },
+      {
+        "start": 1.707574,
+        "end": 1.733878
+      },
+      {
+        "start": 2.135941,
+        "end": 2.4
+      }
+    ],
+    "sourceSha256": "5cab55cbe7386507f32f05bc614f231e80accdc84242ee156ca31be11e2d6df8",
+    "alignmentTranscript": "voices/rich-independent.json"
+  },
+  "miko-extension": {
+    "role": "miko",
+    "source": "public/episodes/billionaire-body-swap-2/source-miko-extension-take-1.mp3",
+    "silences": [
+      {
+        "start": 0.0,
+        "end": 0.115669
+      },
+      {
+        "start": 0.406349,
+        "end": 0.445941
+      },
+      {
+        "start": 0.777868,
+        "end": 0.895692
+      },
+      {
+        "start": 1.191565,
+        "end": 1.34644
+      },
+      {
+        "start": 1.841111,
+        "end": 1.906644
+      },
+      {
+        "start": 2.305873,
+        "end": 2.359955
+      },
+      {
+        "start": 2.360023,
+        "end": 2.392721
+      },
+      {
+        "start": 2.392789,
+        "end": 2.785533
+      },
+      {
+        "start": 2.966599,
+        "end": 2.992109
+      },
+      {
+        "start": 3.95907,
+        "end": 4.284989
+      },
+      {
+        "start": 4.352336,
+        "end": 4.387483
+      },
+      {
+        "start": 4.387528,
+        "end": 4.414921
+      },
+      {
+        "start": 4.630998,
+        "end": 4.721905
+      },
+      {
+        "start": 5.31483,
+        "end": 5.610522
+      },
+      {
+        "start": 5.738639,
+        "end": 5.822948
+      },
+      {
+        "start": 6.473855,
+        "end": 6.53068
+      },
+      {
+        "start": 7.15195,
+        "end": 7.183288
+      },
+      {
+        "start": 7.242698,
+        "end": 7.36
+      }
+    ],
+    "sourceSha256": "300720270da8f2da3a5b9595a4263553e8e95726a14a9730af45e33736700b68",
+    "alignmentTranscript": "voices/miko-extension-independent.json"
+  },
+  "mum-extension": {
+    "role": "mum",
+    "source": "public/episodes/billionaire-body-swap-2/source-mum-extension-take-1.mp3",
+    "silences": [
+      {
+        "start": 0.0,
+        "end": 0.0875283
+      },
+      {
+        "start": 0.838186,
+        "end": 0.891678
+      },
+      {
+        "start": 2.097528,
+        "end": 2.423832
+      },
+      {
+        "start": 3.644739,
+        "end": 3.730431
+      },
+      {
+        "start": 3.880771,
+        "end": 3.91068
+      },
+      {
+        "start": 4.3822,
+        "end": 4.702766
+      },
+      {
+        "start": 5.11966,
+        "end": 5.158345
+      },
+      {
+        "start": 6.018186,
+        "end": 6.16
+      }
+    ],
+    "sourceSha256": "21a459b2338fb9683ef7d9c53b30f30498ad1b487c262b8a2c95c5503d398a05",
+    "alignmentTranscript": "voices/mum-extension-independent.json"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "provider": "Robert-provided local music file",
+  "source": "/Users/robert/Downloads/Mosquito AI song sound effect HD 1 HOUR VERSION.mp3",
+  "sourceSha256": "f0235bdf2c50b0c2f199a29d01c9e47d268f5c64cc5f72294901ec3cbde25388",
+  "localExcerpt": "public/episodes/billionaire-body-swap/source-mosquito-clip.wav",
+  "excerptSha256": "99c5e1d04aee312c2c04007134e4171d99013207b4aa47ace800e70bb7a9ad45",
+  "sourceStartSeconds": 0.13,
+  "excerptDurationSeconds": 32,
+  "licenseDocument": null,
+  "userRequestedFullVideo": true,
+  "userRequestedConstantVolume": true,
+  "createdAt": "2026-11-13T22:54:20.024308+00:00"
+}

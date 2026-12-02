@@ -1,0 +1,135 @@
+[
+  {
+    "id": "snap",
+    "start": 0,
+    "duration": 0.2,
+    "gain": 0.8,
+    "sourceOffset": 0
+  },
+  {
+    "id": "swap",
+    "start": 0.48,
+    "duration": 0.85,
+    "gain": 0.75,
+    "sourceOffset": 0
+  },
+  {
+    "id": "swoosh",
+    "start": 1.05,
+    "duration": 0.3,
+    "gain": 0.25,
+    "sourceOffset": 0
+  },
+  {
+    "id": "swoosh",
+    "start": 3.1333333333333333,
+    "duration": 0.4,
+    "gain": 0.55,
+    "sourceOffset": 0
+  },
+  {
+    "id": "snap",
+    "start": 3.433333333333333,
+    "duration": 0.13,
+    "gain": 0.3,
+    "sourceOffset": 0
+  },
+  {
+    "id": "jet",
+    "start": 4.066666666666666,
+    "duration": 0.9,
+    "gain": 0.5,
+    "sourceOffset": 0
+  },
+  {
+    "id": "money",
+    "start": 4.766666666666667,
+    "duration": 0.85,
+    "gain": 0.5,
+    "sourceOffset": 0
+  },
+  {
+    "id": "folder",
+    "start": 7.18,
+    "duration": 0.42,
+    "gain": 0.8,
+    "sourceOffset": 0
+  },
+  {
+    "id": "tap",
+    "start": 7.48,
+    "duration": 0.15,
+    "gain": 0.55,
+    "sourceOffset": 0
+  },
+  {
+    "id": "phone",
+    "start": 7.6,
+    "duration": 0.48,
+    "gain": 0.28,
+    "sourceOffset": 0
+  },
+  {
+    "id": "phone",
+    "start": 10.486666666666666,
+    "duration": 0.48,
+    "gain": 0.28,
+    "sourceOffset": 0
+  },
+  {
+    "id": "phone",
+    "start": 12.566666666666668,
+    "duration": 0.48,
+    "gain": 0.28,
+    "sourceOffset": 0
+  },
+  {
+    "id": "swoosh",
+    "start": 15.2,
+    "duration": 0.35,
+    "gain": 0.35,
+    "sourceOffset": 0
+  },
+  {
+    "id": "tap",
+    "start": 17.453333333333337,
+    "duration": 0.12,
+    "gain": 0.48,
+    "sourceOffset": 0
+  },
+  {
+    "id": "tap",
+    "start": 17.693333333333335,
+    "duration": 0.12,
+    "gain": 0.48,
+    "sourceOffset": 0
+  },
+  {
+    "id": "door",
+    "start": 17.733333333333334,
+    "duration": 0.52,
+    "gain": 0.38,
+    "sourceOffset": 0
+  },
+  {
+    "id": "swoosh",
+    "start": 21.933333333333334,
+    "duration": 0.26,
+    "gain": 0.28,
+    "sourceOffset": 0
+  },
+  {
+    "id": "plate",
+    "start": 24.866666666666667,
+    "duration": 0.32,
+    "gain": 0.3,
+    "sourceOffset": 0
+  },
+  {
+    "id": "bite",
+    "start": 29.366667000000003,
+    "duration": 0.45,
+    "gain": 0.48,
+    "sourceOffset": 0
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "provider": "ElevenLabs",
+  "model": "eleven_v4",
+  "flow": "ft52QMokao2Dg9muP5Au",
+  "takes": [
+    {
+      "role": "alex",
+      "index": 1,
+      "id": "Ujyn17YnLcSbOkLmvD6v",
+      "seconds": 3.12,
+      "price": {
+        "credits": 75.99240000000002,
+        "price_cents": 1.38168,
+        "cost_fiat_currency": "usd"
+      },
+      "voice": "iP95p4xoKVk53GoZ742B",
+      "prompt": "[brisk, incredulous, comic] Twelve views?! The algorithm’s got it in for me!"
+    },
+    {
+      "role": "alex",
+      "index": 2,
+      "id": "2y4RrxLbTzCGus4oFgXa",
+      "seconds": 3.28,
+      "price": {
+        "credits": 75.99240000000002,
+        "price_cents": 1.38168,
+        "cost_fiat_currency": "usd"
+      },
+      "voice": "iP95p4xoKVk53GoZ742B",
+      "prompt": "[brisk, incredulous, comic] Twelve views?! The algorithm’s got it in for me!"
+    },
+    {
+      "role": "opus",
+      "index": 1,
+      "id": "YQTVxzr0Q9wcX9WlW92s",
+      "seconds": 12.96,
+      "price": {
+        "credits": 222.97770000000006,
+        "price_cents": 4.05414,
+        "cost_fiat_currency": "usd"
+      },
+      "voice": "b8JMPeNuVrqqWExQc8e9",
+      "prompt": "[bright, playful, brisk] Wrong. It’s not one algorithm. It’s a whole family. [quick rhythmic storyteller] Feed, Stories, Explore, Reels. Each one has its own say. Your Reel takes this road… and three gates stand in the way."
+    },
+    {
+      "role": "opus",
+      "index": 2,
+      "id": "r2Xa5caCWlYMqXsYlCUU",
+      "seconds": 12.88,
+      "price": {
+        "credits": 222.97770000000006,
+        "price_cents": 4.05414,
+        "cost_fiat_currency": "usd"
+      },
+      "voice": "b8JMPeNuVrqqWExQc8e9",
+      "prompt": "[bright, playful, brisk] Wrong. It’s not one algorithm. It’s a whole family. [quick rhythmic storyteller] Feed, Stories, Explore, Reels. Each one has its own say. Your Reel takes this road… and three gates stand in the way."
+    }
+  ]
+}

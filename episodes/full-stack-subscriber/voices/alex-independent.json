@@ -1,0 +1,248 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 21.200000762939453,
+  "text": "Opus, fix my login. Astra? Gemini? Fine, I'll change the clock. New email, free trial. Fine, upgrade all three. Compare the plans, find the best one. I've managed three subscriptions, six reset timers, and five billing dashboards. That's my entire morning. Still broken, full stack developer.",
+  "words": [
+    {
+      "word": "Opus",
+      "start": 0,
+      "end": 0.4000000059604645
+    },
+    {
+      "word": "fix",
+      "start": 0.7799999713897705,
+      "end": 0.8199999928474426
+    },
+    {
+      "word": "my",
+      "start": 0.8199999928474426,
+      "end": 1.0199999809265137
+    },
+    {
+      "word": "login",
+      "start": 1.0199999809265137,
+      "end": 1.3200000524520874
+    },
+    {
+      "word": "Astra",
+      "start": 2,
+      "end": 2.1600000858306885
+    },
+    {
+      "word": "Gemini",
+      "start": 2.799999952316284,
+      "end": 2.9600000381469727
+    },
+    {
+      "word": "Fine",
+      "start": 3.5199999809265137,
+      "end": 3.819999933242798
+    },
+    {
+      "word": "I'll",
+      "start": 3.9200000762939453,
+      "end": 4.360000133514404
+    },
+    {
+      "word": "change",
+      "start": 4.360000133514404,
+      "end": 4.579999923706055
+    },
+    {
+      "word": "the",
+      "start": 4.579999923706055,
+      "end": 5.079999923706055
+    },
+    {
+      "word": "clock",
+      "start": 5.079999923706055,
+      "end": 5.079999923706055
+    },
+    {
+      "word": "New",
+      "start": 5.559999942779541,
+      "end": 5.679999828338623
+    },
+    {
+      "word": "email",
+      "start": 5.679999828338623,
+      "end": 6
+    },
+    {
+      "word": "free",
+      "start": 6.400000095367432,
+      "end": 6.579999923706055
+    },
+    {
+      "word": "trial",
+      "start": 6.579999923706055,
+      "end": 6.920000076293945
+    },
+    {
+      "word": "Fine",
+      "start": 7.380000114440918,
+      "end": 7.820000171661377
+    },
+    {
+      "word": "upgrade",
+      "start": 8.279999732971191,
+      "end": 8.460000038146973
+    },
+    {
+      "word": "all",
+      "start": 8.460000038146973,
+      "end": 8.760000228881836
+    },
+    {
+      "word": "three",
+      "start": 8.760000228881836,
+      "end": 9.079999923706055
+    },
+    {
+      "word": "Compare",
+      "start": 9.739999771118164,
+      "end": 9.739999771118164
+    },
+    {
+      "word": "the",
+      "start": 9.739999771118164,
+      "end": 9.960000038146973
+    },
+    {
+      "word": "plans",
+      "start": 9.960000038146973,
+      "end": 10.319999694824219
+    },
+    {
+      "word": "find",
+      "start": 10.779999732971191,
+      "end": 10.800000190734863
+    },
+    {
+      "word": "the",
+      "start": 10.800000190734863,
+      "end": 11.119999885559082
+    },
+    {
+      "word": "best",
+      "start": 11.119999885559082,
+      "end": 11.199999809265137
+    },
+    {
+      "word": "one",
+      "start": 11.199999809265137,
+      "end": 11.520000457763672
+    },
+    {
+      "word": "I've",
+      "start": 11.720000267028809,
+      "end": 12.399999618530273
+    },
+    {
+      "word": "managed",
+      "start": 12.399999618530273,
+      "end": 12.399999618530273
+    },
+    {
+      "word": "three",
+      "start": 12.399999618530273,
+      "end": 12.84000015258789
+    },
+    {
+      "word": "subscriptions",
+      "start": 12.84000015258789,
+      "end": 13.220000267028809
+    },
+    {
+      "word": "six",
+      "start": 13.800000190734863,
+      "end": 14
+    },
+    {
+      "word": "reset",
+      "start": 14,
+      "end": 14.359999656677246
+    },
+    {
+      "word": "timers",
+      "start": 14.359999656677246,
+      "end": 14.699999809265137
+    },
+    {
+      "word": "and",
+      "start": 14.779999732971191,
+      "end": 15.079999923706055
+    },
+    {
+      "word": "five",
+      "start": 15.079999923706055,
+      "end": 15.479999542236328
+    },
+    {
+      "word": "billing",
+      "start": 15.479999542236328,
+      "end": 15.739999771118164
+    },
+    {
+      "word": "dashboards",
+      "start": 15.739999771118164,
+      "end": 16.239999771118164
+    },
+    {
+      "word": "That's",
+      "start": 16.579999923706055,
+      "end": 16.84000015258789
+    },
+    {
+      "word": "my",
+      "start": 16.84000015258789,
+      "end": 17.040000915527344
+    },
+    {
+      "word": "entire",
+      "start": 17.040000915527344,
+      "end": 17.360000610351562
+    },
+    {
+      "word": "morning",
+      "start": 17.360000610351562,
+      "end": 17.799999237060547
+    },
+    {
+      "word": "Still",
+      "start": 18.239999771118164,
+      "end": 18.559999465942383
+    },
+    {
+      "word": "broken",
+      "start": 18.559999465942383,
+      "end": 19
+    },
+    {
+      "word": "full",
+      "start": 19.639999389648438,
+      "end": 20.1200008392334
+    },
+    {
+      "word": "stack",
+      "start": 20.1200008392334,
+      "end": 20.3799991607666
+    },
+    {
+      "word": "developer",
+      "start": 20.3799991607666,
+      "end": 20.84000015258789
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 22
+  },
+  "sourceFile": "public/episodes/full-stack-subscriber/source-alex-take-1.mp3",
+  "sourceSha256": "f9fc41b50d9f98191d8547ed91b73f21e90ea5d80aeee72b60c696461afe33fb",
+  "model": "whisper-1",
+  "requestId": "req_464eb4dd993e4094b9738ee8508bf0ef",
+  "createdAt": "2026-11-17T08:55:33.706Z",
+  "automaticRetries": 0
+}

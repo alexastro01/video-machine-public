@@ -1,0 +1,53 @@
+{
+  "width": 1254,
+  "height": 1254,
+  "columns": 2,
+  "rows": 2,
+  "cellWidth": 627,
+  "cellHeight": 627,
+  "crop": {
+    "x": 73,
+    "y": 18,
+    "width": 485,
+    "height": 564
+  },
+  "poses": {},
+  "cells": [
+    {
+      "left": 180,
+      "top": 23,
+      "right": 507,
+      "bottom": 579,
+      "originX": 0,
+      "originY": 0,
+      "pixels": 121793
+    },
+    {
+      "left": 107,
+      "top": 23,
+      "right": 475,
+      "bottom": 579,
+      "originX": 627,
+      "originY": 0,
+      "pixels": 123797
+    },
+    {
+      "left": 121,
+      "top": 20,
+      "right": 555,
+      "bottom": 579,
+      "originX": 0,
+      "originY": 627,
+      "pixels": 136242
+    },
+    {
+      "left": 75,
+      "top": 32,
+      "right": 530,
+      "bottom": 579,
+      "originX": 627,
+      "originY": 627,
+      "pixels": 138637
+    }
+  ]
+}

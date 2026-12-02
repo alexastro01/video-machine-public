@@ -1,0 +1,100 @@
+{
+  "mode": "built-in image_gen",
+  "episode": "uk-disappears",
+  "assets": [
+    {
+      "key": "cockpit-frame",
+      "file": "public/pixel/uk-scenes/cockpit-frame-v1.png",
+      "prompt": "channel/uk-prompts/cockpit-frame.txt",
+      "alphaRequested": true,
+      "width": 941,
+      "height": 1672
+    },
+    {
+      "key": "calais",
+      "file": "public/pixel/uk-scenes/calais-v1.png",
+      "prompt": "channel/uk-prompts/calais.txt",
+      "alphaRequested": false,
+      "width": 941,
+      "height": 1672
+    },
+    {
+      "key": "tunnel",
+      "file": "public/pixel/uk-scenes/tunnel-v1.png",
+      "prompt": "channel/uk-prompts/tunnel.txt",
+      "alphaRequested": false,
+      "width": 941,
+      "height": 1672
+    },
+    {
+      "key": "trading",
+      "file": "public/pixel/uk-scenes/trading-v1.png",
+      "prompt": "channel/uk-prompts/trading.txt",
+      "alphaRequested": false,
+      "width": 941,
+      "height": 1672
+    },
+    {
+      "key": "throne",
+      "file": "public/pixel/uk-scenes/throne-v1.png",
+      "prompt": "channel/uk-prompts/throne.txt",
+      "alphaRequested": false,
+      "width": 941,
+      "height": 1672
+    },
+    {
+      "key": "sea",
+      "file": "public/pixel/uk-scenes/sea-v1.png",
+      "prompt": "channel/uk-prompts/sea.txt",
+      "alphaRequested": false,
+      "width": 941,
+      "height": 1672
+    },
+    {
+      "key": "pilot-four",
+      "file": "public/pixel/miko-pilot-four-v1.png",
+      "prompt": "channel/uk-prompts/pilot-four.txt",
+      "alphaRequested": true,
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "key": "train",
+      "file": "public/pixel/uk-scenes/train-v1.png",
+      "prompt": "channel/uk-prompts/train.txt",
+      "width": 1254,
+      "height": 1254,
+      "alphaRequested": true,
+      "kind": "item"
+    },
+    {
+      "key": "coin",
+      "file": "public/pixel/uk-scenes/coin-v1.png",
+      "prompt": "channel/uk-prompts/coin.txt",
+      "width": 1254,
+      "height": 1254,
+      "alphaRequested": true,
+      "kind": "item"
+    },
+    {
+      "key": "crown",
+      "kind": "item",
+      "file": "public/pixel/uk-scenes/crown-v1.png",
+      "prompt": "channel/uk-prompts/crown.txt",
+      "width": 1254,
+      "height": 1254,
+      "alphaRequested": true
+    }
+  ],
+  "geography": {
+    "source": "Natural Earth 5.1.2 / 50m admin-0",
+    "license": "public domain",
+    "local": "channel/geography/uk-neighbours.json"
+  },
+  "flags": {
+    "source": "https://github.com/lipis/flag-icons",
+    "license": "MIT",
+    "local": "public/pixel/realm-flags/"
+  },
+  "imageGenerationPriceReturned": false
+}

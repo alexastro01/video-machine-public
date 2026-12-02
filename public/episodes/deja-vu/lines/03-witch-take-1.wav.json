@@ -1,0 +1,16 @@
+{
+  "provider": "OpenAI API",
+  "endpoint": "/v1/audio/speech",
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "marin",
+  "input": "Past life?",
+  "instructions": "Dry witch, mock-mysterious, slightly raised eyebrow in the voice. Short and playful, as if offering a tempting idea she doesn't believe.",
+  "response_format": "wav",
+  "speed": 1,
+  "createdAt": "2026-11-11T11:12:26.621Z",
+  "requestId": "req_07b63b73882747be88eb8d832ab4797b",
+  "sourceFile": "public/episodes/deja-vu/lines/03-witch-take-1.wav",
+  "automaticRetries": 0,
+  "disclosure": "Narration generated with OpenAI's marin AI voice.",
+  "documentation": "https://developers.openai.com/api/docs/guides/text-to-speech"
+}

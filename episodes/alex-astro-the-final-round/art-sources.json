@@ -1,0 +1,75 @@
+[
+  {
+    "sheet": "output/imagegen/alex-astro-the-final-round/alex-sheet.png",
+    "sourceSha256": "778c27e5cd5dc939b4ab51c253f9cac0478b09aa17fe9a4e638bd28940140b02",
+    "prompt": "episodes/alex-astro-the-final-round/art-prompts/alex.txt",
+    "identityReference": "output/imagegen/rip/references/alex-reference.png",
+    "provider": "OpenAI Images API",
+    "model": "gpt-image-2",
+    "quality": "high",
+    "size": [
+      2048,
+      2048
+    ],
+    "sprites": [
+      "alex-talk",
+      "alex-point",
+      "alex-tie",
+      "alex-reach"
+    ]
+  },
+  {
+    "sheet": "output/imagegen/alex-astro-the-final-round/opus-sheet.png",
+    "sourceSha256": "637dc64259848a4ab02137c78f0b571301c65de10e896f9eeffa80914227b67a",
+    "prompt": "episodes/alex-astro-the-final-round/art-prompts/opus.txt",
+    "identityReference": "output/imagegen/rip/references/opus-reference.png",
+    "provider": "OpenAI Images API",
+    "model": "gpt-image-2",
+    "quality": "high",
+    "size": [
+      2048,
+      2048
+    ],
+    "sprites": [
+      "opus-ready",
+      "opus-raise",
+      "opus-click",
+      "opus-catch"
+    ]
+  },
+  {
+    "sheet": "output/imagegen/alex-astro-the-final-round/props-sheet.png",
+    "sourceSha256": "4e0abb22557a26c9ddab7b7698084bcb6a74d302141862e5b6717430464a7543",
+    "prompt": "episodes/alex-astro-the-final-round/art-prompts/props.txt",
+    "identityReference": null,
+    "provider": "OpenAI Images API",
+    "model": "gpt-image-2",
+    "quality": "high",
+    "size": [
+      2048,
+      2048
+    ],
+    "sprites": [
+      "mug",
+      "sleeve",
+      "notepad",
+      "chair"
+    ]
+  },
+  {
+    "sheet": "output/imagegen/alex-astro-the-final-round/interviewer.png",
+    "sourceSha256": "41a9512dc41dc784c704f0722fe0ff3a26b27f3c083a1dcdebddd38feca5867a",
+    "prompt": "episodes/alex-astro-the-final-round/art-prompts/interviewer.txt",
+    "identityReference": "output/imagegen/rip/references/alex-reference.png",
+    "provider": "OpenAI Images API",
+    "quality": "medium",
+    "model": "gpt-image-2",
+    "size": [
+      1024,
+      1024
+    ],
+    "sprites": [
+      "interviewer"
+    ]
+  }
+]

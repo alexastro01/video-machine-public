@@ -1,0 +1,27 @@
+{
+  "provider": "OpenAI",
+  "model": "gpt-live-1",
+  "voiceId": "voice_6afdd1643fa881918f7de7ec65518be3",
+  "voice": "Astra Spark",
+  "sessionId": "live_u0_EltTVp3oMEOmDr73IMN1KhYZYNDjnBPW",
+  "modelReturned": "gpt-live-1",
+  "returnedVoice": {
+    "id": "voice_6afdd1643fa881918f7de7ec65518be3"
+  },
+  "input": "Let's follow one prompt and see how it's checked, read, answered and saved.",
+  "direction": "Invite the listener along in one breath. Finish the word saved distinctly through its final V and D. Then stay silent.",
+  "instructions": "Perform a line for a friendly vertical tech explainer. You are Astra Spark, the same young adult American anime narrator throughout this short. Her clear, light, warm bell-like soprano stays conversational, composed and close. Speak in flowing phrases at a brisk documentary pace, around 215 to 225 words per minute. Technical explanations are calm and precise. Dry asides are sotto voce. Keep pauses short, articulate whole words. Speak only the supplied line, word for word, once. Invite the listener along in one breath. Finish the word saved distinctly through its final V and D. Then stay silent.",
+  "transcript": "Let's follow one prompt and see how it's checked, read, answered and saved.",
+  "createdAt": "2026-11-19T10:16:21.073Z",
+  "secondsCaptured": 8.02,
+  "usage": {
+    "seconds": 7
+  },
+  "events": {
+    "session.started": 1,
+    "session.output_audio.delta": 81,
+    "session.instructions.appended": 1,
+    "session.output_transcript.delta": 11,
+    "session.closed": 1
+  }
+}

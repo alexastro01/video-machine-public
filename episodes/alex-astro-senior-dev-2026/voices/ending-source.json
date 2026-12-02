@@ -1,0 +1,117 @@
+{
+  "source": "public/episodes/alex-astro-senior-dev-2026/source-alex-ending-take-2.mp3",
+  "sha256": "fbfc46b0061a396230754a3f8f6eede3a24bcd43ffb5f119cf2e0b49397e43e5",
+  "method": "Whisper small.en forced alignment, independently transcribed. Line boundaries use the selected waveform.",
+  "words": [
+    {
+      "text": "I",
+      "start": 0.117,
+      "end": 0.34
+    },
+    {
+      "text": "haven't",
+      "start": 0.34,
+      "end": 0.7
+    },
+    {
+      "text": "read",
+      "start": 0.7,
+      "end": 0.8
+    },
+    {
+      "text": "a",
+      "start": 0.8,
+      "end": 0.98
+    },
+    {
+      "text": "diff",
+      "start": 1.04,
+      "end": 1.16
+    },
+    {
+      "text": "since",
+      "start": 1.16,
+      "end": 1.48
+    },
+    {
+      "text": "March.",
+      "start": 1.48,
+      "end": 2.17
+    },
+    {
+      "text": "…Wait.",
+      "start": 2.812,
+      "end": 3.06
+    },
+    {
+      "text": "…I'd",
+      "start": 3.768,
+      "end": 4.12
+    },
+    {
+      "text": "like",
+      "start": 4.12,
+      "end": 4.22
+    },
+    {
+      "text": "to",
+      "start": 4.22,
+      "end": 4.36
+    },
+    {
+      "text": "go",
+      "start": 4.38,
+      "end": 4.5
+    },
+    {
+      "text": "home.",
+      "start": 4.5,
+      "end": 4.925
+    },
+    {
+      "text": "Be",
+      "start": 5.556,
+      "end": 5.74
+    },
+    {
+      "text": "honest.",
+      "start": 5.74,
+      "end": 6.184
+    },
+    {
+      "text": "When",
+      "start": 6.532,
+      "end": 6.64
+    },
+    {
+      "text": "did",
+      "start": 6.64,
+      "end": 6.8
+    },
+    {
+      "text": "YOU",
+      "start": 6.8,
+      "end": 7.1
+    },
+    {
+      "text": "last",
+      "start": 7.1,
+      "end": 7.4
+    },
+    {
+      "text": "read",
+      "start": 7.4,
+      "end": 7.64
+    },
+    {
+      "text": "the",
+      "start": 7.64,
+      "end": 7.8
+    },
+    {
+      "text": "diff?",
+      "start": 7.8,
+      "end": 8.145
+    }
+  ]
+}

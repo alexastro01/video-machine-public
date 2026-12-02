@@ -1,0 +1,34 @@
+{
+  "sourceFile": "public/episodes/immortal/reuse-v1/d06.wav",
+  "sourceTake": 1,
+  "words": [
+    {
+      "text": "You're",
+      "start": 0.145001,
+      "end": 0.32,
+      "speaker": "witch",
+      "line": "d06"
+    },
+    {
+      "text": "terrified",
+      "start": 0.384,
+      "end": 0.96,
+      "speaker": "witch",
+      "line": "d06"
+    },
+    {
+      "text": "of",
+      "start": 1.012999,
+      "end": 1.119999,
+      "speaker": "witch",
+      "line": "d06"
+    },
+    {
+      "text": "dying.",
+      "start": 1.213,
+      "end": 1.680999,
+      "speaker": "witch",
+      "line": "d06"
+    }
+  ]
+}

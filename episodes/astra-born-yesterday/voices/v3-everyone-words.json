@@ -1,0 +1,63 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 3.180000066757202,
+  "text": "I'm not the worst, I'm just not for everyone.",
+  "words": [
+    {
+      "word": "I'm",
+      "start": 0,
+      "end": 0.23999999463558197
+    },
+    {
+      "word": "not",
+      "start": 0.23999999463558197,
+      "end": 0.41999998688697815
+    },
+    {
+      "word": "the",
+      "start": 0.41999998688697815,
+      "end": 0.6000000238418579
+    },
+    {
+      "word": "worst",
+      "start": 0.6000000238418579,
+      "end": 0.8999999761581421
+    },
+    {
+      "word": "I'm",
+      "start": 1.1200000047683716,
+      "end": 1.2400000095367432
+    },
+    {
+      "word": "just",
+      "start": 1.2400000095367432,
+      "end": 1.659999966621399
+    },
+    {
+      "word": "not",
+      "start": 1.659999966621399,
+      "end": 2.259999990463257
+    },
+    {
+      "word": "for",
+      "start": 2.259999990463257,
+      "end": 2.640000104904175
+    },
+    {
+      "word": "everyone",
+      "start": 2.640000104904175,
+      "end": 2.9600000381469727
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 4
+  },
+  "sourceFile": "public/episodes/astra-born-yesterday/voices/v3-everyone.wav",
+  "sourceSha256": "d1f05fa5dd337f1d887963dc2561de3b9b5a86e8b0cff5595c6b17e0e0ababbe",
+  "model": "whisper-1",
+  "requestId": "req_cccc47ad6427441ab06ac25463d9a339",
+  "createdAt": "2026-11-18T16:22:47.163Z",
+  "automaticRetries": 0
+}

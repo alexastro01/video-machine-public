@@ -1,0 +1,108 @@
+{
+  "model": "WAV2VEC2_ASR_BASE_960H",
+  "source": "alex-opening.mp3",
+  "sha256": "87be538b76258784f082010f0afcd52faf1a7b8bff16455ff8637feefeaa2c95",
+  "independentCTC": "MY FIRST REMOTE JOB CAME FROM A HACKATHON I WONE TURNS OUT I'D BUILT SOMETHING THE COMPANY WAS LOOKING FOR",
+  "words": [
+    {
+      "text": "My",
+      "start": 0.1225,
+      "end": 0.2025
+    },
+    {
+      "text": "first",
+      "start": 0.3025,
+      "end": 0.5025
+    },
+    {
+      "text": "remote",
+      "start": 0.5625,
+      "end": 0.8425
+    },
+    {
+      "text": "job",
+      "start": 0.8625,
+      "end": 1.0825
+    },
+    {
+      "text": "came",
+      "start": 1.1825,
+      "end": 1.3425
+    },
+    {
+      "text": "from",
+      "start": 1.3825,
+      "end": 1.4825
+    },
+    {
+      "text": "a",
+      "start": 1.5425,
+      "end": 1.5625
+    },
+    {
+      "text": "hackathon",
+      "start": 1.6225,
+      "end": 2.1025
+    },
+    {
+      "text": "I",
+      "start": 2.1825,
+      "end": 2.2025
+    },
+    {
+      "text": "won.",
+      "start": 2.2825,
+      "end": 2.4225
+    },
+    {
+      "text": "Turns",
+      "start": 2.9625,
+      "end": 3.2025
+    },
+    {
+      "text": "out",
+      "start": 3.3225,
+      "end": 3.4225
+    },
+    {
+      "text": "I’d",
+      "start": 3.5225,
+      "end": 3.6025
+    },
+    {
+      "text": "built",
+      "start": 3.6825,
+      "end": 3.8625
+    },
+    {
+      "text": "something",
+      "start": 3.9225,
+      "end": 4.1825
+    },
+    {
+      "text": "the",
+      "start": 4.2425,
+      "end": 4.3025
+    },
+    {
+      "text": "company",
+      "start": 4.3625,
+      "end": 4.6225
+    },
+    {
+      "text": "was",
+      "start": 4.6825,
+      "end": 4.7625
+    },
+    {
+      "text": "looking",
+      "start": 4.8025,
+      "end": 5.0425
+    },
+    {
+      "text": "for.",
+      "start": 5.1025,
+      "end": 5.3625
+    }
+  ]
+}

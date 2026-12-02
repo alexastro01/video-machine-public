@@ -1,0 +1,18 @@
+{
+  "method": "Horizontal cyclic registration from fixed upper background, against the still reference",
+  "shiftsPx": [
+    42,
+    109,
+    176,
+    238,
+    42,
+    109,
+    175,
+    239,
+    41,
+    108,
+    175,
+    238
+  ],
+  "originalPreserved": true
+}

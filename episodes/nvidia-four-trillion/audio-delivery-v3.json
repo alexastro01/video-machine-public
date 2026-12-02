@@ -1,0 +1,156 @@
+{
+  "narrationStemSampleIdenticalToV2": true,
+  "effectsPeakDbFS": -18.58,
+  "encodedIntegratedLUFS": -16.33,
+  "encodedTruePeakDbTP": -1.98,
+  "mixChannels": 2,
+  "events": [
+    {
+      "id": "early-chip-short",
+      "at": 0.28,
+      "peakDbFS": -20.9,
+      "leftRmsDbFS": -40.05,
+      "rightRmsDbFS": -38.41
+    },
+    {
+      "id": "pencil-first-stroke",
+      "at": 7.26,
+      "peakDbFS": -23.13,
+      "leftRmsDbFS": -45.27,
+      "rightRmsDbFS": -49.07
+    },
+    {
+      "id": "pencil-return-stroke",
+      "at": 7.89,
+      "peakDbFS": -25.08,
+      "leftRmsDbFS": -45.74,
+      "rightRmsDbFS": -49.24
+    },
+    {
+      "id": "cup-clears-saucer",
+      "at": 10.498,
+      "peakDbFS": -23.67,
+      "leftRmsDbFS": -34.1,
+      "rightRmsDbFS": -36.59
+    },
+    {
+      "id": "demo-loses-signal",
+      "at": 17.215,
+      "peakDbFS": -20.78,
+      "leftRmsDbFS": -42.32,
+      "rightRmsDbFS": -38.82
+    },
+    {
+      "id": "drawer-handle-contact",
+      "at": 18.395,
+      "peakDbFS": -18.58,
+      "leftRmsDbFS": -30.8,
+      "rightRmsDbFS": -31.75
+    },
+    {
+      "id": "drawer-on-runners",
+      "at": 18.414,
+      "peakDbFS": -18.58,
+      "leftRmsDbFS": -30.82,
+      "rightRmsDbFS": -31.7
+    },
+    {
+      "id": "drawer-stop",
+      "at": 18.831,
+      "peakDbFS": -19.58,
+      "leftRmsDbFS": -33.84,
+      "rightRmsDbFS": -34.38
+    },
+    {
+      "id": "receiver-lifts",
+      "at": 19.932,
+      "peakDbFS": -20.12,
+      "leftRmsDbFS": -34.01,
+      "rightRmsDbFS": -38.73
+    },
+    {
+      "id": "receiver-returns",
+      "at": 27.052,
+      "peakDbFS": -22.61,
+      "leftRmsDbFS": -37.08,
+      "rightRmsDbFS": -41.65
+    },
+    {
+      "id": "driver-first-contact",
+      "at": 27.35,
+      "peakDbFS": -21.65,
+      "leftRmsDbFS": -47.43,
+      "rightRmsDbFS": -48.39
+    },
+    {
+      "id": "driver-turn",
+      "at": 27.796,
+      "peakDbFS": -22.81,
+      "leftRmsDbFS": -43.38,
+      "rightRmsDbFS": -43.79
+    },
+    {
+      "id": "driver-final-turn",
+      "at": 28.214,
+      "peakDbFS": -24.75,
+      "leftRmsDbFS": -49.44,
+      "rightRmsDbFS": -49.85
+    },
+    {
+      "id": "board-seated",
+      "at": 28.37,
+      "peakDbFS": -24.02,
+      "leftRmsDbFS": -37.52,
+      "rightRmsDbFS": -35.6
+    },
+    {
+      "id": "working-riva-signal",
+      "at": 30.445,
+      "peakDbFS": -25.49,
+      "leftRmsDbFS": -36.8,
+      "rightRmsDbFS": -33.73
+    },
+    {
+      "id": "castor-crosses-seam",
+      "at": 32.27,
+      "peakDbFS": -24.12,
+      "leftRmsDbFS": -43.58,
+      "rightRmsDbFS": -38.38
+    },
+    {
+      "id": "cart-stops",
+      "at": 32.6,
+      "peakDbFS": -21.96,
+      "leftRmsDbFS": -42.12,
+      "rightRmsDbFS": -34.85
+    },
+    {
+      "id": "calculation-sweep",
+      "at": 36.07,
+      "peakDbFS": -24.53,
+      "leftRmsDbFS": -39.7,
+      "rightRmsDbFS": -38.05
+    },
+    {
+      "id": "network-connects",
+      "at": 39.29,
+      "peakDbFS": -23.74,
+      "leftRmsDbFS": -39.38,
+      "rightRmsDbFS": -35.43
+    },
+    {
+      "id": "server-bank-starts",
+      "at": 41.025,
+      "peakDbFS": -23.01,
+      "leftRmsDbFS": -36.68,
+      "rightRmsDbFS": -35.31
+    },
+    {
+      "id": "valuation-resolves",
+      "at": 51.14,
+      "peakDbFS": -24.13,
+      "leftRmsDbFS": -39.3,
+      "rightRmsDbFS": -38.48
+    }
+  ]
+}

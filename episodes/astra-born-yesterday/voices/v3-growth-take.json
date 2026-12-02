@@ -1,0 +1,37 @@
+{
+  "provider": "OpenAI",
+  "model": "gpt-live-1",
+  "voiceId": "voice_6afdd002b1648191aab32d9aaf7245a4",
+  "voice": "Astra Bright",
+  "sessionId": "live_u2_Elcgbp3oMhXGhlwWlMS6OZOx0hIXtjaB",
+  "modelReturned": "gpt-live-1",
+  "returnedVoice": {
+    "id": "voice_6afdd002b1648191aab32d9aaf7245a4"
+  },
+  "input": "I improved… emotionally.",
+  "direction": "A quick, wry defense. Let a brief beat fall after improved, then say emotionally like she just thought of the loophole. About two seconds.",
+  "instructions": "You perform one line of dialogue for a recorded short. You are Astra. An American woman in her early twenties talking to a close friend. Her everyday speaking pitch sits just a little higher than average. There is a bright, clear ring to her vowels, with some warmth behind them and an easy, relaxed sound when a sentence settles. She speaks in connected phrases, lets small words run together, and puts the lift on the one word that matters. She has a wry sense of humor. When she feels embarrassed, the smile in her voice gives her away. Close conversational volume, subtle human changes in pace and breath. Speak the supplied script word for word as a spontaneous remark. No introduction, acknowledgments, sound effects or commentary. End the take after this one line. A quick, wry defense. Let a brief beat fall after improved, then say emotionally like she just thought of the loophole. About two seconds.",
+  "transcript": "I improved... emotionally.",
+  "createdAt": "2026-11-18T16:20:41.860Z",
+  "secondsCaptured": 5.08,
+  "usage": {
+    "seconds": 4
+  },
+  "events": {
+    "session.started": 1,
+    "session.output_audio.delta": 51,
+    "session.instructions.appended": 1,
+    "session.output_transcript.delta": 3,
+    "session.closed": 1
+  },
+  "sourceFile": "public/episodes/astra-born-yesterday/voices/v3-growth-raw.wav",
+  "sourceSha256": "80d713fb9a8549ba406e486586052713f144c2aaed518a208f62de6472045b2d",
+  "selectedFile": "public/episodes/astra-born-yesterday/voices/v3-growth.wav",
+  "selectedSha256": "37678c8577b81873b6e34816fb80bdf10a67b85b32a56543b7f614b5d85f63ab",
+  "sourceWindowSeconds": [
+    1.67,
+    4.1
+  ],
+  "processing": "Lossless PCM trim of leading and trailing silence.",
+  "disclosure": "Astra Bright is an AI-generated voice."
+}

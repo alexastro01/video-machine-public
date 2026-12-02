@@ -1,0 +1,10 @@
+{
+  "source": "public/episodes/where-did-my-year-go/miko-take-1.mp3",
+  "window": [
+    24.8,
+    26.7
+  ],
+  "expected": "The week still flew.",
+  "model": "Whisper base.en, independent unprompted phrase decode",
+  "recognized": "The leak still flew!"
+}

@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "status": "sample-voice-selected",
+  "speed": 1,
+  "narrator": {
+    "name": "Amara -Warm Storytelling Voice",
+    "voiceId": "Lp5SU1ckjyd2NepgKkhH",
+    "modelId": "eleven_v4",
+    "availabilityCheckedOn": "2026-11-11",
+    "selectionBasis": "Existing channel narrator in channel/profile.json",
+    "delivery": "Natural, engaged storytelling. Lightly amused in comedy, direct and restrained around loss. Do not narrate every visible gesture."
+  },
+  "witch": {
+    "name": "Jessica - Playful, Bright, Warm",
+    "voiceId": "cgSgspJ2msm6clMCkdW9",
+    "modelId": "eleven_v3",
+    "availabilityCheckedOn": "2026-11-11",
+    "userApproved": true,
+    "approvalScope": "Recurring witch design and voice, previously approved; not this film's new performance",
+    "delivery": "Young, playful and energetic. Gentler during the plague check-in. The officer disguise is dry and formal, without a distorted effect."
+  },
+  "norbertAuditions": {
+    "candidates": [
+      {
+        "name": "Charlie - Deep, Confident, Energetic",
+        "voiceId": "IKne3meq5aSn9XLyUdCD",
+        "modelId": "eleven_v3",
+        "availabilityCheckedOn": "2026-11-11",
+        "userSelected": false
+      },
+      {
+        "name": "Chris - Charming, Down-to-Earth",
+        "voiceId": "iP95p4xoKVk53GoZ742B",
+        "modelId": "eleven_v3",
+        "availabilityCheckedOn": "2026-11-11",
+        "userSelected": false
+      }
+    ],
+    "passages": [
+      {
+        "id": "comic",
+        "text": "Would you believe I have a twin? Norbert. Tuesday. Yes. Proud family tradition.",
+        "direction": "Hopeful improvisation in the first question. Awkward short answers, then a dry final line. Natural pace; clear first consonants."
+      },
+      {
+        "id": "emotional",
+        "text": "I thought we'd have more time. I wasn't scared of dying. I was scared of losing people, so I stopped living. No. Not yet. But this time I'm making friends.",
+        "direction": "Quiet and sincere, then a small return of warmth. Avoid whispering, sobbing, prolonged pauses or a trailer voice."
+      }
+    ],
+    "plannedTakes": 4,
+    "generationPolicy": "One comic and one emotional take for each candidate after the cap is set. No full Norbert performance before comparing these passages."
+  },
+  "supportingRoles": {
+    "principals": [
+      "Marcus, with a consistent young-to-old voice treatment",
+      "Anna",
+      "Child at the gate"
+    ],
+    "minorRoles": [
+      "Messenger",
+      "Priest",
+      "Clerk",
+      "Painter",
+      "Photographer",
+      "Border guard"
+    ],
+    "selection": "Reuse suitable existing voices, but avoid making adjacent speakers indistinguishable. Officer uses the witch's voice in a formal delivery.",
+    "finalVoiceIdsPending": true
+  },
+  "recordingAndAlignment": [
+    "Record coherent chapter/speaker passages rather than disconnected individual words.",
+    "Keep original takes and generation provenance, without signed provider URLs.",
+    "Transcribe the exact selected take; preserve quiet consonants and complete beginnings.",
+    "Build narrator and character handovers from those timestamps.",
+    "Any inserted pause shifts subsequent audio and caption timing together.",
+    "Derive 3\u20136 word lower-third captions from actual delivery, then review the encoded result."
+  ],
+  "teenageVoiceTrial": {
+    "requestedByUser": true,
+    "name": "Kai - Energetic Anime Hero",
+    "voiceId": "S0ypc51SmsvcKXTWvjqJ",
+    "modelId": "eleven_v3",
+    "file": "public/episodes/immortal/auditions/kai-young-comparison.mp3",
+    "generationId": "WSboBtG1C4cOGf79GOvo",
+    "userSelected": true,
+    "selectedOn": "2026-11-11",
+    "approvalSource": "Robert: Use this younger voice",
+    "approvalScope": "Norbert in the immortal film"
+  }
+}

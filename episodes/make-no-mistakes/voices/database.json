@@ -1,0 +1,88 @@
+{
+  "source": "public/episodes/make-no-mistakes/voices/database-take3.wav",
+  "sha256": "21cfbe2b7706cfc78ba1ef0871fa76f951fd55127c9eb1a70981bfe41c600aa7",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "FINALLY THE DE DEBASE CHAPCHIPITES COR POSTGRESCUAL DE DEBASE HAS JUST ONE MAIN SERVER TAKING ALL THE RIGHTS",
+  "words": [
+    {
+      "text": "Finally,",
+      "start": 1.5625,
+      "end": 1.9825
+    },
+    {
+      "text": "the",
+      "start": 2.1825,
+      "end": 2.2625
+    },
+    {
+      "text": "database.",
+      "start": 2.3025,
+      "end": 2.7225
+    },
+    {
+      "text": "ChatGPT's",
+      "start": 3.1025,
+      "end": 3.8025
+    },
+    {
+      "text": "core",
+      "start": 3.9425,
+      "end": 4.2025
+    },
+    {
+      "text": "PostgreSQL",
+      "start": 4.3025,
+      "end": 5.2425
+    },
+    {
+      "text": "database",
+      "start": 5.3025,
+      "end": 5.7625
+    },
+    {
+      "text": "has",
+      "start": 6.0625,
+      "end": 6.1825
+    },
+    {
+      "text": "just",
+      "start": 6.2425,
+      "end": 6.4225
+    },
+    {
+      "text": "one",
+      "start": 6.6425,
+      "end": 6.7425
+    },
+    {
+      "text": "main",
+      "start": 6.8625,
+      "end": 7.0225
+    },
+    {
+      "text": "server",
+      "start": 7.1425,
+      "end": 7.4625
+    },
+    {
+      "text": "taking",
+      "start": 7.6825,
+      "end": 7.9625
+    },
+    {
+      "text": "all",
+      "start": 8.2225,
+      "end": 8.3225
+    },
+    {
+      "text": "the",
+      "start": 8.4425,
+      "end": 8.5225
+    },
+    {
+      "text": "writes.",
+      "start": 8.5625,
+      "end": 8.8625
+    }
+  ]
+}

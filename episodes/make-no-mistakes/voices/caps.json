@@ -1,0 +1,43 @@
+{
+  "source": "public/episodes/make-no-mistakes/voices/caps-take3.wav",
+  "sha256": "11f5e2b64312e6978959bb795125f7491057221adee2eb3e80b376dbc065eefe",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "YELLOT IN CAPS AND ITS SIX",
+  "words": [
+    {
+      "text": "Yell",
+      "start": 1.6225,
+      "end": 1.9025
+    },
+    {
+      "text": "it",
+      "start": 1.9625,
+      "end": 2.0425
+    },
+    {
+      "text": "in",
+      "start": 2.2225,
+      "end": 2.2625
+    },
+    {
+      "text": "caps,",
+      "start": 2.4625,
+      "end": 2.9025
+    },
+    {
+      "text": "and",
+      "start": 3.1825,
+      "end": 3.2825
+    },
+    {
+      "text": "it's",
+      "start": 3.4225,
+      "end": 3.5625
+    },
+    {
+      "text": "six.",
+      "start": 3.7025,
+      "end": 3.9425
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "source": "public/episodes/start-the-task/music-v2-takes/take-1.mp3",
+  "preparedSource": "episodes/start-the-task/revisions/v2-before-editorial/music.wav",
+  "provenance": "episodes/start-the-task/assets/music-v2.json",
+  "sameSongAndFixedLevelAsV2": true,
+  "continuous": true,
+  "duration": 20.333333333333332,
+  "channels": 2,
+  "gainAutomation": "V2 level preserved; 240ms final edge on the settled picture.",
+  "minimumHalfSecondRms": 0.013196021318435669
+}

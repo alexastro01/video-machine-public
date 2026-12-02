@@ -1,0 +1,284 @@
+[
+  {
+    "sound": "click",
+    "frame": 667,
+    "gain": 0.12,
+    "source": "Clicks/Click_02.wav"
+  },
+  {
+    "sound": "swish",
+    "frame": 245,
+    "gain": 0.062,
+    "source": "Swishes/Sharp swoosh.wav"
+  },
+  {
+    "sound": "click",
+    "frame": 339,
+    "gain": 0.08,
+    "source": "Clicks/Click_02.wav"
+  },
+  {
+    "sound": "land",
+    "frame": 529,
+    "gain": 0.11,
+    "source": "Clicks/Click_02.wav"
+  },
+  {
+    "sound": "pop",
+    "frame": 1045,
+    "gain": 0.1,
+    "source": "mix/floraphonic-ui-pop-up-5-197889.mp3"
+  },
+  {
+    "sound": "swish",
+    "frame": 1122,
+    "gain": 0.09,
+    "source": "Swishes/Sharp swoosh.wav"
+  },
+  {
+    "sound": "pop",
+    "frame": 1188,
+    "gain": 0.12,
+    "source": "mix/floraphonic-ui-pop-up-5-197889.mp3"
+  },
+  {
+    "sound": "click",
+    "frame": 1341,
+    "gain": 0.1,
+    "source": "Clicks/Click_02.wav"
+  },
+  {
+    "sound": "pop",
+    "frame": 1440,
+    "gain": 0.08,
+    "source": "mix/floraphonic-ui-pop-up-5-197889.mp3"
+  },
+  {
+    "sound": "swish",
+    "frame": 2004,
+    "gain": 0.09,
+    "source": "Swishes/Sharp swoosh.wav"
+  },
+  {
+    "sound": "pop",
+    "frame": 2047,
+    "gain": 0.06,
+    "source": "mix/floraphonic-ui-pop-up-5-197889.mp3"
+  },
+  {
+    "sound": "click",
+    "frame": 2138,
+    "gain": 0.07,
+    "source": "Clicks/Click_02.wav"
+  },
+  {
+    "sound": "snap",
+    "frame": 820,
+    "gain": 0.085,
+    "source": "mix/floraphonic-ui-pop-up-5-197889.mp3"
+  },
+  {
+    "sound": "land",
+    "frame": 2762,
+    "gain": 0.09,
+    "source": "Clicks/Click_02.wav"
+  },
+  {
+    "sound": "pop",
+    "frame": 2963,
+    "gain": 0.08,
+    "source": "mix/floraphonic-ui-pop-up-5-197889.mp3"
+  },
+  {
+    "sound": "click",
+    "frame": 3118,
+    "gain": 0.07,
+    "source": "Clicks/Click_02.wav"
+  },
+  {
+    "sound": "pop",
+    "frame": 3278,
+    "gain": 0.12,
+    "source": "mix/floraphonic-ui-pop-up-5-197889.mp3"
+  },
+  {
+    "sound": "land",
+    "frame": 3397,
+    "gain": 0.19,
+    "source": "Clicks/Click_02.wav"
+  },
+  {
+    "sound": "pop",
+    "frame": 3658,
+    "gain": 0.055,
+    "source": "mix/floraphonic-ui-pop-up-5-197889.mp3"
+  },
+  {
+    "sound": "pop",
+    "frame": 3729,
+    "gain": 0.055,
+    "source": "mix/floraphonic-ui-pop-up-5-197889.mp3"
+  },
+  {
+    "sound": "pop",
+    "frame": 3814,
+    "gain": 0.055,
+    "source": "mix/floraphonic-ui-pop-up-5-197889.mp3"
+  },
+  {
+    "sound": "pop",
+    "frame": 3954,
+    "gain": 0.055,
+    "source": "mix/floraphonic-ui-pop-up-5-197889.mp3"
+  },
+  {
+    "sound": "pop",
+    "frame": 4061,
+    "gain": 0.055,
+    "source": "mix/floraphonic-ui-pop-up-5-197889.mp3"
+  },
+  {
+    "sound": "land",
+    "frame": 4300,
+    "gain": 0.105,
+    "source": "Clicks/Click_02.wav"
+  },
+  {
+    "sound": "click",
+    "frame": 4450,
+    "gain": 0.06,
+    "source": "Clicks/Click_02.wav"
+  },
+  {
+    "sound": "land",
+    "frame": 4676,
+    "gain": 0.1,
+    "source": "Clicks/Click_02.wav"
+  },
+  {
+    "sound": "pop",
+    "frame": 4899,
+    "gain": 0.09,
+    "source": "mix/floraphonic-ui-pop-up-5-197889.mp3"
+  },
+  {
+    "sound": "swish",
+    "frame": 5282,
+    "gain": 0.05,
+    "source": "Swishes/Sharp swoosh.wav"
+  },
+  {
+    "sound": "land",
+    "frame": 91,
+    "gain": 0.112,
+    "source": "Clicks/Click_02.wav"
+  },
+  {
+    "sound": "pop",
+    "frame": 148,
+    "gain": 0.068,
+    "source": "mix/floraphonic-ui-pop-up-5-197889.mp3"
+  },
+  {
+    "sound": "pop",
+    "frame": 245,
+    "gain": 0.071,
+    "source": "mix/floraphonic-ui-pop-up-5-197889.mp3"
+  },
+  {
+    "sound": "click",
+    "frame": 5115,
+    "gain": 0.067,
+    "source": "Clicks/Click_02.wav"
+  },
+  {
+    "sound": "click",
+    "frame": 5128,
+    "gain": 0.052,
+    "source": "Clicks/Click_02.wav"
+  },
+  {
+    "sound": "click",
+    "frame": 5139,
+    "gain": 0.055,
+    "source": "Clicks/Click_02.wav"
+  },
+  {
+    "sound": "click",
+    "frame": 5152,
+    "gain": 0.063,
+    "source": "Clicks/Click_02.wav"
+  },
+  {
+    "sound": "pop",
+    "frame": 5227,
+    "gain": 0.09,
+    "source": "mix/floraphonic-ui-pop-up-5-197889.mp3"
+  },
+  {
+    "sound": "opening riser",
+    "frame": 0,
+    "crestFrame": 91,
+    "gain": 0.16,
+    "speed": 2.4,
+    "source": "mix/trading_nation-long-riser-185557.mp3",
+    "trimSeconds": [
+      6.820000000000001,
+      11.036000000000001
+    ]
+  },
+  {
+    "sound": "click",
+    "frame": 351,
+    "gain": 0.1,
+    "source": "Clicks/Click_02.wav"
+  },
+  {
+    "sound": "click",
+    "frame": 199,
+    "gain": 0.037,
+    "source": "Clicks/Click_02.wav"
+  },
+  {
+    "sound": "click",
+    "frame": 203,
+    "gain": 0.037,
+    "source": "Clicks/Click_02.wav"
+  },
+  {
+    "sound": "click",
+    "frame": 207,
+    "gain": 0.037,
+    "source": "Clicks/Click_02.wav"
+  },
+  {
+    "sound": "click",
+    "frame": 211,
+    "gain": 0.037,
+    "source": "Clicks/Click_02.wav"
+  },
+  {
+    "sound": "click",
+    "frame": 215,
+    "gain": 0.037,
+    "source": "Clicks/Click_02.wav"
+  },
+  {
+    "sound": "click",
+    "frame": 219,
+    "gain": 0.037,
+    "source": "Clicks/Click_02.wav"
+  },
+  {
+    "sound": "click",
+    "frame": 2021,
+    "gain": 0.046,
+    "source": "Clicks/Click_02.wav"
+  },
+  {
+    "sound": "click",
+    "frame": 2038,
+    "gain": 0.046,
+    "source": "Clicks/Click_02.wav"
+  }
+]

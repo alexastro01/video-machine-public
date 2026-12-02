@@ -1,0 +1,25 @@
+{
+  "sourceFrames": "frames-v1",
+  "changedRangesExclusive": [
+    [
+      408,
+      540
+    ],
+    [
+      765,
+      799
+    ],
+    [
+      837,
+      888
+    ]
+  ],
+  "framesToRender": 217,
+  "changes": [
+    "Use the native pixel-art heel animation instead of the unreadable block-foot prototype.",
+    "Keep the full shoes in frame with a motivated couch-to-feet push.",
+    "Let Kai continue fidgeting during Miko\u2019s imitation."
+  ],
+  "graphicsFix": "Raise maximum-data from 290px to 200px so kcal/day clears Kai\u2019s hair.",
+  "remainingFrameFilesAreHardlinks": true
+}

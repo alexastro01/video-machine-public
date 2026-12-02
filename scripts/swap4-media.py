@@ -1,4 +1,4 @@
-"""Prepare Part 4 from exact cast takes, physical beats and local sound effects."""
+"""Prepare Part 4 from exact cast takes, physical beats and Robert's local SFX."""
 from pathlib import Path
 import json,math
 import numpy as np

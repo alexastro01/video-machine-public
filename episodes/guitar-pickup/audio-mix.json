@@ -1,0 +1,11 @@
+{
+  "revision": 3,
+  "musicGainDb": 2,
+  "request": "Background music a tiny bit louder.",
+  "base": "guitar-pickup-v2",
+  "unchanged": [
+    "narration and effects faders",
+    "video",
+    "caption timing"
+  ]
+}

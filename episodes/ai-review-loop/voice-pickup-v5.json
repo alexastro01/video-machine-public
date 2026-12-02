@@ -1,0 +1,39 @@
+{
+  "flowId": "k4bTgNQFqDyFEBgmJkbe",
+  "model": "eleven_v4",
+  "voiceId": "iP95p4xoKVk53GoZ742B",
+  "voice": "Chris - Charming, Down-to-Earth",
+  "speaker": "alex",
+  "line": "hook",
+  "prompt": "[conversational] Opus, can you help me review Astra's code?",
+  "selectedTake": 2,
+  "selection": "The second reading gives Astra's name clearly. Independent transcription of take 2 recovered all eight words.",
+  "takes": [
+    {
+      "take": 1,
+      "id": "x5A9O9t3ANjxAW42HnX1",
+      "output": "public/episodes/ai-review-loop/source-v5-alex-take-1.mp3",
+      "duration": 2.96,
+      "price": {
+        "credits": 58.994099999999996,
+        "price_cents": 1.07262,
+        "cost_fiat_currency": "usd"
+      },
+      "sourceSha256": "090dc7fa6d7080e0c3f44f22b519bbb66fabf64b612612aa943dfb146a389283"
+    },
+    {
+      "take": 2,
+      "id": "psQqoFU93CkR09gqNzKz",
+      "output": "public/episodes/ai-review-loop/source-v5-alex-take-2.mp3",
+      "duration": 2.96,
+      "price": {
+        "credits": 58.994099999999996,
+        "price_cents": 1.07262,
+        "cost_fiat_currency": "usd"
+      },
+      "sourceSha256": "8badbd465113c0f1ad47b2e62cb0969a17ecc57100b82ede49824c38feabacb6"
+    }
+  ],
+  "alignment": "voices/v5-alex-scribe-raw.json",
+  "wordTimingNotes": "Scribe’s non-spoken direction tag was removed. Word intervals were checked against the selected take’s independent transcript and waveform. The final consonant decays by 2.72 s."
+}

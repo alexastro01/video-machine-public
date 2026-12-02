@@ -1,0 +1,101 @@
+[
+  {
+    "id": "hook",
+    "text": "Typing 'MAKE NO MISTAKES' in caps literally costs double. And it doesn't even work. But 4 other words can.",
+    "direction": "This entire hook fits into a three-second cold open. Give this special line an exceptionally quick, connected, excited but precise pace, like a rapid commercial tag in one breath. Make EVERY word audible. Read 4 as four. No gaps at the punctuation. No additions.",
+    "take": 4
+  },
+  {
+    "id": "front",
+    "text": "Your message hits Cloudflare, then OpenAI checks who you are and whether you've hit your limit.",
+    "direction": "Start directly with Your message. Flow through Cloudflare and checks. Calm, clear and conversational.",
+    "take": 3
+  },
+  {
+    "id": "limit",
+    "text": "'Make no mistakes' does not get you past rate limits.",
+    "direction": "A dry observation to a developer friend."
+  },
+  {
+    "id": "route",
+    "text": "Let's follow one prompt and see how it's checked, read, answered and saved.",
+    "direction": "Invite the listener along in one breath. Finish the word saved distinctly through its final V and D. Then stay silent.",
+    "take": 3
+  },
+  {
+    "id": "token",
+    "text": "The model reads chunks called tokens. 'Make no mistakes' is three of them.",
+    "direction": "A short calm callback. Let three land. No introduction, no extra words.",
+    "take": 3
+  },
+  {
+    "id": "caps",
+    "text": "Yell it in caps, and it's six.",
+    "direction": "Same quiet voice and a tiny amused lift on six. End cleanly.",
+    "take": 3
+  },
+  {
+    "id": "gpu",
+    "text": "Then, the GPUs. Your prompt is batched with others, and the model predicts your answer one token at a time.",
+    "direction": "Connect the phrases. Pronounce GPUs gee pee yous."
+  },
+  {
+    "id": "standup",
+    "text": "It doesn't know how its sentence ends either. Just like you in standup.",
+    "direction": "Gentle conspiratorial aside. Say standup as one word."
+  },
+  {
+    "id": "stream",
+    "text": "Then, streaming. Pieces of the answer are sent as they're ready. That's why the answer types itself out.",
+    "direction": "Calm demo voice, clearly enunciate the action."
+  },
+  {
+    "id": "dramatic",
+    "text": "It's not being dramatic. It just hasn't thought of the next word yet.",
+    "direction": "Play it deadpan, light amusement at the end."
+  },
+  {
+    "id": "database",
+    "text": "Finally, the database. ChatGPT's core PostgreSQL database has just one main server taking all the writes.",
+    "direction": "Calm, precise explanation. Say Chat G P T's and post-gres-Q-L, with a small emphasis on one main server. End on writes.",
+    "take": 3
+  },
+  {
+    "id": "homework",
+    "text": "One database, doing everyone's homework.",
+    "direction": "Short dry aside, a slight smile."
+  },
+  {
+    "id": "pool",
+    "text": "Nearly 50 read copies around the world handle the reading, and a pooler called PgBouncer cut connection time from 50 milliseconds to 5.",
+    "direction": "Say read as reed and PgBouncer as pee gee bouncer. State the two times crisply."
+  },
+  {
+    "id": "tables",
+    "text": "And OpenAI's actual rule is: no new tables. Even OpenAI has a database nobody's allowed to touch.",
+    "direction": "Short pause before no new tables. Let the second sentence sound like an affectionate aside."
+  },
+  {
+    "id": "recap",
+    "text": "So it's a front door that checks you, a tokenizer that chops you up, GPUs that guess one token at a time, a stream that ships it live, and one very tired database.",
+    "direction": "Read it as one flowing quick summary. Keep each of the five actions distinct, amused at tired."
+  },
+  {
+    "id": "twist",
+    "text": "In a whole year, that database had only one top-level emergency: when image generation launched, over 100 million people signed up in a week, and writes jumped more than ten times.",
+    "direction": "Steady gravity. Say top-level emergency and a hundred million very clearly. Underplay the big number.",
+    "take": 3
+  },
+  {
+    "id": "payoff",
+    "text": "So does 'make no mistakes' work? To the model, it's three more tokens. But OpenAI's GPT-5 launch post says 'think hard about this' can route you to a thinking model.",
+    "direction": "Ask it honestly and keep moving. Enunciate G P T five. The four quoted words sound like a useful tip to a friend, with no pause inside them.",
+    "take": 3
+  },
+  {
+    "id": "pout",
+    "text": "...Not that I'm telling you what to type.",
+    "direction": "Dry embarrassed mutter, glancing away, clear through the entire final P. End on type. No laughter, sighs, or added words.",
+    "take": 3
+  }
+]

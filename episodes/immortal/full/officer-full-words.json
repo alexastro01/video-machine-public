@@ -1,0 +1,30 @@
+{
+  "generation_id": "8XUV5tRLxvoHNzDu5whY",
+  "text": "[serious] Explain this.",
+  "word_count": 3,
+  "spoken_duration_secs": 1.2,
+  "words": [
+    {
+      "text": "Explain",
+      "type": "word",
+      "start": 0.5,
+      "end": 0.64
+    },
+    {
+      "text": "this.",
+      "type": "word",
+      "start": 0.72,
+      "end": 1.2
+    }
+  ],
+  "sourceTake": 1,
+  "sourceFile": "public/episodes/immortal/source-officer-full-take-1.mp3",
+  "removedDirectionTags": [
+    {
+      "text": "[serious]",
+      "type": "word",
+      "start": 0,
+      "end": 0.48
+    }
+  ]
+}

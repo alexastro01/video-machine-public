@@ -1,0 +1,35 @@
+[
+  {
+    "id": "adult",
+    "reference": "/Users/robert/Documents/ChatGPT/video-machine/public/episodes/billionaire-body-swap-3/art/adult-call.png",
+    "promptFile": "episodes/billionaire-body-swap-5/assets/adult-prompt.txt",
+    "output": "output/imagegen/billionaire-swap-5/adult-sheet.png",
+    "mode": "edit",
+    "provider": "OpenAI API, imagegen skill CLI",
+    "model": "gpt-image-2",
+    "quality": "high",
+    "size": [
+      2048,
+      2048
+    ],
+    "poses": 4,
+    "sha256": "efba884f0f89662589373f3a996634b7387c5b36718bee9cb127b35b8fd2bb77",
+    "reportedCost": null
+  },
+  {
+    "id": "hamster",
+    "promptFile": "episodes/billionaire-body-swap-5/assets/hamster-prompt.txt",
+    "output": "output/imagegen/billionaire-swap-5/hamster-sheet.png",
+    "mode": "generate",
+    "provider": "OpenAI API, imagegen skill CLI",
+    "model": "gpt-image-2",
+    "quality": "high",
+    "size": [
+      2048,
+      2048
+    ],
+    "poses": 4,
+    "sha256": "625e90152003c5d201b3bbecb91691c12291e17ed2f6fa7c5d6a05674f6c10eb",
+    "reportedCost": null
+  }
+]

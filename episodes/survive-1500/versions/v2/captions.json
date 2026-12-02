@@ -1,0 +1,674 @@
+[
+  {
+    "text": "England,",
+    "startMs": 0,
+    "endMs": 610,
+    "timestampMs": 0,
+    "confidence": null
+  },
+  {
+    "text": " fifteen",
+    "startMs": 732,
+    "endMs": 1057,
+    "timestampMs": 732,
+    "confidence": null
+  },
+  {
+    "text": " hundred.",
+    "startMs": 1138,
+    "endMs": 1789,
+    "timestampMs": 1138,
+    "confidence": null
+  },
+  {
+    "text": " Could",
+    "startMs": 2033,
+    "endMs": 2114,
+    "timestampMs": 2033,
+    "confidence": null
+  },
+  {
+    "text": " you",
+    "startMs": 2195,
+    "endMs": 2276,
+    "timestampMs": 2195,
+    "confidence": null
+  },
+  {
+    "text": " survive",
+    "startMs": 2358,
+    "endMs": 2683,
+    "timestampMs": 2358,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 2724,
+    "endMs": 2764,
+    "timestampMs": 2724,
+    "confidence": null
+  },
+  {
+    "text": " week?",
+    "startMs": 2846,
+    "endMs": 3455,
+    "timestampMs": 2846,
+    "confidence": null
+  },
+  {
+    "text": " You",
+    "startMs": 3740,
+    "endMs": 3821,
+    "timestampMs": 3740,
+    "confidence": null
+  },
+  {
+    "text": " wake",
+    "startMs": 3902,
+    "endMs": 4065,
+    "timestampMs": 3902,
+    "confidence": null
+  },
+  {
+    "text": " on",
+    "startMs": 4146,
+    "endMs": 4309,
+    "timestampMs": 4146,
+    "confidence": null
+  },
+  {
+    "text": " straw.",
+    "startMs": 4431,
+    "endMs": 5081,
+    "timestampMs": 4431,
+    "confidence": null
+  },
+  {
+    "text": " First",
+    "startMs": 5366,
+    "endMs": 5529,
+    "timestampMs": 5366,
+    "confidence": null
+  },
+  {
+    "text": " problem:",
+    "startMs": 5610,
+    "endMs": 6423,
+    "timestampMs": 5610,
+    "confidence": null
+  },
+  {
+    "text": " fire.",
+    "startMs": 6504,
+    "endMs": 7317,
+    "timestampMs": 6504,
+    "confidence": null
+  },
+  {
+    "text": " No",
+    "startMs": 7398,
+    "endMs": 7480,
+    "timestampMs": 7398,
+    "confidence": null
+  },
+  {
+    "text": " lighter.",
+    "startMs": 7561,
+    "endMs": 8293,
+    "timestampMs": 7561,
+    "confidence": null
+  },
+  {
+    "text": " No",
+    "startMs": 8374,
+    "endMs": 8455,
+    "timestampMs": 8374,
+    "confidence": null
+  },
+  {
+    "text": " matches.",
+    "startMs": 8537,
+    "endMs": 9350,
+    "timestampMs": 8537,
+    "confidence": null
+  },
+  {
+    "text": " Just",
+    "startMs": 9472,
+    "endMs": 9594,
+    "timestampMs": 9472,
+    "confidence": null
+  },
+  {
+    "text": " flint,",
+    "startMs": 9675,
+    "endMs": 10244,
+    "timestampMs": 9675,
+    "confidence": null
+  },
+  {
+    "text": " steel",
+    "startMs": 10488,
+    "endMs": 10732,
+    "timestampMs": 10488,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 10854,
+    "endMs": 10976,
+    "timestampMs": 10854,
+    "confidence": null
+  },
+  {
+    "text": " dry",
+    "startMs": 11098,
+    "endMs": 11220,
+    "timestampMs": 11098,
+    "confidence": null
+  },
+  {
+    "text": " tinder.",
+    "startMs": 11382,
+    "endMs": 12195,
+    "timestampMs": 11382,
+    "confidence": null
+  },
+  {
+    "text": " Need",
+    "startMs": 12277,
+    "endMs": 12439,
+    "timestampMs": 12277,
+    "confidence": null
+  },
+  {
+    "text": " help?",
+    "startMs": 12521,
+    "endMs": 13252,
+    "timestampMs": 12521,
+    "confidence": null
+  },
+  {
+    "text": " Your",
+    "startMs": 13334,
+    "endMs": 13415,
+    "timestampMs": 13334,
+    "confidence": null
+  },
+  {
+    "text": " accent",
+    "startMs": 13496,
+    "endMs": 13903,
+    "timestampMs": 13496,
+    "confidence": null
+  },
+  {
+    "text": " may",
+    "startMs": 14025,
+    "endMs": 14147,
+    "timestampMs": 14025,
+    "confidence": null
+  },
+  {
+    "text": " puzzle",
+    "startMs": 14187,
+    "endMs": 14553,
+    "timestampMs": 14187,
+    "confidence": null
+  },
+  {
+    "text": " them.",
+    "startMs": 14675,
+    "endMs": 15203,
+    "timestampMs": 14675,
+    "confidence": null
+  },
+  {
+    "text": " Shakespeare",
+    "startMs": 15285,
+    "endMs": 15773,
+    "timestampMs": 15285,
+    "confidence": null
+  },
+  {
+    "text": " won't",
+    "startMs": 15813,
+    "endMs": 15935,
+    "timestampMs": 15813,
+    "confidence": null
+  },
+  {
+    "text": " be",
+    "startMs": 16016,
+    "endMs": 16098,
+    "timestampMs": 16016,
+    "confidence": null
+  },
+  {
+    "text": " born",
+    "startMs": 16220,
+    "endMs": 16342,
+    "timestampMs": 16220,
+    "confidence": null
+  },
+  {
+    "text": " for",
+    "startMs": 16382,
+    "endMs": 16423,
+    "timestampMs": 16382,
+    "confidence": null
+  },
+  {
+    "text": " another",
+    "startMs": 16504,
+    "endMs": 16830,
+    "timestampMs": 16504,
+    "confidence": null
+  },
+  {
+    "text": " sixty-four",
+    "startMs": 16951,
+    "endMs": 17480,
+    "timestampMs": 16951,
+    "confidence": null
+  },
+  {
+    "text": " years.",
+    "startMs": 17561,
+    "endMs": 18456,
+    "timestampMs": 17561,
+    "confidence": null
+  },
+  {
+    "text": " Hungry?",
+    "startMs": 18578,
+    "endMs": 19269,
+    "timestampMs": 18578,
+    "confidence": null
+  },
+  {
+    "text": " Potatoes",
+    "startMs": 19391,
+    "endMs": 19756,
+    "timestampMs": 19391,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 19838,
+    "endMs": 19919,
+    "timestampMs": 19838,
+    "confidence": null
+  },
+  {
+    "text": " tomatoes",
+    "startMs": 20041,
+    "endMs": 20488,
+    "timestampMs": 20041,
+    "confidence": null
+  },
+  {
+    "text": " haven't",
+    "startMs": 20651,
+    "endMs": 20976,
+    "timestampMs": 20651,
+    "confidence": null
+  },
+  {
+    "text": " reached",
+    "startMs": 21017,
+    "endMs": 21220,
+    "timestampMs": 21017,
+    "confidence": null
+  },
+  {
+    "text": " English",
+    "startMs": 21301,
+    "endMs": 21545,
+    "timestampMs": 21301,
+    "confidence": null
+  },
+  {
+    "text": " plates.",
+    "startMs": 21626,
+    "endMs": 22358,
+    "timestampMs": 21626,
+    "confidence": null
+  },
+  {
+    "text": " You're",
+    "startMs": 22399,
+    "endMs": 22521,
+    "timestampMs": 22399,
+    "confidence": null
+  },
+  {
+    "text": " getting",
+    "startMs": 22683,
+    "endMs": 22846,
+    "timestampMs": 22683,
+    "confidence": null
+  },
+  {
+    "text": " bread",
+    "startMs": 23049,
+    "endMs": 23252,
+    "timestampMs": 23049,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 23374,
+    "endMs": 23496,
+    "timestampMs": 23374,
+    "confidence": null
+  },
+  {
+    "text": " pottage.",
+    "startMs": 23537,
+    "endMs": 24472,
+    "timestampMs": 23537,
+    "confidence": null
+  },
+  {
+    "text": " Caught",
+    "startMs": 24594,
+    "endMs": 24716,
+    "timestampMs": 24594,
+    "confidence": null
+  },
+  {
+    "text": " as",
+    "startMs": 24797,
+    "endMs": 24878,
+    "timestampMs": 24797,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 24906,
+    "endMs": 24932,
+    "timestampMs": 24906,
+    "confidence": null
+  },
+  {
+    "text": " vagrant?",
+    "startMs": 24960,
+    "endMs": 25854,
+    "timestampMs": 24960,
+    "confidence": null
+  },
+  {
+    "text": " You",
+    "startMs": 25895,
+    "endMs": 25935,
+    "timestampMs": 25895,
+    "confidence": null
+  },
+  {
+    "text": " could",
+    "startMs": 26017,
+    "endMs": 26098,
+    "timestampMs": 26017,
+    "confidence": null
+  },
+  {
+    "text": " spend",
+    "startMs": 26139,
+    "endMs": 26504,
+    "timestampMs": 26139,
+    "confidence": null
+  },
+  {
+    "text": " three",
+    "startMs": 26626,
+    "endMs": 26748,
+    "timestampMs": 26626,
+    "confidence": null
+  },
+  {
+    "text": " days",
+    "startMs": 26911,
+    "endMs": 27236,
+    "timestampMs": 26911,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 27277,
+    "endMs": 27317,
+    "timestampMs": 27277,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 27358,
+    "endMs": 27399,
+    "timestampMs": 27358,
+    "confidence": null
+  },
+  {
+    "text": " stocks.",
+    "startMs": 27480,
+    "endMs": 28252,
+    "timestampMs": 27480,
+    "confidence": null
+  },
+  {
+    "text": " Cut",
+    "startMs": 28651,
+    "endMs": 28700,
+    "timestampMs": 28651,
+    "confidence": null
+  },
+  {
+    "text": " yourself?",
+    "startMs": 28822,
+    "endMs": 29513,
+    "timestampMs": 28822,
+    "confidence": null
+  },
+  {
+    "text": " Germ",
+    "startMs": 29757,
+    "endMs": 30000,
+    "timestampMs": 29757,
+    "confidence": null
+  },
+  {
+    "text": " theory",
+    "startMs": 30082,
+    "endMs": 30407,
+    "timestampMs": 30082,
+    "confidence": null
+  },
+  {
+    "text": " doesn't",
+    "startMs": 30570,
+    "endMs": 30813,
+    "timestampMs": 30570,
+    "confidence": null
+  },
+  {
+    "text": " exist",
+    "startMs": 30895,
+    "endMs": 31301,
+    "timestampMs": 30895,
+    "confidence": null
+  },
+  {
+    "text": " yet.",
+    "startMs": 31383,
+    "endMs": 31952,
+    "timestampMs": 31383,
+    "confidence": null
+  },
+  {
+    "text": " Modern",
+    "startMs": 32033,
+    "endMs": 32277,
+    "timestampMs": 32033,
+    "confidence": null
+  },
+  {
+    "text": " anaesthetics",
+    "startMs": 32358,
+    "endMs": 33009,
+    "timestampMs": 32358,
+    "confidence": null
+  },
+  {
+    "text": " are",
+    "startMs": 33131,
+    "endMs": 33253,
+    "timestampMs": 33131,
+    "confidence": null
+  },
+  {
+    "text": " centuries",
+    "startMs": 33334,
+    "endMs": 33822,
+    "timestampMs": 33334,
+    "confidence": null
+  },
+  {
+    "text": " away.",
+    "startMs": 33903,
+    "endMs": 34635,
+    "timestampMs": 33903,
+    "confidence": null
+  },
+  {
+    "text": " A",
+    "startMs": 36789,
+    "endMs": 36911,
+    "timestampMs": 36789,
+    "confidence": null
+  },
+  {
+    "text": " serious",
+    "startMs": 37114,
+    "endMs": 37318,
+    "timestampMs": 37114,
+    "confidence": null
+  },
+  {
+    "text": " operation",
+    "startMs": 37399,
+    "endMs": 37968,
+    "timestampMs": 37399,
+    "confidence": null
+  },
+  {
+    "text": " could",
+    "startMs": 38049,
+    "endMs": 38212,
+    "timestampMs": 38049,
+    "confidence": null
+  },
+  {
+    "text": " mean",
+    "startMs": 38293,
+    "endMs": 38456,
+    "timestampMs": 38293,
+    "confidence": null
+  },
+  {
+    "text": " agony.",
+    "startMs": 38618,
+    "endMs": 39350,
+    "timestampMs": 38618,
+    "confidence": null
+  },
+  {
+    "text": " Finish",
+    "startMs": 39854,
+    "endMs": 39919,
+    "timestampMs": 39854,
+    "confidence": null
+  },
+  {
+    "text": " this:",
+    "startMs": 40001,
+    "endMs": 40732,
+    "timestampMs": 40001,
+    "confidence": null
+  },
+  {
+    "text": " I'd",
+    "startMs": 40773,
+    "endMs": 40976,
+    "timestampMs": 40773,
+    "confidence": null
+  },
+  {
+    "text": " last",
+    "startMs": 41139,
+    "endMs": 41301,
+    "timestampMs": 41139,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 41383,
+    "endMs": 41423,
+    "timestampMs": 41383,
+    "confidence": null
+  },
+  {
+    "text": " week,",
+    "startMs": 41464,
+    "endMs": 42033,
+    "timestampMs": 41464,
+    "confidence": null
+  },
+  {
+    "text": " only",
+    "startMs": 42114,
+    "endMs": 42440,
+    "timestampMs": 42114,
+    "confidence": null
+  },
+  {
+    "text": " with...",
+    "startMs": 42521,
+    "endMs": 43334,
+    "timestampMs": 42521,
+    "confidence": null
+  },
+  {
+    "text": " Because",
+    "startMs": 43497,
+    "endMs": 43659,
+    "timestampMs": 43497,
+    "confidence": null
+  },
+  {
+    "text": " you",
+    "startMs": 43740,
+    "endMs": 43822,
+    "timestampMs": 43740,
+    "confidence": null
+  },
+  {
+    "text": " wake",
+    "startMs": 43944,
+    "endMs": 44066,
+    "timestampMs": 43944,
+    "confidence": null
+  },
+  {
+    "text": " up",
+    "startMs": 44147,
+    "endMs": 44310,
+    "timestampMs": 44147,
+    "confidence": null
+  },
+  {
+    "text": " in...",
+    "startMs": 44391,
+    "endMs": 44940,
+    "timestampMs": 44391,
+    "confidence": null
+  }
+]

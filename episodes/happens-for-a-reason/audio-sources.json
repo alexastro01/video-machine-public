@@ -1,0 +1,27 @@
+{
+  "voices": {
+    "miko": "ElevenLabs Charlie",
+    "witch": "ElevenLabs Jessica",
+    "sourceTakes": {
+      "miko": 1,
+      "witch": 5
+    },
+    "playbackRate": 1.1
+  },
+  "music": {
+    "file": "public/episodes/brain-upload/source-music.mp3",
+    "provider": "Saved ElevenLabs channel score",
+    "sourceStartSeconds": 2.0,
+    "fadeOutSeconds": 2.2,
+    "fadeCurve": "qsin"
+  },
+  "sfx": {
+    "generated": [
+      "bus",
+      "rain",
+      "magic"
+    ],
+    "reusedBook": "public/episodes/inventions-since-2000/sfx/book.mp3"
+  },
+  "soundReview": "Measured and aligned, not auditioned."
+}

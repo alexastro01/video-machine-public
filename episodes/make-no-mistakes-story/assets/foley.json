@@ -1,0 +1,80 @@
+{
+  "tick": {
+    "source": "Clicks/Click_09.wav",
+    "file": "tick.wav",
+    "duration": 0.5,
+    "sha256": "c87f0acfd20cad390a8ed18169675b635f41acac66b972d7e773d3e5f68a4b74"
+  },
+  "key": {
+    "source": "Clicks/Click_02.wav",
+    "file": "key.wav",
+    "duration": 0.5,
+    "sha256": "74de383e54b0a830327b8870560efa288e4f0c1133f3c63417e9c4465552ea4f"
+  },
+  "enter": {
+    "source": "Buttons/Button_05.wav",
+    "file": "enter.wav",
+    "duration": 2.0,
+    "sha256": "bc5e235b29aaf1972c2bacf1a4835050f03dce083c499a7f1b83b623d64e76a4"
+  },
+  "pop": {
+    "source": "mix/floraphonic-ui-pop-up-5-197889.mp3",
+    "file": "pop.mp3",
+    "duration": 0.552,
+    "sha256": "eb83c3604f6501b4f16b9af9dfae04873e6c3ef38ba7e6bf963505f47ef190a3"
+  },
+  "swipe": {
+    "source": "Swishes/Sharp swoosh.wav",
+    "file": "swipe.wav",
+    "duration": 0.572,
+    "sha256": "865fd92fcc97762c6d34d41e4a249a188ce94d373d7f95838b04e55c536aab7f"
+  },
+  "riser": {
+    "source": "mix/trading_nation-long-riser-185557.mp3",
+    "file": "riser.mp3",
+    "duration": 11.712,
+    "sha256": "4237d43a4d0bb78f841457aca0f4fbaa32d182e75b2aa68370ff50a5104d1788"
+  },
+  "fail": {
+    "source": "Digital HUD Interface Sounds/Wrong.wav",
+    "file": "fail.wav",
+    "duration": 1.6163,
+    "sha256": "4829508b5ac52f16c341ef24eaa9deba7746dd5d0abd4ff7b1783455a546e6a0"
+  },
+  "ok": {
+    "source": "Digital HUD Interface Sounds/Right (bells).wav",
+    "file": "ok.wav",
+    "duration": 1.8512,
+    "sha256": "31acb1f29bb90f17c49033db10a2fed3ca24658f551b3f0faf2fa72b493585f5"
+  },
+  "thud": {
+    "source": "Buttons/Button_08.wav",
+    "file": "thud.wav",
+    "duration": 2.0,
+    "sha256": "fa27cfd93a24a60f0d59f7a26607c7efa4e73ee110eeb664330cd185971b4dc2"
+  },
+  "latch": {
+    "source": "Buttons/Button_02.wav",
+    "file": "latch.wav",
+    "duration": 2.0,
+    "sha256": "353ae9eb92a45d987affa93a4b54f4158668bb4d042693bb2dfb62b4a90d707c"
+  },
+  "scan": {
+    "source": "Digital HUD Interface Sounds/Notification.wav",
+    "file": "scan.wav",
+    "duration": 1.368,
+    "sha256": "3d17688eb6dc7e021a610cd90b02a3532053502e94b76aa841e94a7c0051d46d"
+  },
+  "crunch": {
+    "source": "230 mixed sound effcts/Minecraft Fall Damage (Crack) - Sound Effect (HD) (320 kbps).mp3",
+    "file": "desk-crack.mp3",
+    "duration": 2.04,
+    "sha256": "eb49c78245fc3033712fc7e3ff48a50ea27c3748df0c4ba8df94687fd1b75956"
+  },
+  "swell": {
+    "source": "Swishes/Reverse riser 01.wav",
+    "file": "logo-swell.wav",
+    "duration": 5.15504,
+    "sha256": "cb7cb8a72bd263782c8a33aead56e7530b38cedebc397ffacfb26a09888ad04e"
+  }
+}

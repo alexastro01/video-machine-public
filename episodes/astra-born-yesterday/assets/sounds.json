@@ -1,0 +1,65 @@
+{
+  "pop": {
+    "file": "public/episodes/astra-born-yesterday/sfx/pop.mp3",
+    "original": "mix/floraphonic-ui-pop-up-5-197889.mp3",
+    "trim": [
+      0.01,
+      0.088
+    ],
+    "accent": 0.024
+  },
+  "ripple": {
+    "file": "public/episodes/astra-born-yesterday/sfx/ripple.mp3",
+    "original": "mix/multi-pop-6-188170.mp3",
+    "trim": [
+      0.012,
+      0.31
+    ],
+    "accent": 0.04
+  },
+  "burst": {
+    "file": "public/episodes/astra-born-yesterday/sfx/burst.wav",
+    "original": "Swishes/Sharp swoosh.wav",
+    "trim": [
+      0.02,
+      0.47
+    ],
+    "accent": 0.18
+  },
+  "slide": {
+    "file": "public/episodes/astra-born-yesterday/sfx/slide.wav",
+    "original": "mix/Fast whip.wav",
+    "trim": [
+      0.11,
+      0.53
+    ],
+    "accent": 0.315
+  },
+  "snap": {
+    "file": "public/episodes/astra-born-yesterday/sfx/snap.mp3",
+    "original": "mix/snaping-42970.mp3",
+    "trim": [
+      0.169,
+      0.446
+    ],
+    "accent": 0.224
+  },
+  "land": {
+    "file": "public/episodes/astra-born-yesterday/sfx/land.wav",
+    "original": "Clicks/Click_02.wav",
+    "trim": [
+      0,
+      0.15
+    ],
+    "accent": 0.022
+  },
+  "riser": {
+    "file": "public/episodes/astra-born-yesterday/sfx/riser.mp3",
+    "original": "mix/trading_nation-long-riser-185557.mp3",
+    "trim": [
+      0,
+      11.63
+    ],
+    "accent": 11.48
+  }
+}

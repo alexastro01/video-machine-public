@@ -1,0 +1,149 @@
+{
+  "text": " Nearly 50 read copies around the world handled a reading, and a puller called PG Bouncer cut connection time from 50 milliseconds to 5.",
+  "words": [
+    {
+      "word": " Nearly",
+      "start": 4.8199999999999985,
+      "end": 5.4,
+      "probability": 0.9750140905380249
+    },
+    {
+      "word": " 50",
+      "start": 5.4,
+      "end": 5.76,
+      "probability": 0.8537696599960327
+    },
+    {
+      "word": " read",
+      "start": 5.76,
+      "end": 6.0,
+      "probability": 0.8876211047172546
+    },
+    {
+      "word": " copies",
+      "start": 6.0,
+      "end": 6.36,
+      "probability": 0.9787032008171082
+    },
+    {
+      "word": " around",
+      "start": 6.36,
+      "end": 6.62,
+      "probability": 0.9950370192527771
+    },
+    {
+      "word": " the",
+      "start": 6.62,
+      "end": 6.76,
+      "probability": 0.999041736125946
+    },
+    {
+      "word": " world",
+      "start": 6.76,
+      "end": 6.98,
+      "probability": 0.997398853302002
+    },
+    {
+      "word": " handled",
+      "start": 6.98,
+      "end": 7.36,
+      "probability": 0.3675295412540436
+    },
+    {
+      "word": " a",
+      "start": 7.36,
+      "end": 7.52,
+      "probability": 0.5930361747741699
+    },
+    {
+      "word": " reading,",
+      "start": 7.52,
+      "end": 7.8,
+      "probability": 0.9977608919143677
+    },
+    {
+      "word": " and",
+      "start": 8.2,
+      "end": 8.32,
+      "probability": 0.9811381101608276
+    },
+    {
+      "word": " a",
+      "start": 8.32,
+      "end": 8.44,
+      "probability": 0.993263840675354
+    },
+    {
+      "word": " puller",
+      "start": 8.44,
+      "end": 8.72,
+      "probability": 0.7888327240943909
+    },
+    {
+      "word": " called",
+      "start": 8.72,
+      "end": 8.9,
+      "probability": 0.9977865219116211
+    },
+    {
+      "word": " PG",
+      "start": 8.9,
+      "end": 9.28,
+      "probability": 0.6228509545326233
+    },
+    {
+      "word": " Bouncer",
+      "start": 9.28,
+      "end": 9.7,
+      "probability": 0.7873294254144033
+    },
+    {
+      "word": " cut",
+      "start": 9.7,
+      "end": 10.0,
+      "probability": 0.9916470050811768
+    },
+    {
+      "word": " connection",
+      "start": 10.0,
+      "end": 10.38,
+      "probability": 0.9593651294708252
+    },
+    {
+      "word": " time",
+      "start": 10.38,
+      "end": 10.64,
+      "probability": 0.9948771595954895
+    },
+    {
+      "word": " from",
+      "start": 10.64,
+      "end": 10.86,
+      "probability": 0.9971501231193542
+    },
+    {
+      "word": " 50",
+      "start": 10.86,
+      "end": 11.22,
+      "probability": 0.9875768423080444
+    },
+    {
+      "word": " milliseconds",
+      "start": 11.22,
+      "end": 11.58,
+      "probability": 0.8469417095184326
+    },
+    {
+      "word": " to",
+      "start": 11.58,
+      "end": 11.98,
+      "probability": 0.9970408082008362
+    },
+    {
+      "word": " 5.",
+      "start": 11.98,
+      "end": 12.26,
+      "probability": 0.7490163445472717
+    }
+  ]
+}

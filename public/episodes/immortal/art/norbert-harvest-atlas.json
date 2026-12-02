@@ -1,0 +1,96 @@
+{
+  "id": "norbert-harvest",
+  "width": 3072,
+  "height": 2304,
+  "cellWidth": 768,
+  "cellHeight": 768,
+  "columns": 4,
+  "rows": 3,
+  "frameCount": 12,
+  "frameDurationMs": 200,
+  "crop": {
+    "x": 127,
+    "y": 15,
+    "width": 543,
+    "height": 733
+  },
+  "cells": [
+    {
+      "left": 127,
+      "top": 20,
+      "right": 669,
+      "bottom": 747
+    },
+    {
+      "left": 127,
+      "top": 27,
+      "right": 669,
+      "bottom": 747
+    },
+    {
+      "left": 127,
+      "top": 27,
+      "right": 669,
+      "bottom": 746
+    },
+    {
+      "left": 127,
+      "top": 27,
+      "right": 669,
+      "bottom": 745
+    },
+    {
+      "left": 127,
+      "top": 26,
+      "right": 669,
+      "bottom": 742
+    },
+    {
+      "left": 127,
+      "top": 26,
+      "right": 669,
+      "bottom": 733
+    },
+    {
+      "left": 127,
+      "top": 22,
+      "right": 669,
+      "bottom": 732
+    },
+    {
+      "left": 127,
+      "top": 21,
+      "right": 669,
+      "bottom": 730
+    },
+    {
+      "left": 127,
+      "top": 17,
+      "right": 669,
+      "bottom": 727
+    },
+    {
+      "left": 127,
+      "top": 16,
+      "right": 669,
+      "bottom": 726
+    },
+    {
+      "left": 127,
+      "top": 15,
+      "right": 669,
+      "bottom": 726
+    },
+    {
+      "left": 127,
+      "top": 15,
+      "right": 669,
+      "bottom": 727
+    }
+  ],
+  "background": false,
+  "worldHeight": 2.4647367460534717,
+  "nativeAnimation": true,
+  "source": "output/imagegen/immortal-sample-v1/norbert-harvest/norbert-harvest.gif",
+  "playback": "finite action then hold"
+}

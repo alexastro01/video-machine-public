@@ -1,0 +1,110 @@
+[
+  {
+    "action": "cup lifted",
+    "at": 0.26,
+    "sound": "glass",
+    "duration": 0.21
+  },
+  {
+    "action": "surface match",
+    "at": 2.267,
+    "sound": "swipe",
+    "duration": 0.27
+  },
+  {
+    "action": "caffeine breaks the surface",
+    "at": 3.34,
+    "sound": "pop",
+    "duration": 0.15
+  },
+  {
+    "action": "caffeine identified",
+    "at": 3.95,
+    "sound": "tap",
+    "duration": 0.12
+  },
+  {
+    "action": "cherry opens",
+    "at": 6.763,
+    "sound": "tap",
+    "duration": 0.1
+  },
+  {
+    "action": "waking clock ticks",
+    "at": 8.557,
+    "sound": "tap",
+    "duration": 0.065
+  },
+  {
+    "action": "enter the brain",
+    "at": 9.377,
+    "sound": "swipe",
+    "duration": 0.29
+  },
+  {
+    "action": "follow one adenosine particle",
+    "at": 12.847,
+    "sound": "swipe",
+    "duration": 0.19
+  },
+  {
+    "action": "chair feet touch down",
+    "at": 14.457,
+    "sound": "tap",
+    "duration": 0.13
+  },
+  {
+    "action": "adenosine lands",
+    "at": 16.257,
+    "sound": "pop",
+    "duration": 0.18
+  },
+  {
+    "action": "signal reaches moon",
+    "at": 16.727,
+    "sound": "pop",
+    "duration": 0.12
+  },
+  {
+    "action": "caffeine lands",
+    "at": 20.157,
+    "sound": "tap",
+    "duration": 0.16
+  },
+  {
+    "action": "adenosine rebounds",
+    "at": 22.503,
+    "sound": "pop",
+    "duration": 0.15
+  },
+  {
+    "action": "page turns",
+    "at": 25.223,
+    "sound": "swipe",
+    "duration": 0.19
+  },
+  {
+    "action": "bedside clock clicks",
+    "at": 26.823,
+    "sound": "tap",
+    "duration": 0.085
+  },
+  {
+    "action": "book covers meet",
+    "at": 27.433,
+    "sound": "book",
+    "duration": 0.26
+  },
+  {
+    "action": "caffeine clears",
+    "at": 28.887,
+    "sound": "swipe",
+    "duration": 0.25
+  },
+  {
+    "action": "adenosine returns",
+    "at": 31.397,
+    "sound": "pop",
+    "duration": 0.16
+  }
+]

@@ -1,8 +1,26 @@
 import { writeFileSync } from "node:fs";
 import type { Episode } from "../src/engine/schema";
 import { createUkFoley } from "./uk-foley";
+import { command } from "./common";
 // Small original synthesized cues, generated from fixed functions for repeatable renders.
 export function createFoley(episode: Episode, output: string) {
+  const sounds = episode.meatProxyEdit?.sounds;
+  if (sounds?.length) {
+    const inputs = sounds.flatMap((sound) => ["-i", "public/" + sound.file]);
+    const cues = sounds.map((sound, i) => {
+      const delay = Math.round(sound.frame * 48000 / episode.fps);
+      return `[${i + 1}:a]atrim=start=${sound.trim}:duration=${sound.duration},asetpts=PTS-STARTPTS,aformat=sample_rates=48000:channel_layouts=mono,volume=${sound.gain},adelay=${delay}S[c${i}]`;
+    });
+    const mix = "[0:a]" + sounds.map((_, i) => `[c${i}]`).join("") +
+      `amix=inputs=${sounds.length + 1}:duration=first:normalize=0[out]`;
+    command("ffmpeg", [
+      "-hide_banner", "-loglevel", "error", "-y", "-f", "lavfi",
+      "-t", String(episode.duration), "-i", "anullsrc=r=48000:cl=mono",
+      ...inputs, "-filter_complex", [...cues, mix].join(";"),
+      "-map", "[out]", "-c:a", "pcm_s16le", output,
+    ]);
+    return;
+  }
   if (episode.ukEdit) {
     createUkFoley(episode, output);
     return;

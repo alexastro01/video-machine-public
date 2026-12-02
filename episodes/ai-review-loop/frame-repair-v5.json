@@ -1,0 +1,18 @@
+{
+  "sourceIssue": "A near-uniform capture at frame 1037 in the original full V5 render.",
+  "frame": 1037,
+  "timeSeconds": 17.283333333333335,
+  "beforeDeliverySha256": "037a6111d18fcfa4da294d6e8a720f24d5c3a0a56bc4e331f7eea3d4035ea76e",
+  "replacementSegmentInclusive": [
+    1000,
+    1037
+  ],
+  "segment": "renders/ai-review-loop/ai-review-loop-v5-segment.mp4",
+  "method": "Rerender the 38-frame interval from the Remotion source with one worker. Join on the surrounding H.264 keyframes and copy the original AAC packets.",
+  "fullResolutionDecodedFramesVerifiedIdenticalOutsideRepair": 1320,
+  "unchangedPresentationTimestamps": 1358,
+  "audioPacketSha256": "ef05a2a953fc9be15ed9edb1c430249a8972dba4c4dcca98e711bec777614cd1",
+  "meanAbsoluteRgbErrorToIndependentSourceStillAt270x480": 1.9181172839506173,
+  "finalDeliverySha256": "ab61c71ffb0b98e28e264043f464044bb6b0f1e603ff17a5a528e4b8494dd4c3",
+  "evidence": "renders/ai-review-loop/encoded-v5/repaired-handoff.jpg"
+}

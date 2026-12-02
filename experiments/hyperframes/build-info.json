@@ -1,0 +1,13 @@
+{
+  "cli": "0.9.20",
+  "three": "0.187.0",
+  "source": "episodes/uk-disappears/episode.json",
+  "sourceFilm": "renders/uk-disappears/uk-disappears-v2.mp4",
+  "importLevel": "hosted",
+  "duration": 10,
+  "fps": 30,
+  "canvas": [
+    1080,
+    1920
+  ]
+}

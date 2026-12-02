@@ -1,0 +1,96 @@
+{
+  "id": "witch-contract",
+  "width": 3072,
+  "height": 2304,
+  "cellWidth": 768,
+  "cellHeight": 768,
+  "columns": 4,
+  "rows": 3,
+  "frameCount": 12,
+  "frameDurationMs": 200,
+  "crop": {
+    "x": 72,
+    "y": 15,
+    "width": 567,
+    "height": 739
+  },
+  "cells": [
+    {
+      "left": 193,
+      "top": 15,
+      "right": 573,
+      "bottom": 753
+    },
+    {
+      "left": 194,
+      "top": 15,
+      "right": 574,
+      "bottom": 753
+    },
+    {
+      "left": 164,
+      "top": 15,
+      "right": 584,
+      "bottom": 753
+    },
+    {
+      "left": 73,
+      "top": 15,
+      "right": 620,
+      "bottom": 753
+    },
+    {
+      "left": 72,
+      "top": 17,
+      "right": 619,
+      "bottom": 752
+    },
+    {
+      "left": 72,
+      "top": 18,
+      "right": 638,
+      "bottom": 753
+    },
+    {
+      "left": 72,
+      "top": 18,
+      "right": 612,
+      "bottom": 753
+    },
+    {
+      "left": 78,
+      "top": 18,
+      "right": 590,
+      "bottom": 753
+    },
+    {
+      "left": 85,
+      "top": 17,
+      "right": 586,
+      "bottom": 752
+    },
+    {
+      "left": 103,
+      "top": 17,
+      "right": 580,
+      "bottom": 752
+    },
+    {
+      "left": 150,
+      "top": 17,
+      "right": 580,
+      "bottom": 752
+    },
+    {
+      "left": 185,
+      "top": 17,
+      "right": 578,
+      "bottom": 752
+    }
+  ],
+  "background": false,
+  "worldHeight": 3.090167597765363,
+  "nativeAnimation": true,
+  "source": "output/imagegen/immortal-sample-v1/witch-contract/witch-contract.gif",
+  "playback": "finite action then hold"
+}

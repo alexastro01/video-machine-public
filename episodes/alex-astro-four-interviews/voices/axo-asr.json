@@ -1,0 +1,46 @@
+{
+  "text": " One thousand damn applications and no callbacks?! Fike...",
+  "words": [
+    {
+      "word": "One",
+      "start": 0.0,
+      "end": 0.34
+    },
+    {
+      "word": "thousand",
+      "start": 0.34,
+      "end": 1.0
+    },
+    {
+      "word": "damn",
+      "start": 1.0,
+      "end": 1.6
+    },
+    {
+      "word": "applications",
+      "start": 1.6,
+      "end": 2.24
+    },
+    {
+      "word": "and",
+      "start": 2.24,
+      "end": 2.56
+    },
+    {
+      "word": "no",
+      "start": 2.56,
+      "end": 2.84
+    },
+    {
+      "word": "callbacks?!",
+      "start": 2.84,
+      "end": 3.68
+    },
+    {
+      "word": "Fike...",
+      "start": 6.08,
+      "end": 7.1
+    }
+  ],
+  "model": "local small.en"
+}

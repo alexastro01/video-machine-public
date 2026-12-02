@@ -1,0 +1,19 @@
+{
+  "nativeAnimation": true,
+  "endpoint": "/v1/images/edits",
+  "request": {
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Animate the attached keyframe as ONE finite character action in exactly 12 coherent frames. Keep the camera/background perfectly registered and the exact same Miko identity, anatomy, hair, blue clothing, red scarf and controlled illustrated pixel-art texture. No cuts, text, labels, camera moves, flashes, loops, floating feet, duplicated hands, new objects or outfit changes. First frames keep him curious before tasting. His right hand brings one small spoonful of soup to his mouth once. He tastes it, pauses a fraction, then gives a clear brief comic GRIMACE: eyebrows pinch, mouth corners pull sideways and shoulders recoil just a little. This soup tastes bad. He then lowers the spoon toward the bowl and keeps a wry unhappy expression. His LEFT hand stays on the bowl on the counter. Exactly two hands, one spoon and one bowl. No repeated chewing, no vomit, no grin or happy tasty reaction.\n",
+    "output_format": "gif",
+    "frame_count": 12,
+    "frame_duration_ms": 180,
+    "size": "512x912",
+    "quality": "medium",
+    "n": 1,
+    "background": "opaque"
+  },
+  "reference": "output/imagegen/where-did-my-year-go-v1/soup.png",
+  "referenceSHA256": "ed9339aaf543dac2a12f11e55e70c1325c22520df0543a825ef188e8ac99a760",
+  "startedAt": "2026-11-12T17:04:16.075Z",
+  "automaticRetries": 0
+}

@@ -1,0 +1,27 @@
+{
+  "provider": "OpenAI",
+  "model": "gpt-live-1",
+  "voiceId": "voice_6afdd1643fa881918f7de7ec65518be3",
+  "voice": "Astra Spark",
+  "sessionId": "live_u0_EluMRp3oMVQTc6kx7rWTnBooKdFjKR8d",
+  "modelReturned": "gpt-live-1",
+  "returnedVoice": {
+    "id": "voice_6afdd1643fa881918f7de7ec65518be3"
+  },
+  "input": "One server, doing everyone's homework.",
+  "direction": "Dry, sympathetic joke about the overworked writer. Gentle and close.",
+  "instructions": "Perform a line for a friendly vertical tech explainer. You are Astra Spark, the same young adult American anime narrator throughout this short. Her clear, light, warm bell-like soprano stays conversational, composed and close. Speak in flowing phrases at a natural, unhurried storytelling pace with clear sentence endings, about 170 words per minute. Technical explanations are calm and precise. Dry asides are sotto voce. Leave natural breathing room and articulate whole words. Speak only the supplied line, word for word, once. Dry, sympathetic joke about the overworked writer. Gentle and close.",
+  "transcript": "One server, doing everyone's homework.",
+  "createdAt": "2026-11-19T11:13:05.630Z",
+  "secondsCaptured": 6.74,
+  "usage": {
+    "seconds": 6
+  },
+  "events": {
+    "session.started": 1,
+    "session.output_audio.delta": 68,
+    "session.instructions.appended": 1,
+    "session.output_transcript.delta": 5,
+    "session.closed": 1
+  }
+}

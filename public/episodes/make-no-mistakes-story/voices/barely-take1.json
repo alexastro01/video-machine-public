@@ -1,0 +1,27 @@
+{
+  "provider": "OpenAI",
+  "model": "gpt-live-1",
+  "voiceId": "voice_6afdd1643fa881918f7de7ec65518be3",
+  "voice": "Astra Spark",
+  "sessionId": "live_u2_EluM3p3oN6zZQ0GkQm6mN9iDdaKAFA8m",
+  "modelReturned": "gpt-live-1",
+  "returnedVoice": {
+    "id": "voice_6afdd1643fa881918f7de7ec65518be3"
+  },
+  "input": "He's under his limit. Barely.",
+  "direction": "Small relieved smile, then breathe between the sentences. Barely is the dry aside.",
+  "instructions": "Perform a line for a friendly vertical tech explainer. You are Astra Spark, the same young adult American anime narrator throughout this short. Her clear, light, warm bell-like soprano stays conversational, composed and close. Speak in flowing phrases at a natural, unhurried storytelling pace with clear sentence endings, about 170 words per minute. Technical explanations are calm and precise. Dry asides are sotto voce. Leave natural breathing room and articulate whole words. Speak only the supplied line, word for word, once. Small relieved smile, then breathe between the sentences. Barely is the dry aside.",
+  "transcript": " He's under his limit. Barely.",
+  "createdAt": "2026-11-19T11:12:41.585Z",
+  "secondsCaptured": 6.76,
+  "usage": {
+    "seconds": 6
+  },
+  "events": {
+    "session.started": 1,
+    "session.output_audio.delta": 68,
+    "session.output_transcript.delta": 6,
+    "session.instructions.appended": 1,
+    "session.closed": 1
+  }
+}

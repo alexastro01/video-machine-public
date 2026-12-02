@@ -1,0 +1,6 @@
+{
+  "cat": { "name": "Cat", "role": "The employee planning a holiday" },
+  "tabby": { "name": "Tabby", "role": "Coworker who took Friday off" },
+  "mittens": { "name": "Mittens", "role": "Coworker who took half a Friday" },
+  "boss-cat": { "name": "Boss Cat", "role": "Joins the meeting in a veterinary cone" }
+}

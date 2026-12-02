@@ -1,0 +1,771 @@
+{
+  "words": [
+    {
+      "text": "PUT",
+      "start": 0.04,
+      "end": 0.18,
+      "source": "friend",
+      "sourceIndex": 0,
+      "speaker": "friend",
+      "part": "command"
+    },
+    {
+      "text": "THE",
+      "start": 0.18,
+      "end": 0.36,
+      "source": "friend",
+      "sourceIndex": 1,
+      "speaker": "friend",
+      "part": "command"
+    },
+    {
+      "text": "PHONE",
+      "start": 0.52,
+      "end": 0.86,
+      "source": "friend",
+      "sourceIndex": 2,
+      "speaker": "friend",
+      "part": "command"
+    },
+    {
+      "text": "DOWN.",
+      "start": 0.86,
+      "end": 1.5,
+      "source": "friend",
+      "sourceIndex": 3,
+      "speaker": "friend",
+      "part": "command"
+    },
+    {
+      "text": "What?",
+      "start": 1.98,
+      "end": 2.3,
+      "source": "miko",
+      "sourceIndex": 0,
+      "speaker": "miko",
+      "part": "what"
+    },
+    {
+      "text": "Tell",
+      "start": 2.87,
+      "end": 2.97,
+      "source": "friend",
+      "sourceIndex": 4,
+      "speaker": "friend",
+      "part": "question"
+    },
+    {
+      "text": "me",
+      "start": 2.97,
+      "end": 3.11,
+      "source": "friend",
+      "sourceIndex": 5,
+      "speaker": "friend",
+      "part": "question"
+    },
+    {
+      "text": "one",
+      "start": 3.11,
+      "end": 3.45,
+      "source": "friend",
+      "sourceIndex": 6,
+      "speaker": "friend",
+      "part": "question"
+    },
+    {
+      "text": "thing",
+      "start": 3.45,
+      "end": 3.69,
+      "source": "friend",
+      "sourceIndex": 7,
+      "speaker": "friend",
+      "part": "question"
+    },
+    {
+      "text": "you",
+      "start": 3.69,
+      "end": 3.87,
+      "source": "friend",
+      "sourceIndex": 8,
+      "speaker": "friend",
+      "part": "question"
+    },
+    {
+      "text": "did",
+      "start": 3.87,
+      "end": 4.01,
+      "source": "friend",
+      "sourceIndex": 9,
+      "speaker": "friend",
+      "part": "question"
+    },
+    {
+      "text": "this",
+      "start": 4.01,
+      "end": 4.23,
+      "source": "friend",
+      "sourceIndex": 10,
+      "speaker": "friend",
+      "part": "question"
+    },
+    {
+      "text": "year.",
+      "start": 4.23,
+      "end": 4.33,
+      "source": "friend",
+      "sourceIndex": 11,
+      "speaker": "friend",
+      "part": "question"
+    },
+    {
+      "text": "I…",
+      "start": 5.12,
+      "end": 5.5,
+      "source": "miko",
+      "sourceIndex": 1,
+      "speaker": "miko",
+      "part": "hesitation"
+    },
+    {
+      "text": "Worked.",
+      "start": 6.32,
+      "end": 6.7,
+      "source": "miko",
+      "sourceIndex": 2,
+      "speaker": "miko",
+      "part": "worked"
+    },
+    {
+      "text": "All",
+      "start": 7.6,
+      "end": 7.76,
+      "source": "realization",
+      "sourceIndex": 0,
+      "speaker": "miko",
+      "part": "sad-realization"
+    },
+    {
+      "text": "I",
+      "start": 7.76,
+      "end": 7.96,
+      "source": "realization",
+      "sourceIndex": 1,
+      "speaker": "miko",
+      "part": "sad-realization"
+    },
+    {
+      "text": "do",
+      "start": 7.96,
+      "end": 8.2,
+      "source": "realization",
+      "sourceIndex": 2,
+      "speaker": "miko",
+      "part": "sad-realization"
+    },
+    {
+      "text": "is",
+      "start": 8.2,
+      "end": 8.4,
+      "source": "realization",
+      "sourceIndex": 3,
+      "speaker": "miko",
+      "part": "sad-realization"
+    },
+    {
+      "text": "work…",
+      "start": 8.4,
+      "end": 9.72,
+      "source": "realization",
+      "sourceIndex": 4,
+      "speaker": "miko",
+      "part": "sad-realization"
+    },
+    {
+      "text": "I",
+      "start": 9.72,
+      "end": 9.9,
+      "source": "realization",
+      "sourceIndex": 5,
+      "speaker": "miko",
+      "part": "sad-realization"
+    },
+    {
+      "text": "feel",
+      "start": 10.04,
+      "end": 10.14,
+      "source": "realization",
+      "sourceIndex": 6,
+      "speaker": "miko",
+      "part": "sad-realization"
+    },
+    {
+      "text": "like",
+      "start": 10.14,
+      "end": 10.34,
+      "source": "realization",
+      "sourceIndex": 7,
+      "speaker": "miko",
+      "part": "sad-realization"
+    },
+    {
+      "text": "time",
+      "start": 10.4,
+      "end": 10.64,
+      "source": "realization",
+      "sourceIndex": 8,
+      "speaker": "miko",
+      "part": "sad-realization"
+    },
+    {
+      "text": "is",
+      "start": 10.64,
+      "end": 10.86,
+      "source": "realization",
+      "sourceIndex": 9,
+      "speaker": "miko",
+      "part": "sad-realization"
+    },
+    {
+      "text": "passing",
+      "start": 10.86,
+      "end": 11.2,
+      "source": "realization",
+      "sourceIndex": 10,
+      "speaker": "miko",
+      "part": "sad-realization"
+    },
+    {
+      "text": "by",
+      "start": 11.2,
+      "end": 11.5,
+      "source": "realization",
+      "sourceIndex": 11,
+      "speaker": "miko",
+      "part": "sad-realization"
+    },
+    {
+      "text": "too",
+      "start": 11.5,
+      "end": 11.72,
+      "source": "realization",
+      "sourceIndex": 12,
+      "speaker": "miko",
+      "part": "sad-realization"
+    },
+    {
+      "text": "fast.",
+      "start": 11.72,
+      "end": 12.16,
+      "source": "realization",
+      "sourceIndex": 13,
+      "speaker": "miko",
+      "part": "sad-realization"
+    },
+    {
+      "text": "So",
+      "start": 12.79,
+      "end": 13.13,
+      "source": "miko",
+      "sourceIndex": 3,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "I",
+      "start": 13.13,
+      "end": 13.53,
+      "source": "miko",
+      "sourceIndex": 4,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "tried",
+      "start": 13.61,
+      "end": 13.87,
+      "source": "miko",
+      "sourceIndex": 5,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "to",
+      "start": 13.87,
+      "end": 14.09,
+      "source": "miko",
+      "sourceIndex": 6,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "make",
+      "start": 14.09,
+      "end": 14.23,
+      "source": "miko",
+      "sourceIndex": 7,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "one",
+      "start": 14.23,
+      "end": 14.57,
+      "source": "miko",
+      "sourceIndex": 8,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "week",
+      "start": 14.65,
+      "end": 14.83,
+      "source": "miko",
+      "sourceIndex": 9,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "feel",
+      "start": 14.99,
+      "end": 15.09,
+      "source": "miko",
+      "sourceIndex": 10,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "longer.",
+      "start": 15.09,
+      "end": 15.47,
+      "source": "miko",
+      "sourceIndex": 11,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "New",
+      "start": 16.29,
+      "end": 16.47,
+      "source": "miko",
+      "sourceIndex": 12,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "route.",
+      "start": 16.47,
+      "end": 16.77,
+      "source": "miko",
+      "sourceIndex": 13,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "New",
+      "start": 17.31,
+      "end": 17.47,
+      "source": "miko",
+      "sourceIndex": 14,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "food.",
+      "start": 17.47,
+      "end": 17.93,
+      "source": "miko",
+      "sourceIndex": 15,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "Finally",
+      "start": 18.57,
+      "end": 18.83,
+      "source": "miko",
+      "sourceIndex": 16,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "called",
+      "start": 18.83,
+      "end": 19.31,
+      "source": "miko",
+      "sourceIndex": 17,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "Grandma.",
+      "start": 19.31,
+      "end": 20.49,
+      "source": "miko",
+      "sourceIndex": 18,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "Sunday",
+      "start": 20.49,
+      "end": 20.73,
+      "source": "miko",
+      "sourceIndex": 19,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "came",
+      "start": 20.73,
+      "end": 21.11,
+      "source": "miko",
+      "sourceIndex": 20,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "just",
+      "start": 21.11,
+      "end": 21.49,
+      "source": "miko",
+      "sourceIndex": 21,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "as",
+      "start": 21.49,
+      "end": 21.75,
+      "source": "miko",
+      "sourceIndex": 22,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "fast.",
+      "start": 21.75,
+      "end": 22.61,
+      "source": "miko",
+      "sourceIndex": 23,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "I",
+      "start": 22.75,
+      "end": 22.83,
+      "source": "miko",
+      "sourceIndex": 24,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "thought",
+      "start": 22.97,
+      "end": 23.07,
+      "source": "miko",
+      "sourceIndex": 25,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "it",
+      "start": 23.07,
+      "end": 23.23,
+      "source": "miko",
+      "sourceIndex": 26,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "hadn’t",
+      "start": 23.23,
+      "end": 23.53,
+      "source": "miko",
+      "sourceIndex": 27,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "worked.",
+      "start": 23.53,
+      "end": 23.81,
+      "source": "miko",
+      "sourceIndex": 28,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "Then",
+      "start": 24.57,
+      "end": 24.73,
+      "source": "miko",
+      "sourceIndex": 29,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "I",
+      "start": 24.73,
+      "end": 25.07,
+      "source": "miko",
+      "sourceIndex": 30,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "thought",
+      "start": 25.19,
+      "end": 25.29,
+      "source": "miko",
+      "sourceIndex": 31,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "back.",
+      "start": 25.29,
+      "end": 25.67,
+      "source": "miko",
+      "sourceIndex": 32,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "Monday:",
+      "start": 26.39,
+      "end": 26.77,
+      "source": "miko",
+      "sourceIndex": 33,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "I",
+      "start": 27.13,
+      "end": 27.31,
+      "source": "miko",
+      "sourceIndex": 34,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "got",
+      "start": 27.33,
+      "end": 27.43,
+      "source": "miko",
+      "sourceIndex": 35,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "lost.",
+      "start": 27.43,
+      "end": 28.03,
+      "source": "miko",
+      "sourceIndex": 36,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "Tuesday:",
+      "start": 28.55,
+      "end": 28.95,
+      "source": "miko",
+      "sourceIndex": 37,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "terrible",
+      "start": 29.55,
+      "end": 29.85,
+      "source": "miko",
+      "sourceIndex": 38,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "soup.",
+      "start": 29.85,
+      "end": 29.95,
+      "source": "miko",
+      "sourceIndex": 39,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "Wednesday:",
+      "start": 30.93,
+      "end": 31.13,
+      "source": "miko",
+      "sourceIndex": 40,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "Grandma",
+      "start": 31.85,
+      "end": 32.21,
+      "source": "miko",
+      "sourceIndex": 41,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "laughing",
+      "start": 32.21,
+      "end": 32.55,
+      "source": "miko",
+      "sourceIndex": 42,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "at",
+      "start": 32.55,
+      "end": 32.87,
+      "source": "miko",
+      "sourceIndex": 43,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "her",
+      "start": 32.87,
+      "end": 33.01,
+      "source": "miko",
+      "sourceIndex": 44,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "own",
+      "start": 33.01,
+      "end": 33.21,
+      "source": "miko",
+      "sourceIndex": 45,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "joke.",
+      "start": 33.21,
+      "end": 33.63,
+      "source": "miko",
+      "sourceIndex": 46,
+      "speaker": "miko",
+      "part": "experiment-and-recollections"
+    },
+    {
+      "text": "The",
+      "start": 34.44,
+      "end": 34.56,
+      "source": "pickup",
+      "sourceIndex": 0,
+      "speaker": "miko",
+      "part": "week-pickup"
+    },
+    {
+      "text": "week",
+      "start": 34.56,
+      "end": 34.84,
+      "source": "pickup",
+      "sourceIndex": 1,
+      "speaker": "miko",
+      "part": "week-pickup"
+    },
+    {
+      "text": "still",
+      "start": 34.84,
+      "end": 35.3,
+      "source": "pickup",
+      "sourceIndex": 2,
+      "speaker": "miko",
+      "part": "week-pickup"
+    },
+    {
+      "text": "flew.",
+      "start": 35.3,
+      "end": 36.06,
+      "source": "pickup",
+      "sourceIndex": 3,
+      "speaker": "miko",
+      "part": "week-pickup"
+    },
+    {
+      "text": "But",
+      "start": 36.66,
+      "end": 36.78,
+      "source": "miko",
+      "sourceIndex": 51,
+      "speaker": "miko",
+      "part": "last-line"
+    },
+    {
+      "text": "this",
+      "start": 36.88,
+      "end": 37.02,
+      "source": "miko",
+      "sourceIndex": 52,
+      "speaker": "miko",
+      "part": "last-line"
+    },
+    {
+      "text": "time,",
+      "start": 37.02,
+      "end": 37.42,
+      "source": "miko",
+      "sourceIndex": 53,
+      "speaker": "miko",
+      "part": "last-line"
+    },
+    {
+      "text": "I",
+      "start": 37.82,
+      "end": 37.92,
+      "source": "miko",
+      "sourceIndex": 54,
+      "speaker": "miko",
+      "part": "last-line"
+    },
+    {
+      "text": "remembered",
+      "start": 37.92,
+      "end": 38.3,
+      "source": "miko",
+      "sourceIndex": 55,
+      "speaker": "miko",
+      "part": "last-line"
+    },
+    {
+      "text": "where",
+      "start": 38.32,
+      "end": 38.64,
+      "source": "miko",
+      "sourceIndex": 56,
+      "speaker": "miko",
+      "part": "last-line"
+    },
+    {
+      "text": "it",
+      "start": 38.64,
+      "end": 38.76,
+      "source": "miko",
+      "sourceIndex": 57,
+      "speaker": "miko",
+      "part": "last-line"
+    },
+    {
+      "text": "went.",
+      "start": 38.76,
+      "end": 38.86,
+      "source": "miko",
+      "sourceIndex": 58,
+      "speaker": "miko",
+      "part": "last-line"
+    }
+  ],
+  "speed": 1,
+  "alignment": "Exact selected-take word alignment, independently transcribed; ambiguous week line replaced by independently verified pickup."
+}

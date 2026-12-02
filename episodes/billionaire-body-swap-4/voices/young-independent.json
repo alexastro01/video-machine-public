@@ -1,0 +1,108 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 8.880000114440918,
+  "text": "Can I send my lawyer? I was developing talent. I offered him exposure. Poor performance. Exactly. Standard procedure.",
+  "words": [
+    {
+      "word": "Can",
+      "start": 0,
+      "end": 0.25999999046325684
+    },
+    {
+      "word": "I",
+      "start": 0.25999999046325684,
+      "end": 0.5
+    },
+    {
+      "word": "send",
+      "start": 0.5,
+      "end": 0.5799999833106995
+    },
+    {
+      "word": "my",
+      "start": 0.5799999833106995,
+      "end": 0.9399999976158142
+    },
+    {
+      "word": "lawyer",
+      "start": 0.9399999976158142,
+      "end": 1.0800000429153442
+    },
+    {
+      "word": "I",
+      "start": 1.659999966621399,
+      "end": 1.7999999523162842
+    },
+    {
+      "word": "was",
+      "start": 1.7999999523162842,
+      "end": 2
+    },
+    {
+      "word": "developing",
+      "start": 2,
+      "end": 2.5
+    },
+    {
+      "word": "talent",
+      "start": 2.5,
+      "end": 3.0799999237060547
+    },
+    {
+      "word": "I",
+      "start": 3.619999885559082,
+      "end": 3.740000009536743
+    },
+    {
+      "word": "offered",
+      "start": 3.740000009536743,
+      "end": 3.940000057220459
+    },
+    {
+      "word": "him",
+      "start": 3.940000057220459,
+      "end": 4.199999809265137
+    },
+    {
+      "word": "exposure",
+      "start": 4.199999809265137,
+      "end": 4.699999809265137
+    },
+    {
+      "word": "Poor",
+      "start": 5.519999980926514,
+      "end": 5.539999961853027
+    },
+    {
+      "word": "performance",
+      "start": 5.539999961853027,
+      "end": 6.099999904632568
+    },
+    {
+      "word": "Exactly",
+      "start": 6.659999847412109,
+      "end": 7.28000020980835
+    },
+    {
+      "word": "Standard",
+      "start": 8,
+      "end": 8.15999984741211
+    },
+    {
+      "word": "procedure",
+      "start": 8.15999984741211,
+      "end": 8.5600004196167
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 9
+  },
+  "sourceFile": "public/episodes/billionaire-body-swap-4/source-young-take-1.mp3",
+  "sourceSha256": "9779e193a0c5d4bd403870dbd5181946d0310934ed2a21db6444085258f453e9",
+  "model": "whisper-1",
+  "requestId": "req_1424955539764c38a94eab0d2e99122b",
+  "createdAt": "2026-11-15T22:28:38.055Z",
+  "automaticRetries": 0
+}

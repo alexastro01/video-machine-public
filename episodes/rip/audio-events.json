@@ -1,0 +1,434 @@
+[
+  {
+    "source": "pop",
+    "frame": 0,
+    "action": "Window or card appears",
+    "relativeActiveRmsDb": -13
+  },
+  {
+    "source": "pop",
+    "frame": 152,
+    "action": "Window or card appears",
+    "relativeActiveRmsDb": -13
+  },
+  {
+    "source": "pop",
+    "frame": 273,
+    "action": "Window or card appears",
+    "relativeActiveRmsDb": -13
+  },
+  {
+    "source": "pop",
+    "frame": 504,
+    "action": "Window or card appears",
+    "relativeActiveRmsDb": -13
+  },
+  {
+    "source": "pop",
+    "frame": 720,
+    "action": "Window or card appears",
+    "relativeActiveRmsDb": -13
+  },
+  {
+    "source": "pop",
+    "frame": 948,
+    "action": "Window or card appears",
+    "relativeActiveRmsDb": -13
+  },
+  {
+    "source": "pop",
+    "frame": 1299,
+    "action": "Window or card appears",
+    "relativeActiveRmsDb": -13
+  },
+  {
+    "source": "key",
+    "frame": 954,
+    "action": "Opus types",
+    "relativeActiveRmsDb": -12
+  },
+  {
+    "source": "key",
+    "frame": 958,
+    "action": "Opus types",
+    "relativeActiveRmsDb": -13
+  },
+  {
+    "source": "key",
+    "frame": 962,
+    "action": "Opus types",
+    "relativeActiveRmsDb": -14
+  },
+  {
+    "source": "key",
+    "frame": 966,
+    "action": "Opus types",
+    "relativeActiveRmsDb": -12
+  },
+  {
+    "source": "key",
+    "frame": 970,
+    "action": "Opus types",
+    "relativeActiveRmsDb": -13
+  },
+  {
+    "source": "key",
+    "frame": 974,
+    "action": "Opus types",
+    "relativeActiveRmsDb": -14
+  },
+  {
+    "source": "key",
+    "frame": 978,
+    "action": "Opus types",
+    "relativeActiveRmsDb": -12
+  },
+  {
+    "source": "key",
+    "frame": 982,
+    "action": "Opus types",
+    "relativeActiveRmsDb": -13
+  },
+  {
+    "source": "key",
+    "frame": 986,
+    "action": "Opus types",
+    "relativeActiveRmsDb": -14
+  },
+  {
+    "source": "key",
+    "frame": 1119,
+    "action": "Opus types",
+    "relativeActiveRmsDb": -12
+  },
+  {
+    "source": "key",
+    "frame": 1123,
+    "action": "Opus types",
+    "relativeActiveRmsDb": -13
+  },
+  {
+    "source": "key",
+    "frame": 1127,
+    "action": "Opus types",
+    "relativeActiveRmsDb": -14
+  },
+  {
+    "source": "key",
+    "frame": 1131,
+    "action": "Opus types",
+    "relativeActiveRmsDb": -12
+  },
+  {
+    "source": "key",
+    "frame": 1135,
+    "action": "Opus types",
+    "relativeActiveRmsDb": -13
+  },
+  {
+    "source": "key",
+    "frame": 1139,
+    "action": "Opus types",
+    "relativeActiveRmsDb": -14
+  },
+  {
+    "source": "key",
+    "frame": 1143,
+    "action": "Opus types",
+    "relativeActiveRmsDb": -12
+  },
+  {
+    "source": "mouse",
+    "frame": 1263,
+    "action": "Publish contact",
+    "relativeActiveRmsDb": -12
+  },
+  {
+    "source": "mouse",
+    "frame": 708,
+    "action": "Playback or word selection",
+    "relativeActiveRmsDb": -13
+  },
+  {
+    "source": "mouse",
+    "frame": 736,
+    "action": "Playback or word selection",
+    "relativeActiveRmsDb": -13
+  },
+  {
+    "source": "mouse",
+    "frame": 1089,
+    "action": "Playback or word selection",
+    "relativeActiveRmsDb": -13
+  },
+  {
+    "source": "air",
+    "frame": 72,
+    "action": "Finance stone falls",
+    "relativeActiveRmsDb": -16
+  },
+  {
+    "source": "stone",
+    "frame": 80,
+    "action": "Finance stone hits",
+    "relativeActiveRmsDb": -19
+  },
+  {
+    "source": "boom",
+    "frame": 80,
+    "action": "Finance impact",
+    "relativeActiveRmsDb": -12
+  },
+  {
+    "source": "air",
+    "frame": 225,
+    "action": "Accounting stone falls",
+    "relativeActiveRmsDb": -16
+  },
+  {
+    "source": "stone",
+    "frame": 233,
+    "action": "Accounting stone hits",
+    "relativeActiveRmsDb": -19
+  },
+  {
+    "source": "boom",
+    "frame": 233,
+    "action": "Accounting impact",
+    "relativeActiveRmsDb": -12
+  },
+  {
+    "source": "air",
+    "frame": 378,
+    "action": "Video editing stone falls",
+    "relativeActiveRmsDb": -16
+  },
+  {
+    "source": "stone",
+    "frame": 386,
+    "action": "Video editing stone hits",
+    "relativeActiveRmsDb": -19
+  },
+  {
+    "source": "boom",
+    "frame": 386,
+    "action": "Video editing impact",
+    "relativeActiveRmsDb": -12
+  },
+  {
+    "source": "pop",
+    "frame": 5,
+    "action": "Caption word",
+    "relativeActiveRmsDb": -18
+  },
+  {
+    "source": "pop",
+    "frame": 27,
+    "action": "Caption word",
+    "relativeActiveRmsDb": -18
+  },
+  {
+    "source": "pop",
+    "frame": 49,
+    "action": "Caption word",
+    "relativeActiveRmsDb": -18
+  },
+  {
+    "source": "pop",
+    "frame": 155,
+    "action": "Caption word",
+    "relativeActiveRmsDb": -18
+  },
+  {
+    "source": "pop",
+    "frame": 176,
+    "action": "Caption word",
+    "relativeActiveRmsDb": -18
+  },
+  {
+    "source": "pop",
+    "frame": 199,
+    "action": "Caption word",
+    "relativeActiveRmsDb": -18
+  },
+  {
+    "source": "pop",
+    "frame": 279,
+    "action": "Caption word",
+    "relativeActiveRmsDb": -18
+  },
+  {
+    "source": "pop",
+    "frame": 302,
+    "action": "Caption word",
+    "relativeActiveRmsDb": -18
+  },
+  {
+    "source": "pop",
+    "frame": 340,
+    "action": "Caption word",
+    "relativeActiveRmsDb": -18
+  },
+  {
+    "source": "pop",
+    "frame": 368,
+    "action": "Caption word",
+    "relativeActiveRmsDb": -18
+  },
+  {
+    "source": "pop",
+    "frame": 528,
+    "action": "Caption word",
+    "relativeActiveRmsDb": -18
+  },
+  {
+    "source": "pop",
+    "frame": 553,
+    "action": "Caption word",
+    "relativeActiveRmsDb": -18
+  },
+  {
+    "source": "pop",
+    "frame": 587,
+    "action": "Caption word",
+    "relativeActiveRmsDb": -18
+  },
+  {
+    "source": "pop",
+    "frame": 607,
+    "action": "Caption word",
+    "relativeActiveRmsDb": -18
+  },
+  {
+    "source": "pop",
+    "frame": 625,
+    "action": "Caption word",
+    "relativeActiveRmsDb": -18
+  },
+  {
+    "source": "pop",
+    "frame": 755,
+    "action": "Caption word",
+    "relativeActiveRmsDb": -18
+  },
+  {
+    "source": "pop",
+    "frame": 796,
+    "action": "Caption word",
+    "relativeActiveRmsDb": -18
+  },
+  {
+    "source": "pop",
+    "frame": 811,
+    "action": "Caption word",
+    "relativeActiveRmsDb": -18
+  },
+  {
+    "source": "pop",
+    "frame": 821,
+    "action": "Caption word",
+    "relativeActiveRmsDb": -18
+  },
+  {
+    "source": "pop",
+    "frame": 835,
+    "action": "Caption word",
+    "relativeActiveRmsDb": -18
+  },
+  {
+    "source": "pop",
+    "frame": 846,
+    "action": "Caption word",
+    "relativeActiveRmsDb": -18
+  },
+  {
+    "source": "pop",
+    "frame": 850,
+    "action": "Caption word",
+    "relativeActiveRmsDb": -18
+  },
+  {
+    "source": "pop",
+    "frame": 1061,
+    "action": "Caption word",
+    "relativeActiveRmsDb": -18
+  },
+  {
+    "source": "pop",
+    "frame": 1074,
+    "action": "Caption word",
+    "relativeActiveRmsDb": -18
+  },
+  {
+    "source": "pop",
+    "frame": 1084,
+    "action": "Caption word",
+    "relativeActiveRmsDb": -18
+  },
+  {
+    "source": "pop",
+    "frame": 1231,
+    "action": "Caption word",
+    "relativeActiveRmsDb": -18
+  },
+  {
+    "source": "pop",
+    "frame": 1249,
+    "action": "Caption word",
+    "relativeActiveRmsDb": -18
+  },
+  {
+    "source": "pop",
+    "frame": 1263,
+    "action": "Caption word",
+    "relativeActiveRmsDb": -18
+  },
+  {
+    "source": "pop",
+    "frame": 1473,
+    "action": "Caption word",
+    "relativeActiveRmsDb": -18
+  },
+  {
+    "source": "pop",
+    "frame": 1523,
+    "action": "Caption word",
+    "relativeActiveRmsDb": -18
+  },
+  {
+    "source": "pop",
+    "frame": 1533,
+    "action": "Caption word",
+    "relativeActiveRmsDb": -18
+  },
+  {
+    "source": "pop",
+    "frame": 1538,
+    "action": "Caption word",
+    "relativeActiveRmsDb": -18
+  },
+  {
+    "source": "error",
+    "frame": 1298,
+    "action": "Build failed",
+    "relativeActiveRmsDb": -12
+  },
+  {
+    "source": "typing",
+    "frame": 1641,
+    "action": "Alex types for one second",
+    "relativeActiveRmsDb": -12
+  },
+  {
+    "source": "key",
+    "frame": 1698,
+    "action": "Alex presses Enter",
+    "relativeActiveRmsDb": -12
+  },
+  {
+    "source": "success",
+    "frame": 1702,
+    "action": "Build passed",
+    "relativeActiveRmsDb": -12
+  }
+]

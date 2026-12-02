@@ -1,0 +1,30 @@
+[
+  {
+    "action": "Interview invitation",
+    "file": "mix/floraphonic-ui-pop-up-5-197889.mp3",
+    "sourceSha256": "eb83c3604f6501b4f16b9af9dfae04873e6c3ef38ba7e6bf963505f47ef190a3",
+    "startSample": 182480,
+    "sourceIn": 0.01,
+    "sourceOut": 0.088,
+    "accent": 0.025,
+    "frame": 229
+  },
+  {
+    "action": "Join Zoom",
+    "file": "Clicks/Click_07.wav",
+    "sourceSha256": "cf7dd6f9e85c0101266b7b5868e7803cab5aa54c63a6f94e8ba838afc310fc03",
+    "startSample": 266959,
+    "sourceIn": 0,
+    "sourceOut": 0.061354,
+    "accent": 0.005021,
+    "frame": 334
+  },
+  {
+    "action": "censor",
+    "source": "synthesized 1000 Hz sine",
+    "frame": 552,
+    "durationFrames": 24,
+    "peakAmplitude": 0.19,
+    "edgeFadeMs": 5
+  }
+]

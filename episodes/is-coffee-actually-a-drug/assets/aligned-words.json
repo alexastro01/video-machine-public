@@ -1,0 +1,457 @@
+[
+  {
+    "text": "Is",
+    "start": 0.12,
+    "end": 0.26
+  },
+  {
+    "text": "coffee",
+    "start": 0.26,
+    "end": 0.76
+  },
+  {
+    "text": "actually",
+    "start": 1.24,
+    "end": 1.36
+  },
+  {
+    "text": "a",
+    "start": 1.36,
+    "end": 1.66
+  },
+  {
+    "text": "drug?",
+    "start": 1.66,
+    "end": 2.04
+  },
+  {
+    "text": "That",
+    "start": 2.56,
+    "end": 2.76
+  },
+  {
+    "text": "cup",
+    "start": 2.86,
+    "end": 3.04
+  },
+  {
+    "text": "contains",
+    "start": 3.08,
+    "end": 3.44
+  },
+  {
+    "text": "one.",
+    "start": 3.44,
+    "end": 4.34
+  },
+  {
+    "text": "Caffeine.",
+    "start": 4.44,
+    "end": 5.62
+  },
+  {
+    "text": "It's",
+    "start": 5.62,
+    "end": 5.72
+  },
+  {
+    "text": "a",
+    "start": 5.72,
+    "end": 5.82
+  },
+  {
+    "text": "stimulant",
+    "start": 5.82,
+    "end": 6.42
+  },
+  {
+    "text": "that",
+    "start": 6.44,
+    "end": 6.62
+  },
+  {
+    "text": "coffee",
+    "start": 6.7,
+    "end": 6.96
+  },
+  {
+    "text": "plants",
+    "start": 6.96,
+    "end": 7.26
+  },
+  {
+    "text": "make",
+    "start": 7.26,
+    "end": 7.6
+  },
+  {
+    "text": "naturally.",
+    "start": 7.6,
+    "end": 8.35
+  },
+  {
+    "text": "While",
+    "start": 8.76,
+    "end": 8.9
+  },
+  {
+    "text": "you're",
+    "start": 8.9,
+    "end": 9.14
+  },
+  {
+    "text": "awake,",
+    "start": 9.14,
+    "end": 9.58
+  },
+  {
+    "text": "a",
+    "start": 10.0,
+    "end": 10.0
+  },
+  {
+    "text": "chemical",
+    "start": 10.02,
+    "end": 10.22
+  },
+  {
+    "text": "called",
+    "start": 10.22,
+    "end": 10.74
+  },
+  {
+    "text": "adenosine",
+    "start": 10.74,
+    "end": 11.52
+  },
+  {
+    "text": "builds",
+    "start": 11.7,
+    "end": 11.88
+  },
+  {
+    "text": "up",
+    "start": 11.88,
+    "end": 12.14
+  },
+  {
+    "text": "in",
+    "start": 12.14,
+    "end": 12.32
+  },
+  {
+    "text": "parts",
+    "start": 12.42,
+    "end": 12.52
+  },
+  {
+    "text": "of",
+    "start": 12.52,
+    "end": 12.74
+  },
+  {
+    "text": "your",
+    "start": 12.74,
+    "end": 12.86
+  },
+  {
+    "text": "brain.",
+    "start": 12.86,
+    "end": 13.2
+  },
+  {
+    "text": "Picture",
+    "start": 13.8,
+    "end": 13.92
+  },
+  {
+    "text": "a",
+    "start": 13.98,
+    "end": 14.24
+  },
+  {
+    "text": "receptor",
+    "start": 14.24,
+    "end": 14.62
+  },
+  {
+    "text": "as",
+    "start": 14.74,
+    "end": 15.04
+  },
+  {
+    "text": "a",
+    "start": 15.04,
+    "end": 15.24
+  },
+  {
+    "text": "seat.",
+    "start": 15.24,
+    "end": 15.99
+  },
+  {
+    "text": "When",
+    "start": 16.14,
+    "end": 16.24
+  },
+  {
+    "text": "adenosine",
+    "start": 16.24,
+    "end": 16.8
+  },
+  {
+    "text": "sits",
+    "start": 16.8,
+    "end": 17.04
+  },
+  {
+    "text": "down,",
+    "start": 17.04,
+    "end": 17.48
+  },
+  {
+    "text": "it",
+    "start": 17.88,
+    "end": 17.9
+  },
+  {
+    "text": "helps",
+    "start": 17.9,
+    "end": 18.12
+  },
+  {
+    "text": "you",
+    "start": 18.12,
+    "end": 18.3
+  },
+  {
+    "text": "feel",
+    "start": 18.36,
+    "end": 18.46
+  },
+  {
+    "text": "sleepy.",
+    "start": 18.46,
+    "end": 18.91
+  },
+  {
+    "text": "Caffeine",
+    "start": 19.5,
+    "end": 20.06
+  },
+  {
+    "text": "can",
+    "start": 20.18,
+    "end": 20.28
+  },
+  {
+    "text": "take",
+    "start": 20.28,
+    "end": 20.54
+  },
+  {
+    "text": "that",
+    "start": 20.54,
+    "end": 20.78
+  },
+  {
+    "text": "same",
+    "start": 20.78,
+    "end": 21.14
+  },
+  {
+    "text": "seat.",
+    "start": 21.14,
+    "end": 21.56
+  },
+  {
+    "text": "Now",
+    "start": 22.3,
+    "end": 22.56
+  },
+  {
+    "text": "adenosine",
+    "start": 22.56,
+    "end": 23.36
+  },
+  {
+    "text": "can't",
+    "start": 23.62,
+    "end": 23.84
+  },
+  {
+    "text": "sit",
+    "start": 23.84,
+    "end": 24.02
+  },
+  {
+    "text": "there",
+    "start": 24.14,
+    "end": 24.24
+  },
+  {
+    "text": "to",
+    "start": 24.24,
+    "end": 24.4
+  },
+  {
+    "text": "send",
+    "start": 24.4,
+    "end": 24.62
+  },
+  {
+    "text": "its",
+    "start": 24.62,
+    "end": 24.82
+  },
+  {
+    "text": "signal.",
+    "start": 24.82,
+    "end": 25.08
+  },
+  {
+    "text": "You",
+    "start": 25.7,
+    "end": 25.78
+  },
+  {
+    "text": "feel",
+    "start": 25.78,
+    "end": 26.08
+  },
+  {
+    "text": "more",
+    "start": 26.08,
+    "end": 26.34
+  },
+  {
+    "text": "alert,",
+    "start": 26.34,
+    "end": 26.7
+  },
+  {
+    "text": "even",
+    "start": 27.24,
+    "end": 27.34
+  },
+  {
+    "text": "though",
+    "start": 27.34,
+    "end": 27.56
+  },
+  {
+    "text": "you",
+    "start": 27.56,
+    "end": 27.8
+  },
+  {
+    "text": "still",
+    "start": 28.04,
+    "end": 28.14
+  },
+  {
+    "text": "need",
+    "start": 28.14,
+    "end": 28.38
+  },
+  {
+    "text": "the",
+    "start": 28.38,
+    "end": 28.56
+  },
+  {
+    "text": "sleep",
+    "start": 28.7,
+    "end": 28.8
+  },
+  {
+    "text": "you",
+    "start": 28.8,
+    "end": 29.02
+  },
+  {
+    "text": "missed.",
+    "start": 29.02,
+    "end": 29.24
+  },
+  {
+    "text": "As",
+    "start": 29.94,
+    "end": 30.04
+  },
+  {
+    "text": "your",
+    "start": 30.04,
+    "end": 30.2
+  },
+  {
+    "text": "body",
+    "start": 30.26,
+    "end": 30.42
+  },
+  {
+    "text": "clears",
+    "start": 30.42,
+    "end": 30.78
+  },
+  {
+    "text": "the",
+    "start": 30.78,
+    "end": 30.98
+  },
+  {
+    "text": "caffeine,",
+    "start": 30.98,
+    "end": 31.48
+  },
+  {
+    "text": "the",
+    "start": 31.86,
+    "end": 31.96
+  },
+  {
+    "text": "seat",
+    "start": 31.96,
+    "end": 32.22
+  },
+  {
+    "text": "opens",
+    "start": 32.22,
+    "end": 32.58
+  },
+  {
+    "text": "up",
+    "start": 32.58,
+    "end": 32.82
+  },
+  {
+    "text": "again.",
+    "start": 32.82,
+    "end": 32.98
+  },
+  {
+    "text": "And",
+    "start": 33.64,
+    "end": 33.8
+  },
+  {
+    "text": "there's",
+    "start": 33.9,
+    "end": 34.32
+  },
+  {
+    "text": "that",
+    "start": 34.34,
+    "end": 34.56
+  },
+  {
+    "text": "yawn.",
+    "start": 35.44,
+    "end": 35.44
+  },
+  {
+    "text": "",
+    "start": 35.44,
+    "end": 35.44
+  }
+]

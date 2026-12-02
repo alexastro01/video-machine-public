@@ -1,0 +1,67 @@
+[
+  {
+    "sourceWords": [
+      "nineteen",
+      "ninety-nine,"
+    ],
+    "display": "1999",
+    "startMs": 3678,
+    "endMs": 4811
+  },
+  {
+    "sourceWords": [
+      "sixteen"
+    ],
+    "display": "16",
+    "startMs": 5744,
+    "endMs": 6211
+  },
+  {
+    "sourceWords": [
+      "a",
+      "thousand"
+    ],
+    "display": "1,000",
+    "startMs": 6661,
+    "endMs": 7295
+  },
+  {
+    "sourceWords": [
+      "eight"
+    ],
+    "display": "8",
+    "startMs": 8745,
+    "endMs": 9028
+  },
+  {
+    "sourceWords": [
+      "point",
+      "three",
+      "six"
+    ],
+    "display": "0.36",
+    "startMs": 10528,
+    "endMs": 11345
+  },
+  {
+    "sourceWords": [
+      "four",
+      "point",
+      "two",
+      "three."
+    ],
+    "display": "4.23",
+    "startMs": 12176,
+    "endMs": 13426
+  },
+  {
+    "sourceWords": [
+      "six",
+      "hundred",
+      "ninety-two"
+    ],
+    "display": "692",
+    "startMs": 20907,
+    "endMs": 22074
+  }
+]

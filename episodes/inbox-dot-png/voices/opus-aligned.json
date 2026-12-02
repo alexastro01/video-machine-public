@@ -1,0 +1,52 @@
+{
+  "sourceFile": "public/episodes/inbox-dot-png/source-opus-take-1.mp3",
+  "sourceSha256": "29bdf44b753c2189981be164b8bf10b98d94ad971db6e6536da4b174ad352e8e",
+  "method": "wav2vec2 ASR base 960h English CTC Viterbi alignment of verified script; 20 ms emission frames",
+  "words": [
+    {
+      "text": "Try",
+      "start": 0.075,
+      "end": 0.33
+    },
+    {
+      "text": "it",
+      "start": 0.335,
+      "end": 0.45
+    },
+    {
+      "text": "now.",
+      "start": 0.455,
+      "end": 0.69
+    },
+    {
+      "text": "I",
+      "start": 1.315,
+      "end": 1.41
+    },
+    {
+      "text": "made",
+      "start": 1.435,
+      "end": 1.655
+    },
+    {
+      "text": "a",
+      "start": 1.655,
+      "end": 1.75
+    },
+    {
+      "text": "dark",
+      "start": 1.755,
+      "end": 2.07
+    },
+    {
+      "text": "one",
+      "start": 2.175,
+      "end": 2.33
+    },
+    {
+      "text": "too.",
+      "start": 2.375,
+      "end": 2.79
+    }
+  ]
+}

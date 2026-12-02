@@ -1,0 +1,22 @@
+{
+  "durationSeconds": 54.88333333333333,
+  "frames": 3293,
+  "samplesPerChannel": 2634400,
+  "unchangedOpeningSamples": 492000,
+  "sameRobotSamples": 116816,
+  "readHoldFrames": 105,
+  "levelLUFS": -15.9,
+  "peakDBTP": -2.0,
+  "awkwardSilence": {
+    "frames": 120,
+    "duration": 2.0,
+    "maxStemPeak": 0.0,
+    "maxMixPeak": 0.0
+  },
+  "finalCaptionHold": {
+    "frames": 108,
+    "duration": 1.8,
+    "maxStemPeak": 0.0,
+    "maxMixPeak": 0.0
+  }
+}

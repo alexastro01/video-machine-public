@@ -13,7 +13,7 @@ export function episodeProject(
   declared?: string,
 ): VideoProject | undefined {
   const legacy = projectIds.find((project) =>
-    projects[project].legacyEpisodes.includes(id),
+    projects[project].legacyEpisodes.some((episode) => episode === id),
   );
   const prefix = projectIds
     .filter((project) => id.startsWith(project + "-"))

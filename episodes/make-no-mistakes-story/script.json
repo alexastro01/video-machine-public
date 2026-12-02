@@ -1,0 +1,76 @@
+[
+  {
+    "id": "question",
+    "text": "How does OpenAI handle over 2.5 billion messages a day?",
+    "direction": "A genuine curious question. Say two point five billion. Gentle, inviting, medium-slow pace. Give the question a clean upward inflection."
+  },
+  {
+    "id": "follow",
+    "text": "Let's follow one.",
+    "direction": "Quiet invitation after a beat. Lightly emphasize one."
+  },
+  {
+    "id": "job",
+    "text": "This is Alex's message. It has one job: get to me and back before his demo.",
+    "direction": "Introduce a small character the listener should care about. A simple, intimate storyteller, with some urgency on before his demo."
+  },
+  {
+    "id": "gate",
+    "text": "First stop, Cloudflare, then a checkpoint: who are you, and have you hit your limit?",
+    "direction": "Calm explanatory voice with a brief pause at checkpoint and a clear distinction between the two questions."
+  },
+  {
+    "id": "barely",
+    "text": "He's under his limit. Barely.",
+    "direction": "Small relieved smile, then breathe between the sentences. Barely is the dry aside."
+  },
+  {
+    "id": "tokens",
+    "text": "Inside, his message gets chopped into tokens. 'Make no mistakes' is three. In caps it'd be six. Yelling costs double.",
+    "direction": "Give three and six their own short beat. End with dry humor."
+  },
+  {
+    "id": "batch",
+    "text": "Then it waits for a spot in a batch with other requests, and I write the answer one token at a time.",
+    "direction": "Reassuring explanation. Let waits register and give one token at a time even pulses."
+  },
+  {
+    "id": "standup",
+    "text": "I don't know how my sentence ends either.",
+    "direction": "Underplayed, wry close-mic aside. Gentle downward finish."
+  },
+  {
+    "id": "stream",
+    "text": "Each piece ships as it's ready. That's why Alex watches it type out.",
+    "direction": "Soft explanatory smile. Keep both sentences connected and clear."
+  },
+  {
+    "id": "database",
+    "text": "On the way out, it gets saved. ChatGPT's core PostgreSQL database has one main server taking all the writes.",
+    "direction": "Breathe after saved. Use the usual technical pronunciation of Postgres Q L. Say writes like rights."
+  },
+  {
+    "id": "homework",
+    "text": "One server, doing everyone's homework.",
+    "direction": "Dry, sympathetic joke about the overworked writer. Gentle and close."
+  },
+  {
+    "id": "failure",
+    "text": "And… it's still broken. Because to me, 'make no mistakes' was just three more tokens.",
+    "direction": "Let And hang briefly. Matter-of-fact disappointment, then explain three more tokens without gloating."
+  },
+  {
+    "id": "fix",
+    "text": "OpenAI's GPT-5 launch post says 'think hard about this' can route you to a thinking model.",
+    "direction": "Use the continuous sentence in Astra’s selected payoff take, starting at OpenAI’s.",
+    "selection": {
+      "alignment": "episodes/make-no-mistakes/voices/payoff.json",
+      "firstWord": 14
+    }
+  },
+  {
+    "id": "pout",
+    "text": "...Not that I'm telling you what to type.",
+    "direction": "Reluctant, quietly amused."
+  }
+]

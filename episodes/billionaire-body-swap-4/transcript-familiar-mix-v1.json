@@ -1,0 +1,58 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 3.509999990463257,
+  "text": "Sounds familiar. He calls pocket money a salary.",
+  "words": [
+    {
+      "word": "Sounds",
+      "start": 0,
+      "end": 0.4000000059604645
+    },
+    {
+      "word": "familiar",
+      "start": 0.4000000059604645,
+      "end": 0.9599999785423279
+    },
+    {
+      "word": "He",
+      "start": 1.5399999618530273,
+      "end": 1.659999966621399
+    },
+    {
+      "word": "calls",
+      "start": 1.659999966621399,
+      "end": 1.899999976158142
+    },
+    {
+      "word": "pocket",
+      "start": 1.899999976158142,
+      "end": 2.319999933242798
+    },
+    {
+      "word": "money",
+      "start": 2.319999933242798,
+      "end": 2.5399999618530273
+    },
+    {
+      "word": "a",
+      "start": 2.5399999618530273,
+      "end": 2.8399999141693115
+    },
+    {
+      "word": "salary",
+      "start": 2.8399999141693115,
+      "end": 3.299999952316284
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 4
+  },
+  "sourceFile": "public/episodes/billionaire-body-swap-4/review-familiar-mix.wav",
+  "sourceSha256": "e70864addfbe60644221086052a2eccfbeaf045aa5debff74d5f528f6d82ed0f",
+  "model": "whisper-1",
+  "requestId": "req_17292b00ea094bf4a410fea4709db3b0",
+  "createdAt": "2026-11-15T22:42:16.631Z",
+  "automaticRetries": 0
+}

@@ -1,0 +1,441 @@
+{
+  "generation_id": "xIcuiL5WLYqCAwtqnpgf",
+  "text": "You've cleaned your desk, made coffee, still haven't started. The plan is finish the project. Give it a starting point. In experiments, people delayed a task less when they thought about it concretely. So change the instruction. Open the file. Write one rough sentence. Try it with something you're avoiding. Name the next action you can actually take. For me, that was writing the first line. There, one sentence, three coffees",
+  "model_id": "eleven_scribe_v1",
+  "word_count": 71,
+  "words": [
+    {
+      "text": "You've",
+      "type": "word",
+      "start": 0.1,
+      "end": 0.26
+    },
+    {
+      "text": "cleaned",
+      "type": "word",
+      "start": 0.32,
+      "end": 0.62
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 0.66,
+      "end": 0.72
+    },
+    {
+      "text": "desk,",
+      "type": "word",
+      "start": 0.84,
+      "end": 1.22
+    },
+    {
+      "text": "made",
+      "type": "word",
+      "start": 1.54,
+      "end": 1.74
+    },
+    {
+      "text": "coffee,",
+      "type": "word",
+      "start": 1.78,
+      "end": 2.2
+    },
+    {
+      "text": "still",
+      "type": "word",
+      "start": 2.72,
+      "end": 2.92
+    },
+    {
+      "text": "haven't",
+      "type": "word",
+      "start": 2.98,
+      "end": 3.22
+    },
+    {
+      "text": "started.",
+      "type": "word",
+      "start": 3.28,
+      "end": 3.66
+    },
+    {
+      "text": "The",
+      "type": "word",
+      "start": 4.2,
+      "end": 4.3
+    },
+    {
+      "text": "plan",
+      "type": "word",
+      "start": 4.36,
+      "end": 4.7
+    },
+    {
+      "text": "is",
+      "type": "word",
+      "start": 4.78,
+      "end": 5.06
+    },
+    {
+      "text": "finish",
+      "type": "word",
+      "start": 5.42,
+      "end": 5.74
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 5.78,
+      "end": 5.9
+    },
+    {
+      "text": "project.",
+      "type": "word",
+      "start": 5.96,
+      "end": 6.52
+    },
+    {
+      "text": "Give",
+      "type": "word",
+      "start": 6.94,
+      "end": 7.06
+    },
+    {
+      "text": "it",
+      "type": "word",
+      "start": 7.08,
+      "end": 7.14
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 7.2,
+      "end": 7.28
+    },
+    {
+      "text": "starting",
+      "type": "word",
+      "start": 7.34,
+      "end": 7.64
+    },
+    {
+      "text": "point.",
+      "type": "word",
+      "start": 7.74,
+      "end": 8.02
+    },
+    {
+      "text": "In",
+      "type": "word",
+      "start": 8.46,
+      "end": 8.52
+    },
+    {
+      "text": "experiments,",
+      "type": "word",
+      "start": 8.56,
+      "end": 9.36
+    },
+    {
+      "text": "people",
+      "type": "word",
+      "start": 9.6,
+      "end": 9.9
+    },
+    {
+      "text": "delayed",
+      "type": "word",
+      "start": 9.94,
+      "end": 10.22
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 10.26,
+      "end": 10.32
+    },
+    {
+      "text": "task",
+      "type": "word",
+      "start": 10.38,
+      "end": 10.7
+    },
+    {
+      "text": "less",
+      "type": "word",
+      "start": 10.86,
+      "end": 11.2
+    },
+    {
+      "text": "when",
+      "type": "word",
+      "start": 11.24,
+      "end": 11.34
+    },
+    {
+      "text": "they",
+      "type": "word",
+      "start": 11.38,
+      "end": 11.5
+    },
+    {
+      "text": "thought",
+      "type": "word",
+      "start": 11.56,
+      "end": 11.74
+    },
+    {
+      "text": "about",
+      "type": "word",
+      "start": 11.84,
+      "end": 12
+    },
+    {
+      "text": "it",
+      "type": "word",
+      "start": 12.04,
+      "end": 12.14
+    },
+    {
+      "text": "concretely.",
+      "type": "word",
+      "start": 12.18,
+      "end": 12.9
+    },
+    {
+      "text": "So",
+      "type": "word",
+      "start": 13.28,
+      "end": 13.44
+    },
+    {
+      "text": "change",
+      "type": "word",
+      "start": 13.52,
+      "end": 13.82
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 13.86,
+      "end": 13.92
+    },
+    {
+      "text": "instruction.",
+      "type": "word",
+      "start": 13.96,
+      "end": 14.62
+    },
+    {
+      "text": "Open",
+      "type": "word",
+      "start": 14.96,
+      "end": 15.14
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 15.18,
+      "end": 15.28
+    },
+    {
+      "text": "file.",
+      "type": "word",
+      "start": 15.32,
+      "end": 15.68
+    },
+    {
+      "text": "Write",
+      "type": "word",
+      "start": 15.96,
+      "end": 16.16
+    },
+    {
+      "text": "one",
+      "type": "word",
+      "start": 16.42,
+      "end": 16.56
+    },
+    {
+      "text": "rough",
+      "type": "word",
+      "start": 16.7,
+      "end": 16.86
+    },
+    {
+      "text": "sentence.",
+      "type": "word",
+      "start": 17,
+      "end": 17.52
+    },
+    {
+      "text": "Try",
+      "type": "word",
+      "start": 17.9,
+      "end": 18.06
+    },
+    {
+      "text": "it",
+      "type": "word",
+      "start": 18.1,
+      "end": 18.18
+    },
+    {
+      "text": "with",
+      "type": "word",
+      "start": 18.22,
+      "end": 18.36
+    },
+    {
+      "text": "something",
+      "type": "word",
+      "start": 18.4,
+      "end": 18.7
+    },
+    {
+      "text": "you're",
+      "type": "word",
+      "start": 18.74,
+      "end": 18.84
+    },
+    {
+      "text": "avoiding.",
+      "type": "word",
+      "start": 18.9,
+      "end": 19.38
+    },
+    {
+      "text": "Name",
+      "type": "word",
+      "start": 19.76,
+      "end": 19.96
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 20.02,
+      "end": 20.14
+    },
+    {
+      "text": "next",
+      "type": "word",
+      "start": 20.2,
+      "end": 20.5
+    },
+    {
+      "text": "action",
+      "type": "word",
+      "start": 20.6,
+      "end": 20.92
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 20.96,
+      "end": 21.02
+    },
+    {
+      "text": "can",
+      "type": "word",
+      "start": 21.06,
+      "end": 21.28
+    },
+    {
+      "text": "actually",
+      "type": "word",
+      "start": 21.38,
+      "end": 21.82
+    },
+    {
+      "text": "take.",
+      "type": "word",
+      "start": 21.9,
+      "end": 22.2
+    },
+    {
+      "text": "For",
+      "type": "word",
+      "start": 22.6,
+      "end": 22.7
+    },
+    {
+      "text": "me,",
+      "type": "word",
+      "start": 22.74,
+      "end": 22.98
+    },
+    {
+      "text": "that",
+      "type": "word",
+      "start": 23.24,
+      "end": 23.38
+    },
+    {
+      "text": "was",
+      "type": "word",
+      "start": 23.42,
+      "end": 23.56
+    },
+    {
+      "text": "writing",
+      "type": "word",
+      "start": 23.58,
+      "end": 23.86
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 23.88,
+      "end": 23.98
+    },
+    {
+      "text": "first",
+      "type": "word",
+      "start": 24.02,
+      "end": 24.22
+    },
+    {
+      "text": "line.",
+      "type": "word",
+      "start": 24.3,
+      "end": 24.6
+    },
+    {
+      "text": "There,",
+      "type": "word",
+      "start": 25,
+      "end": 25.24
+    },
+    {
+      "text": "one",
+      "type": "word",
+      "start": 25.72,
+      "end": 25.92
+    },
+    {
+      "text": "sentence,",
+      "type": "word",
+      "start": 26.04,
+      "end": 26.54
+    },
+    {
+      "text": "three",
+      "type": "word",
+      "start": 26.98,
+      "end": 27.2
+    },
+    {
+      "text": "coffees",
+      "type": "word",
+      "start": 27.32,
+      "end": 27.86
+    }
+  ],
+  "language_code": "eng",
+  "language_probability": 0.9535738825798035,
+  "spoken_duration_secs": 27.86,
+  "product_link": {
+    "product": "speech_to_text",
+    "url": "https://elevenlabs.io/app/speech-to-text?mode=switchWorkspace&oobCode=47b8ee1f4f434d38b4836163b167a776"
+  }
+}

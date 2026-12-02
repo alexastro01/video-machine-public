@@ -1,0 +1,10 @@
+{
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "coral",
+  "input": "I'm here for… programming.",
+  "response_format": "wav",
+  "instructions": "English, American. Opus is a bright young adult woman with a light warm clear voice in a dry anime office comedy. She is speaking to someone nearby. Use the supplied words exactly and stop. No introductory noises or other voices. She's trying on a grave, low and businesslike voice like a reaper serving a summons. Slight pause after 'for' before a very matter-of-fact 'programming'. Around 1.8 seconds.",
+  "requestId": "req_8c354756faf84b93a8bfc515ff8c65e9",
+  "sha256": "e69101ef2915c4834915299472d0a55bc20f699d5b265e651995c37c96986923",
+  "file": "public/episodes/rip/voices/programming.wav"
+}

@@ -12,7 +12,9 @@ import type { Episode, Scene } from "../engine/schema";
 const legacyCastId = (
   id: Episode["cast"][number] | undefined,
 ): CharacterProps["id"] => {
-  if (id === "alex" || id === "aunt" || id === "opus" || id === "astra" || id === "gemini" || id === "interviewer")
+  if (id === "cat" || id === "tabby" || id === "mittens" || id === "boss-cat")
+    throw new Error("The cat cast requires the Explained by Cats renderer.");
+  if (id === "alex" || id === "axolotl" || id === "aunt" || id === "opus" || id === "astra" || id === "gemini" || id === "interviewer")
     throw new Error("Developer cast requires the developer episode renderer.");
   return id;
 };

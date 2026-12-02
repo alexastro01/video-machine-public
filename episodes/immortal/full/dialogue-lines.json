@@ -1,0 +1,778 @@
+[
+  {
+    "id": "a01",
+    "speaker": "reuse-a01",
+    "character": "officer",
+    "text": "Sir... your face matches a painting. From 1650.",
+    "chapter": "airport-open",
+    "afterPause": 0.1
+  },
+  {
+    "id": "a02",
+    "speaker": "reuse-a02",
+    "character": "norbert",
+    "text": "Would you believe I have a twin?",
+    "chapter": "airport-open",
+    "afterPause": 0.1
+  },
+  {
+    "id": "a03",
+    "speaker": "reuse-a03",
+    "character": "officer",
+    "text": "The painting is in a museum.",
+    "chapter": "airport-open",
+    "afterPause": 0.1
+  },
+  {
+    "id": "a04",
+    "speaker": "reuse-a04",
+    "character": "narrator",
+    "text": "Norbert had survived fifteen centuries. Airport security was proving more difficult.",
+    "chapter": "airport-open",
+    "afterPause": 0.1
+  },
+  {
+    "id": "a05",
+    "speaker": "norbert-full",
+    "character": "norbert",
+    "text": "Okay. Let me explain. It started a long time ago.",
+    "chapter": "airport-open",
+    "afterPause": 0.1
+  },
+  {
+    "id": "d01",
+    "speaker": "reuse-d01",
+    "character": "narrator",
+    "text": "Ravenna, Italy. The year is 476. Norbert is 22, farming with his best friend Marcus, when a messenger brings news.",
+    "chapter": "the-deal",
+    "afterPause": 0.1
+  },
+  {
+    "id": "d02",
+    "speaker": "reuse-d02",
+    "character": "messenger",
+    "text": "They've overthrown the emperor in Ravenna!",
+    "chapter": "the-deal",
+    "afterPause": 0.1
+  },
+  {
+    "id": "d03",
+    "speaker": "reuse-d03",
+    "character": "marcus",
+    "text": "Is that bad?",
+    "chapter": "the-deal",
+    "afterPause": 0.1
+  },
+  {
+    "id": "d04",
+    "speaker": "norbert-full",
+    "character": "norbert",
+    "text": "For us? Probably.",
+    "chapter": "the-deal",
+    "afterPause": 0.1
+  },
+  {
+    "id": "d05",
+    "speaker": "narrator-full",
+    "character": "narrator",
+    "text": "The empire was falling. But Norbert had a more immediate problem. That night, a wolf chases him straight into a witch's kitchen.",
+    "chapter": "the-deal",
+    "afterPause": 0.1
+  },
+  {
+    "id": "d06",
+    "speaker": "reuse-d06",
+    "character": "witch",
+    "text": "You're terrified of dying.",
+    "chapter": "the-deal",
+    "afterPause": 0.1
+  },
+  {
+    "id": "d07",
+    "speaker": "reuse-d07",
+    "character": "norbert",
+    "text": "I'm 22. Around here that's basically retired.",
+    "chapter": "the-deal",
+    "afterPause": 0.1
+  },
+  {
+    "id": "d08",
+    "speaker": "reuse-d08",
+    "character": "narrator",
+    "text": "He isn't actually elderly. High childhood mortality dragged down life expectancy. But the wolf hasn't read the statistics.",
+    "chapter": "the-deal",
+    "afterPause": 0.1
+  },
+  {
+    "id": "d09",
+    "speaker": "reuse-d09",
+    "character": "witch",
+    "text": "I can fix that. Forever. Every century or so, when you least expect me, I'll ask one question. Had enough? Say yes, and it ends.",
+    "chapter": "the-deal",
+    "afterPause": 0.1
+  },
+  {
+    "id": "d10",
+    "speaker": "reuse-d10",
+    "character": "norbert",
+    "text": "I will never say yes.",
+    "chapter": "the-deal",
+    "afterPause": 0.1
+  },
+  {
+    "id": "d11",
+    "speaker": "narrator-full",
+    "character": "narrator",
+    "text": "Without that pact, he would have died centuries ago. Now he does not age. Illness cannot kill him. And wounds heal. He checks for hidden fees. None that he understands.",
+    "chapter": "the-deal",
+    "afterPause": 0.1
+  },
+  {
+    "id": "d12",
+    "speaker": "reuse-d12",
+    "character": "witch",
+    "text": "For company.",
+    "chapter": "the-deal",
+    "afterPause": 0.1
+  },
+  {
+    "id": "d13",
+    "speaker": "reuse-d13",
+    "character": "norbert",
+    "text": "It's a rock.",
+    "chapter": "the-deal",
+    "afterPause": 0.1
+  },
+  {
+    "id": "d14",
+    "speaker": "reuse-d14",
+    "character": "witch",
+    "text": "It's a good listener.",
+    "chapter": "the-deal",
+    "afterPause": 0.1
+  },
+  {
+    "id": "m01",
+    "speaker": "narrator-full",
+    "character": "narrator",
+    "text": "At first, forever is excellent. Cuts close. Winters pass. He never wakes up with a bad back. Marcus, unfortunately, does.",
+    "chapter": "marcus",
+    "afterPause": 0.1
+  },
+  {
+    "id": "m02",
+    "speaker": "marcus-full",
+    "character": "marcus",
+    "text": "Norbert... what's your skincare routine?",
+    "chapter": "marcus",
+    "afterPause": 0.1
+  },
+  {
+    "id": "m03",
+    "speaker": "norbert-full",
+    "character": "norbert",
+    "text": "Uh... turnips?",
+    "chapter": "marcus",
+    "afterPause": 0.1
+  },
+  {
+    "id": "m04",
+    "speaker": "narrator-full",
+    "character": "narrator",
+    "text": "The same joke works for years. Then Marcus needs help carrying the basket. Then he stops coming to the field.",
+    "chapter": "marcus",
+    "afterPause": 0.1
+  },
+  {
+    "id": "m05",
+    "speaker": "marcus-old-full",
+    "character": "marcus-old",
+    "text": "You never changed. Not once.",
+    "chapter": "marcus",
+    "afterPause": 0.4
+  },
+  {
+    "id": "m06",
+    "speaker": "norbert-full",
+    "character": "norbert",
+    "text": "I thought we'd have more time.",
+    "chapter": "marcus",
+    "afterPause": 0.4
+  },
+  {
+    "id": "m07",
+    "speaker": "narrator-full",
+    "character": "narrator",
+    "text": "By 531, Marcus is gone. Norbert still looks 22. He sets a second cup on the table before remembering.",
+    "chapter": "marcus",
+    "afterPause": 0.4
+  },
+  {
+    "id": "m08",
+    "speaker": "norbert-full",
+    "character": "norbert",
+    "text": "Okay. New rule. No more friends.",
+    "chapter": "marcus",
+    "afterPause": 0.1
+  },
+  {
+    "id": "m09",
+    "speaker": "narrator-full",
+    "character": "narrator",
+    "text": "He moves whenever his face starts raising questions. New village. New job. Same rock. Same empty chair.",
+    "chapter": "marcus",
+    "afterPause": 0.1
+  },
+  {
+    "id": "m10",
+    "speaker": "witch-full",
+    "character": "witch",
+    "text": "Had enough?",
+    "chapter": "marcus",
+    "afterPause": 0.1
+  },
+  {
+    "id": "m11",
+    "speaker": "norbert-full",
+    "character": "norbert",
+    "text": "Nope!",
+    "chapter": "marcus",
+    "afterPause": 0.1
+  },
+  {
+    "id": "m12",
+    "speaker": "narrator-full",
+    "character": "narrator",
+    "text": "Then an entire continent starts coughing. And he doesn't.",
+    "chapter": "marcus",
+    "afterPause": 0.1
+  },
+  {
+    "id": "b01",
+    "speaker": "narrator-full",
+    "character": "narrator",
+    "text": "By 1348, the Black Death is tearing through Europe. Norbert carries water to his neighbours. He waits for a fever. Nothing.",
+    "chapter": "black-death",
+    "afterPause": 0.1
+  },
+  {
+    "id": "b02",
+    "speaker": "priest-full",
+    "character": "priest",
+    "text": "You're the only healthy man in the village. That's witchcraft.",
+    "chapter": "black-death",
+    "afterPause": 0.1
+  },
+  {
+    "id": "b03",
+    "speaker": "norbert-full",
+    "character": "norbert",
+    "text": "Technically, yes.",
+    "chapter": "black-death",
+    "afterPause": 0.1
+  },
+  {
+    "id": "b04",
+    "speaker": "narrator-full",
+    "character": "narrator",
+    "text": "Explaining the contract seems unwise. So he writes his own name on a burial list, leaves his coat beside a covered stretcher, and slips away.",
+    "chapter": "black-death",
+    "afterPause": 0.1
+  },
+  {
+    "id": "b05",
+    "speaker": "narrator-full",
+    "character": "narrator",
+    "text": "He waits to see who comes looking. Nobody does. This time, there is nobody left who knows him.",
+    "chapter": "black-death",
+    "afterPause": 0.4
+  },
+  {
+    "id": "b06",
+    "speaker": "witch-full",
+    "character": "witch",
+    "text": "Had enough?",
+    "chapter": "black-death",
+    "afterPause": 2.5
+  },
+  {
+    "id": "b07",
+    "speaker": "norbert-full",
+    "character": "norbert",
+    "text": "No. Not yet.",
+    "chapter": "black-death",
+    "afterPause": 0.4
+  },
+  {
+    "id": "b08",
+    "speaker": "narrator-full",
+    "character": "narrator",
+    "text": "He can survive the disease. He can't make himself go back. And soon, disappearing gets harder.",
+    "chapter": "black-death",
+    "afterPause": 0.1
+  },
+  {
+    "id": "p01",
+    "speaker": "narrator-full",
+    "character": "narrator",
+    "text": "England, 1538. Parishes are ordered to record baptisms, marriages and burials. Norbert has spent centuries escaping his past. Now somebody wants it in a book.",
+    "chapter": "paperwork",
+    "afterPause": 0.1
+  },
+  {
+    "id": "p02",
+    "speaker": "clerk-full",
+    "character": "clerk",
+    "text": "Name? Baptism date? Parents?",
+    "chapter": "paperwork",
+    "afterPause": 0.1
+  },
+  {
+    "id": "p03",
+    "speaker": "norbert-full",
+    "character": "norbert",
+    "text": "Norbert. Tuesday. Yes.",
+    "chapter": "paperwork",
+    "afterPause": 0.1
+  },
+  {
+    "id": "p04",
+    "speaker": "clerk-full",
+    "character": "clerk",
+    "text": "Your surname?",
+    "chapter": "paperwork",
+    "afterPause": 0.1
+  },
+  {
+    "id": "p05",
+    "speaker": "narrator-full",
+    "character": "narrator",
+    "text": "He tries Norbertus. Then Norbert the Second. By the next register, he's running out of ideas.",
+    "chapter": "paperwork",
+    "afterPause": 0.1
+  },
+  {
+    "id": "p06",
+    "speaker": "clerk-full",
+    "character": "clerk",
+    "text": "Norbert Norbertson?",
+    "chapter": "paperwork",
+    "afterPause": 0.1
+  },
+  {
+    "id": "p07",
+    "speaker": "norbert-full",
+    "character": "norbert",
+    "text": "Proud family tradition.",
+    "chapter": "paperwork",
+    "afterPause": 0.1
+  },
+  {
+    "id": "p08",
+    "speaker": "narrator-full",
+    "character": "narrator",
+    "text": "A new name gets him through. Unfortunately, his next mistake comes with a frame.",
+    "chapter": "paperwork",
+    "afterPause": 0.1
+  },
+  {
+    "id": "t01",
+    "speaker": "narrator-full",
+    "character": "narrator",
+    "text": "Amsterdam, 1650. He meets Anna while arguing over the price of a turnip. She wins. He laughs before he remembers he isn't supposed to get attached.",
+    "chapter": "painting",
+    "afterPause": 0.1
+  },
+  {
+    "id": "t02",
+    "speaker": "anna-full",
+    "character": "anna",
+    "text": "Do you always carry that rock?",
+    "chapter": "painting",
+    "afterPause": 0.1
+  },
+  {
+    "id": "t03",
+    "speaker": "norbert-full",
+    "character": "norbert",
+    "text": "He's been through a lot.",
+    "chapter": "painting",
+    "afterPause": 0.1
+  },
+  {
+    "id": "t04",
+    "speaker": "anna-full",
+    "character": "anna",
+    "text": "He can come too.",
+    "chapter": "painting",
+    "afterPause": 0.1
+  },
+  {
+    "id": "t05",
+    "speaker": "narrator-full",
+    "character": "narrator",
+    "text": "For the first time in over a thousand years, he starts planning next week with another person.",
+    "chapter": "painting",
+    "afterPause": 0.1
+  },
+  {
+    "id": "t06",
+    "speaker": "anna-full",
+    "character": "anna",
+    "text": "Get your portrait done. For me.",
+    "chapter": "painting",
+    "afterPause": 0.1
+  },
+  {
+    "id": "t07",
+    "speaker": "painter-full",
+    "character": "painter",
+    "text": "Don't move.",
+    "chapter": "painting",
+    "afterPause": 0.1
+  },
+  {
+    "id": "t08",
+    "speaker": "norbert-full",
+    "character": "norbert",
+    "text": "For how long?",
+    "chapter": "painting",
+    "afterPause": 0.1
+  },
+  {
+    "id": "t09",
+    "speaker": "painter-full",
+    "character": "painter",
+    "text": "Yes.",
+    "chapter": "painting",
+    "afterPause": 0.1
+  },
+  {
+    "id": "t10",
+    "speaker": "narrator-full",
+    "character": "narrator",
+    "text": "When she sees the finished painting, she asks one ordinary question.",
+    "chapter": "painting",
+    "afterPause": 0.1
+  },
+  {
+    "id": "t11",
+    "speaker": "anna-full",
+    "character": "anna",
+    "text": "Will you still be here in ten years?",
+    "chapter": "painting",
+    "afterPause": 0.1
+  },
+  {
+    "id": "t12",
+    "speaker": "narrator-full",
+    "character": "narrator",
+    "text": "He sees Marcus's empty chair. That night, he packs before she wakes. The portrait stays.",
+    "chapter": "painting",
+    "afterPause": 0.1
+  },
+  {
+    "id": "t13",
+    "speaker": "norbert-full",
+    "character": "norbert",
+    "text": "Eh. Who's ever going to see this again?",
+    "chapter": "painting",
+    "afterPause": 0.1
+  },
+  {
+    "id": "t14",
+    "speaker": "narrator-full",
+    "character": "narrator",
+    "text": "Centuries later, a museum hangs it at eye level.",
+    "chapter": "painting",
+    "afterPause": 0.1
+  },
+  {
+    "id": "f01",
+    "speaker": "narrator-full",
+    "character": "narrator",
+    "text": "In 1839, Daguerre's photographic process is announced. A face can now be recorded without a painter. Norbert finds the one comforting detail.",
+    "chapter": "photography",
+    "afterPause": 0.1
+  },
+  {
+    "id": "f02",
+    "speaker": "photographer-full",
+    "character": "photographer",
+    "text": "Hold perfectly still for several minutes.",
+    "chapter": "photography",
+    "afterPause": 0.1
+  },
+  {
+    "id": "f03",
+    "speaker": "narrator-full",
+    "character": "narrator",
+    "text": "He tries. A feather tickles his nose. The sneeze ruins his face and leaves the rock beautifully sharp.",
+    "chapter": "photography",
+    "afterPause": 0.1
+  },
+  {
+    "id": "f04",
+    "speaker": "norbert-full",
+    "character": "norbert",
+    "text": "Perfect. Do it again.",
+    "chapter": "photography",
+    "afterPause": 0.1
+  },
+  {
+    "id": "f05",
+    "speaker": "narrator-full",
+    "character": "narrator",
+    "text": "He buys the plate. But he can't buy every camera that's coming.",
+    "chapter": "photography",
+    "afterPause": 0.1
+  },
+  {
+    "id": "s01",
+    "speaker": "narrator-full",
+    "character": "narrator",
+    "text": "Before the First World War, British travellers often went abroad without a passport. That changes. In 1920, an international conference agrees a standard passport format.",
+    "chapter": "passports",
+    "afterPause": 0.1
+  },
+  {
+    "id": "s02",
+    "speaker": "guard-full",
+    "character": "guard",
+    "text": "Papers?",
+    "chapter": "passports",
+    "afterPause": 0.1
+  },
+  {
+    "id": "s03",
+    "speaker": "norbert-full",
+    "character": "norbert",
+    "text": "I have... a rock.",
+    "chapter": "passports",
+    "afterPause": 0.1
+  },
+  {
+    "id": "s04",
+    "speaker": "guard-full",
+    "character": "guard",
+    "text": "Date of birth?",
+    "chapter": "passports",
+    "afterPause": 0.1
+  },
+  {
+    "id": "s05",
+    "speaker": "norbert-full",
+    "character": "norbert",
+    "text": "You want the short answer?",
+    "chapter": "passports",
+    "afterPause": 0.1
+  },
+  {
+    "id": "s06",
+    "speaker": "narrator-full",
+    "character": "narrator",
+    "text": "Behind him, a familiar woman shuffles forward in the queue.",
+    "chapter": "passports",
+    "afterPause": 0.1
+  },
+  {
+    "id": "s07",
+    "speaker": "witch-full",
+    "character": "witch",
+    "text": "Had enough?",
+    "chapter": "passports",
+    "afterPause": 0.1
+  },
+  {
+    "id": "s08",
+    "speaker": "norbert-full",
+    "character": "norbert",
+    "text": "Getting... close.",
+    "chapter": "passports",
+    "afterPause": 0.1
+  },
+  {
+    "id": "s09",
+    "speaker": "narrator-full",
+    "character": "narrator",
+    "text": "Names can change. A photograph keeps asking the same question.",
+    "chapter": "passports",
+    "afterPause": 0.1
+  },
+  {
+    "id": "r01",
+    "speaker": "narrator-full",
+    "character": "narrator",
+    "text": "By 2026, he isn't dodging one photograph. He's dodging everybody's. A stranger's holiday video. A tagged group photo. A family-tree website that keeps connecting the same face.",
+    "chapter": "the-trap",
+    "afterPause": 0.1
+  },
+  {
+    "id": "r02",
+    "speaker": "norbert-full",
+    "character": "norbert",
+    "text": "Stop suggesting me as my own ancestor.",
+    "chapter": "the-trap",
+    "afterPause": 0.1
+  },
+  {
+    "id": "r03",
+    "speaker": "narrator-full",
+    "character": "narrator",
+    "text": "Then he reaches the airport. The portrait is on the officer's screen. The rock rolls out of the X-ray machine.",
+    "chapter": "the-trap",
+    "afterPause": 0.1
+  },
+  {
+    "id": "r04",
+    "speaker": "officer-full",
+    "character": "officer",
+    "text": "Explain this.",
+    "chapter": "the-trap",
+    "afterPause": 0.1
+  },
+  {
+    "id": "r05",
+    "speaker": "norbert-full",
+    "character": "norbert",
+    "text": "You know what? I've had enough.",
+    "chapter": "the-trap",
+    "afterPause": 0.1
+  },
+  {
+    "id": "r06",
+    "speaker": "narrator-full",
+    "character": "narrator",
+    "text": "The officer removes her cap.",
+    "chapter": "the-trap",
+    "afterPause": 0.1
+  },
+  {
+    "id": "r07",
+    "speaker": "witch-full",
+    "character": "witch",
+    "text": "Finally. Fifteen hundred and fifty years.",
+    "chapter": "the-trap",
+    "afterPause": 0.1
+  },
+  {
+    "id": "e01",
+    "speaker": "witch-full",
+    "character": "witch",
+    "text": "So? Yes?",
+    "chapter": "the-choice",
+    "afterPause": 0.1
+  },
+  {
+    "id": "e02",
+    "speaker": "kid-full",
+    "character": "kid",
+    "text": "Is that your pet?",
+    "chapter": "the-choice",
+    "afterPause": 0.1
+  },
+  {
+    "id": "e03",
+    "speaker": "norbert-full",
+    "character": "norbert",
+    "text": "Yeah. He's fifteen hundred and fifty. I'm fifteen hundred and seventy-two.",
+    "chapter": "the-choice",
+    "afterPause": 0.1
+  },
+  {
+    "id": "e04",
+    "speaker": "kid-full",
+    "character": "kid",
+    "text": "Cool. I'm nine.",
+    "chapter": "the-choice",
+    "afterPause": 0.1
+  },
+  {
+    "id": "e05",
+    "speaker": "narrator-full",
+    "character": "narrator",
+    "text": "The kid makes room on the bench. Norbert starts to walk away. Then he sits down.",
+    "chapter": "the-choice",
+    "afterPause": 0.1
+  },
+  {
+    "id": "e06",
+    "speaker": "kid-full",
+    "character": "kid",
+    "text": "Rock, paper, scissors?",
+    "chapter": "the-choice",
+    "afterPause": 0.1
+  },
+  {
+    "id": "e07",
+    "speaker": "norbert-full",
+    "character": "norbert",
+    "text": "I've been training for this.",
+    "chapter": "the-choice",
+    "afterPause": 0.1
+  },
+  {
+    "id": "e08",
+    "speaker": "narrator-full",
+    "character": "narrator",
+    "text": "Someone laughs, and he doesn't start planning how to leave.",
+    "chapter": "the-choice",
+    "afterPause": 0.1
+  },
+  {
+    "id": "e09",
+    "speaker": "norbert-full",
+    "character": "norbert",
+    "text": "I wasn't scared of dying. I was scared of losing people, so I stopped living.",
+    "chapter": "the-choice",
+    "afterPause": 0.4
+  },
+  {
+    "id": "e10",
+    "speaker": "witch-full",
+    "character": "witch",
+    "text": "And now?",
+    "chapter": "the-choice",
+    "afterPause": 0.1
+  },
+  {
+    "id": "e11",
+    "speaker": "norbert-full",
+    "character": "norbert",
+    "text": "No. Not yet. But this time I'm making friends.",
+    "chapter": "the-choice",
+    "afterPause": 0.4
+  },
+  {
+    "id": "e12",
+    "speaker": "witch-full",
+    "character": "witch",
+    "text": "Good. Your contract auto-renews.",
+    "chapter": "the-choice",
+    "afterPause": 0.1
+  },
+  {
+    "id": "e13",
+    "speaker": "narrator-full",
+    "character": "narrator",
+    "text": "His next check-in is a hundred years away. For once, he's making plans for tomorrow.",
+    "chapter": "the-choice",
+    "afterPause": 0.1
+  },
+  {
+    "id": "e14",
+    "speaker": "kid-full",
+    "character": "kid",
+    "text": "What's your name?",
+    "chapter": "the-choice",
+    "afterPause": 0.1
+  },
+  {
+    "id": "e15",
+    "speaker": "norbert-full",
+    "character": "norbert",
+    "text": "Norbert. Just Norbert.",
+    "chapter": "the-choice",
+    "afterPause": 2.6
+  }
+]

@@ -1,0 +1,204 @@
+{
+  "events": [
+    {
+      "frame": 84,
+      "cue": "cackle",
+      "relativeDb": -11
+    },
+    {
+      "frame": 338,
+      "cue": "poof",
+      "relativeDb": -10.5
+    },
+    {
+      "frame": 173,
+      "cue": "step-l",
+      "relativeDb": -14
+    },
+    {
+      "frame": 189,
+      "cue": "step-r",
+      "relativeDb": -14
+    },
+    {
+      "frame": 205,
+      "cue": "step-l",
+      "relativeDb": -14
+    },
+    {
+      "frame": 637,
+      "cue": "step-r",
+      "relativeDb": -14
+    },
+    {
+      "frame": 654,
+      "cue": "step-l",
+      "relativeDb": -14
+    },
+    {
+      "frame": 671,
+      "cue": "step-r",
+      "relativeDb": -14
+    },
+    {
+      "frame": 688,
+      "cue": "step-l",
+      "relativeDb": -14
+    },
+    {
+      "frame": 705,
+      "cue": "step-r",
+      "relativeDb": -14
+    },
+    {
+      "frame": 722,
+      "cue": "step-l",
+      "relativeDb": -14
+    },
+    {
+      "frame": 739,
+      "cue": "step-r",
+      "relativeDb": -14
+    },
+    {
+      "frame": 756,
+      "cue": "step-l",
+      "relativeDb": -14
+    },
+    {
+      "frame": 773,
+      "cue": "step-r",
+      "relativeDb": -14
+    },
+    {
+      "frame": 790,
+      "cue": "step-l",
+      "relativeDb": -14
+    },
+    {
+      "frame": 807,
+      "cue": "step-r",
+      "relativeDb": -14
+    },
+    {
+      "frame": 824,
+      "cue": "step-l",
+      "relativeDb": -14
+    },
+    {
+      "frame": 841,
+      "cue": "step-r",
+      "relativeDb": -14
+    },
+    {
+      "frame": 858,
+      "cue": "step-l",
+      "relativeDb": -14
+    },
+    {
+      "frame": 875,
+      "cue": "step-r",
+      "relativeDb": -14
+    },
+    {
+      "frame": 892,
+      "cue": "step-l",
+      "relativeDb": -14
+    },
+    {
+      "frame": 909,
+      "cue": "step-r",
+      "relativeDb": -14
+    },
+    {
+      "frame": 1183,
+      "cue": "step-l",
+      "relativeDb": -14
+    },
+    {
+      "frame": 1201,
+      "cue": "step-r",
+      "relativeDb": -14
+    },
+    {
+      "frame": 1219,
+      "cue": "step-l",
+      "relativeDb": -14
+    },
+    {
+      "frame": 1237,
+      "cue": "step-r",
+      "relativeDb": -14
+    },
+    {
+      "frame": 1255,
+      "cue": "step-l",
+      "relativeDb": -14
+    },
+    {
+      "frame": 1273,
+      "cue": "step-r",
+      "relativeDb": -14
+    },
+    {
+      "frame": 1527,
+      "cue": "step-l",
+      "relativeDb": -14
+    },
+    {
+      "frame": 1545,
+      "cue": "step-r",
+      "relativeDb": -14
+    },
+    {
+      "frame": 1563,
+      "cue": "step-l",
+      "relativeDb": -14
+    },
+    {
+      "frame": 1581,
+      "cue": "step-r",
+      "relativeDb": -14
+    },
+    {
+      "frame": 1599,
+      "cue": "step-l",
+      "relativeDb": -14
+    },
+    {
+      "frame": 1159,
+      "cue": "chime",
+      "relativeDb": -10.7
+    },
+    {
+      "frame": 1338,
+      "cue": "heart",
+      "relativeDb": -12
+    },
+    {
+      "frame": 1427,
+      "cue": "heart",
+      "relativeDb": -12
+    },
+    {
+      "frame": 1515,
+      "cue": "heart",
+      "relativeDb": -12
+    },
+    {
+      "frame": 1773,
+      "cue": "portal",
+      "relativeDb": -11
+    },
+    {
+      "frame": 1849,
+      "cue": "chime",
+      "relativeDb": -13
+    }
+  ],
+  "music": false,
+  "lufs": -14.0,
+  "peak": -1.2,
+  "speaker": "mono",
+  "source": "Saved episode chiptune one-shots with the original FASTEDITOR envelope references."
+}

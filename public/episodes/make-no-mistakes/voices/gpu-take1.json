@@ -1,0 +1,27 @@
+{
+  "provider": "OpenAI",
+  "model": "gpt-live-1",
+  "voiceId": "voice_6afdd1643fa881918f7de7ec65518be3",
+  "voice": "Astra Spark",
+  "sessionId": "live_u2_ElsdAp3oNIILwvmHfsngDKdUqvBRt2vn",
+  "modelReturned": "gpt-live-1",
+  "returnedVoice": {
+    "id": "voice_6afdd1643fa881918f7de7ec65518be3"
+  },
+  "input": "Then, the GPUs. Your prompt is batched with others, and the model predicts your answer one token at a time.",
+  "direction": "Connect the phrases. Pronounce GPUs gee pee yous.",
+  "instructions": "Perform a line for a friendly vertical tech explainer. You are Astra Spark, the same young adult American anime narrator throughout this short. Her clear, light, warm bell-like soprano stays conversational, composed and close. Speak in flowing phrases at a brisk documentary pace, around 215 to 225 words per minute. Technical explanations are calm and precise. Dry asides are sotto voce. Keep pauses short, articulate whole words. Speak only the supplied line, word for word, once. Connect the phrases. Pronounce GPUs gee pee yous.",
+  "transcript": "Then, the GPUs. Your prompt is batched with others, and the model predicts your answer one token at a time.",
+  "createdAt": "2026-11-19T09:22:19.165Z",
+  "secondsCaptured": 11.3,
+  "usage": {
+    "seconds": 11
+  },
+  "events": {
+    "session.started": 1,
+    "session.output_audio.delta": 113,
+    "session.output_transcript.delta": 20,
+    "session.instructions.appended": 1,
+    "session.closed": 1
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "flowId": "D3FPYfAPxyu2nqR6vvV1",
+  "nodeId": "0Lrp0TWVT4Agwq6TolUI",
+  "prompt": "Original instrumental background music for a playful animated psychology short. A bouncy, nimble UK garage and quirky breakbeat groove at 116 BPM, with a catchy two-bar pizzicato-string melody, warm rubbery bass, swung dry drums, rim clicks and a few tiny glass-bell answers. Give it a slightly mischievous, busy-avoiding-work character, then an optimistic lift. The instrumental hook and full rhythmic pulse start on the first beat at 0:00. Keep the groove and bass audible for the whole 35 seconds, including at 14-18 seconds; no silent bars or breakdown. Small melodic variations every four bars rather than dense layers. Leave the speech midrange clear for a young male narrator. Instrumental only, no vocals, humming, vocal chops, spoken words or lyrics. No long intro, ambient pad wash, risers, cymbal explosions, EDM drop, heavy distortion or grand cinematic build. This is lively character comedy with an easy memorable hook. Keep the ending groove alive with no automatic fade-out.",
+  "request": {
+    "durationSeconds": 35,
+    "instrumental": true
+  },
+  "assets": [
+    {
+      "file": "public/episodes/start-the-task/music-v2-takes/take-1.mp3",
+      "generationId": "omJjW28nUWaWzMRbHqLP",
+      "modelId": "eleven_music_v2",
+      "duration": 35,
+      "price": {
+        "credits": 524.8833333333333,
+        "price_cents": 9.543333333333333,
+        "cost_fiat_currency": "usd"
+      },
+      "sha256": "34dbe1d12729374417a490214daaab500f1c68315defc074cc03cb63a0bc2c4d"
+    },
+    {
+      "file": "public/episodes/start-the-task/music-v2-takes/take-2.mp3",
+      "generationId": "iq0xEgotiSIaQ5SpgELa",
+      "modelId": "eleven_music_v2",
+      "duration": 35,
+      "price": {
+        "credits": 524.8833333333333,
+        "price_cents": 9.543333333333333,
+        "cost_fiat_currency": "usd"
+      },
+      "sha256": "42962336b96202bc96cbb1e2c43dbec3d57b813bdb51f98d8c492da2d51b9590"
+    },
+    {
+      "file": "public/episodes/start-the-task/music-v2-takes/take-3.mp3",
+      "generationId": "Yfp9TcNRbnplD3zWoaPg",
+      "modelId": "eleven_music_v2",
+      "duration": 35,
+      "price": {
+        "credits": 524.8833333333333,
+        "price_cents": 9.543333333333333,
+        "cost_fiat_currency": "usd"
+      },
+      "sha256": "3a199d29ee89e87e337dd18adeded576c413a671e1d4c41dcd8bde57e3fd54a4"
+    },
+    {
+      "file": "public/episodes/start-the-task/music-v2-takes/take-4.mp3",
+      "generationId": "Sxr3Q5P6JEaihJGEEm1G",
+      "modelId": "eleven_music_v2",
+      "duration": 35,
+      "price": {
+        "credits": 524.8833333333333,
+        "price_cents": 9.543333333333333,
+        "cost_fiat_currency": "usd"
+      },
+      "sha256": "cf892cff6467335ababc7474c603ddf66c796d7a2c4c64302fe7fc01ce0b24eb"
+    }
+  ],
+  "selectedTake": 1,
+  "workingTitle": "One More Coffee",
+  "reportedCostUsd": 0.3817333333333333
+}

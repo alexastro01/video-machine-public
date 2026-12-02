@@ -1,0 +1,90 @@
+[
+  {
+    "line": "hook",
+    "speaker": "miko",
+    "source": "public/episodes/girlfriend-spy-test/source-miko-take-1.mp3",
+    "sourceStart": 0.11622916666666666,
+    "sourceEnd": 3.7205,
+    "outputStart": 0,
+    "outputEnd": 3.5996875,
+    "speed": 1.0,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "league",
+    "speaker": "miko",
+    "source": "public/episodes/girlfriend-spy-test/source-miko-take-1.mp3",
+    "sourceStart": 3.7205,
+    "sourceEnd": 5.978458333333333,
+    "outputStart": 3.8396875,
+    "outputEnd": 6.093395833333334,
+    "speed": 1.0,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "ai",
+    "speaker": "miko",
+    "source": "public/episodes/girlfriend-spy-test/source-miko-take-1.mp3",
+    "sourceStart": 6.530270833333334,
+    "sourceEnd": 7.935770833333334,
+    "outputStart": 6.473395833333333,
+    "outputEnd": 7.876166666666666,
+    "speed": 1.0,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "gpu",
+    "speaker": "miko",
+    "source": "public/episodes/girlfriend-spy-test/source-miko-take-1.mp3",
+    "sourceStart": 8.54075,
+    "sourceEnd": 11.378166666666667,
+    "outputStart": 8.196166666666667,
+    "outputEnd": 11.031645833333332,
+    "speed": 1.0,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "taipei",
+    "speaker": "miko",
+    "source": "public/episodes/girlfriend-spy-test/source-miko-take-1.mp3",
+    "sourceStart": 11.919208333333334,
+    "sourceEnd": 14.047541666666666,
+    "outputStart": 11.381645833333334,
+    "outputEnd": 13.5026875,
+    "speed": 1.0,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "asset",
+    "speaker": "miko",
+    "source": "public/episodes/girlfriend-spy-test/source-miko-take-1.mp3",
+    "sourceStart": 14.868541666666665,
+    "sourceEnd": 17.968895833333335,
+    "outputStart": 14.1826875,
+    "outputEnd": 17.274020833333335,
+    "speed": 1.0,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "relax",
+    "speaker": "nerd",
+    "source": "public/episodes/girlfriend-spy-test/source-nerd-take-2.mp3",
+    "sourceStart": 0.0,
+    "sourceEnd": 2.4,
+    "outputStart": 17.694020833333333,
+    "outputEnd": 20.091270833333333,
+    "speed": 1.0,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "complete",
+    "speaker": "miko",
+    "source": "public/episodes/girlfriend-spy-test/source-miko-take-1.mp3",
+    "sourceStart": 18.699770833333336,
+    "sourceEnd": 19.68,
+    "outputStart": 21.291270833333332,
+    "outputEnd": 22.267958333333333,
+    "speed": 1.0,
+    "skippedLeadingTranscriptTokens": []
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "version": "v2-1.2x",
+  "speed": 1.2,
+  "source": "renders/time-speeds-up/time-speeds-up-v1.mp4",
+  "sourceSha256": "46ed3ed80b77459cf8791d8f5214d9da0eb5a6eff9e3bb1f229a8e3f7220a25b",
+  "output": "renders/time-speeds-up/time-speeds-up-v2-1.2x.mp4",
+  "duration": 46.0,
+  "fps": 30,
+  "frames": 1380,
+  "method": "Whole-master video retime with an exact 6:5 clock; burned captions retimed with picture; pitch-preserving atempo audio with a -1.5 dB sample limiter and exact-length padding. All audio layers use the same 1.2x factor.",
+  "userApproved": false,
+  "generationCostUsd": 0,
+  "status": "exported-and-verified",
+  "completedAt": "2026-11-12T15:56:06.874060+00:00",
+  "verification": {
+    "file": "/Users/robert/Documents/ChatGPT/video-machine/renders/time-speeds-up/time-speeds-up-v2-1.2x.mp4",
+    "speed": 1.2,
+    "sha256": "649a1e18229bd46f728affd45b005e6e78743ad01927c1b20b3b2587d970aef1",
+    "sizeBytes": 46512362,
+    "duration": 46.0,
+    "frames": 1380,
+    "fps": "30/1",
+    "width": 1080,
+    "height": 1920,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "audioSampleRate": "48000",
+    "pixelFormat": "yuv420p",
+    "colorSpace": "bt709",
+    "decodedWithoutErrors": true,
+    "uniformFrames": [],
+    "minimumSpatialDeviation": 18.915860983543418,
+    "loopFrameMeanAbsoluteDifference": 1.4130497685185186,
+    "integratedLufs": -15.4,
+    "truePeakDbfs": -1.5,
+    "soundVerification": "Measured; exact selected speech was independently transcribed. Not listened to.",
+    "userApproved": false
+  },
+  "captions": {
+    "words": 98,
+    "phrases": 52,
+    "timingScale": "5/6",
+    "burnedIn": "Retimed together with picture",
+    "sidecar": "renders/time-speeds-up/time-speeds-up-v2-1.2x.srt"
+  },
+  "review": {
+    "encodedFramesInspected": 18,
+    "sheetsInspected": 2,
+    "audioClippingCount": 0,
+    "audioListenedTo": false,
+    "baseVisualReview": "episodes/time-speeds-up/review.md"
+  }
+}

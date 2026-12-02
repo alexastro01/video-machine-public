@@ -1,0 +1,48 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 2.4000000953674316,
+  "text": "Keep it. Your mum's making pancakes.",
+  "words": [
+    {
+      "word": "Keep",
+      "start": 0,
+      "end": 0.36000001430511475
+    },
+    {
+      "word": "it",
+      "start": 0.36000001430511475,
+      "end": 0.6200000047683716
+    },
+    {
+      "word": "Your",
+      "start": 0.699999988079071,
+      "end": 1.0800000429153442
+    },
+    {
+      "word": "mum's",
+      "start": 1.0800000429153442,
+      "end": 1.399999976158142
+    },
+    {
+      "word": "making",
+      "start": 1.399999976158142,
+      "end": 1.5800000429153442
+    },
+    {
+      "word": "pancakes",
+      "start": 1.5800000429153442,
+      "end": 2.0999999046325684
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 3
+  },
+  "sourceFile": "public/episodes/billionaire-body-swap/source-miko-take-1.mp3",
+  "sourceSha256": "8872f58cfb2ba2acf27af4758cabbc64bf435403f055a7b9d86f10a43bf924a4",
+  "model": "whisper-1",
+  "requestId": "req_49d79f7933174ec99cda7af222868253",
+  "createdAt": "2026-11-13T20:26:38.260Z",
+  "automaticRetries": 0
+}

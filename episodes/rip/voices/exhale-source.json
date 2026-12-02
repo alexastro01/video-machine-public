@@ -1,0 +1,10 @@
+{
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "ash",
+  "input": "Hhhh.",
+  "response_format": "wav",
+  "instructions": "Alex, an adult man, wordless Foley performance. Produce only one short soft released breath of relief. Gently breathe out through the mouth for about half a second. Unvoiced air, no syllable, no words, no voiced 'ah' or 'huh'. Silence after the exhale.",
+  "requestId": "req_6aa654af3686450ebe8ff0451ba8616a",
+  "sha256": "f05568025ad5a6962589d231759d1e7e84632ea1845a47c431359778c61e8958",
+  "file": "public/episodes/rip/voices/exhale.wav"
+}

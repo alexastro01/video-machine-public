@@ -1,0 +1,96 @@
+{
+  "id": "viewer-industrial-talk",
+  "width": 3072,
+  "height": 2304,
+  "cellWidth": 768,
+  "cellHeight": 768,
+  "columns": 4,
+  "rows": 3,
+  "frameCount": 12,
+  "frameDurationMs": 200,
+  "crop": {
+    "x": 171,
+    "y": 25,
+    "width": 425,
+    "height": 723
+  },
+  "cells": [
+    {
+      "left": 262,
+      "top": 29,
+      "right": 505,
+      "bottom": 747
+    },
+    {
+      "left": 258,
+      "top": 29,
+      "right": 505,
+      "bottom": 747
+    },
+    {
+      "left": 235,
+      "top": 29,
+      "right": 505,
+      "bottom": 747
+    },
+    {
+      "left": 208,
+      "top": 29,
+      "right": 528,
+      "bottom": 747
+    },
+    {
+      "left": 190,
+      "top": 28,
+      "right": 577,
+      "bottom": 743
+    },
+    {
+      "left": 171,
+      "top": 28,
+      "right": 595,
+      "bottom": 743
+    },
+    {
+      "left": 218,
+      "top": 28,
+      "right": 541,
+      "bottom": 743
+    },
+    {
+      "left": 229,
+      "top": 28,
+      "right": 526,
+      "bottom": 743
+    },
+    {
+      "left": 241,
+      "top": 26,
+      "right": 506,
+      "bottom": 740
+    },
+    {
+      "left": 263,
+      "top": 26,
+      "right": 505,
+      "bottom": 740
+    },
+    {
+      "left": 262,
+      "top": 25,
+      "right": 505,
+      "bottom": 740
+    },
+    {
+      "left": 263,
+      "top": 26,
+      "right": 505,
+      "bottom": 740
+    }
+  ],
+  "background": false,
+  "worldHeight": 2.81557719054242,
+  "source": "output/imagegen/immortal-viewer-v2/viewer-industrial-talk/viewer-industrial-talk.gif",
+  "nativeAnimation": true,
+  "playback": "finite action then hold"
+}

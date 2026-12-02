@@ -1,0 +1,84 @@
+{
+  "point": {
+    "source": "public/episodes/astra-born-yesterday/portraits/snap.webp",
+    "sourceSha256": "cf482bf78c152e6ba3523b519c85de74e05d88b321ebac81301a8ea11eec8233",
+    "edit": "output/imagegen/make-no-mistakes/mature-v2/point.png",
+    "prompt": "episodes/make-no-mistakes/assets/point-mature-v2-prompt.txt",
+    "final": "public/episodes/make-no-mistakes/mature/point.webp",
+    "model": "gpt-image-2",
+    "method": "OpenAI image edit with a local hand or cheek mask. All pixels outside the mask use the original cutout.",
+    "finalSha256": "bb5f7934a68041837968e15e56979eb91884e5fa6f32e9f0517f5d70bca6f725"
+  },
+  "cover": {
+    "source": "public/episodes/astra-born-yesterday/portraits/doubt.webp",
+    "sourceSha256": "e10552ec58dee182608dbbe587af528ea346070c2bd6b2b73587251c83a06d8e",
+    "edit": "output/imagegen/make-no-mistakes/mature-v2/cover.png",
+    "prompt": "episodes/make-no-mistakes/assets/cover-mature-v2-prompt.txt",
+    "final": "public/episodes/make-no-mistakes/mature/cover.webp",
+    "model": "gpt-image-2",
+    "method": "OpenAI image edit with a local hand or cheek mask. All pixels outside the mask use the original cutout.",
+    "finalSha256": "66e23c4eaa1e02643ae0830d1f2b88b64173964302f168db357c3804b64c3f09"
+  },
+  "puff": {
+    "source": "public/episodes/make-no-mistakes/mature/turn-away.webp",
+    "sourceSha256": "8e12cfa38d3df27c9912598c45fcfd0261c7a3df3a3b99539c609973e70a06c5",
+    "edit": "output/imagegen/make-no-mistakes/mature-v2/turned-expressions.png",
+    "prompt": "episodes/make-no-mistakes/assets/turned-expression-v2-prompt.txt",
+    "final": "public/episodes/make-no-mistakes/mature/puff.webp",
+    "finalSha256": "8a8acfbf26c3b9762640481446b5fe02dca01855c33ee88bd760d1aa89f9f74b",
+    "model": "gpt-image-2",
+    "quality": "high",
+    "method": "Local cheek and lip expression over the three-quarter body pose. All pixels outside the face mask are the same as the settled body.",
+    "speechPlates": [
+      "public/episodes/make-no-mistakes/mature/turn-mouth-small.webp",
+      "public/episodes/make-no-mistakes/mature/turn-mouth-mid.webp",
+      "public/episodes/make-no-mistakes/mature/turn-mouth-open.webp"
+    ]
+  },
+  "turn-enter": {
+    "source": "public/episodes/astra-born-yesterday/portraits/defense.webp",
+    "sourceSha256": "542d601e78b59dfb7f148ea9c43205c55ada98ca95d2cd6f03c505faacc33cee",
+    "edit": "output/imagegen/make-no-mistakes/mature-v2/whole-body-turn.png",
+    "prompt": "episodes/make-no-mistakes/assets/body-turn-v2-prompt.txt",
+    "final": "public/episodes/make-no-mistakes/mature/turn-enter.webp",
+    "finalSha256": "d9e9201555562318d1d3bd54f650f72498a3642c23e73cfff7f541ab5a88eb2c",
+    "model": "gpt-image-2",
+    "quality": "high",
+    "method": "First passing drawing from the original arms-crossed portrait, with shoulders and waist turning together."
+  },
+  "turn-pass": {
+    "source": "public/episodes/astra-born-yesterday/portraits/defense.webp",
+    "sourceSha256": "542d601e78b59dfb7f148ea9c43205c55ada98ca95d2cd6f03c505faacc33cee",
+    "edit": "output/imagegen/make-no-mistakes/mature-v2/whole-body-turn.png",
+    "prompt": "episodes/make-no-mistakes/assets/body-turn-v2-prompt.txt",
+    "final": "public/episodes/make-no-mistakes/mature/turn-pass.webp",
+    "finalSha256": "2f62d0c7ea9f12bebb3cb0803da693e422f28b8d19263599856f595af9b4b5d8",
+    "model": "gpt-image-2",
+    "quality": "high",
+    "method": "Second passing drawing from the arms-crossed portrait."
+  },
+  "turn-away": {
+    "source": "public/episodes/make-no-mistakes/mature/turn-pass.webp",
+    "sourceSha256": "2f62d0c7ea9f12bebb3cb0803da693e422f28b8d19263599856f595af9b4b5d8",
+    "edit": "output/imagegen/make-no-mistakes/mature-v2/body-settle.png",
+    "prompt": "episodes/make-no-mistakes/assets/body-settle-v2-prompt.txt",
+    "final": "public/episodes/make-no-mistakes/mature/turn-away.webp",
+    "finalSha256": "8e12cfa38d3df27c9912598c45fcfd0261c7a3df3a3b99539c609973e70a06c5",
+    "model": "gpt-image-2",
+    "quality": "high",
+    "method": "New three-quarter pose. The nearer sleeve faces the viewer and the far shoulder recedes.",
+    "canonicalCharacterSource": "public/episodes/astra-born-yesterday/portraits/defense.webp"
+  },
+  "turn-inbetween": {
+    "source": "public/episodes/make-no-mistakes/mature/turn-pass.webp",
+    "sourceSha256": "2f62d0c7ea9f12bebb3cb0803da693e422f28b8d19263599856f595af9b4b5d8",
+    "edit": "output/imagegen/make-no-mistakes/mature-v2/body-inbetween.png",
+    "prompt": "episodes/make-no-mistakes/assets/body-inbetween-v2-prompt.txt",
+    "final": "public/episodes/make-no-mistakes/mature/turn-inbetween.webp",
+    "finalSha256": "b3e1313cd0c6f72d034576d2b7c344b8148455e4dfd2c45c40c70581a660faab",
+    "model": "gpt-image-2",
+    "quality": "high",
+    "method": "An in-between drawn from the passing and settled cels, registered at the same eye height.",
+    "secondReference": "public/episodes/make-no-mistakes/mature/turn-away.webp"
+  }
+}

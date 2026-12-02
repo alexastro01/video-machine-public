@@ -1,0 +1,43 @@
+{
+  "source": "public/episodes/rip/build-failed/voices/cool.wav",
+  "sha256": "0b41c8fd5958e44cdeddabed2d5feda066ec45539d3e12c7605809314a83ef9e",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "IG THAT ONE WAS CANNICOL",
+  "words": [
+    {
+      "text": "Okay.",
+      "start": 1.9625,
+      "end": 2.1825
+    },
+    {
+      "text": "That",
+      "start": 2.6425,
+      "end": 2.7625
+    },
+    {
+      "text": "one",
+      "start": 2.9025,
+      "end": 2.9825
+    },
+    {
+      "text": "was",
+      "start": 3.0625,
+      "end": 3.2025
+    },
+    {
+      "text": "kind",
+      "start": 3.3025,
+      "end": 3.4625
+    },
+    {
+      "text": "of",
+      "start": 3.4825,
+      "end": 3.5225
+    },
+    {
+      "text": "cool.",
+      "start": 3.5425,
+      "end": 3.6825
+    }
+  ]
+}

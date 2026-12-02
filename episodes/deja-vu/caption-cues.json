@@ -1,0 +1,408 @@
+[
+  {
+    "start": 0.033,
+    "end": 0.7,
+    "words": [
+      {
+        "text": "Wait…",
+        "tone": "white"
+      }
+    ]
+  },
+  {
+    "start": 0.7,
+    "end": 0.933,
+    "words": [
+      {
+        "text": "I've",
+        "tone": "white"
+      }
+    ]
+  },
+  {
+    "start": 0.933,
+    "end": 1.083,
+    "words": [
+      {
+        "text": "I've",
+        "tone": "white"
+      },
+      {
+        "text": "been",
+        "tone": "white"
+      }
+    ]
+  },
+  {
+    "start": 1.083,
+    "end": 1.483,
+    "words": [
+      {
+        "text": "here",
+        "tone": "gold"
+      }
+    ]
+  },
+  {
+    "start": 1.483,
+    "end": 2.0,
+    "words": [
+      {
+        "text": "here",
+        "tone": "gold"
+      },
+      {
+        "text": "before.",
+        "tone": "gold"
+      }
+    ]
+  },
+  {
+    "start": 2.0,
+    "end": 2.267,
+    "words": [
+      {
+        "text": "You've",
+        "tone": "white"
+      }
+    ]
+  },
+  {
+    "start": 2.267,
+    "end": 2.433,
+    "words": [
+      {
+        "text": "You've",
+        "tone": "white"
+      },
+      {
+        "text": "never",
+        "tone": "red"
+      }
+    ]
+  },
+  {
+    "start": 2.433,
+    "end": 2.667,
+    "words": [
+      {
+        "text": "been",
+        "tone": "white"
+      }
+    ]
+  },
+  {
+    "start": 2.667,
+    "end": 3.133,
+    "words": [
+      {
+        "text": "been",
+        "tone": "white"
+      },
+      {
+        "text": "here.",
+        "tone": "gold"
+      }
+    ]
+  },
+  {
+    "start": 3.133,
+    "end": 3.333,
+    "words": [
+      {
+        "text": "Past",
+        "tone": "white"
+      }
+    ]
+  },
+  {
+    "start": 3.333,
+    "end": 3.983,
+    "words": [
+      {
+        "text": "Past",
+        "tone": "white"
+      },
+      {
+        "text": "life?",
+        "tone": "white"
+      }
+    ]
+  },
+  {
+    "start": 3.983,
+    "end": 4.5,
+    "words": [
+      {
+        "text": "Really?!",
+        "tone": "white"
+      }
+    ]
+  },
+  {
+    "start": 4.5,
+    "end": 5.142,
+    "words": [
+      {
+        "text": "No.",
+        "tone": "red"
+      }
+    ]
+  },
+  {
+    "start": 5.142,
+    "end": 5.408,
+    "words": [
+      {
+        "text": "Same",
+        "tone": "white"
+      }
+    ]
+  },
+  {
+    "start": 5.408,
+    "end": 5.675,
+    "words": [
+      {
+        "text": "Same",
+        "tone": "white"
+      },
+      {
+        "text": "layout",
+        "tone": "gold"
+      }
+    ]
+  },
+  {
+    "start": 5.675,
+    "end": 5.908,
+    "words": [
+      {
+        "text": "as",
+        "tone": "white"
+      }
+    ]
+  },
+  {
+    "start": 5.908,
+    "end": 6.008,
+    "words": [
+      {
+        "text": "as",
+        "tone": "white"
+      },
+      {
+        "text": "a",
+        "tone": "white"
+      }
+    ]
+  },
+  {
+    "start": 6.008,
+    "end": 6.158,
+    "words": [
+      {
+        "text": "room",
+        "tone": "white"
+      }
+    ]
+  },
+  {
+    "start": 6.158,
+    "end": 6.292,
+    "words": [
+      {
+        "text": "room",
+        "tone": "white"
+      },
+      {
+        "text": "you",
+        "tone": "white"
+      }
+    ]
+  },
+  {
+    "start": 6.292,
+    "end": 6.892,
+    "words": [
+      {
+        "text": "forgot.",
+        "tone": "white"
+      }
+    ]
+  },
+  {
+    "start": 6.892,
+    "end": 7.508,
+    "words": [
+      {
+        "text": "Familiar,",
+        "tone": "gold"
+      }
+    ]
+  },
+  {
+    "start": 7.508,
+    "end": 7.708,
+    "words": [
+      {
+        "text": "plus",
+        "tone": "white"
+      }
+    ]
+  },
+  {
+    "start": 7.708,
+    "end": 7.875,
+    "words": [
+      {
+        "text": "plus",
+        "tone": "white"
+      },
+      {
+        "text": "no",
+        "tone": "red"
+      }
+    ]
+  },
+  {
+    "start": 7.875,
+    "end": 8.4,
+    "words": [
+      {
+        "text": "memory,",
+        "tone": "red"
+      }
+    ]
+  },
+  {
+    "start": 8.4,
+    "end": 9.083,
+    "words": [
+      {
+        "text": "equals",
+        "tone": "white"
+      }
+    ]
+  },
+  {
+    "start": 9.083,
+    "end": 9.417,
+    "words": [
+      {
+        "text": "déjà",
+        "tone": "gold"
+      }
+    ]
+  },
+  {
+    "start": 9.417,
+    "end": 9.925,
+    "words": [
+      {
+        "text": "déjà",
+        "tone": "gold"
+      },
+      {
+        "text": "vu.",
+        "tone": "gold"
+      }
+    ]
+  },
+  {
+    "start": 9.925,
+    "end": 10.225,
+    "words": [
+      {
+        "text": "So",
+        "tone": "white"
+      }
+    ]
+  },
+  {
+    "start": 10.225,
+    "end": 10.492,
+    "words": [
+      {
+        "text": "So",
+        "tone": "white"
+      },
+      {
+        "text": "next",
+        "tone": "white"
+      }
+    ]
+  },
+  {
+    "start": 10.492,
+    "end": 10.742,
+    "words": [
+      {
+        "text": "time",
+        "tone": "white"
+      }
+    ]
+  },
+  {
+    "start": 10.742,
+    "end": 10.925,
+    "words": [
+      {
+        "text": "time",
+        "tone": "white"
+      },
+      {
+        "text": "you",
+        "tone": "white"
+      }
+    ]
+  },
+  {
+    "start": 10.925,
+    "end": 11.092,
+    "words": [
+      {
+        "text": "walk",
+        "tone": "white"
+      }
+    ]
+  },
+  {
+    "start": 11.092,
+    "end": 11.292,
+    "words": [
+      {
+        "text": "walk",
+        "tone": "white"
+      },
+      {
+        "text": "in",
+        "tone": "white"
+      }
+    ]
+  },
+  {
+    "start": 11.292,
+    "end": 11.408,
+    "words": [
+      {
+        "text": "and",
+        "tone": "white"
+      }
+    ]
+  },
+  {
+    "start": 11.408,
+    "end": 12.0,
+    "words": [
+      {
+        "text": "and",
+        "tone": "white"
+      },
+      {
+        "text": "think…",
+        "tone": "white"
+      }
+    ]
+  }
+]

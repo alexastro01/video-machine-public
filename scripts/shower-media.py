@@ -166,7 +166,7 @@ for key in ['pop','tap','swipe']:
     src=next(existing.glob(key+'.*'));target=dest/src.name;shutil.copyfile(src,target);files[key]=target
     ledger.append({'id':key,'file':str(target.relative_to(ROOT)),
         'copiedFrom':str(src.relative_to(ROOT)),
-        'originalSource':'Local SFX library, see episodes/ok-message-motion/assets/sfx-ledger.json'})
+        'originalSource':'Robert local SFX library, see episodes/ok-message-motion/assets/sfx-ledger.json'})
 def sound(key,when,length=.14,gain=.04):
     a=pcm(files[key])[:round(length*R)];a*=gain/max(.001,float(np.max(np.abs(a))))
     edge=min(round(.008*R),len(a)//2);a[:edge]*=np.linspace(0,1,edge);a[-edge:]*=np.linspace(1,0,edge)

@@ -1,0 +1,68 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 3.5,
+  "text": "Hey Astra, can you make a cube do a backflip?",
+  "words": [
+    {
+      "word": "Hey",
+      "start": 0,
+      "end": 0.25999999046325684
+    },
+    {
+      "word": "Astra",
+      "start": 0.25999999046325684,
+      "end": 0.6399999856948853
+    },
+    {
+      "word": "can",
+      "start": 1.100000023841858,
+      "end": 1.4600000381469727
+    },
+    {
+      "word": "you",
+      "start": 1.4600000381469727,
+      "end": 1.5800000429153442
+    },
+    {
+      "word": "make",
+      "start": 1.5800000429153442,
+      "end": 1.6799999475479126
+    },
+    {
+      "word": "a",
+      "start": 1.6799999475479126,
+      "end": 2
+    },
+    {
+      "word": "cube",
+      "start": 2,
+      "end": 2.0399999618530273
+    },
+    {
+      "word": "do",
+      "start": 2.0399999618530273,
+      "end": 2.240000009536743
+    },
+    {
+      "word": "a",
+      "start": 2.240000009536743,
+      "end": 2.5
+    },
+    {
+      "word": "backflip",
+      "start": 2.5,
+      "end": 2.7200000286102295
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 4
+  },
+  "sourceFile": "public/episodes/astra-born-yesterday/voices/question.wav",
+  "sourceSha256": "37f76370de53bc94f291300c8b2061f5c2495f54a7761e2d0dccafe99b23bdbc",
+  "model": "whisper-1",
+  "requestId": "req_1fa26e4ead594181bd7e0510889e7553",
+  "createdAt": "2026-11-18T15:16:21.404Z",
+  "automaticRetries": 0
+}

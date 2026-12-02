@@ -1,0 +1,10 @@
+{
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "coral",
+  "input": "Okay. That one was kind of cool.",
+  "response_format": "wav",
+  "instructions": "English, American. Opus is a bright young adult woman with a light warm clear voice in a dry anime office comedy. She is speaking to someone nearby. Use the supplied words exactly and stop. No introductory noises or other voices. She stares, then a little smile slips out. Let Okay stand alone just briefly. Underplay 'that one was kind of cool'; put the tiny grin on 'cool'. Almost embarrassed she enjoyed it. Around 2.05 seconds.",
+  "requestId": "req_c752070f1d79417c9da2738fb3388bcb",
+  "sha256": "00b4df20795e9df78883f673ea6bfeba563dff9fab4d7962e0d8ebac0afb6338",
+  "file": "public/episodes/rip/voices/cobol.wav"
+}

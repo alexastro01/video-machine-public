@@ -1,0 +1,69 @@
+{
+  "generation_id": "QgS2bw2UUqQqfaROQ2jb",
+  "text": "You have his billions. He has your maths exam",
+  "model_id": "eleven_scribe_v1",
+  "word_count": 9,
+  "words": [
+    {
+      "text": "You",
+      "type": "word",
+      "start": 0.18,
+      "end": 0.34
+    },
+    {
+      "text": "have",
+      "type": "word",
+      "start": 0.46,
+      "end": 0.64
+    },
+    {
+      "text": "his",
+      "type": "word",
+      "start": 0.68,
+      "end": 0.84
+    },
+    {
+      "text": "billions.",
+      "type": "word",
+      "start": 1,
+      "end": 1.7
+    },
+    {
+      "text": "He",
+      "type": "word",
+      "start": 2.14,
+      "end": 2.44
+    },
+    {
+      "text": "has",
+      "type": "word",
+      "start": 2.5,
+      "end": 2.66
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 2.7,
+      "end": 2.86
+    },
+    {
+      "text": "maths",
+      "type": "word",
+      "start": 2.92,
+      "end": 3.18
+    },
+    {
+      "text": "exam",
+      "type": "word",
+      "start": 3.24,
+      "end": 3.7
+    }
+  ],
+  "language_code": "eng",
+  "language_probability": 0.9998153448104858,
+  "spoken_duration_secs": 3.7,
+  "product_link": {
+    "product": "speech_to_text",
+    "url": "https://elevenlabs.io/app/speech-to-text?mode=switchWorkspace&oobCode=47b8ee1f4f434d38b4836163b167a776"
+  }
+}

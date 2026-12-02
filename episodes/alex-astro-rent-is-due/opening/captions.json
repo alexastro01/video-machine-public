@@ -1,0 +1,93 @@
+[
+  {
+    "text": "You should learn",
+    "startMs": 80,
+    "endMs": 420,
+    "timestampMs": 80,
+    "confidence": null
+  },
+  {
+    "text": "to code.",
+    "startMs": 420,
+    "endMs": 850,
+    "timestampMs": 420,
+    "confidence": null
+  },
+  {
+    "text": "No, actually,",
+    "startMs": 943,
+    "endMs": 1543,
+    "timestampMs": 943,
+    "confidence": null
+  },
+  {
+    "text": "use ChatGPT.",
+    "startMs": 1543,
+    "endMs": 2093,
+    "timestampMs": 1543,
+    "confidence": null
+  },
+  {
+    "text": "Actually,",
+    "startMs": 2577,
+    "endMs": 2757,
+    "timestampMs": 2577,
+    "confidence": null
+  },
+  {
+    "text": "ChatGPT is dead.",
+    "startMs": 2757,
+    "endMs": 3717,
+    "timestampMs": 2757,
+    "confidence": null
+  },
+  {
+    "text": "Use Claude.",
+    "startMs": 3717,
+    "endMs": 4227,
+    "timestampMs": 3717,
+    "confidence": null
+  },
+  {
+    "text": "Now Claude is dead.",
+    "startMs": 4348,
+    "endMs": 4938,
+    "timestampMs": 4348,
+    "confidence": null
+  },
+  {
+    "text": "Use ChatGPT again.",
+    "startMs": 5108,
+    "endMs": 5978,
+    "timestampMs": 5108,
+    "confidence": null
+  },
+  {
+    "text": "Opus 5.5 dropped,",
+    "startMs": 6264,
+    "endMs": 7249,
+    "timestampMs": 6264,
+    "confidence": null
+  },
+  {
+    "text": "it changes everything,",
+    "startMs": 7249,
+    "endMs": 8104,
+    "timestampMs": 7249,
+    "confidence": null
+  },
+  {
+    "text": "you have to",
+    "startMs": 8104,
+    "endMs": 8504,
+    "timestampMs": 8104,
+    "confidence": null
+  },
+  {
+    "text": "use it.",
+    "startMs": 8504,
+    "endMs": 8816,
+    "timestampMs": 8504,
+    "confidence": null
+  }
+]

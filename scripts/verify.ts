@@ -63,14 +63,18 @@ for (const [format, width, height] of [
     throw new Error(`${format}: wrong duration`);
   if (video.pix_fmt !== "yuv420p")
     throw new Error(`${format}: expected widely supported yuv420p`);
-  command("ffmpeg", ["-v", "error", "-i", file, "-f", "null", "-"]);
   const measured = spawnSync(
     "ffmpeg",
     [
       "-hide_banner",
       "-nostats",
+      "-xerror",
       "-i",
       file,
+      "-map",
+      "0:v:0",
+      "-map",
+      "0:a:0",
       "-af",
       "ebur128=peak=true",
       "-f",
@@ -79,7 +83,10 @@ for (const [format, width, height] of [
     ],
     { encoding: "utf8", maxBuffer: 8_000_000 },
   );
-  if (measured.status !== 0) throw new Error("Audio analysis failed");
+  if (measured.status !== 0) {
+    const detail = measured.error ?? measured.stderr.trim().split("\n").slice(-6).join("\n");
+    throw new Error(`${format}: decode or audio analysis failed\n${detail}`);
+  }
   const integrated = [
     ...measured.stderr.matchAll(/\bI:\s*(-?[\d.]+)\s*LUFS/g),
   ].at(-1);
@@ -114,6 +121,8 @@ for (const [format, width, height] of [
     "-y",
     "-i",
     file,
+    "-map",
+    "0:v:0",
     "-vf",
     format === "landscape"
       ? "fps=1/5,scale=480:270,tile=3x4:padding=8:margin=8:color=0xFAF0DC"

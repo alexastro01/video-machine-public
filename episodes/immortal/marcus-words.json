@@ -1,0 +1,30 @@
+{
+  "sourceTake": 1,
+  "sourceFile": "public/episodes/immortal/source-marcus-take-1.mp3",
+  "words": [
+    {
+      "text": "[curious]",
+      "type": "word",
+      "start": 0,
+      "end": 0.18
+    },
+    {
+      "text": "Is",
+      "type": "word",
+      "start": 0.2,
+      "end": 0.24
+    },
+    {
+      "text": "that",
+      "type": "word",
+      "start": 0.304,
+      "end": 0.56
+    },
+    {
+      "text": "bad?",
+      "type": "word",
+      "start": 0.66,
+      "end": 1.04
+    }
+  ]
+}

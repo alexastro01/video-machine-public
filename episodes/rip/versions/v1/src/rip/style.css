@@ -1,0 +1,440 @@
+.rip-film {
+  position: absolute;
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  color: #242b2b;
+  font-family: "Rip Inter", Arial, sans-serif;
+  background-color: #e8e6da;
+  isolation: isolate;
+}
+.rip-film *,
+.rip-film *::after,
+.rip-film *::before {
+  box-sizing: border-box;
+}
+.rip-market-set,
+.rip-paper-grain,
+.rip-work-light,
+.rip-world-art,
+.rip-hall-camera,
+.rip-insert {
+  position: absolute;
+  inset: 0;
+}
+.rip-market-set {
+  background:
+    radial-gradient(ellipse at 69% 17%, #fffaf1 3%, transparent 56%),
+    linear-gradient(151deg, #e3e6d9 1%, #f4eee2 47%, #dfd4c3 90%);
+}
+.rip-paper-grain {
+  background-image: radial-gradient(#81775c45 0.8px, transparent 1.4px);
+  background-size: 8px 8px;
+  opacity: 0.4;
+}
+.rip-work-light {
+  background: linear-gradient(
+    117deg,
+    transparent 24%,
+    #fff9db45 24.2%,
+    #fff9db24 47%,
+    transparent 47.2%
+  );
+}
+.rip-compose {
+  position: absolute;
+  left: 66px;
+  top: 155px;
+  width: 948px;
+  height: 317px;
+  border: 2px solid #b5afa059;
+  border-radius: 30px;
+  background: linear-gradient(120deg, #fffdf7, #faf7ef);
+  box-shadow:
+    0 14px 34px #6652391c,
+    0 2px 3px #493e2c13,
+    inset 0 2px #fff;
+}
+.rip-app-mark {
+  position: absolute;
+  top: 22px;
+  left: 32px;
+  height: 45px;
+}
+.rip-menu-dots {
+  position: absolute;
+  right: 35px;
+  top: 40px;
+  display: flex;
+  gap: 7px;
+}
+.rip-menu-dots i {
+  background: #a19a8c;
+  border-radius: 50%;
+  width: 6px;
+  height: 6px;
+}
+.rip-post {
+  position: absolute;
+  left: 34px;
+  top: 82px;
+  width: 836px;
+  font-size: 55px;
+  font-weight: 655;
+  line-height: 1.095;
+  letter-spacing: -2.85px;
+  color: #302e2b;
+  white-space: pre-wrap;
+}
+.rip-post i {
+  display: inline-block;
+  vertical-align: -0.08em;
+  width: 3px;
+  height: 0.93em;
+  margin-left: 4px;
+  background: #a5533c;
+}
+.rip-publish {
+  position: absolute;
+  right: 28px;
+  bottom: 23px;
+  height: 68px;
+  width: 199px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #fffaf1;
+  border-radius: 17px;
+  border: 2px solid #66332336;
+  box-shadow:
+    inset 0 2px #ffddba44,
+    0 3px 4px #42281d1a;
+  font-size: 35px;
+  font-weight: 650;
+  letter-spacing: -1.4px;
+}
+.rip-contact {
+  position: absolute;
+  width: 79px;
+  height: 79px;
+  margin: -39px;
+  border: 5px solid #efab69;
+  border-radius: 50%;
+}
+.rip-pointer {
+  position: absolute;
+  filter: drop-shadow(0 3px 2px #27211950);
+}
+.rip-chart {
+  position: absolute;
+  left: 0;
+  overflow: visible;
+  font-family: "Rip Inter", Arial, sans-serif;
+}
+.rip-desk-light {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 1082px;
+  bottom: 0;
+  background:
+    radial-gradient(ellipse at 47% 50%, #fff5cc88 1%, transparent 54%),
+    linear-gradient(
+      164deg,
+      transparent 47%,
+      #b4afa242 47.2%,
+      #c2b7a61a 55%,
+      transparent 55.2%
+    );
+}
+.rip-desk-actor {
+  position: absolute;
+}
+.rip-desk-actor > img {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+}
+.rip-desk-front {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 71px;
+  background: linear-gradient(
+    #d6c3a8 0 4px,
+    #ad9474 5px 9px,
+    #715e4c 10px 13px,
+    #99816c 14px,
+    #a58b73
+  );
+  box-shadow: 0 -3px 8px #6b513515;
+}
+.rip-caption {
+  position: absolute;
+  width: 944px;
+  left: 68px;
+  text-align: center;
+  font-size: 67px;
+  font-weight: 825;
+  line-height: 1.08;
+  letter-spacing: -2.5px;
+  color: #fffdf8;
+  -webkit-text-stroke: 8px #292725;
+  paint-order: stroke fill;
+  filter: drop-shadow(0 4px 1px #372d2577);
+  pointer-events: none;
+}
+.rip-hall-camera {
+  background: #bcbead;
+}
+.rip-actor-shadow {
+  position: absolute;
+  height: 29px;
+  border-radius: 50%;
+  background: radial-gradient(
+    ellipse,
+    #374a40 14%,
+    #374a4033 63%,
+    transparent 72%
+  );
+}
+.rip-door-aperture {
+  position: absolute;
+  left: 589px;
+  top: 596px;
+  width: 399px;
+  height: 916px;
+  overflow: hidden;
+}
+.rip-door {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 916px;
+  transform-origin: 100% 50%;
+  border: 5px solid #526b5d;
+  background: linear-gradient(110deg, #859d86, #728d7d 65%, #607b6d);
+  box-shadow:
+    inset 5px 2px #c3cfb34f,
+    inset -9px 0 #465f51;
+  backface-visibility: hidden;
+}
+.rip-door-upper,
+.rip-door-lower {
+  position: absolute;
+  left: 34px;
+  right: 35px;
+  border: 5px solid #688271;
+  box-shadow:
+    inset 3px 4px #4c685a77,
+    2px 3px #b1bda05c;
+}
+.rip-door-upper {
+  top: 44px;
+  height: 399px;
+}
+.rip-door-lower {
+  top: 506px;
+  height: 294px;
+}
+.rip-door-kick {
+  position: absolute;
+  bottom: 13px;
+  left: 17px;
+  right: 15px;
+  height: 67px;
+  background: linear-gradient(114deg, #8b9a8e, #b3b9a6 39%, #829587);
+  border: 2px solid #667c70;
+}
+.rip-lock {
+  position: absolute;
+  left: 23px;
+  top: 438px;
+  width: 32px;
+  height: 92px;
+  background: #b4a27c;
+  border: 3px solid #726c52;
+  border-radius: 9px;
+}
+.rip-lock i {
+  position: absolute;
+  left: 7px;
+  top: 14px;
+  width: 62px;
+  height: 12px;
+  border-radius: 6px;
+  background: linear-gradient(#dfc797, #8a7959);
+  box-shadow: 0 4px 3px #45574877;
+}
+.rip-transom {
+  position: absolute;
+  top: 498px;
+  left: 575px;
+  width: 429px;
+  height: 83px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  border: 4px solid #5e6051;
+  border-radius: 9px;
+  background: linear-gradient(110deg, #dbd4ad, #f0e7be 51%, #c7c098);
+  box-shadow:
+    inset 0 2px #fff8d6,
+    0 4px 4px #36483d79;
+  color: #31453b;
+  font-size: 39px;
+  font-weight: 755;
+  letter-spacing: 1.3px;
+}
+.rip-transom b {
+  width: 6px;
+  height: 6px;
+  background: #777965;
+  border-radius: 50%;
+}
+.rip-insert {
+  background: radial-gradient(
+    ellipse at 67% 26%,
+    #baa882,
+    #777e6d 49%,
+    #434f47
+  );
+}
+.rip-insert-light {
+  position: absolute;
+  width: 1570px;
+  height: 470px;
+  top: 84px;
+  left: -340px;
+  transform: rotate(-18deg);
+  background: linear-gradient(transparent, #f3d9aa70, transparent);
+}
+.rip-computer {
+  position: absolute;
+  top: 49%;
+  left: 50%;
+  width: 958px;
+  height: 972px;
+}
+.rip-display {
+  position: relative;
+  height: 708px;
+  padding: 37px 22px 31px;
+  border-radius: 30px;
+  background: linear-gradient(
+    125deg,
+    #656368 0%,
+    #29292e 3%,
+    #171a1c 93%,
+    #524b51
+  );
+  border: 5px solid #464246;
+  box-shadow:
+    5px 12px 12px #25292344,
+    inset 0 2px 2px #a4a09a;
+}
+.rip-camera-eye {
+  position: absolute;
+  left: 49.5%;
+  top: 12px;
+  width: 10px;
+  height: 10px;
+  border-radius: 100%;
+  border: 2px solid #4d5452;
+  background: #15171a;
+}
+.rip-glass {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  border: 3px solid #1b1b23;
+  border-radius: 11px;
+  background: linear-gradient(145deg, #e2dacc, #f7efe1 58%, #cccebe);
+}
+.rip-glass-ambient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    117deg,
+    transparent 22%,
+    #fffbee75 22.5%,
+    #fffbee15 55%,
+    transparent 55.3%
+  );
+}
+.rip-screen-mark {
+  position: absolute;
+  top: 38%;
+  left: 44%;
+  opacity: 0.79;
+}
+.rip-empty-composer {
+  position: absolute;
+  left: 8%;
+  right: 8%;
+  bottom: 8%;
+  height: 72px;
+  border-radius: 20px;
+  border: 2px solid #aaa496;
+  background: #fffcf292;
+}
+.rip-empty-composer i {
+  position: absolute;
+  left: 28px;
+  height: 26px;
+  top: 22px;
+  width: 3px;
+  background: #9e826e;
+}
+.rip-ban {
+  position: absolute;
+  top: 29%;
+  left: 4%;
+  width: 92%;
+  min-height: 216px;
+  padding: 36px 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  background: #fff3da;
+  border: 4px solid #a2523d;
+  border-left-width: 12px;
+  border-radius: 17px;
+  box-shadow: 0 15px 22px #49332f3d;
+}
+.rip-ban strong,
+.rip-ban span {
+  display: block;
+  color: #382e2a;
+}
+.rip-ban strong {
+  font-size: 58px;
+  line-height: 1.12;
+  letter-spacing: -2.8px;
+  font-weight: 750;
+}
+.rip-ban span {
+  font-size: 46px;
+  line-height: 1.26;
+  margin-top: 7px;
+  letter-spacing: -1.5px;
+}
+.rip-hinge {
+  margin: -2px auto 0;
+  position: relative;
+  width: 79%;
+  height: 19px;
+  border-radius: 6px;
+  background: linear-gradient(#1b1d21, #504c52, #25272b);
+}
+.rip-keyboard {
+  position: absolute;
+  top: 720px;
+  left: -1.4%;
+  width: 102.8%;
+  height: 277px;
+}

@@ -1,0 +1,58 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 3.759999990463257,
+  "text": "Can I help you? My son's already inside.",
+  "words": [
+    {
+      "word": "Can",
+      "start": 0,
+      "end": 0.4000000059604645
+    },
+    {
+      "word": "I",
+      "start": 0.4000000059604645,
+      "end": 0.6600000262260437
+    },
+    {
+      "word": "help",
+      "start": 0.6600000262260437,
+      "end": 1
+    },
+    {
+      "word": "you",
+      "start": 1,
+      "end": 1.2599999904632568
+    },
+    {
+      "word": "My",
+      "start": 2.0799999237060547,
+      "end": 2.259999990463257
+    },
+    {
+      "word": "son's",
+      "start": 2.259999990463257,
+      "end": 2.5799999237060547
+    },
+    {
+      "word": "already",
+      "start": 2.5799999237060547,
+      "end": 2.9000000953674316
+    },
+    {
+      "word": "inside",
+      "start": 2.9000000953674316,
+      "end": 3.3399999141693115
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 4
+  },
+  "sourceFile": "public/episodes/billionaire-body-swap/source-mum-take-1.mp3",
+  "sourceSha256": "f1cebc42aa50486fb60537276b1d0a824af7d89e7964a39c7a321edb3cd17245",
+  "model": "whisper-1",
+  "requestId": "req_377a373d1a6849a8a30cd05ba15ca267",
+  "createdAt": "2026-11-13T20:26:38.447Z",
+  "automaticRetries": 0
+}

@@ -1,0 +1,27 @@
+{
+  "provider": "OpenAI",
+  "model": "gpt-live-1",
+  "voiceId": "voice_6afdd1643fa881918f7de7ec65518be3",
+  "voice": "Astra Spark",
+  "sessionId": "live_u0_ElscXp3oN5Um5pG7dEgmkf9Solw9c4Fc",
+  "modelReturned": "gpt-live-1",
+  "returnedVoice": {
+    "id": "voice_6afdd1643fa881918f7de7ec65518be3"
+  },
+  "input": "So it's a front door that checks you, a tokenizer that chops you up, GPUs that guess one token at a time, a stream that ships it live, and one very tired database.",
+  "direction": "Read it as one flowing quick summary. Keep each of the five actions distinct, amused at tired.",
+  "instructions": "Perform a line for a friendly vertical tech explainer. You are Astra Spark, the same young adult American anime narrator throughout this short. Her clear, light, warm bell-like soprano stays conversational, composed and close. Speak in flowing phrases at a brisk documentary pace, around 215 to 225 words per minute. Technical explanations are calm and precise. Dry asides are sotto voce. Keep pauses short, articulate whole words. Speak only the supplied line, word for word, once. Read it as one flowing quick summary. Keep each of the five actions distinct, amused at tired.",
+  "transcript": " So it's a front door that checks you, a tokenizer that chops you up, GPUs that guess one token at a time, a stream that ships it live, and one very tired database.",
+  "createdAt": "2026-11-19T09:21:41.429Z",
+  "secondsCaptured": 12.76,
+  "usage": {
+    "seconds": 12
+  },
+  "events": {
+    "session.started": 1,
+    "session.output_audio.delta": 128,
+    "session.output_transcript.delta": 27,
+    "session.instructions.appended": 1,
+    "session.closed": 1
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "file": "renders/profile-checks/profile-checks-v5-picture.mp4",
+  "frames": 1458,
+  "fps": 60,
+  "prefix": {
+    "source": "renders/profile-checks/profile-checks-v3-original-music.mp4",
+    "sourceFrames": [
+      0,
+      1229
+    ]
+  },
+  "ending": {
+    "source": "renders/profile-checks/profile-checks-v5-ending-segment.mp4",
+    "outputFrames": [
+      1230,
+      1457
+    ],
+    "sourceRemotionFrames": [
+      1230,
+      1457
+    ]
+  },
+  "pictureReencoded": true,
+  "encoding": {
+    "codec": "libx264",
+    "crf": 12,
+    "preset": "fast"
+  },
+  "sha256": "ef3b7b8220d7f9e085a0d824e3f54e50a5e31034dcb1f3690805989b8638bbc9"
+}

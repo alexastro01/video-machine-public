@@ -1,0 +1,20 @@
+{
+  "source": "blender/billionaire-body-swap/billionaire-swap-v1.blend",
+  "props": [
+    "Prop_Homework",
+    "Prop_Dishes",
+    "Prop_Bin",
+    "Prop_PocketMoney"
+  ],
+  "lidFrames": [
+    1,
+    10,
+    18,
+    25
+  ],
+  "delivery": [
+    1080,
+    1920,
+    30
+  ]
+}

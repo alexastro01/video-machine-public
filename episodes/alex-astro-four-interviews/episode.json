@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "id": "alex-astro-four-interviews",
+  "project": "alex-astro",
+  "title": "Four Interviews and a Cousin",
+  "fourInterviewsCut": "full",
+  "fourInterviewsMix": "mix-full-v2.wav",
+  "premise": "An axolotl finally gets a callback after sending a thousand applications.",
+  "renderer": "remotion",
+  "world": "four-interviews",
+  "fiction": true,
+  "closingFade": false,
+  "fps": 60,
+  "duration": 53.63333333333333,
+  "aspectRatio": "16:9",
+  "cast": [
+    "axolotl",
+    "interviewer"
+  ],
+  "audio": {
+    "narration": "episodes/alex-astro-four-interviews/narration-full-v2.wav",
+    "effects": "episodes/alex-astro-four-interviews/effects-full-v2.wav",
+    "music": "episodes/alex-astro-four-interviews/music-full-v2.wav",
+    "narrationOffset": 0,
+    "narrationTail": 4.726333
+  },
+  "scenes": [
+    {
+      "id": "applications",
+      "label": "Applications",
+      "start": 0.0,
+      "duration": 3.816666666666667,
+      "anchor": "ONE",
+      "set": "developer-ui",
+      "action": "reveal"
+    },
+    {
+      "id": "invitation",
+      "label": "Interview invitation",
+      "start": 3.816666666666667,
+      "duration": 1.95,
+      "anchor": "Finally!",
+      "set": "developer-ui",
+      "action": "reveal"
+    },
+    {
+      "id": "interview",
+      "label": "AI interview",
+      "start": 5.766666666666667,
+      "duration": 3.3333333333333335,
+      "anchor": "Tell",
+      "set": "developer-ui",
+      "action": "reveal"
+    },
+    {
+      "id": "reaction",
+      "label": "Applicant reaction",
+      "start": 9.1,
+      "duration": 1.1833333333333333,
+      "anchor": "F—",
+      "set": "developer-ui",
+      "action": "reveal"
+    },
+    {
+      "id": "next-steps",
+      "label": "Next steps",
+      "start": 10.283333333333333,
+      "duration": 2.05,
+      "anchor": "At",
+      "set": "developer-ui",
+      "action": "reveal"
+    },
+    {
+      "id": "second-interview",
+      "label": "Second AI interview",
+      "start": 12.333333333333334,
+      "duration": 4.383333333333334,
+      "anchor": "Tell",
+      "set": "developer-ui",
+      "action": "reveal"
+    },
+    {
+      "id": "third-invitation",
+      "label": "Third interview invitation",
+      "start": 16.716666666666665,
+      "duration": 3.6666666666666665,
+      "anchor": "Okay.",
+      "set": "developer-ui",
+      "action": "reveal"
+    },
+    {
+      "id": "human-interview",
+      "label": "Human interviewer",
+      "start": 20.383333333333333,
+      "duration": 9.35,
+      "anchor": "Yeah,",
+      "set": "developer-ui",
+      "action": "reveal"
+    },
+    {
+      "id": "coding-interview",
+      "label": "Coding interview",
+      "start": 29.733333333333334,
+      "duration": 13.666666666666666,
+      "anchor": "Okay.",
+      "set": "developer-ui",
+      "action": "reveal"
+    },
+    {
+      "id": "decision",
+      "label": "Hiring decision",
+      "start": 43.4,
+      "duration": 5.9,
+      "anchor": "Oh",
+      "set": "developer-ui",
+      "action": "reveal"
+    },
+    {
+      "id": "rejection",
+      "label": "Hiring email",
+      "start": 49.3,
+      "duration": 2.533333333333333,
+      "anchor": "Hiring email",
+      "set": "developer-ui",
+      "action": "reveal"
+    },
+    {
+      "id": "closing-caption",
+      "label": "Based on a real story",
+      "start": 51.833333333333336,
+      "duration": 1.8,
+      "anchor": "Based on a real story",
+      "set": "developer-ui",
+      "action": "reveal"
+    }
+  ]
+}

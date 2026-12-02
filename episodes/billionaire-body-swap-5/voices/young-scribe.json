@@ -1,0 +1,244 @@
+{
+  "generation_id": "2tjdiaO6aSD3Nv6Fa3L8",
+  "text": "Ask my assistant. She remembers everything. Titan. It was definitely Titan. Did you try all capitals? He had an office, a shoebox, a wheel. More exercise than my board. Oh, Mr. Nibbles. He was head of security",
+  "model_id": "eleven_scribe_v1",
+  "word_count": 37,
+  "words": [
+    {
+      "text": "Ask",
+      "type": "word",
+      "start": 0.12,
+      "end": 0.32
+    },
+    {
+      "text": "my",
+      "type": "word",
+      "start": 0.34,
+      "end": 0.44
+    },
+    {
+      "text": "assistant.",
+      "type": "word",
+      "start": 0.5,
+      "end": 0.98
+    },
+    {
+      "text": "She",
+      "type": "word",
+      "start": 1.28,
+      "end": 1.42
+    },
+    {
+      "text": "remembers",
+      "type": "word",
+      "start": 1.48,
+      "end": 1.88
+    },
+    {
+      "text": "everything.",
+      "type": "word",
+      "start": 2.1,
+      "end": 2.64
+    },
+    {
+      "text": "Titan.",
+      "type": "word",
+      "start": 3.18,
+      "end": 3.66
+    },
+    {
+      "text": "It",
+      "type": "word",
+      "start": 4.019,
+      "end": 4.1
+    },
+    {
+      "text": "was",
+      "type": "word",
+      "start": 4.14,
+      "end": 4.26
+    },
+    {
+      "text": "definitely",
+      "type": "word",
+      "start": 4.5,
+      "end": 5.08
+    },
+    {
+      "text": "Titan.",
+      "type": "word",
+      "start": 5.14,
+      "end": 5.64
+    },
+    {
+      "text": "Did",
+      "type": "word",
+      "start": 6.16,
+      "end": 6.28
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 6.3,
+      "end": 6.4
+    },
+    {
+      "text": "try",
+      "type": "word",
+      "start": 6.44,
+      "end": 6.72
+    },
+    {
+      "text": "all",
+      "type": "word",
+      "start": 6.8,
+      "end": 6.92
+    },
+    {
+      "text": "capitals?",
+      "type": "word",
+      "start": 6.98,
+      "end": 7.44
+    },
+    {
+      "text": "He",
+      "type": "word",
+      "start": 7.92,
+      "end": 8.02
+    },
+    {
+      "text": "had",
+      "type": "word",
+      "start": 8.06,
+      "end": 8.16
+    },
+    {
+      "text": "an",
+      "type": "word",
+      "start": 8.22,
+      "end": 8.28
+    },
+    {
+      "text": "office,",
+      "type": "word",
+      "start": 8.34,
+      "end": 8.7
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 9.22,
+      "end": 9.3
+    },
+    {
+      "text": "shoebox,",
+      "type": "word",
+      "start": 9.4,
+      "end": 9.94
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 10.3,
+      "end": 10.34
+    },
+    {
+      "text": "wheel.",
+      "type": "word",
+      "start": 10.44,
+      "end": 10.74
+    },
+    {
+      "text": "More",
+      "type": "word",
+      "start": 11.24,
+      "end": 11.4
+    },
+    {
+      "text": "exercise",
+      "type": "word",
+      "start": 11.46,
+      "end": 11.94
+    },
+    {
+      "text": "than",
+      "type": "word",
+      "start": 11.96,
+      "end": 12.08
+    },
+    {
+      "text": "my",
+      "type": "word",
+      "start": 12.12,
+      "end": 12.32
+    },
+    {
+      "text": "board.",
+      "type": "word",
+      "start": 12.36,
+      "end": 12.7
+    },
+    {
+      "text": "Oh,",
+      "type": "word",
+      "start": 13.16,
+      "end": 13.36
+    },
+    {
+      "text": "Mister",
+      "type": "word",
+      "start": 13.62,
+      "end": 13.68
+    },
+    {
+      "text": "Nibbles.",
+      "type": "word",
+      "start": 13.94,
+      "end": 14.36
+    },
+    {
+      "text": "He",
+      "type": "word",
+      "start": 14.82,
+      "end": 14.94
+    },
+    {
+      "text": "was",
+      "type": "word",
+      "start": 14.98,
+      "end": 15.14
+    },
+    {
+      "text": "head",
+      "type": "word",
+      "start": 15.2,
+      "end": 15.34
+    },
+    {
+      "text": "of",
+      "type": "word",
+      "start": 15.38,
+      "end": 15.42
+    },
+    {
+      "text": "security",
+      "type": "word",
+      "start": 15.5,
+      "end": 16.04
+    }
+  ],
+  "language_code": "eng",
+  "language_probability": 0.9932032823562622,
+  "spoken_duration_secs": 16.04,
+  "orthographicNormalizations": [
+    {
+      "index": 30,
+      "from": "Mr.",
+      "to": "Mister",
+      "reason": "Same spoken word; expand the transcriber\u2019s abbreviation without changing its timestamps."
+    }
+  ],
+  "sourceFile": "public/episodes/billionaire-body-swap-5/source-young-take-1.mp3",
+  "sourceTake": 1,
+  "sourceSha256": "0a78d8ae4eda400da0f2b05496898e666c810c70a3bc09a4182bbaeb23f03f4c"
+}

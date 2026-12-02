@@ -1,0 +1,23 @@
+{
+  "source": "public/episodes/rip/build-failed/voices/accounting-final.wav",
+  "sha256": "21a2d24423356c7e055f6fad800084edb9c61a88fe6d899224e6066e02891fc2",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "CLOD KILLED THE COUNTING",
+  "words": [
+    {
+      "text": "Claude",
+      "start": 1.3225,
+      "end": 1.6025
+    },
+    {
+      "text": "killed",
+      "start": 1.6825,
+      "end": 1.9225
+    },
+    {
+      "text": "accounting.",
+      "start": 2.0625,
+      "end": 2.5425
+    }
+  ]
+}

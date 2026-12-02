@@ -1,0 +1,98 @@
+[
+  {
+    "line": "hook",
+    "speaker": "alex",
+    "source": "public/episodes/astra-one-quick-test/source-alex-take-1.mp3",
+    "sourceStart": 0,
+    "sourceEnd": 3.02,
+    "outputStart": 0,
+    "outputEnd": 3.02,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "rank",
+    "speaker": "alex",
+    "source": "public/episodes/astra-one-quick-test/source-alex-take-1.mp3",
+    "sourceStart": 3.34,
+    "sourceEnd": 7.13,
+    "outputStart": 3.05,
+    "outputEnd": 6.84,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "prompt",
+    "speaker": "alex",
+    "source": "public/episodes/astra-one-quick-test/source-alex-take-1.mp3",
+    "sourceStart": 7.36,
+    "sourceEnd": 8.84,
+    "outputStart": 7.18,
+    "outputEnd": 8.66,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "awe",
+    "speaker": "alex",
+    "source": "public/episodes/astra-one-quick-test/source-alex-take-1.mp3",
+    "sourceStart": 9.08,
+    "sourceEnd": 10.82,
+    "outputStart": 10.1,
+    "outputEnd": 11.84,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "fix",
+    "speaker": "alex",
+    "source": "public/episodes/astra-one-quick-test/source-alex-take-1.mp3",
+    "sourceStart": 11.16,
+    "sourceEnd": 13.02,
+    "outputStart": 12.04,
+    "outputEnd": 13.899999999999999,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "rebuilt",
+    "speaker": "astra",
+    "source": "public/episodes/astra-one-quick-test/source-astra-take-1.mp3",
+    "sourceStart": 0.065,
+    "sourceEnd": 1.91,
+    "outputStart": 14.579999999999998,
+    "outputEnd": 16.424999999999997,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "payment",
+    "speaker": "alex",
+    "source": "public/episodes/astra-one-quick-test/source-alex-take-1.mp3",
+    "sourceStart": 13.31,
+    "sourceEnd": 14.45,
+    "outputStart": 16.56,
+    "outputEnd": 17.7,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "backflip",
+    "speaker": "astra",
+    "source": "public/episodes/astra-one-quick-test/source-astra-backflip-v2-take-2.mp3",
+    "sourceStart": 0.045,
+    "sourceEnd": 1.745,
+    "outputStart": 18.47,
+    "outputEnd": 20.169999999999998,
+    "speed": 1,
+    "completeTake": true,
+    "skippedLeadingTranscriptTokens": []
+  }
+]

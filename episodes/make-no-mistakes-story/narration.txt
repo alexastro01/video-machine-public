@@ -1,0 +1,27 @@
+How does OpenAI handle over 2.5 billion messages a day?
+
+Let's follow one.
+
+This is Alex's message. It has one job: get to me and back before his demo.
+
+First stop, Cloudflare, then a checkpoint: who are you, and have you hit your limit?
+
+He's under his limit. Barely.
+
+Inside, his message gets chopped into tokens. 'Make no mistakes' is three. In caps it'd be six. Yelling costs double.
+
+Then it waits for a spot in a batch with other requests, and I write the answer one token at a time.
+
+I don't know how my sentence ends either.
+
+Each piece ships as it's ready. That's why Alex watches it type out.
+
+On the way out, it gets saved. ChatGPT's core PostgreSQL database has one main server taking all the writes.
+
+One server, doing everyone's homework.
+
+And… it's still broken. Because to me, 'make no mistakes' was just three more tokens.
+
+OpenAI's GPT-5 launch post says 'think hard about this' can route you to a thinking model.
+
+...Not that I'm telling you what to type.

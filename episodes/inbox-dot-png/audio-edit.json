@@ -1,0 +1,98 @@
+[
+  {
+    "line": "wait",
+    "speaker": "alex",
+    "source": "public/episodes/inbox-dot-png/source-alex-take-1.mp3",
+    "sourceStart": 0.01,
+    "sourceEnd": 2.7,
+    "outputStart": 0,
+    "outputEnd": 2.69,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "now",
+    "speaker": "opus",
+    "source": "public/episodes/inbox-dot-png/source-opus-take-1.mp3",
+    "sourceStart": 0.005,
+    "sourceEnd": 0.91,
+    "outputStart": 2.77,
+    "outputEnd": 3.675,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "delete",
+    "speaker": "alex",
+    "source": "public/episodes/inbox-dot-png/source-alex-take-1.mp3",
+    "sourceStart": 3.02,
+    "sourceEnd": 5.61,
+    "outputStart": 3.805,
+    "outputEnd": 6.395,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "clicks",
+    "speaker": "gemini",
+    "source": "public/episodes/inbox-dot-png/source-gemini-take-1.mp3",
+    "sourceStart": 0.01,
+    "sourceEnd": 2.59,
+    "outputStart": 6.475,
+    "outputEnd": 9.055,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "drag",
+    "speaker": "alex",
+    "source": "public/episodes/inbox-dot-png/source-alex-take-1.mp3",
+    "sourceStart": 6.01,
+    "sourceEnd": 8.06,
+    "outputStart": 9.155,
+    "outputEnd": 11.204999999999998,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "bin",
+    "speaker": "astra",
+    "source": "public/episodes/inbox-dot-png/source-astra-take-1.mp3",
+    "sourceStart": 0.01,
+    "sourceEnd": 2.07,
+    "outputStart": 11.274999999999999,
+    "outputEnd": 13.334999999999999,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "file",
+    "speaker": "alex",
+    "source": "public/episodes/inbox-dot-png/source-alex-take-1.mp3",
+    "sourceStart": 8.47,
+    "sourceEnd": 10.94,
+    "outputStart": 13.464999999999998,
+    "outputEnd": 15.934999999999999,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "dark",
+    "speaker": "opus",
+    "source": "public/episodes/inbox-dot-png/source-opus-take-1.mp3",
+    "sourceStart": 1.07,
+    "sourceEnd": 2.86,
+    "outputStart": 16.055,
+    "outputEnd": 17.845,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  }
+]

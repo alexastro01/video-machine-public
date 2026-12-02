@@ -1,0 +1,74 @@
+[
+  {
+    "line": "hook",
+    "source": "public/episodes/ok-message-motion-teen/source-narrator-take-1.mp3",
+    "sourceStart": 0,
+    "sourceEnd": 4.040611999999999,
+    "outputStart": 0.0,
+    "outputEnd": 4.040604166666666,
+    "playbackRate": 1
+  },
+  {
+    "line": "reading",
+    "source": "public/episodes/ok-message-motion-teen/source-narrator-take-1.mp3",
+    "sourceStart": 4.280998,
+    "sourceEnd": 8.148118,
+    "outputStart": 4.133333333333334,
+    "outputEnd": 8.000458333333334,
+    "playbackRate": 1
+  },
+  {
+    "line": "imagined",
+    "source": "public/episodes/ok-message-motion-teen/source-angry-okay.mp3",
+    "sourceStart": 0,
+    "sourceEnd": 1.28,
+    "outputStart": 8.166666666666666,
+    "outputEnd": 9.446666666666665,
+    "playbackRate": 1
+  },
+  {
+    "line": "cues",
+    "source": "public/episodes/ok-message-motion-teen/source-narrator-take-1.mp3",
+    "sourceStart": 8.341655,
+    "sourceEnd": 13.405737,
+    "outputStart": 9.65,
+    "outputEnd": 14.714083333333335,
+    "playbackRate": 1
+  },
+  {
+    "line": "study",
+    "source": "public/episodes/ok-message-motion-teen/source-narrator-take-1.mp3",
+    "sourceStart": 13.610408,
+    "sourceEnd": 18.165601000000002,
+    "outputStart": 14.816666666666666,
+    "outputEnd": 19.371854166666665,
+    "playbackRate": 1
+  },
+  {
+    "line": "reconsider",
+    "source": "public/episodes/ok-message-motion-teen/source-narrator-take-1.mp3",
+    "sourceStart": 18.271224,
+    "sourceEnd": 23.065941000000002,
+    "outputStart": 19.466666666666665,
+    "outputEnd": 24.261374999999997,
+    "playbackRate": 1
+  },
+  {
+    "line": "sender",
+    "source": "public/episodes/ok-message-motion-teen/source-narrator-take-1.mp3",
+    "sourceStart": 23.199977,
+    "sourceEnd": 26.577415000000002,
+    "outputStart": 24.366666666666667,
+    "outputEnd": 27.744104166666666,
+    "playbackRate": 1
+  },
+  {
+    "line": "payoff",
+    "source": "public/episodes/ok-message-motion-teen/source-narrator-take-1.mp3",
+    "sourceStart": 26.690816,
+    "sourceEnd": 29.92,
+    "outputStart": 27.85,
+    "outputEnd": 31.079187500000003,
+    "playbackRate": 1
+  }
+]

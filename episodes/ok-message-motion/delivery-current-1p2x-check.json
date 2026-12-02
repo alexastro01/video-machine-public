@@ -1,0 +1,55 @@
+{
+  "file": "renders/ok-message-motion/ok-message-current-voice-1p2x-v1.mp4",
+  "sha256": "d669f2c59a2bb0f67d90d6f7daa9151203267bd252537ad5ff1f90bc46e5f26b",
+  "metadata": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "r_frame_rate": "60/1",
+        "duration": "30.633008",
+        "nb_frames": "1838"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "r_frame_rate": "0/0",
+        "duration": "30.646000",
+        "nb_frames": "1438"
+      }
+    ],
+    "format": {
+      "duration": "30.646000"
+    }
+  },
+  "decodedFrames": 1838,
+  "minFrameStdDev": 14.809,
+  "blackFrames": 0,
+  "flatFrames": 0,
+  "playbackRate": 1.2,
+  "pitchPreserved": true,
+  "speechVerification": {
+    "expected": 75,
+    "heard": 75,
+    "allWordsMatch": true,
+    "transcript": "transcript-current-1p2x.json",
+    "medianWordOnsetDifferenceSeconds": 0.02,
+    "maxWordOnsetDifferenceSeconds": 0.568
+  },
+  "loudnessSummary": "\n\n  Integrated loudness:\n    I:         -17.0 LUFS\n    Threshold: -27.2 LUFS\n\n  Loudness range:\n    LRA:         1.5 LU\n    Threshold: -37.1 LUFS\n    LRA low:   -17.8 LUFS\n    LRA high:  -16.3 LUFS\n\n  True peak:\n    Peak:       -5.2 dBFS\n[out#0/null @ 0xc73020300] video:761KiB audio:5748KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nframe= 1838 fps=0.0 q=-0.0 Lsize=N/A time=00:00:30.63 bitrate=N/A speed= 124x elapsed=0:00:00.24    \n",
+  "visualReview": {
+    "contactSheet": "renders/ok-message-motion/current-1p2x-contact.jpg",
+    "completeNapkinReplyVisible": true,
+    "completeClosingEmojiVisible": true,
+    "endingFreezeCorrected": false,
+    "allFramesDecoded": true
+  }
+}

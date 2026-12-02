@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "id": "england-cottage-test-v1",
+  "episode": "survive-1500",
+  "scope": "First 10 seconds only; current full episode export remains unchanged.",
+  "fps": 30,
+  "frames": 300,
+  "render": {
+    "width": 540,
+    "height": 960,
+    "samples": 64,
+    "engine": "BLENDER_EEVEE"
+  },
+  "delivery": {
+    "width": 1080,
+    "height": 1920,
+    "scaling": "2x nearest-neighbour world; captions at delivery resolution"
+  },
+  "sparkAt": 9.682272727272727,
+  "shots": [
+    {
+      "start": 0,
+      "duration": 2.7,
+      "sceneId": "arrival",
+      "activity": "wake",
+      "mood": "warm",
+      "angle": "wide",
+      "cutStyle": "snap",
+      "end": 2.7
+    },
+    {
+      "start": 2.7,
+      "duration": 2.666666666666666,
+      "sceneId": "arrival",
+      "activity": "cold",
+      "mood": "warm",
+      "angle": "wide",
+      "cutStyle": "snap",
+      "end": 5.366666666666666
+    },
+    {
+      "start": 5.366666666666666,
+      "duration": 3.4666666666666677,
+      "sceneId": "fire",
+      "activity": "cold",
+      "mood": "cold",
+      "angle": "wide",
+      "cutStyle": "wipe",
+      "end": 8.833333333333334
+    },
+    {
+      "start": 8.833333333333334,
+      "duration": 3.466666666666667,
+      "sceneId": "fire",
+      "activity": "strike",
+      "mood": "cold",
+      "angle": "detail",
+      "cutStyle": "snap",
+      "end": 10
+    }
+  ],
+  "animations": {
+    "wake": {
+      "asset": "miko-tudor-wake-gif-v1",
+      "height": 2.25,
+      "start": 0
+    },
+    "shiver": {
+      "asset": "miko-tudor-shiver-gif-v1",
+      "height": 2.5,
+      "starts": [
+        2.7,
+        5.366666666666666
+      ]
+    },
+    "strike": {
+      "asset": "miko-tudor-strike-gif-v1",
+      "height": 2.5,
+      "start": 9.082272727272727
+    }
+  },
+  "sceneFile": "blender/survive-1500/cottage-test-v1.blend",
+  "framesFolder": "public/episodes/survive-1500/blender-cottage-test-v1/frames"
+}

@@ -1,0 +1,30 @@
+{
+  "miko-talk": {
+    "atlas": "episodes/girlfriend-spy-test/art/miko-talk-atlas.png",
+    "metadata": "episodes/girlfriend-spy-test/art/miko-talk-atlas.json"
+  },
+  "miko-lower": {
+    "atlas": "episodes/girlfriend-spy-test/art/miko-lower-atlas.png",
+    "metadata": "episodes/girlfriend-spy-test/art/miko-lower-atlas.json"
+  },
+  "miko-complete": {
+    "atlas": "episodes/girlfriend-spy-test/art/miko-complete-atlas.png",
+    "metadata": "episodes/girlfriend-spy-test/art/miko-complete-atlas.json"
+  },
+  "nerd-talk": {
+    "atlas": "episodes/girlfriend-spy-test/art/nerd-talk-atlas.png",
+    "metadata": "episodes/girlfriend-spy-test/art/nerd-talk-atlas.json"
+  },
+  "nerd-type": {
+    "atlas": "episodes/girlfriend-spy-test/art/nerd-type-atlas.png",
+    "metadata": "episodes/girlfriend-spy-test/art/nerd-type-atlas.json"
+  },
+  "girlfriend-love": {
+    "atlas": "episodes/girlfriend-spy-test/art/girlfriend-love-atlas.png",
+    "metadata": "episodes/girlfriend-spy-test/art/girlfriend-love-atlas.json"
+  },
+  "girlfriend-exit": {
+    "atlas": "episodes/girlfriend-spy-test/art/girlfriend-exit-atlas.png",
+    "metadata": "episodes/girlfriend-spy-test/art/girlfriend-exit-atlas.json"
+  }
+}

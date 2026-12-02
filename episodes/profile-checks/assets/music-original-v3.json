@@ -1,0 +1,87 @@
+{
+  "title": "Caught Checking",
+  "type": "original instrumental",
+  "provider": "ElevenLabs Creative Studio",
+  "modelId": "eleven_music_v2",
+  "flowId": "HgjFMvQoyy1XiKVJ66nl",
+  "nodeId": "s98ZwV84oLW9GyhG26ms",
+  "createdAt": "2026-11-15T13:53:16.055Z",
+  "prompt": "Playful, flirty electro-funk instrumental at 112 BPM, with an instantly catchy syncopated plucked-synth motif, muted guitar chops, warm rounded bass, tight dry kick, rim clicks and light shakers; crisp modern production with a cheeky, slightly sneaky bounce. Start the groove on the first beat, keep a steady energetic pulse with small rhythmic variations, and brighten the chords around 19 seconds into a warm, satisfying final phrase. Sparse midrange leaves room for a spoken lead; instrumental only, no vocals, vocal chops or speech, no long intro, no ambient pad wash, no big risers, no loud cymbal crashes, and no fade into silence.",
+  "parameters": {
+    "duration_seconds": 26,
+    "lyrics_type": "instrumental",
+    "instrumental": true
+  },
+  "requestedByUser": "Generate different original music because the previous original bed felt too dull.",
+  "estimatedCostUsd": 0.52,
+  "reportedTotalCostUsd": 0.28357333333333334,
+  "generationCount": 4,
+  "selectedTake": 3,
+  "selectedGenerationId": "uBqEHX14cZ94aSK2PI52",
+  "selectionBasis": "Take 3 begins at full rhythmic activity and has the most continuous half-second energy across the used interval. The spectral-flux pulse is consistent with approximately 112 BPM; this analysis does not establish a listening review.",
+  "takes": [
+    {
+      "take": 1,
+      "generationId": "y5xETm3zxbcBOhwPftC0",
+      "sessionId": "E8ZSsjLYLquSgAzLix4N",
+      "file": "public/episodes/profile-checks/music-takes-v3/take-1.mp3",
+      "status": "completed",
+      "duration": 26,
+      "price": {
+        "credits": 389.91333333333336,
+        "price_cents": 7.089333333333333,
+        "cost_fiat_currency": "usd"
+      },
+      "sha256": "fd5aed012e45f7dfde2f77f31c29d6a5e6595e6131ec24db44ba139e1302004f"
+    },
+    {
+      "take": 2,
+      "generationId": "EUINl3T7wpXFRdYV81W6",
+      "sessionId": "APxPqpCZanb6GD13Rh4G",
+      "file": "public/episodes/profile-checks/music-takes-v3/take-2.mp3",
+      "status": "completed",
+      "duration": 26,
+      "price": {
+        "credits": 389.91333333333336,
+        "price_cents": 7.089333333333333,
+        "cost_fiat_currency": "usd"
+      },
+      "sha256": "6713c5d728da6c04485f757f77780765267820d7383bfd466e2e8760b23ccc03"
+    },
+    {
+      "take": 3,
+      "generationId": "uBqEHX14cZ94aSK2PI52",
+      "sessionId": "Nz6IExFrfVnTm4Gco6Qn",
+      "file": "public/episodes/profile-checks/music-takes-v3/take-3.mp3",
+      "status": "completed",
+      "duration": 26,
+      "price": {
+        "credits": 389.91333333333336,
+        "price_cents": 7.089333333333333,
+        "cost_fiat_currency": "usd"
+      },
+      "sha256": "ece3a99ff236914ad12a57294e8750a8576bf84fe0d953087d3dda1f7337d8e9"
+    },
+    {
+      "take": 4,
+      "generationId": "IXHeZLpNhp0iRuFFoFfu",
+      "sessionId": "3HRdiSNkSiL5PqqAAJ8J",
+      "file": "public/episodes/profile-checks/music-takes-v3/take-4.mp3",
+      "status": "completed",
+      "duration": 26,
+      "price": {
+        "credits": 389.91333333333336,
+        "price_cents": 7.089333333333333,
+        "cost_fiat_currency": "usd"
+      },
+      "sha256": "49dd7906f442c904029d62f621afaee2896a2fa91b15c0d8fbe14363f39489ce"
+    }
+  ],
+  "sourceFile": "public/episodes/profile-checks/music-takes-v3/take-3.mp3",
+  "sourceOffset": 0,
+  "usedDuration": 24.3,
+  "targetRms": 0.024,
+  "gainAutomation": "none",
+  "preserveStereo": true,
+  "finishedVideoApproval": "pending"
+}

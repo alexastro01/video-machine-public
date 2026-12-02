@@ -1,0 +1,16 @@
+{
+  "provider": "OpenAI Image API via bundled imagegen CLI",
+  "model": "gpt-image-2",
+  "quality": "high",
+  "size": [
+    2048,
+    2048
+  ],
+  "sourceFile": "output/imagegen/shower-singing-v1/miko-shower-four.png",
+  "sha256": "e5fc721ad0127d02fe3b64bc0d66e9036ce6f9c22c2c2c5a3a589125db54e8f8",
+  "referenceFile": "public/episodes/paid-for-lying/art/miko-proud.png",
+  "promptFile": "episodes/shower-singing/art-prompt.txt",
+  "processing": "Hard chroma key and connected-component crops; no colour spill replacement or upscaling.",
+  "motion": "Image poses selected from the video frame and vocal timing; not native generated video or GIF.",
+  "reportedCost": null
+}

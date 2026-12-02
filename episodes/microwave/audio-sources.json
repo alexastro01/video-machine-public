@@ -1,0 +1,29 @@
+{
+  "music": {
+    "file": "public/episodes/brain-upload/source-music.mp3",
+    "provenance": "episodes/brain-upload/music-source.json",
+    "musicGain": 0.145
+  },
+  "effects": {
+    "type": "Original deterministic synthesis",
+    "seed": 626,
+    "events": [
+      "relay click",
+      "turntable motor",
+      "steam",
+      "ice crack",
+      "scale whoosh",
+      "cover slide",
+      "wave sweep",
+      "molecular ticks",
+      "mesh tap",
+      "mechanical bell"
+    ],
+    "notFieldRecordings": true
+  },
+  "voice": {
+    "provider": "ElevenLabs",
+    "take": 2,
+    "speed": 1.2
+  }
+}

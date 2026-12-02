@@ -1,0 +1,16 @@
+{
+  "provider": "OpenAI API",
+  "endpoint": "/v1/audio/speech",
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "coral",
+  "input": "I'm not lazy, I'm efficient! B-baka!",
+  "instructions": "Astra gets flustered and stubborn. Swift emphatic retort, rising stress on 'efficient', then a brief anime stammer on the Japanese word 'baka' (BAH-kah), like catching on its first consonant: b-baka! Playful, never shrill. Speak only the supplied line.",
+  "response_format": "wav",
+  "speed": 1,
+  "createdAt": "2026-11-18T15:16:16.519Z",
+  "requestId": "req_9d15c3d83bca48feaef1f65818a1f8ee",
+  "sourceFile": "public/episodes/astra-born-yesterday/voices/efficient.wav",
+  "automaticRetries": 0,
+  "disclosure": "Narration generated with OpenAI's coral AI voice.",
+  "documentation": "https://developers.openai.com/api/docs/guides/text-to-speech"
+}

@@ -1,0 +1,22 @@
+{
+  "sets": [
+    "Stage_Office",
+    "Stage_Kitchen",
+    "Stage_Memory",
+    "Stage_Vault"
+  ],
+  "props": [
+    "Prop_Phone",
+    "Prop_Shoebox",
+    "Shoebox_Lid",
+    "Hamster_Wheel",
+    "Vault_Door",
+    "Vault_Handle"
+  ],
+  "delivery": [
+    1080,
+    1920,
+    30
+  ],
+  "animation": "Finite lid, wheel, safe handle and door motions are driven by runtime frame numbers."
+}

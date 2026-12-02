@@ -1,0 +1,72 @@
+[
+  {
+    "id": "mic",
+    "version": "0.468.0",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/mic.svg",
+    "license": "ISC",
+    "licenseFile": "LICENSE-Lucide.txt"
+  },
+  {
+    "id": "smile",
+    "version": "0.468.0",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/smile.svg",
+    "license": "ISC",
+    "licenseFile": "LICENSE-Lucide.txt"
+  },
+  {
+    "id": "mail",
+    "version": "0.468.0",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/mail.svg",
+    "license": "ISC",
+    "licenseFile": "LICENSE-Lucide.txt"
+  },
+  {
+    "id": "arrow-right",
+    "version": "0.468.0",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/arrow-right.svg",
+    "license": "ISC",
+    "licenseFile": "LICENSE-Lucide.txt"
+  },
+  {
+    "id": "check",
+    "version": "0.468.0",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/check.svg",
+    "license": "ISC",
+    "licenseFile": "LICENSE-Lucide.txt"
+  },
+  {
+    "id": "send",
+    "version": "0.468.0",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/send.svg",
+    "license": "ISC",
+    "licenseFile": "LICENSE-Lucide.txt"
+  },
+  {
+    "id": "message-circle",
+    "version": "0.468.0",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/message-circle.svg",
+    "license": "ISC",
+    "licenseFile": "LICENSE-Lucide.txt"
+  },
+  {
+    "id": "volume-2",
+    "version": "0.468.0",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/volume-2.svg",
+    "license": "ISC",
+    "licenseFile": "LICENSE-Lucide.txt"
+  },
+  {
+    "id": "utensils",
+    "version": "0.468.0",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/utensils.svg",
+    "license": "ISC",
+    "licenseFile": "LICENSE-Lucide.txt"
+  },
+  {
+    "id": "pointer",
+    "version": "0.468.0",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/pointer.svg",
+    "license": "ISC",
+    "licenseFile": "LICENSE-Lucide.txt"
+  }
+]

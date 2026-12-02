@@ -1,0 +1,41 @@
+{
+  "sourceFile": "public/episodes/immortal/reuse-v1/d10.wav",
+  "sourceTake": 1,
+  "words": [
+    {
+      "text": "I",
+      "start": 0.02,
+      "end": 0.06,
+      "speaker": "norbert",
+      "line": "d10"
+    },
+    {
+      "text": "will",
+      "start": 0.108,
+      "end": 0.3,
+      "speaker": "norbert",
+      "line": "d10"
+    },
+    {
+      "text": "never",
+      "start": 0.367,
+      "end": 0.7,
+      "speaker": "norbert",
+      "line": "d10"
+    },
+    {
+      "text": "say",
+      "start": 0.78,
+      "end": 1.02,
+      "speaker": "norbert",
+      "line": "d10"
+    },
+    {
+      "text": "yes.",
+      "start": 1.16,
+      "end": 1.743625,
+      "speaker": "norbert",
+      "line": "d10"
+    }
+  ]
+}

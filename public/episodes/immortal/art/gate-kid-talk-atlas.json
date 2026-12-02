@@ -1,0 +1,96 @@
+{
+  "id": "gate-kid-talk",
+  "width": 3072,
+  "height": 2304,
+  "cellWidth": 768,
+  "cellHeight": 768,
+  "columns": 4,
+  "rows": 3,
+  "frameCount": 12,
+  "frameDurationMs": 200,
+  "crop": {
+    "x": 167,
+    "y": 34,
+    "width": 417,
+    "height": 709
+  },
+  "cells": [
+    {
+      "left": 168,
+      "top": 38,
+      "right": 582,
+      "bottom": 742
+    },
+    {
+      "left": 168,
+      "top": 38,
+      "right": 581,
+      "bottom": 742
+    },
+    {
+      "left": 167,
+      "top": 38,
+      "right": 581,
+      "bottom": 742
+    },
+    {
+      "left": 168,
+      "top": 38,
+      "right": 582,
+      "bottom": 742
+    },
+    {
+      "left": 171,
+      "top": 37,
+      "right": 583,
+      "bottom": 739
+    },
+    {
+      "left": 182,
+      "top": 37,
+      "right": 581,
+      "bottom": 739
+    },
+    {
+      "left": 211,
+      "top": 37,
+      "right": 581,
+      "bottom": 739
+    },
+    {
+      "left": 285,
+      "top": 37,
+      "right": 582,
+      "bottom": 739
+    },
+    {
+      "left": 294,
+      "top": 34,
+      "right": 582,
+      "bottom": 740
+    },
+    {
+      "left": 292,
+      "top": 34,
+      "right": 581,
+      "bottom": 741
+    },
+    {
+      "left": 293,
+      "top": 34,
+      "right": 581,
+      "bottom": 741
+    },
+    {
+      "left": 292,
+      "top": 34,
+      "right": 582,
+      "bottom": 741
+    }
+  ],
+  "background": false,
+  "worldHeight": 2.212482269503546,
+  "source": "output/imagegen/immortal-film-v2/gate-kid-talk/gate-kid-talk.gif",
+  "nativeAnimation": true,
+  "playback": "finite action then hold"
+}

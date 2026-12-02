@@ -1,0 +1,27 @@
+{
+  "provider": "OpenAI",
+  "model": "gpt-live-1",
+  "voiceId": "voice_6afdd1643fa881918f7de7ec65518be3",
+  "voice": "Astra Spark",
+  "sessionId": "live_u1_EluM3p3oMwQhwBU4GAbMHGDma6pZsvUM",
+  "modelReturned": "gpt-live-1",
+  "returnedVoice": {
+    "id": "voice_6afdd1643fa881918f7de7ec65518be3"
+  },
+  "input": "First stop, Cloudflare, then a checkpoint: who are you, and have you hit your limit?",
+  "direction": "Calm explanatory voice with a brief pause at checkpoint and a clear distinction between the two questions.",
+  "instructions": "Perform a line for a friendly vertical tech explainer. You are Astra Spark, the same young adult American anime narrator throughout this short. Her clear, light, warm bell-like soprano stays conversational, composed and close. Speak in flowing phrases at a natural, unhurried storytelling pace with clear sentence endings, about 170 words per minute. Technical explanations are calm and precise. Dry asides are sotto voce. Leave natural breathing room and articulate whole words. Speak only the supplied line, word for word, once. Calm explanatory voice with a brief pause at checkpoint and a clear distinction between the two questions.",
+  "transcript": "First stop, Cloudflare, then a checkpoint: who are you, and have you hit your limit?",
+  "createdAt": "2026-11-19T11:12:43.910Z",
+  "secondsCaptured": 9.08,
+  "usage": {
+    "seconds": 8
+  },
+  "events": {
+    "session.started": 1,
+    "session.output_audio.delta": 91,
+    "session.instructions.appended": 1,
+    "session.output_transcript.delta": 15,
+    "session.closed": 1
+  }
+}

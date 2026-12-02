@@ -1,0 +1,96 @@
+{
+  "id": "healing-closeup",
+  "width": 4096,
+  "height": 1728,
+  "cellWidth": 1024,
+  "cellHeight": 576,
+  "columns": 4,
+  "rows": 3,
+  "frameCount": 12,
+  "frameDurationMs": 200,
+  "crop": {
+    "x": 0,
+    "y": 0,
+    "width": 1024,
+    "height": 576
+  },
+  "cells": [
+    {
+      "left": 0,
+      "top": 0,
+      "right": 1023,
+      "bottom": 575
+    },
+    {
+      "left": 0,
+      "top": 0,
+      "right": 1023,
+      "bottom": 575
+    },
+    {
+      "left": 0,
+      "top": 0,
+      "right": 1023,
+      "bottom": 575
+    },
+    {
+      "left": 0,
+      "top": 0,
+      "right": 1023,
+      "bottom": 575
+    },
+    {
+      "left": 0,
+      "top": 0,
+      "right": 1023,
+      "bottom": 575
+    },
+    {
+      "left": 0,
+      "top": 0,
+      "right": 1023,
+      "bottom": 575
+    },
+    {
+      "left": 0,
+      "top": 0,
+      "right": 1023,
+      "bottom": 575
+    },
+    {
+      "left": 0,
+      "top": 0,
+      "right": 1023,
+      "bottom": 575
+    },
+    {
+      "left": 0,
+      "top": 0,
+      "right": 1023,
+      "bottom": 575
+    },
+    {
+      "left": 0,
+      "top": 0,
+      "right": 1023,
+      "bottom": 575
+    },
+    {
+      "left": 0,
+      "top": 0,
+      "right": 1023,
+      "bottom": 575
+    },
+    {
+      "left": 0,
+      "top": 0,
+      "right": 1023,
+      "bottom": 575
+    }
+  ],
+  "background": true,
+  "worldHeight": 6.8,
+  "nativeAnimation": true,
+  "source": "output/imagegen/immortal-sample-v1/healing-closeup/healing-closeup.gif",
+  "playback": "finite action then hold"
+}

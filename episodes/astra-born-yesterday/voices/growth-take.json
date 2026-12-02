@@ -1,0 +1,16 @@
+{
+  "provider": "OpenAI API",
+  "endpoint": "/v1/audio/speech",
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "coral",
+  "input": "I improved… emotionally.",
+  "instructions": "Astra, the same young woman. A short deadpan attempt to salvage her dignity. Say 'I improved', hesitate for a brief deliberate beat, then add 'emotionally' as a dry qualification. Keep the two phrases close enough to feel like one joke.",
+  "response_format": "wav",
+  "speed": 1,
+  "createdAt": "2026-11-18T15:16:16.580Z",
+  "requestId": "req_42b101ae50e54e01b9f4ddc5abea91db",
+  "sourceFile": "public/episodes/astra-born-yesterday/voices/growth.wav",
+  "automaticRetries": 0,
+  "disclosure": "Narration generated with OpenAI's coral AI voice.",
+  "documentation": "https://developers.openai.com/api/docs/guides/text-to-speech"
+}

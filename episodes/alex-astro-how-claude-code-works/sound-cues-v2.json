@@ -1,0 +1,646 @@
+[
+  {
+    "frame": 0,
+    "kind": "pop",
+    "purpose": "card",
+    "relativeDb": -11.1,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 12,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 30,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 75,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 121,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 165,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 189,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 289,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 289,
+    "kind": "right",
+    "purpose": "fixed",
+    "relativeDb": -11,
+    "sourceAccent": 0.013
+  },
+  {
+    "frame": 324,
+    "kind": "pop",
+    "purpose": "card",
+    "relativeDb": -11.1,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 340,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 361,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 412,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 420,
+    "kind": "pop",
+    "purpose": "card",
+    "relativeDb": -11.1,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 473,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 486,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 535,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 573,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 605,
+    "kind": "pop",
+    "purpose": "card",
+    "relativeDb": -11.1,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 605,
+    "kind": "swipe",
+    "purpose": "stage",
+    "relativeDb": -11.8,
+    "sourceAccent": 0.16
+  },
+  {
+    "frame": 625,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 659,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 689,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 733,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 777,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 777,
+    "kind": "pop",
+    "purpose": "grep",
+    "relativeDb": -11.4,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 831,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 850,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 850,
+    "kind": "pop",
+    "purpose": "glob",
+    "relativeDb": -11.4,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 883,
+    "kind": "pop",
+    "purpose": "open",
+    "relativeDb": -11.4,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 907,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 942,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 970,
+    "kind": "pop",
+    "purpose": "card",
+    "relativeDb": -11.1,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 970,
+    "kind": "swipe",
+    "purpose": "stage",
+    "relativeDb": -11.8,
+    "sourceAccent": 0.16
+  },
+  {
+    "frame": 1001,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 1033,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 1083,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 1168,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 1168,
+    "kind": "wrong",
+    "purpose": "red1",
+    "relativeDb": -10.8,
+    "sourceAccent": 0.011
+  },
+  {
+    "frame": 1212,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 1251,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 1285,
+    "kind": "wrong",
+    "purpose": "red2",
+    "relativeDb": -10.8,
+    "sourceAccent": 0.011
+  },
+  {
+    "frame": 1309,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 1335,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 1380,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 1380,
+    "kind": "right",
+    "purpose": "green",
+    "relativeDb": -11,
+    "sourceAccent": 0.013
+  },
+  {
+    "frame": 1411,
+    "kind": "pop",
+    "purpose": "card",
+    "relativeDb": -11.1,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 1411,
+    "kind": "swipe",
+    "purpose": "stage",
+    "relativeDb": -11.8,
+    "sourceAccent": 0.16
+  },
+  {
+    "frame": 1420,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 1458,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 1513,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 1572,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 1643,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 1656,
+    "kind": "slam",
+    "purpose": "physical contact",
+    "relativeDb": -10.1,
+    "sourceAccent": 0.007
+  },
+  {
+    "frame": 1674,
+    "kind": "pop",
+    "purpose": "card",
+    "relativeDb": -11.1,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 1674,
+    "kind": "swipe",
+    "purpose": "stage",
+    "relativeDb": -11.8,
+    "sourceAccent": 0.16
+  },
+  {
+    "frame": 1693,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 1746,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 1794,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 1804,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 1827,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 1827,
+    "kind": "pop",
+    "purpose": "yourNote",
+    "relativeDb": -11.4,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 1851,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 1851,
+    "kind": "pop",
+    "purpose": "itsNote",
+    "relativeDb": -11.4,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 1885,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 1929,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 1950,
+    "kind": "pop",
+    "purpose": "card",
+    "relativeDb": -11.1,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 1956,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 1972,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 2014,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 2049,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 2049,
+    "kind": "pop",
+    "purpose": "summarize",
+    "relativeDb": -11.4,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 2127,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 2127,
+    "kind": "pop",
+    "purpose": "keep",
+    "relativeDb": -11.4,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 2170,
+    "kind": "pop",
+    "purpose": "card",
+    "relativeDb": -11.1,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 2170,
+    "kind": "swipe",
+    "purpose": "stage",
+    "relativeDb": -11.8,
+    "sourceAccent": 0.16
+  },
+  {
+    "frame": 2189,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 2233,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 2295,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 2319,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 2393,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 2425,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 2425,
+    "kind": "pop",
+    "purpose": "card",
+    "relativeDb": -11.1,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 2425,
+    "kind": "pop",
+    "purpose": "payoff",
+    "relativeDb": -11.4,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 2469,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 2527,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 2584,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 2584,
+    "kind": "pop",
+    "purpose": "send",
+    "relativeDb": -11.4,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 2621,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 2621,
+    "kind": "swipe",
+    "purpose": "send",
+    "relativeDb": -11.9,
+    "sourceAccent": 0.16
+  },
+  {
+    "frame": 2643,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  },
+  {
+    "frame": 2693,
+    "kind": "pop",
+    "purpose": "caption",
+    "relativeDb": -11.8,
+    "sourceAccent": 0
+  }
+]

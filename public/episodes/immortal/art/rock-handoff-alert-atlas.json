@@ -1,0 +1,96 @@
+{
+  "id": "rock-handoff-alert",
+  "width": 4096,
+  "height": 1728,
+  "cellWidth": 1024,
+  "cellHeight": 576,
+  "columns": 4,
+  "rows": 3,
+  "frameCount": 12,
+  "frameDurationMs": 200,
+  "crop": {
+    "x": 207,
+    "y": 27,
+    "width": 619,
+    "height": 538
+  },
+  "cells": [
+    {
+      "left": 208,
+      "top": 27,
+      "right": 818,
+      "bottom": 564
+    },
+    {
+      "left": 207,
+      "top": 27,
+      "right": 817,
+      "bottom": 564
+    },
+    {
+      "left": 207,
+      "top": 27,
+      "right": 821,
+      "bottom": 564
+    },
+    {
+      "left": 208,
+      "top": 30,
+      "right": 825,
+      "bottom": 563
+    },
+    {
+      "left": 207,
+      "top": 30,
+      "right": 823,
+      "bottom": 563
+    },
+    {
+      "left": 207,
+      "top": 30,
+      "right": 822,
+      "bottom": 563
+    },
+    {
+      "left": 208,
+      "top": 27,
+      "right": 825,
+      "bottom": 562
+    },
+    {
+      "left": 207,
+      "top": 27,
+      "right": 822,
+      "bottom": 562
+    },
+    {
+      "left": 207,
+      "top": 27,
+      "right": 821,
+      "bottom": 562
+    },
+    {
+      "left": 208,
+      "top": 28,
+      "right": 825,
+      "bottom": 563
+    },
+    {
+      "left": 207,
+      "top": 28,
+      "right": 823,
+      "bottom": 563
+    },
+    {
+      "left": 207,
+      "top": 28,
+      "right": 822,
+      "bottom": 563
+    }
+  ],
+  "background": false,
+  "worldHeight": 3.15,
+  "source": "output/imagegen/immortal-film-v2/rock-handoff-alert/rock-handoff-alert.gif",
+  "nativeAnimation": true,
+  "playback": "finite action then hold"
+}

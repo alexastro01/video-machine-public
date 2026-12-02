@@ -1,0 +1,70 @@
+{
+  "speed": 1,
+  "duration": 39.6,
+  "parts": [
+    {
+      "id": "command",
+      "source": "friend",
+      "sourceStart": 0.12,
+      "sourceEnd": 1.84,
+      "start": 0
+    },
+    {
+      "id": "what",
+      "source": "miko",
+      "sourceStart": 0,
+      "sourceEnd": 0.75,
+      "start": 1.84
+    },
+    {
+      "id": "question",
+      "source": "friend",
+      "sourceStart": 2.15,
+      "sourceEnd": 4.32,
+      "start": 2.66
+    },
+    {
+      "id": "hesitation",
+      "source": "miko",
+      "sourceStart": 0.88,
+      "sourceEnd": 1.9,
+      "start": 4.94
+    },
+    {
+      "id": "worked",
+      "source": "miko",
+      "sourceStart": 2.24,
+      "sourceEnd": 3.37,
+      "start": 5.96
+    },
+    {
+      "id": "sad-realization",
+      "source": "realization",
+      "sourceStart": 0.1,
+      "sourceEnd": 5.2,
+      "start": 7.44
+    },
+    {
+      "id": "experiment-and-recollections",
+      "source": "miko",
+      "sourceStart": 3.55,
+      "sourceEnd": 24.86,
+      "start": 12.54
+    },
+    {
+      "id": "week-pickup",
+      "source": "pickup",
+      "sourceStart": 0.02,
+      "sourceEnd": 2.03,
+      "start": 34.3
+    },
+    {
+      "id": "last-line",
+      "source": "miko",
+      "sourceStart": 26.7,
+      "sourceEnd": 29.6,
+      "start": 36.46
+    }
+  ],
+  "sourceCutBasis": "Exact selected-take alignment, measured quiet windows and 6ms fades; no spoken word crosses a cut."
+}

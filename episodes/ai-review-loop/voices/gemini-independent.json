@@ -1,0 +1,58 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 4.559999942779541,
+  "text": "Too simple. It needs a proper architecture. Rebuild!",
+  "words": [
+    {
+      "word": "Too",
+      "start": 0,
+      "end": 0.4399999976158142
+    },
+    {
+      "word": "simple",
+      "start": 0.4399999976158142,
+      "end": 0.9200000166893005
+    },
+    {
+      "word": "It",
+      "start": 1.2599999904632568,
+      "end": 1.5800000429153442
+    },
+    {
+      "word": "needs",
+      "start": 1.5800000429153442,
+      "end": 1.7400000095367432
+    },
+    {
+      "word": "a",
+      "start": 1.7400000095367432,
+      "end": 2.380000114440918
+    },
+    {
+      "word": "proper",
+      "start": 2.380000114440918,
+      "end": 2.380000114440918
+    },
+    {
+      "word": "architecture",
+      "start": 2.380000114440918,
+      "end": 3.1600000858306885
+    },
+    {
+      "word": "Rebuild",
+      "start": 3.9800000190734863,
+      "end": 4.199999809265137
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 5
+  },
+  "sourceFile": "public/episodes/ai-review-loop/source-gemini-take-1.mp3",
+  "sourceSha256": "d0deba1bd3389242c8853d830b5de22ae2eb5eb789ce7b33a3588eae18fe6567",
+  "model": "whisper-1",
+  "requestId": "req_5451d6bf28164d76815f087092c361a5",
+  "createdAt": "2026-11-17T11:25:53.078Z",
+  "automaticRetries": 0
+}

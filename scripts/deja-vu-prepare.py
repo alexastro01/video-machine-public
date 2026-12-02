@@ -108,9 +108,9 @@ for c in cues:
 ep = json.loads((EP / "episode.json").read_text())
 ep.update({"renderer": "hyperframes", "world": "deja-vu", "closingFade": False, "duration": DUR,
            "cast": ["miko", "witch"],
-           "audio": {"narration": "public/episodes/deja-vu/narration.wav",
-                     "music": "public/episodes/deja-vu/music.wav",
-                     "effects": "public/episodes/deja-vu/effects.wav",
+           "audio": {"narration": "episodes/deja-vu/narration.wav",
+                     "music": "episodes/deja-vu/music.wav",
+                     "effects": "episodes/deja-vu/effects.wav",
                      "narrationOffset": 0, "narrationTail": 0.14, "narrationTrimStart": 0, "pauses": []},
            "scenes": [{"id": s["id"], "set": s["set"], "specimen": "none", "action": s["action"],
                        "start": s["start"], "duration": s["duration"], "anchor": s["anchor"],

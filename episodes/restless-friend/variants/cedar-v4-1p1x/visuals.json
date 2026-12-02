@@ -1,0 +1,11 @@
+{
+  "worldFile": "world-cedar-v4.mp4",
+  "sourceWorld": "blender/restless-friend/frames-v4",
+  "worldResolution": [
+    1080,
+    1920
+  ],
+  "captionPosition": 0.72,
+  "assetRevision": 3,
+  "assetRegistry": "episodes/restless-friend/assets/animation-registry-v3.json"
+}

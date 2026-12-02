@@ -1,0 +1,623 @@
+{
+  "adult-call": {
+    "file": "episodes/billionaire-body-swap-3/art/adult-call-atlas.png",
+    "metadata": {
+      "nativeModelMotion": true,
+      "processing": "Decoded native GIF; soft #ff00ff matte and despill; source RGB restored inside the 2px-eroded silhouette; no interpolation or motion synthesis. Disconnected matte residue removed without changing subject RGB or motion.",
+      "source": "adult-call.gif",
+      "width": 2048,
+      "height": 2048,
+      "columns": 4,
+      "rows": 4,
+      "cellWidth": 512,
+      "cellHeight": 512,
+      "frameCount": 16,
+      "frameDurationMs": 100,
+      "durationSeconds": 1.6,
+      "crop": {
+        "x": 89,
+        "y": 7,
+        "width": 316,
+        "height": 503
+      },
+      "cells": [
+        {
+          "frame": 0,
+          "originX": 0,
+          "originY": 0,
+          "left": 93,
+          "top": 11,
+          "right": 400,
+          "bottom": 506,
+          "pixels": 85023,
+          "durationMs": 100
+        },
+        {
+          "frame": 1,
+          "originX": 512,
+          "originY": 0,
+          "left": 93,
+          "top": 11,
+          "right": 400,
+          "bottom": 506,
+          "pixels": 84912,
+          "durationMs": 100
+        },
+        {
+          "frame": 2,
+          "originX": 1024,
+          "originY": 0,
+          "left": 93,
+          "top": 11,
+          "right": 400,
+          "bottom": 506,
+          "pixels": 84961,
+          "durationMs": 100
+        },
+        {
+          "frame": 3,
+          "originX": 1536,
+          "originY": 0,
+          "left": 93,
+          "top": 11,
+          "right": 400,
+          "bottom": 506,
+          "pixels": 85087,
+          "durationMs": 100
+        },
+        {
+          "frame": 4,
+          "originX": 0,
+          "originY": 512,
+          "left": 93,
+          "top": 11,
+          "right": 400,
+          "bottom": 505,
+          "pixels": 84949,
+          "durationMs": 100
+        },
+        {
+          "frame": 5,
+          "originX": 512,
+          "originY": 512,
+          "left": 93,
+          "top": 11,
+          "right": 400,
+          "bottom": 505,
+          "pixels": 85024,
+          "durationMs": 100
+        },
+        {
+          "frame": 6,
+          "originX": 1024,
+          "originY": 512,
+          "left": 93,
+          "top": 11,
+          "right": 400,
+          "bottom": 505,
+          "pixels": 84962,
+          "durationMs": 100
+        },
+        {
+          "frame": 7,
+          "originX": 1536,
+          "originY": 512,
+          "left": 93,
+          "top": 11,
+          "right": 400,
+          "bottom": 505,
+          "pixels": 85037,
+          "durationMs": 100
+        },
+        {
+          "frame": 8,
+          "originX": 0,
+          "originY": 1024,
+          "left": 93,
+          "top": 11,
+          "right": 400,
+          "bottom": 505,
+          "pixels": 84924,
+          "durationMs": 100
+        },
+        {
+          "frame": 9,
+          "originX": 512,
+          "originY": 1024,
+          "left": 93,
+          "top": 11,
+          "right": 400,
+          "bottom": 505,
+          "pixels": 84935,
+          "durationMs": 100
+        },
+        {
+          "frame": 10,
+          "originX": 1024,
+          "originY": 1024,
+          "left": 93,
+          "top": 11,
+          "right": 400,
+          "bottom": 505,
+          "pixels": 84964,
+          "durationMs": 100
+        },
+        {
+          "frame": 11,
+          "originX": 1536,
+          "originY": 1024,
+          "left": 93,
+          "top": 11,
+          "right": 400,
+          "bottom": 505,
+          "pixels": 84887,
+          "durationMs": 100
+        },
+        {
+          "frame": 12,
+          "originX": 0,
+          "originY": 1536,
+          "left": 93,
+          "top": 11,
+          "right": 400,
+          "bottom": 505,
+          "pixels": 84844,
+          "durationMs": 100
+        },
+        {
+          "frame": 13,
+          "originX": 512,
+          "originY": 1536,
+          "left": 93,
+          "top": 11,
+          "right": 400,
+          "bottom": 505,
+          "pixels": 84816,
+          "durationMs": 100
+        },
+        {
+          "frame": 14,
+          "originX": 1024,
+          "originY": 1536,
+          "left": 93,
+          "top": 11,
+          "right": 400,
+          "bottom": 505,
+          "pixels": 84903,
+          "durationMs": 100
+        },
+        {
+          "frame": 15,
+          "originX": 1536,
+          "originY": 1536,
+          "left": 93,
+          "top": 11,
+          "right": 400,
+          "bottom": 505,
+          "pixels": 84923,
+          "durationMs": 100
+        }
+      ],
+      "clipping": [],
+      "minimumTopMargin": 11,
+      "minimumBottomMargin": 5
+    },
+    "nativeModelMotion": true,
+    "worldHeight": 1.86,
+    "provenance": "output/imagegen/billionaire-swap-3/adult-call/adult-call.provenance.json"
+  },
+  "young-call": {
+    "file": "episodes/billionaire-body-swap-3/art/young-call-atlas.png",
+    "metadata": {
+      "nativeModelMotion": true,
+      "processing": "Decoded native GIF; soft #ff00ff matte and despill; source RGB restored inside the 2px-eroded silhouette; no interpolation or motion synthesis. Disconnected matte residue removed without changing subject RGB or motion.",
+      "source": "young-call.gif",
+      "width": 2048,
+      "height": 2048,
+      "columns": 4,
+      "rows": 4,
+      "cellWidth": 512,
+      "cellHeight": 512,
+      "frameCount": 16,
+      "frameDurationMs": 100,
+      "durationSeconds": 1.6,
+      "crop": {
+        "x": 114,
+        "y": 8,
+        "width": 264,
+        "height": 500
+      },
+      "cells": [
+        {
+          "frame": 0,
+          "originX": 0,
+          "originY": 0,
+          "left": 118,
+          "top": 11,
+          "right": 373,
+          "bottom": 502,
+          "pixels": 83802,
+          "durationMs": 100
+        },
+        {
+          "frame": 1,
+          "originX": 512,
+          "originY": 0,
+          "left": 118,
+          "top": 11,
+          "right": 373,
+          "bottom": 502,
+          "pixels": 83758,
+          "durationMs": 100
+        },
+        {
+          "frame": 2,
+          "originX": 1024,
+          "originY": 0,
+          "left": 118,
+          "top": 11,
+          "right": 373,
+          "bottom": 502,
+          "pixels": 83687,
+          "durationMs": 100
+        },
+        {
+          "frame": 3,
+          "originX": 1536,
+          "originY": 0,
+          "left": 118,
+          "top": 11,
+          "right": 373,
+          "bottom": 502,
+          "pixels": 83917,
+          "durationMs": 100
+        },
+        {
+          "frame": 4,
+          "originX": 0,
+          "originY": 512,
+          "left": 118,
+          "top": 12,
+          "right": 373,
+          "bottom": 502,
+          "pixels": 84026,
+          "durationMs": 100
+        },
+        {
+          "frame": 5,
+          "originX": 512,
+          "originY": 512,
+          "left": 118,
+          "top": 12,
+          "right": 373,
+          "bottom": 502,
+          "pixels": 83945,
+          "durationMs": 100
+        },
+        {
+          "frame": 6,
+          "originX": 1024,
+          "originY": 512,
+          "left": 118,
+          "top": 11,
+          "right": 373,
+          "bottom": 502,
+          "pixels": 83883,
+          "durationMs": 100
+        },
+        {
+          "frame": 7,
+          "originX": 1536,
+          "originY": 512,
+          "left": 118,
+          "top": 12,
+          "right": 373,
+          "bottom": 503,
+          "pixels": 84060,
+          "durationMs": 100
+        },
+        {
+          "frame": 8,
+          "originX": 0,
+          "originY": 1024,
+          "left": 118,
+          "top": 11,
+          "right": 373,
+          "bottom": 503,
+          "pixels": 83894,
+          "durationMs": 100
+        },
+        {
+          "frame": 9,
+          "originX": 512,
+          "originY": 1024,
+          "left": 118,
+          "top": 12,
+          "right": 373,
+          "bottom": 503,
+          "pixels": 83965,
+          "durationMs": 100
+        },
+        {
+          "frame": 10,
+          "originX": 1024,
+          "originY": 1024,
+          "left": 118,
+          "top": 11,
+          "right": 373,
+          "bottom": 502,
+          "pixels": 83873,
+          "durationMs": 100
+        },
+        {
+          "frame": 11,
+          "originX": 1536,
+          "originY": 1024,
+          "left": 118,
+          "top": 11,
+          "right": 373,
+          "bottom": 503,
+          "pixels": 83995,
+          "durationMs": 100
+        },
+        {
+          "frame": 12,
+          "originX": 0,
+          "originY": 1536,
+          "left": 118,
+          "top": 11,
+          "right": 373,
+          "bottom": 503,
+          "pixels": 84054,
+          "durationMs": 100
+        },
+        {
+          "frame": 13,
+          "originX": 512,
+          "originY": 1536,
+          "left": 118,
+          "top": 12,
+          "right": 373,
+          "bottom": 503,
+          "pixels": 84011,
+          "durationMs": 100
+        },
+        {
+          "frame": 14,
+          "originX": 1024,
+          "originY": 1536,
+          "left": 118,
+          "top": 11,
+          "right": 373,
+          "bottom": 503,
+          "pixels": 83944,
+          "durationMs": 100
+        },
+        {
+          "frame": 15,
+          "originX": 1536,
+          "originY": 1536,
+          "left": 118,
+          "top": 12,
+          "right": 373,
+          "bottom": 503,
+          "pixels": 84025,
+          "durationMs": 100
+        }
+      ],
+      "clipping": [],
+      "minimumTopMargin": 11,
+      "minimumBottomMargin": 8
+    },
+    "nativeModelMotion": true,
+    "worldHeight": 1.78,
+    "provenance": "output/imagegen/billionaire-swap-3/young-call/young-call.provenance.json"
+  },
+  "adult-wave": {
+    "file": "episodes/billionaire-body-swap-3/art/adult-wave-atlas.png",
+    "metadata": {
+      "nativeModelMotion": true,
+      "processing": "Decoded native GIF; soft #ff00ff matte and despill; source RGB restored inside the 2px-eroded silhouette; no interpolation or motion synthesis. Disconnected matte residue removed without changing subject RGB or motion.",
+      "source": "adult-wave.gif",
+      "width": 2048,
+      "height": 2048,
+      "columns": 4,
+      "rows": 4,
+      "cellWidth": 512,
+      "cellHeight": 512,
+      "frameCount": 16,
+      "frameDurationMs": 100,
+      "durationSeconds": 1.6,
+      "crop": {
+        "x": 91,
+        "y": 12,
+        "width": 327,
+        "height": 497
+      },
+      "cells": [
+        {
+          "frame": 0,
+          "originX": 0,
+          "originY": 0,
+          "left": 95,
+          "top": 16,
+          "right": 395,
+          "bottom": 505,
+          "pixels": 88689,
+          "durationMs": 100
+        },
+        {
+          "frame": 1,
+          "originX": 512,
+          "originY": 0,
+          "left": 95,
+          "top": 16,
+          "right": 399,
+          "bottom": 505,
+          "pixels": 88753,
+          "durationMs": 100
+        },
+        {
+          "frame": 2,
+          "originX": 1024,
+          "originY": 0,
+          "left": 95,
+          "top": 16,
+          "right": 413,
+          "bottom": 505,
+          "pixels": 88755,
+          "durationMs": 100
+        },
+        {
+          "frame": 3,
+          "originX": 1536,
+          "originY": 0,
+          "left": 95,
+          "top": 16,
+          "right": 413,
+          "bottom": 505,
+          "pixels": 88876,
+          "durationMs": 100
+        },
+        {
+          "frame": 4,
+          "originX": 0,
+          "originY": 512,
+          "left": 95,
+          "top": 16,
+          "right": 396,
+          "bottom": 505,
+          "pixels": 88670,
+          "durationMs": 100
+        },
+        {
+          "frame": 5,
+          "originX": 512,
+          "originY": 512,
+          "left": 95,
+          "top": 16,
+          "right": 395,
+          "bottom": 505,
+          "pixels": 88342,
+          "durationMs": 100
+        },
+        {
+          "frame": 6,
+          "originX": 1024,
+          "originY": 512,
+          "left": 95,
+          "top": 16,
+          "right": 396,
+          "bottom": 505,
+          "pixels": 87541,
+          "durationMs": 100
+        },
+        {
+          "frame": 7,
+          "originX": 1536,
+          "originY": 512,
+          "left": 95,
+          "top": 16,
+          "right": 395,
+          "bottom": 505,
+          "pixels": 87595,
+          "durationMs": 100
+        },
+        {
+          "frame": 8,
+          "originX": 0,
+          "originY": 1024,
+          "left": 95,
+          "top": 16,
+          "right": 395,
+          "bottom": 504,
+          "pixels": 87532,
+          "durationMs": 100
+        },
+        {
+          "frame": 9,
+          "originX": 512,
+          "originY": 1024,
+          "left": 95,
+          "top": 16,
+          "right": 395,
+          "bottom": 504,
+          "pixels": 87675,
+          "durationMs": 100
+        },
+        {
+          "frame": 10,
+          "originX": 1024,
+          "originY": 1024,
+          "left": 95,
+          "top": 16,
+          "right": 396,
+          "bottom": 504,
+          "pixels": 87569,
+          "durationMs": 100
+        },
+        {
+          "frame": 11,
+          "originX": 1536,
+          "originY": 1024,
+          "left": 95,
+          "top": 16,
+          "right": 395,
+          "bottom": 504,
+          "pixels": 87637,
+          "durationMs": 100
+        },
+        {
+          "frame": 12,
+          "originX": 0,
+          "originY": 1536,
+          "left": 95,
+          "top": 16,
+          "right": 395,
+          "bottom": 504,
+          "pixels": 87428,
+          "durationMs": 100
+        },
+        {
+          "frame": 13,
+          "originX": 512,
+          "originY": 1536,
+          "left": 95,
+          "top": 16,
+          "right": 395,
+          "bottom": 504,
+          "pixels": 87529,
+          "durationMs": 100
+        },
+        {
+          "frame": 14,
+          "originX": 1024,
+          "originY": 1536,
+          "left": 95,
+          "top": 16,
+          "right": 396,
+          "bottom": 504,
+          "pixels": 87465,
+          "durationMs": 100
+        },
+        {
+          "frame": 15,
+          "originX": 1536,
+          "originY": 1536,
+          "left": 95,
+          "top": 16,
+          "right": 395,
+          "bottom": 504,
+          "pixels": 87510,
+          "durationMs": 100
+        }
+      ],
+      "clipping": [],
+      "minimumTopMargin": 16,
+      "minimumBottomMargin": 6
+    },
+    "nativeModelMotion": true,
+    "worldHeight": 1.86,
+    "provenance": "output/imagegen/billionaire-swap-3/adult-wave/adult-wave.provenance.json"
+  }
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "pop",
+    "file": "public/episodes/lonely-around-people/sfx/pop.mp3",
+    "copiedFrom": "public/episodes/ok-message-motion/sfx/pop.mp3",
+    "originalLibrary": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX",
+    "sourceLedger": "episodes/ok-message-motion/assets/sfx-ledger.json"
+  },
+  {
+    "id": "swipe",
+    "file": "public/episodes/lonely-around-people/sfx/swipe.wav",
+    "copiedFrom": "public/episodes/ok-message-motion/sfx/swipe.wav",
+    "originalLibrary": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX",
+    "sourceLedger": "episodes/ok-message-motion/assets/sfx-ledger.json"
+  },
+  {
+    "id": "tap",
+    "file": "public/episodes/lonely-around-people/sfx/tap.wav",
+    "copiedFrom": "public/episodes/ok-message-motion/sfx/tap.wav",
+    "originalLibrary": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX",
+    "sourceLedger": "episodes/ok-message-motion/assets/sfx-ledger.json"
+  },
+  {
+    "id": "receive",
+    "file": "public/episodes/lonely-around-people/sfx/receive.mp3",
+    "copiedFrom": "public/episodes/ok-message-motion/sfx/receive.mp3",
+    "originalLibrary": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX",
+    "sourceLedger": "episodes/ok-message-motion/assets/sfx-ledger.json"
+  },
+  {
+    "id": "typing",
+    "file": "public/episodes/lonely-around-people/sfx/typing.mp3",
+    "copiedFrom": "public/episodes/ok-message-motion/sfx/typing.mp3",
+    "originalLibrary": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX",
+    "sourceLedger": "episodes/ok-message-motion/assets/sfx-ledger.json"
+  },
+  {
+    "id": "bite",
+    "file": "public/episodes/lonely-around-people/sfx/bite.mp3",
+    "copiedFrom": "public/episodes/ok-message-motion/sfx/bite.mp3",
+    "originalLibrary": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX",
+    "sourceLedger": "episodes/ok-message-motion/assets/sfx-ledger.json"
+  },
+  {
+    "id": "sparkle",
+    "file": "public/episodes/lonely-around-people/sfx/sparkle.mp3",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/mix/liecio-magic-sparkle-190030.mp3",
+    "sha256": "7b2dcc08e258bd6a811700624d075037593790223007b161bf22628fdaabeb02",
+    "provider": "Robert local SFX library",
+    "licenseDocument": null
+  }
+]

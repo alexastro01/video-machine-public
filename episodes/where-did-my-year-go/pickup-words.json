@@ -1,0 +1,27 @@
+{
+  "sourceTake": 2,
+  "independentText": "The week still flew.",
+  "words": [
+    {
+      "text": "The",
+      "start": 0.16,
+      "end": 0.28
+    },
+    {
+      "text": "week",
+      "start": 0.28,
+      "end": 0.56
+    },
+    {
+      "text": "still",
+      "start": 0.56,
+      "end": 1.02
+    },
+    {
+      "text": "flew.",
+      "start": 1.02,
+      "end": 1.78
+    }
+  ],
+  "script": "The week still flew."
+}

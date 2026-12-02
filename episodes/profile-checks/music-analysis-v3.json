@@ -1,0 +1,77 @@
+{
+  "method": "Mono spectral-flux activity, pulse autocorrelation and half-second RMS, not a listening evaluation.",
+  "tracks": [
+    {
+      "file": "public/episodes/profile-checks/music-takes-v3/take-1.mp3",
+      "duration": 26.0,
+      "rms": 0.16075100004673004,
+      "firstHalfSecondRatio": 0.3629546645071936,
+      "lastHalfSecondRatio": 0.014551219271239028,
+      "minimumHalfSecondRatio": 0.015473256197245466,
+      "transientPeaks": 113,
+      "estimatedBpm": 111.1,
+      "pulseAutocorrelation": 0.7905029058456421,
+      "spectralCentroidHz": 2622.6943291800053
+    },
+    {
+      "file": "public/episodes/profile-checks/music-takes-v3/take-3.mp3",
+      "duration": 26.0,
+      "rms": 0.27947285771369934,
+      "firstHalfSecondRatio": 1.0555762254822767,
+      "lastHalfSecondRatio": 0.923273054281858,
+      "minimumHalfSecondRatio": 0.7401382855420812,
+      "transientPeaks": 45,
+      "estimatedBpm": 111.1,
+      "pulseAutocorrelation": 0.6572700142860413,
+      "spectralCentroidHz": 1481.369050667315
+    },
+    {
+      "file": "public/episodes/profile-checks/music-takes-v3/take-2.mp3",
+      "duration": 26.0,
+      "rms": 0.20900090038776398,
+      "firstHalfSecondRatio": 1.1851720823598604,
+      "lastHalfSecondRatio": 0.32795981238306826,
+      "minimumHalfSecondRatio": 0.11149998934108134,
+      "transientPeaks": 73,
+      "estimatedBpm": 111.1,
+      "pulseAutocorrelation": 0.7825703620910645,
+      "spectralCentroidHz": 2254.889914756607
+    },
+    {
+      "file": "public/episodes/profile-checks/music-v1.wav",
+      "duration": 24.3,
+      "rms": 0.01898547075688839,
+      "firstHalfSecondRatio": 0.8187040255193228,
+      "lastHalfSecondRatio": 1.8892510527338704,
+      "minimumHalfSecondRatio": 0.1922631357375985,
+      "transientPeaks": 76,
+      "estimatedBpm": 113.2,
+      "pulseAutocorrelation": 0.10597393661737442,
+      "spectralCentroidHz": 985.0020083612274
+    },
+    {
+      "file": "public/episodes/profile-checks/narration.wav",
+      "duration": 24.3,
+      "rms": 0.1090947836637497,
+      "firstHalfSecondRatio": 1.7009708891692608,
+      "lastHalfSecondRatio": 0.0,
+      "minimumHalfSecondRatio": 0.0,
+      "transientPeaks": 85,
+      "estimatedBpm": 117.6,
+      "pulseAutocorrelation": 0.002194084692746401,
+      "spectralCentroidHz": 3777.1910604109844
+    },
+    {
+      "file": "public/episodes/profile-checks/music-takes-v3/take-4.mp3",
+      "duration": 26.0,
+      "rms": 0.14291061460971832,
+      "firstHalfSecondRatio": 0.3927703872418831,
+      "lastHalfSecondRatio": 0.5046031158318135,
+      "minimumHalfSecondRatio": 0.13054999656433314,
+      "transientPeaks": 88,
+      "estimatedBpm": 111.1,
+      "pulseAutocorrelation": 0.42159971594810486,
+      "spectralCentroidHz": 2483.752439127122
+    }
+  ]
+}

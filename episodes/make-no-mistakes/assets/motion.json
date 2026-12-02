@@ -1,0 +1,86 @@
+{
+  "receive": {
+    "nativeFrames": 12,
+    "frameMs": 90,
+    "source": "output/imagegen/make-no-mistakes/receive/receive.gif",
+    "atlas": "receive-motion.webp",
+    "cells": [
+      4,
+      3
+    ],
+    "nativeSize": [
+      768,
+      768
+    ],
+    "bounds": [
+      142,
+      13,
+      654,
+      735
+    ],
+    "clipped": []
+  },
+  "send": {
+    "nativeFrames": 12,
+    "frameMs": 90,
+    "source": "output/imagegen/make-no-mistakes/send/send.gif",
+    "atlas": "send-motion.webp",
+    "cells": [
+      4,
+      3
+    ],
+    "nativeSize": [
+      768,
+      768
+    ],
+    "bounds": [
+      117,
+      21,
+      665,
+      747
+    ],
+    "clipped": []
+  },
+  "gasp": {
+    "nativeFrames": 12,
+    "frameMs": 90,
+    "source": "output/imagegen/make-no-mistakes/gasp/gasp.gif",
+    "atlas": "gasp-motion.webp",
+    "cells": [
+      4,
+      3
+    ],
+    "nativeSize": [
+      768,
+      768
+    ],
+    "bounds": [
+      117,
+      5,
+      664,
+      734
+    ],
+    "clipped": []
+  },
+  "pout": {
+    "nativeFrames": 12,
+    "frameMs": 90,
+    "source": "output/imagegen/make-no-mistakes/pout/pout.gif",
+    "atlas": "pout-motion.webp",
+    "cells": [
+      4,
+      3
+    ],
+    "nativeSize": [
+      768,
+      768
+    ],
+    "bounds": [
+      187,
+      22,
+      662,
+      737
+    ],
+    "clipped": []
+  }
+}

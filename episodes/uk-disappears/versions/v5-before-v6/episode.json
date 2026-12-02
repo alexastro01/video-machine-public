@@ -1,0 +1,335 @@
+{
+  "version": 1,
+  "renderer": "pixel3d",
+  "hook": "uk-vanish",
+  "world": "uk-vanish",
+  "pixelArt": "rpg",
+  "closingFade": false,
+  "ukEdit": {
+    "quietStart": 33.833333333333336,
+    "quietDuration": 0,
+    "commentStart": 33.833333333333336,
+    "pilotAnimation": {
+      "asset": "pilot-reaction-v2",
+      "height": 2.56,
+      "openingAt": 0.7,
+      "openingHoldFrame": 8,
+      "closingAt": 0.6
+    },
+    "shots": [
+      {
+        "start": 0,
+        "duration": 2.8666666666666667,
+        "sceneId": "hook",
+        "view": "cockpit",
+        "cut": "snap"
+      },
+      {
+        "start": 2.8666666666666667,
+        "duration": 2.8666666666666667,
+        "sceneId": "hook",
+        "view": "runway",
+        "cut": "snap"
+      },
+      {
+        "start": 5.733333333333333,
+        "duration": 3.499999999999999,
+        "sceneId": "ireland",
+        "view": "ireland",
+        "cut": "blocks"
+      },
+      {
+        "start": 9.233333333333333,
+        "duration": 3.5,
+        "sceneId": "calais",
+        "view": "coast",
+        "cut": "whip"
+      },
+      {
+        "start": 12.733333333333333,
+        "duration": 3.4333333333333353,
+        "sceneId": "tunnel",
+        "view": "train",
+        "cut": "blocks"
+      },
+      {
+        "start": 16.166666666666668,
+        "duration": 3.4333333333333336,
+        "sceneId": "tunnel",
+        "view": "rails",
+        "cut": "snap"
+      },
+      {
+        "start": 19.6,
+        "duration": 2.0666666666666664,
+        "sceneId": "pound",
+        "view": "coin",
+        "cut": "whip"
+      },
+      {
+        "start": 21.666666666666668,
+        "duration": 2.0666666666666664,
+        "sceneId": "pound",
+        "view": "coin-break",
+        "cut": "snap"
+      },
+      {
+        "start": 23.733333333333334,
+        "duration": 2.966666666666665,
+        "sceneId": "pound",
+        "view": "network",
+        "cut": "blocks"
+      },
+      {
+        "start": 26.7,
+        "duration": 2.9666666666666686,
+        "sceneId": "pound",
+        "view": "network-close",
+        "cut": "snap"
+      },
+      {
+        "start": 29.666666666666668,
+        "duration": 2.099999999999998,
+        "sceneId": "realms",
+        "view": "throne",
+        "cut": "snap"
+      },
+      {
+        "start": 31.766666666666666,
+        "duration": 2.06666666666667,
+        "sceneId": "realms",
+        "view": "crown",
+        "cut": "snap"
+      },
+      {
+        "start": 33.833333333333336,
+        "duration": 3.5999999999999943,
+        "sceneId": "closer",
+        "view": "closer",
+        "cut": "snap"
+      },
+      {
+        "start": 37.43333333333333,
+        "duration": 3.56666666666667,
+        "sceneId": "closer",
+        "view": "cockpit",
+        "cut": "snap"
+      }
+    ],
+    "mikoGifs": [
+      {
+        "endFrame": 11,
+        "holdFrame": 11,
+        "z": 1.2,
+        "view": "coast",
+        "asset": "miko-coast-gif-v1",
+        "at": 0.25,
+        "x": -0.66,
+        "y": 0.22,
+        "height": 2.05
+      },
+      {
+        "endFrame": 11,
+        "holdFrame": 11,
+        "z": 1.2,
+        "view": "train",
+        "asset": "miko-tunnel-gif-v1",
+        "at": 1.55,
+        "x": -1.08,
+        "y": 0.85,
+        "height": 1.42,
+        "mirror": true
+      },
+      {
+        "endFrame": 7,
+        "holdFrame": 7,
+        "z": 1.2,
+        "view": "rails",
+        "asset": "miko-tunnel-gif-v1",
+        "at": 0.15,
+        "x": -0.97,
+        "y": 0.85,
+        "height": 1.42,
+        "mirror": true
+      },
+      {
+        "endFrame": 5,
+        "holdFrame": 5,
+        "z": 1.2,
+        "view": "coin",
+        "asset": "miko-trading-gif-v1",
+        "at": 0.35,
+        "x": 0.95,
+        "y": 0.65,
+        "height": 1.5
+      },
+      {
+        "endFrame": 11,
+        "holdFrame": 11,
+        "z": 1.2,
+        "view": "coin-break",
+        "asset": "miko-trading-gif-v1",
+        "at": 0.05,
+        "x": 0.95,
+        "y": 0.65,
+        "height": 1.5
+      },
+      {
+        "endFrame": 11,
+        "holdFrame": 11,
+        "z": 1.2,
+        "view": "network",
+        "asset": "miko-trading-gif-v1",
+        "at": 0.65,
+        "x": 0.95,
+        "y": 0.65,
+        "height": 1.5
+      },
+      {
+        "endFrame": 11,
+        "holdFrame": 11,
+        "z": 1.2,
+        "view": "network-close",
+        "asset": "miko-trading-gif-v1",
+        "at": 0.35,
+        "x": 0.84,
+        "y": 0.65,
+        "height": 1.5
+      },
+      {
+        "endFrame": 11,
+        "holdFrame": 11,
+        "z": 1.2,
+        "view": "throne",
+        "asset": "miko-throne-gif-v1",
+        "at": 0.25,
+        "x": -1.08,
+        "y": 0.85,
+        "height": 1.45
+      },
+      {
+        "endFrame": 11,
+        "holdFrame": 11,
+        "z": 1.2,
+        "view": "crown",
+        "asset": "miko-throne-gif-v1",
+        "at": 0.15,
+        "x": -0.97,
+        "y": 0.85,
+        "height": 1.45
+      }
+    ]
+  },
+  "id": "uk-disappears",
+  "title": "What If the UK Disappeared Overnight?",
+  "number": 4,
+  "shadowLeadSeconds": 0,
+  "premise": "The UK and its infrastructure vanish as falling voxels. Geography and market/realm statistics are sourced; transport, trading disruption and succession outcomes are fictional.",
+  "fiction": true,
+  "duration": 41,
+  "aspectRatio": "9:16",
+  "fps": 30,
+  "cast": [
+    "miko",
+    "nova"
+  ],
+  "audio": {
+    "narration": "episodes/uk-disappears/narration-v2.wav",
+    "music": "episodes/uk-disappears/music-v2.wav",
+    "effects": "episodes/uk-disappears/effects-v2.wav",
+    "narrationOffset": 0,
+    "narrationTail": 0.02,
+    "narrationTrimStart": 0.08,
+    "pauses": []
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "set": "uk-cockpit",
+      "specimen": "none",
+      "action": "approach",
+      "start": 0,
+      "duration": 5.733333333333333,
+      "anchor": "You're a pilot",
+      "focus": [],
+      "label": "Runway disappears",
+      "timeOfDay": "evening"
+    },
+    {
+      "id": "ireland",
+      "set": "uk-map",
+      "specimen": "none",
+      "action": "crumble",
+      "start": 5.733333333333333,
+      "duration": 3.499999999999999,
+      "anchor": "Ireland wakes",
+      "focus": [],
+      "label": "New northern coast",
+      "timeOfDay": "evening"
+    },
+    {
+      "id": "calais",
+      "set": "uk-calais",
+      "specimen": "none",
+      "action": "reveal",
+      "start": 9.233333333333333,
+      "duration": 3.5,
+      "anchor": "Calais",
+      "focus": [],
+      "label": "Open Atlantic",
+      "timeOfDay": "evening"
+    },
+    {
+      "id": "tunnel",
+      "set": "uk-tunnel",
+      "specimen": "none",
+      "action": "brake",
+      "start": 12.733333333333333,
+      "duration": 6.866666666666669,
+      "anchor": "In the Channel Tunnel",
+      "actionAnchor": "slams the brakes",
+      "actionCue": 2.245563218390803,
+      "focus": [],
+      "label": "Train brakes",
+      "timeOfDay": "evening"
+    },
+    {
+      "id": "pound",
+      "set": "uk-trading",
+      "specimen": "none",
+      "action": "trade",
+      "start": 19.6,
+      "duration": 10.066666666666666,
+      "anchor": "The pound",
+      "actionAnchor": "Overnight",
+      "actionCue": 4.140137931034477,
+      "focus": [],
+      "label": "Currency disruption",
+      "timeOfDay": "evening"
+    },
+    {
+      "id": "realms",
+      "set": "uk-throne",
+      "specimen": "none",
+      "action": "abdicate",
+      "start": 29.666666666666668,
+      "duration": 4.166666666666668,
+      "anchor": "And 14 countries",
+      "focus": [],
+      "label": "Empty throne",
+      "timeOfDay": "evening"
+    },
+    {
+      "id": "closer",
+      "set": "uk-cockpit",
+      "specimen": "none",
+      "action": "approach",
+      "start": 33.833333333333336,
+      "duration": 7.166666666666664,
+      "anchor": "So which country",
+      "focus": [],
+      "label": "Comment and replay",
+      "timeOfDay": "evening"
+    }
+  ]
+}

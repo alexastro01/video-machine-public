@@ -1,0 +1,113 @@
+{
+  "frames": 464,
+  "cutFrame": 256,
+  "counter": "STUDENTS: 1",
+  "year": "2019",
+  "banner": "LEARN TO CODE!",
+  "voiceEdit": {
+    "quiet": {
+      "at": 0.0,
+      "keep": [
+        [
+          0.2,
+          2.8
+        ]
+      ],
+      "tempo": 1.0,
+      "activeDb": -21.0
+    },
+    "ceiling": {
+      "at": 3.23,
+      "keep": [
+        [
+          0.055,
+          1.2
+        ]
+      ],
+      "tempo": 1.0,
+      "activeDb": -16.2
+    },
+    "flashback": {
+      "at": 4.322,
+      "keep": [
+        [
+          0.26,
+          1.03
+        ],
+        [
+          1.36,
+          2.18
+        ],
+        [
+          2.35,
+          3.57
+        ]
+      ],
+      "tempo": 0.84,
+      "activeDb": -18.7
+    }
+  },
+  "echoEdit": {
+    "times": [
+      2.4,
+      2.82
+    ],
+    "levelsDb": [
+      -5.5,
+      -9.0
+    ],
+    "tempo": 1.2
+  },
+  "pages": [
+    [
+      0,
+      2
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      7,
+      7
+    ],
+    [
+      8,
+      8
+    ],
+    [
+      9,
+      10
+    ],
+    [
+      11,
+      13
+    ],
+    [
+      14,
+      16
+    ],
+    [
+      17,
+      20
+    ]
+  ],
+  "card": {
+    "headline": "CS enrollment −12.4% this year",
+    "scope": [
+      "Computer & information sciences",
+      "U.S. four-year undergraduates"
+    ],
+    "source": "NSC, prelim. fall 2026"
+  },
+  "lines": {
+    "quiet": "No one is studying computer science anymore.",
+    "echo": "…anymore… anymore…",
+    "ceiling": "…BUT WHY?!",
+    "flashback": "They told us: learn to code… you're set for life."
+  }
+}

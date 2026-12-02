@@ -1,0 +1,54 @@
+{
+  "generation_id": "Hw3mo6WVh61qpU6Qrb0e",
+  "model_id": "eleven_scribe_v1",
+  "text": "Overengineered. I'll clean it up. Start over.",
+  "words": [
+    {
+      "text": "Overengineered.",
+      "type": "word",
+      "start": 0.32,
+      "end": 1.12
+    },
+    {
+      "text": "I'll",
+      "type": "word",
+      "start": 1.52,
+      "end": 1.68
+    },
+    {
+      "text": "clean",
+      "type": "word",
+      "start": 1.8,
+      "end": 1.92
+    },
+    {
+      "text": "it",
+      "type": "word",
+      "start": 1.96,
+      "end": 2
+    },
+    {
+      "text": "up.",
+      "type": "word",
+      "start": 2.08,
+      "end": 2.32
+    },
+    {
+      "text": "Start",
+      "type": "word",
+      "start": 2.8,
+      "end": 3.04
+    },
+    {
+      "text": "over.",
+      "type": "word",
+      "start": 3.2,
+      "end": 3.76
+    }
+  ],
+  "sourceTake": 1,
+  "removedNonSpokenDirectionTags": [
+    "[dry]",
+    "[matter-of-fact]"
+  ]
+}

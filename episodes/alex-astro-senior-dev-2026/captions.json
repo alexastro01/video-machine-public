@@ -1,0 +1,93 @@
+[
+  {
+    "text": "I'm a senior developer.",
+    "startMs": 90,
+    "endMs": 1327,
+    "timestampMs": 90,
+    "confidence": null
+  },
+  {
+    "text": "This is my whole job.",
+    "startMs": 1729,
+    "endMs": 3147,
+    "timestampMs": 1729,
+    "confidence": null
+  },
+  {
+    "text": "Approve.",
+    "startMs": 3215,
+    "endMs": 3913,
+    "timestampMs": 3215,
+    "confidence": null
+  },
+  {
+    "text": "Approve.",
+    "startMs": 4389,
+    "endMs": 5110,
+    "timestampMs": 4389,
+    "confidence": null
+  },
+  {
+    "text": "Approve.",
+    "startMs": 5752,
+    "endMs": 6472,
+    "timestampMs": 5752,
+    "confidence": null
+  },
+  {
+    "text": "I haven't read a diff",
+    "startMs": 7052,
+    "endMs": 8095,
+    "timestampMs": 7052,
+    "confidence": null
+  },
+  {
+    "text": "since March.",
+    "startMs": 8095,
+    "endMs": 9325,
+    "timestampMs": 8095,
+    "confidence": null
+  },
+  {
+    "text": "…Wait.",
+    "startMs": 10654,
+    "endMs": 11122,
+    "timestampMs": 10654,
+    "confidence": null
+  },
+  {
+    "text": "We have a backup, right?",
+    "startMs": 12225,
+    "endMs": 14284,
+    "timestampMs": 12225,
+    "confidence": null
+  },
+  {
+    "text": "…I'd like to go home.",
+    "startMs": 15376,
+    "endMs": 16753,
+    "timestampMs": 15376,
+    "confidence": null
+  },
+  {
+    "text": "Be honest.",
+    "startMs": 18169,
+    "endMs": 18925,
+    "timestampMs": 18169,
+    "confidence": null
+  },
+  {
+    "text": "When did YOU",
+    "startMs": 18925,
+    "endMs": 19493,
+    "timestampMs": 18925,
+    "confidence": null
+  },
+  {
+    "text": "last read the diff?",
+    "startMs": 19493,
+    "endMs": 20816,
+    "timestampMs": 19493,
+    "confidence": null
+  }
+]

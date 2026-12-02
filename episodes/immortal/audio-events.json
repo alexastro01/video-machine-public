@@ -1,0 +1,1553 @@
+[
+  {
+    "ambience": "airport",
+    "start": 0,
+    "end": 22.3
+  },
+  {
+    "ambience": "wind",
+    "start": 22.3,
+    "end": 44.63333333333333
+  },
+  {
+    "ambience": "room",
+    "start": 126.53333333333333,
+    "end": 135.96666666666667
+  },
+  {
+    "ambience": "wind",
+    "start": 155.43333333333334,
+    "end": 204.06666666666666
+  },
+  {
+    "ambience": "canal",
+    "start": 245.73333333333332,
+    "end": 274.26666666666665
+  },
+  {
+    "ambience": "airport",
+    "start": 389.8666666666667,
+    "end": 466.73333333333335
+  },
+  {
+    "synth": "damped contact",
+    "at": 0,
+    "hz": 660,
+    "gain": 0.065
+  },
+  {
+    "synth": "damped contact",
+    "at": 0.28,
+    "hz": 660,
+    "gain": 0.065
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 2.8,
+    "duration": 0.22,
+    "gain": 0.18,
+    "sourceOffset": 0.7
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/exit.mp3",
+    "at": 22.18,
+    "duration": 0.35,
+    "gain": 0.25,
+    "sourceOffset": 0.05
+  },
+  {
+    "synth": "damped contact",
+    "at": 22.75,
+    "hz": 110,
+    "gain": 0.045
+  },
+  {
+    "synth": "damped contact",
+    "at": 27.35,
+    "hz": 110,
+    "gain": 0.045
+  },
+  {
+    "synth": "damped contact",
+    "at": 39.217,
+    "hz": 110,
+    "gain": 0.045
+  },
+  {
+    "synth": "damped contact",
+    "at": 44.633,
+    "hz": 85,
+    "gain": 0.035
+  },
+  {
+    "synth": "damped contact",
+    "at": 44.873,
+    "hz": 85,
+    "gain": 0.035
+  },
+  {
+    "synth": "damped contact",
+    "at": 45.113,
+    "hz": 85,
+    "gain": 0.035
+  },
+  {
+    "synth": "damped contact",
+    "at": 45.353,
+    "hz": 85,
+    "gain": 0.035
+  },
+  {
+    "synth": "damped contact",
+    "at": 45.593,
+    "hz": 85,
+    "gain": 0.035
+  },
+  {
+    "synth": "damped contact",
+    "at": 45.833,
+    "hz": 85,
+    "gain": 0.035
+  },
+  {
+    "synth": "damped contact",
+    "at": 46.073,
+    "hz": 85,
+    "gain": 0.035
+  },
+  {
+    "synth": "damped contact",
+    "at": 46.313,
+    "hz": 85,
+    "gain": 0.035
+  },
+  {
+    "synth": "damped contact",
+    "at": 46.553,
+    "hz": 85,
+    "gain": 0.035
+  },
+  {
+    "synth": "damped contact",
+    "at": 46.793,
+    "hz": 85,
+    "gain": 0.035
+  },
+  {
+    "synth": "damped contact",
+    "at": 47.033,
+    "hz": 85,
+    "gain": 0.035
+  },
+  {
+    "synth": "damped contact",
+    "at": 47.273,
+    "hz": 85,
+    "gain": 0.035
+  },
+  {
+    "file": "public/episodes/immortal/source-sfx-wolf.mp3",
+    "at": 44.633,
+    "duration": 2,
+    "gain": 0.38,
+    "sourceOffset": 0
+  },
+  {
+    "file": "public/episodes/immortal/source-sfx-door.mp3",
+    "at": 47.317,
+    "duration": 1.1,
+    "gain": 0.6,
+    "sourceOffset": 0
+  },
+  {
+    "file": "public/episodes/immortal/source-sfx-wolf.mp3",
+    "at": 61.833,
+    "duration": 1.6,
+    "gain": 0.22,
+    "sourceOffset": 0
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 64.6,
+    "duration": 0.7,
+    "gain": 0.28,
+    "sourceOffset": 0.1
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 76.273,
+    "duration": 0.7,
+    "gain": 0.3,
+    "sourceOffset": 0.7
+  },
+  {
+    "file": "public/episodes/happens-for-a-reason/sfx/magic.mp3",
+    "at": 86.158,
+    "duration": 0.65,
+    "gain": 0.14,
+    "sourceOffset": 0.25
+  },
+  {
+    "synth": "damped contact",
+    "at": 92.133,
+    "hz": 280,
+    "gain": 0.03
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 113.533,
+    "duration": 0.25,
+    "gain": 0.11,
+    "sourceOffset": 0.45
+  },
+  {
+    "synth": "damped contact",
+    "at": 113.613,
+    "hz": 75,
+    "gain": 0.015
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 119.6,
+    "duration": 0.25,
+    "gain": 0.11,
+    "sourceOffset": 0.45
+  },
+  {
+    "synth": "damped contact",
+    "at": 119.68,
+    "hz": 75,
+    "gain": 0.015
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 136.167,
+    "duration": 0.25,
+    "gain": 0.11,
+    "sourceOffset": 0.45
+  },
+  {
+    "synth": "damped contact",
+    "at": 136.247,
+    "hz": 75,
+    "gain": 0.015
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 146.9,
+    "duration": 0.25,
+    "gain": 0.11,
+    "sourceOffset": 0.45
+  },
+  {
+    "synth": "damped contact",
+    "at": 146.98,
+    "hz": 75,
+    "gain": 0.015
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 422.333,
+    "duration": 0.25,
+    "gain": 0.11,
+    "sourceOffset": 0.45
+  },
+  {
+    "synth": "damped contact",
+    "at": 422.413,
+    "hz": 75,
+    "gain": 0.015
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 426.867,
+    "duration": 0.25,
+    "gain": 0.11,
+    "sourceOffset": 0.45
+  },
+  {
+    "synth": "damped contact",
+    "at": 426.947,
+    "hz": 75,
+    "gain": 0.015
+  },
+  {
+    "synth": "damped contact",
+    "at": 133.533,
+    "hz": 1450,
+    "gain": 0.024
+  },
+  {
+    "synth": "damped contact",
+    "at": 133.538,
+    "hz": 2210,
+    "gain": 0.008
+  },
+  {
+    "synth": "damped contact",
+    "at": 139.133,
+    "hz": 100,
+    "gain": 0.012
+  },
+  {
+    "synth": "damped contact",
+    "at": 139.563,
+    "hz": 100,
+    "gain": 0.012
+  },
+  {
+    "synth": "damped contact",
+    "at": 139.993,
+    "hz": 100,
+    "gain": 0.012
+  },
+  {
+    "synth": "damped contact",
+    "at": 140.423,
+    "hz": 100,
+    "gain": 0.012
+  },
+  {
+    "synth": "damped contact",
+    "at": 140.853,
+    "hz": 100,
+    "gain": 0.012
+  },
+  {
+    "synth": "damped contact",
+    "at": 183.067,
+    "hz": 100,
+    "gain": 0.012
+  },
+  {
+    "synth": "damped contact",
+    "at": 183.497,
+    "hz": 100,
+    "gain": 0.012
+  },
+  {
+    "synth": "damped contact",
+    "at": 183.927,
+    "hz": 100,
+    "gain": 0.012
+  },
+  {
+    "synth": "damped contact",
+    "at": 195.8,
+    "hz": 100,
+    "gain": 0.012
+  },
+  {
+    "synth": "damped contact",
+    "at": 196.23,
+    "hz": 100,
+    "gain": 0.012
+  },
+  {
+    "synth": "damped contact",
+    "at": 196.66,
+    "hz": 100,
+    "gain": 0.012
+  },
+  {
+    "synth": "damped contact",
+    "at": 197.09,
+    "hz": 100,
+    "gain": 0.012
+  },
+  {
+    "synth": "damped contact",
+    "at": 197.52,
+    "hz": 100,
+    "gain": 0.012
+  },
+  {
+    "synth": "damped contact",
+    "at": 239.333,
+    "hz": 100,
+    "gain": 0.012
+  },
+  {
+    "synth": "damped contact",
+    "at": 239.763,
+    "hz": 100,
+    "gain": 0.012
+  },
+  {
+    "synth": "damped contact",
+    "at": 240.193,
+    "hz": 100,
+    "gain": 0.012
+  },
+  {
+    "synth": "damped contact",
+    "at": 240.623,
+    "hz": 100,
+    "gain": 0.012
+  },
+  {
+    "synth": "damped contact",
+    "at": 241.053,
+    "hz": 100,
+    "gain": 0.012
+  },
+  {
+    "synth": "damped contact",
+    "at": 336.3,
+    "hz": 100,
+    "gain": 0.012
+  },
+  {
+    "synth": "damped contact",
+    "at": 336.73,
+    "hz": 100,
+    "gain": 0.012
+  },
+  {
+    "synth": "damped contact",
+    "at": 337.16,
+    "hz": 100,
+    "gain": 0.012
+  },
+  {
+    "synth": "damped contact",
+    "at": 337.59,
+    "hz": 100,
+    "gain": 0.012
+  },
+  {
+    "synth": "damped contact",
+    "at": 338.02,
+    "hz": 100,
+    "gain": 0.012
+  },
+  {
+    "synth": "damped contact",
+    "at": 356.733,
+    "hz": 100,
+    "gain": 0.012
+  },
+  {
+    "synth": "damped contact",
+    "at": 357.163,
+    "hz": 100,
+    "gain": 0.012
+  },
+  {
+    "synth": "damped contact",
+    "at": 357.593,
+    "hz": 100,
+    "gain": 0.012
+  },
+  {
+    "synth": "damped contact",
+    "at": 358.023,
+    "hz": 100,
+    "gain": 0.012
+  },
+  {
+    "synth": "damped contact",
+    "at": 358.453,
+    "hz": 100,
+    "gain": 0.012
+  },
+  {
+    "file": "public/episodes/inventions-since-2000/sfx/book.mp3",
+    "at": 173.28,
+    "duration": 0.55,
+    "gain": 0.18,
+    "sourceOffset": 0.1
+  },
+  {
+    "file": "public/episodes/inventions-since-2000/sfx/book.mp3",
+    "at": 201.013,
+    "duration": 0.55,
+    "gain": 0.18,
+    "sourceOffset": 0.1
+  },
+  {
+    "file": "public/episodes/inventions-since-2000/sfx/book.mp3",
+    "at": 204.147,
+    "duration": 0.55,
+    "gain": 0.18,
+    "sourceOffset": 0.1
+  },
+  {
+    "file": "public/episodes/inventions-since-2000/sfx/book.mp3",
+    "at": 208.98,
+    "duration": 0.55,
+    "gain": 0.18,
+    "sourceOffset": 0.1
+  },
+  {
+    "file": "public/episodes/inventions-since-2000/sfx/book.mp3",
+    "at": 227.28,
+    "duration": 0.55,
+    "gain": 0.18,
+    "sourceOffset": 0.1
+  },
+  {
+    "file": "public/episodes/inventions-since-2000/sfx/book.mp3",
+    "at": 229.447,
+    "duration": 0.55,
+    "gain": 0.18,
+    "sourceOffset": 0.1
+  },
+  {
+    "file": "public/episodes/inventions-since-2000/sfx/book.mp3",
+    "at": 235.813,
+    "duration": 0.55,
+    "gain": 0.18,
+    "sourceOffset": 0.1
+  },
+  {
+    "file": "public/episodes/inventions-since-2000/sfx/book.mp3",
+    "at": 344.28,
+    "duration": 0.55,
+    "gain": 0.18,
+    "sourceOffset": 0.1
+  },
+  {
+    "file": "public/episodes/inventions-since-2000/sfx/book.mp3",
+    "at": 365.28,
+    "duration": 0.55,
+    "gain": 0.18,
+    "sourceOffset": 0.1
+  },
+  {
+    "file": "public/episodes/inventions-since-2000/sfx/book.mp3",
+    "at": 449.747,
+    "duration": 0.55,
+    "gain": 0.18,
+    "sourceOffset": 0.1
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 218.03,
+    "duration": 0.2,
+    "gain": 0.13,
+    "sourceOffset": 0.8
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 226.13,
+    "duration": 0.2,
+    "gain": 0.13,
+    "sourceOffset": 0.8
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 353.663,
+    "duration": 0.2,
+    "gain": 0.13,
+    "sourceOffset": 0.8
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 241.9,
+    "duration": 0.24,
+    "gain": 0.1,
+    "sourceOffset": 0.35
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 280.3,
+    "duration": 0.24,
+    "gain": 0.1,
+    "sourceOffset": 0.35
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 300.1,
+    "duration": 0.24,
+    "gain": 0.1,
+    "sourceOffset": 0.35
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 326.167,
+    "duration": 0.24,
+    "gain": 0.1,
+    "sourceOffset": 0.35
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 252.617,
+    "duration": 0.12,
+    "gain": 0.06,
+    "sourceOffset": 0.7
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 263.35,
+    "duration": 0.12,
+    "gain": 0.06,
+    "sourceOffset": 0.7
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 267.55,
+    "duration": 0.12,
+    "gain": 0.06,
+    "sourceOffset": 0.7
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 292.433,
+    "duration": 0.3,
+    "gain": 0.16,
+    "sourceOffset": 0.1
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 310.3,
+    "duration": 0.35,
+    "gain": 0.13,
+    "sourceOffset": 0.5
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 316.633,
+    "duration": 0.22,
+    "gain": 0.1,
+    "sourceOffset": 0.5
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 321.033,
+    "duration": 0.18,
+    "gain": 0.09,
+    "sourceOffset": 0.3
+  },
+  {
+    "synth": "damped contact",
+    "at": 331.547,
+    "hz": 480,
+    "gain": 0.016
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 331.527,
+    "duration": 0.12,
+    "gain": 0.08,
+    "sourceOffset": 0.8
+  },
+  {
+    "synth": "damped contact",
+    "at": 370.78,
+    "hz": 545,
+    "gain": 0.016
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 370.76,
+    "duration": 0.12,
+    "gain": 0.08,
+    "sourceOffset": 0.8
+  },
+  {
+    "synth": "damped contact",
+    "at": 379.38,
+    "hz": 610,
+    "gain": 0.016
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 379.36,
+    "duration": 0.12,
+    "gain": 0.08,
+    "sourceOffset": 0.8
+  },
+  {
+    "synth": "damped contact",
+    "at": 381.547,
+    "hz": 675,
+    "gain": 0.016
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 381.527,
+    "duration": 0.12,
+    "gain": 0.08,
+    "sourceOffset": 0.8
+  },
+  {
+    "synth": "damped contact",
+    "at": 394.927,
+    "hz": 660,
+    "gain": 0.04
+  },
+  {
+    "synth": "damped contact",
+    "at": 401.127,
+    "hz": 660,
+    "gain": 0.04
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 405.433,
+    "duration": 0.3,
+    "gain": 0.16,
+    "sourceOffset": 0.1
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 428.817,
+    "duration": 0.1,
+    "gain": 0.08,
+    "sourceOffset": 0.9
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 429.217,
+    "duration": 0.1,
+    "gain": 0.08,
+    "sourceOffset": 0.9
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 429.617,
+    "duration": 0.1,
+    "gain": 0.08,
+    "sourceOffset": 0.9
+  },
+  {
+    "synth": "damped contact",
+    "at": 464.12,
+    "hz": 930,
+    "gain": 0.014
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 2.8,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 6.333,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 8.767,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 10.7,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 18.333,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 22.3,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 26.567,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 26.9,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 32.433,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 34.767,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 38.767,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 44.633,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 46.867,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 49.167,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 51.2,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 55.233,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 61.733,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 64.3,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 68.7,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 72.133,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 76.033,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 78.033,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 82.367,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 85.9,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 87.9,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 91.333,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 93.967,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 95.533,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 97.933,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 103.033,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 106.967,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 109.5,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 111.3,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 113.333,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 119.4,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 135.967,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 139.033,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 145.067,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 146.7,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 148.167,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 149.167,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 149.967,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 155.433,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 163.033,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 165.733,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 171.233,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 173.2,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 180.233,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 182.967,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 193.067,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 195.7,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 200.933,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 204.067,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 208.9,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 215.633,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 218.0,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 221.667,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 226.1,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 227.2,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 229.367,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 235.733,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 237.4,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 239.233,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 241.9,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 245.733,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 252.467,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 257.667,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 261.067,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 263.2,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 267.4,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 274.267,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 277.167,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 278.2,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 279.367,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 280.3,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 291.833,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 297.0,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 300.1,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 304.767,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 310.0,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 313.667,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 316.533,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 319.433,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 326.167,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 328.967,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 331.467,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 336.2,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 344.2,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 350.133,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 351.2,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 353.633,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 354.867,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 356.633,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 361.5,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 362.633,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 365.2,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 370.7,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 379.3,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 381.467,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 386.833,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 389.867,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 394.867,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 401.067,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 402.733,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 405.133,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 407.8,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 412.667,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 415.433,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 417.933,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 420.267,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 422.133,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 426.667,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 428.467,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 430.3,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 432.2,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 442.333,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 449.667,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 452.667,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  },
+  {
+    "file": "public/episodes/girlfriend-spy-test/sfx/clipboard.mp3",
+    "at": 459.533,
+    "duration": 0.055,
+    "gain": 0.026,
+    "sourceOffset": 0.95
+  }
+]

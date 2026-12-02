@@ -1,0 +1,122 @@
+{
+  "host": {
+    "sheet": "actions",
+    "quadrant": 0,
+    "bounds": [
+      193,
+      30,
+      866,
+      965
+    ],
+    "stage": [
+      960,
+      920
+    ],
+    "baseline": 891
+  },
+  "receive": {
+    "sheet": "actions",
+    "quadrant": 1,
+    "bounds": [
+      95,
+      51,
+      740,
+      966
+    ],
+    "stage": [
+      960,
+      920
+    ],
+    "baseline": 891
+  },
+  "send": {
+    "sheet": "actions",
+    "quadrant": 2,
+    "bounds": [
+      214,
+      13,
+      902,
+      957
+    ],
+    "stage": [
+      960,
+      920
+    ],
+    "baseline": 891
+  },
+  "point": {
+    "sheet": "actions",
+    "quadrant": 3,
+    "bounds": [
+      169,
+      5,
+      741,
+      948
+    ],
+    "stage": [
+      960,
+      920
+    ],
+    "baseline": 891
+  },
+  "count": {
+    "sheet": "reactions",
+    "quadrant": 0,
+    "bounds": [
+      244,
+      40,
+      848,
+      946
+    ],
+    "stage": [
+      960,
+      920
+    ],
+    "baseline": 891
+  },
+  "deadpan": {
+    "sheet": "reactions",
+    "quadrant": 1,
+    "bounds": [
+      209,
+      40,
+      757,
+      951
+    ],
+    "stage": [
+      960,
+      920
+    ],
+    "baseline": 891
+  },
+  "gasp": {
+    "sheet": "reactions",
+    "quadrant": 2,
+    "bounds": [
+      244,
+      30,
+      838,
+      946
+    ],
+    "stage": [
+      960,
+      920
+    ],
+    "baseline": 891
+  },
+  "pout": {
+    "sheet": "reactions",
+    "quadrant": 3,
+    "bounds": [
+      193,
+      37,
+      743,
+      946
+    ],
+    "stage": [
+      960,
+      920
+    ],
+    "baseline": 891
+  }
+}

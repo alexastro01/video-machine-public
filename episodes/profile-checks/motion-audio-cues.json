@@ -1,0 +1,236 @@
+[
+  {
+    "id": "opening-card-settle",
+    "start": 0,
+    "duration": 0.4,
+    "sound": "swipe"
+  },
+  {
+    "id": "counter-pointer-approach",
+    "start": 0.53,
+    "duration": 0.25,
+    "sound": "swipe"
+  },
+  {
+    "id": "counter-contact",
+    "start": 0.78,
+    "duration": 0.12,
+    "sound": "tap"
+  },
+  {
+    "id": "counter-roll",
+    "start": 0.8150000000000001,
+    "duration": 0.22,
+    "sound": "pop"
+  },
+  {
+    "id": "eye-becomes-notification",
+    "start": 1.3199999952316284,
+    "duration": 0.42,
+    "sound": "swipe"
+  },
+  {
+    "id": "close-pointer-approach",
+    "start": 4.590000152587891,
+    "duration": 0.25,
+    "sound": "swipe"
+  },
+  {
+    "id": "close-contact",
+    "start": 4.840000152587891,
+    "duration": 0.12,
+    "sound": "tap"
+  },
+  {
+    "id": "profile-compresses",
+    "start": 4.90000015258789,
+    "duration": 0.42,
+    "sound": "swipe"
+  },
+  {
+    "id": "notification-received",
+    "start": 5.94,
+    "duration": 0.42,
+    "sound": "receive"
+  },
+  {
+    "id": "miko-panic",
+    "start": 5.96,
+    "duration": 0.28,
+    "sound": "pop"
+  },
+  {
+    "id": "receipt-to-chat",
+    "start": 8.113333333333333,
+    "duration": 0.48,
+    "sound": "swipe"
+  },
+  {
+    "id": "draft-glitch-0",
+    "start": 9.033333333333333,
+    "duration": 0.11,
+    "sound": "typing"
+  },
+  {
+    "id": "draft-glitch-1",
+    "start": 9.253333752950033,
+    "duration": 0.11,
+    "sound": "typing"
+  },
+  {
+    "id": "draft-glitch-2",
+    "start": 9.513333028157552,
+    "duration": 0.11,
+    "sound": "typing"
+  },
+  {
+    "id": "draft-research-0",
+    "start": 11.059999618530274,
+    "duration": 0.11,
+    "sound": "typing"
+  },
+  {
+    "id": "delete1",
+    "start": 10.133333333333333,
+    "duration": 0.2,
+    "sound": "swipe"
+  },
+  {
+    "id": "delete1-key-0",
+    "start": 10.133333333333333,
+    "duration": 0.06,
+    "sound": "tap"
+  },
+  {
+    "id": "delete1-key-1",
+    "start": 10.198333333333332,
+    "duration": 0.06,
+    "sound": "tap"
+  },
+  {
+    "id": "delete1-key-2",
+    "start": 10.263333333333334,
+    "duration": 0.06,
+    "sound": "tap"
+  },
+  {
+    "id": "delete2",
+    "start": 11.85,
+    "duration": 0.2,
+    "sound": "swipe"
+  },
+  {
+    "id": "delete2-key-0",
+    "start": 11.85,
+    "duration": 0.06,
+    "sound": "tap"
+  },
+  {
+    "id": "delete2-key-1",
+    "start": 11.915,
+    "duration": 0.06,
+    "sound": "tap"
+  },
+  {
+    "id": "delete2-key-2",
+    "start": 11.98,
+    "duration": 0.06,
+    "sound": "tap"
+  },
+  {
+    "id": "typing-bubble-enters",
+    "start": 12.633333333333333,
+    "duration": 0.28,
+    "sound": "receive"
+  },
+  {
+    "id": "typing-dot-0",
+    "start": 12.933333333333334,
+    "duration": 0.13,
+    "sound": "pop"
+  },
+  {
+    "id": "typing-dot-1",
+    "start": 13.113333333333333,
+    "duration": 0.13,
+    "sound": "pop"
+  },
+  {
+    "id": "typing-dot-2",
+    "start": 13.293333333333333,
+    "duration": 0.13,
+    "sound": "pop"
+  },
+  {
+    "id": "typing-dot-3",
+    "start": 13.473333333333333,
+    "duration": 0.13,
+    "sound": "pop"
+  },
+  {
+    "id": "typing-dot-4",
+    "start": 13.653333333333334,
+    "duration": 0.13,
+    "sound": "pop"
+  },
+  {
+    "id": "typing-dot-5",
+    "start": 13.833333333333334,
+    "duration": 0.13,
+    "sound": "pop"
+  },
+  {
+    "id": "reply-becomes-ticket",
+    "start": 14.15,
+    "duration": 0.45,
+    "sound": "swipe"
+  },
+  {
+    "id": "plane-follows-route",
+    "start": 14.759999847412109,
+    "duration": 0.58,
+    "sound": "swipe"
+  },
+  {
+    "id": "incoming-screenshot",
+    "start": 16.763333638509113,
+    "duration": 0.4,
+    "sound": "receive"
+  },
+  {
+    "id": "screenshot-capture",
+    "start": 16.963333638509113,
+    "duration": 0.23,
+    "sound": "shutter"
+  },
+  {
+    "id": "screenshot-expands",
+    "start": 17.86,
+    "duration": 0.52,
+    "sound": "swipe"
+  },
+  {
+    "id": "93-reveal",
+    "start": 18.879999618530274,
+    "duration": 0.28,
+    "sound": "pop"
+  },
+  {
+    "id": "paired-counters",
+    "start": 20.806666666666665,
+    "duration": 0.48,
+    "sound": "swipe"
+  },
+  {
+    "id": "mutual-recognition",
+    "start": 21.066666666666666,
+    "duration": 0.3,
+    "sound": "receive"
+  },
+  {
+    "id": "return-to-profile",
+    "start": 23.05,
+    "duration": 0.95,
+    "sound": "swipe"
+  }
+]

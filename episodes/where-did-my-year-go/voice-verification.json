@@ -1,0 +1,10 @@
+{
+  "revision": 2,
+  "exactNormalizedMatch": true,
+  "expectedWords": 85,
+  "recognizedWords": 85,
+  "originalWordTimingReport": "revisions/v2/timing-preservation.json",
+  "addedTake": "realization-v2-words.json",
+  "encodedVerification": "encoded-speech-verification-v2.json",
+  "listened": false
+}

@@ -1,0 +1,47 @@
+{
+  "mix": "mix.wav",
+  "speechRate": 1,
+  "mixGainDb": -0.08999999999999986,
+  "premix": {
+    "input_i": "-16.91",
+    "input_tp": "-4.10",
+    "input_lra": "2.30",
+    "input_thresh": "-28.38",
+    "output_i": "-17.10",
+    "output_tp": "-4.10",
+    "output_lra": "2.50",
+    "output_thresh": "-28.47",
+    "normalization_type": "dynamic",
+    "target_offset": "0.10"
+  },
+  "music": {
+    "source": "public/episodes/profile-checks/music-takes-v3/take-3.mp3",
+    "rms": 0.019
+  },
+  "sfx": [
+    {
+      "id": "pop",
+      "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/mix/floraphonic-ui-pop-up-5-197889.mp3",
+      "file": "public/episodes/full-stack-subscriber/sfx/pop.mp3",
+      "sha256": "eb83c3604f6501b4f16b9af9dfae04873e6c3ef38ba7e6bf963505f47ef190a3"
+    },
+    {
+      "id": "swipe",
+      "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/mix/Fast whip.wav",
+      "file": "public/episodes/full-stack-subscriber/sfx/swipe.wav",
+      "sha256": "0db450b4b4da9cfa51bb8042a3cc2a8be736baeb3225cff83cd0ed69a17977af"
+    },
+    {
+      "id": "tap",
+      "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/Clicks/Click_02.wav",
+      "file": "public/episodes/full-stack-subscriber/sfx/tap.wav",
+      "sha256": "74de383e54b0a830327b8870560efa288e4f0c1133f3c63417e9c4465552ea4f"
+    },
+    {
+      "id": "typing",
+      "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/336 SFX/MIX/typing_keyboard.mp3",
+      "file": "public/episodes/full-stack-subscriber/sfx/typing.mp3",
+      "sha256": "e4530ddd5f37de522a922a5d60ffce2964933063651cbd013875d939111ed80b"
+    }
+  ]
+}

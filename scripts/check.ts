@@ -16,6 +16,27 @@ if (!captions.length)
 for (const item of episode.storyItems ?? [])
   if (!existsSync(`public/${item.file}`))
     throw new Error(`Missing story item: public/${item.file}`);
+for (const file of Object.values(episode.meatProxyEdit?.portraits ?? {}))
+  if (!existsSync(`public/${file}`))
+    throw new Error(`Missing portrait: public/${file}`);
+const poseTrack = episode.presenterEdit?.poses;
+const dashboard = episode.presenterEdit?.dashboard;
+const advice = episode.presenterEdit?.advice;
+const frameCount = Math.round(episode.duration * episode.fps);
+for (const pose of Object.values(poseTrack?.assets ?? {}))
+  for (const file of [pose.image, ...(pose.mouth?.frames ?? [])])
+    if (!existsSync(`public/${file}`))
+      throw new Error(`Missing presenter pose asset: public/${file}`);
+if (poseTrack?.cues.some(({ start }) => start >= frameCount))
+  throw new Error("Presenter pose cue exceeds the episode");
+if (dashboard && dashboard.cues.submit >= frameCount)
+  throw new Error("Dashboard submission exceeds the episode");
+if (advice?.cards.some(({ start }) => start >= frameCount))
+  throw new Error("Advice card exceeds the episode");
+for (const card of advice?.cards ?? [])
+  for (const graphic of card.graphics ?? [])
+    if (!existsSync(`public/${graphic.file}`))
+      throw new Error(`Missing advice graphic: public/${graphic.file}`);
 for (const layer of episode.ukEdit?.soundLayers ?? []) {
   if (!existsSync(`public/${layer.file}`))
     throw new Error(`Missing sound layer: ${layer.file}`);
@@ -39,6 +60,7 @@ for (const c of captions) {
 }
 for (const [name, asset] of Object.entries(episode.audio)) {
   if (typeof asset !== "string") continue;
+  if (name === "music" && episode.meatProxyEdit?.musicEnabled === false) continue;
   const file = `public/${asset}`;
   if (!existsSync(file)) throw new Error(`Missing ${name}: ${file}`);
   const seconds = duration(file);
@@ -84,7 +106,7 @@ const exportCaptions = episode.claudeEdit?.flat ? captions :
           `${folder}/transcript-source.json`,
         ).words,
       )
-    : episode.renderer === "hyperframes" && existsSync(phraseFile)
+    : (episode.renderer === "hyperframes" || episode.world === "explained-by-cats") && existsSync(phraseFile)
       ? json<{ start: number; end: number; text: string }[]>(phraseFile).map(
           (c) => ({
             startMs: Math.round(c.start * 1000),

@@ -1,0 +1,200 @@
+[
+  {
+    "sound": "tap",
+    "at": 0.23,
+    "duration": 0.13,
+    "peak": 0.091
+  },
+  {
+    "sound": "payment-error",
+    "at": 0.45,
+    "duration": 0.3,
+    "peak": 0.077
+  },
+  {
+    "sound": "launch-ping",
+    "at": 1.36,
+    "duration": 0.39,
+    "peak": 0.067
+  },
+  {
+    "sound": "swipe",
+    "at": 1.36,
+    "duration": 0.27,
+    "peak": 0.024
+  },
+  {
+    "sound": "swipe",
+    "at": 3,
+    "duration": 0.28,
+    "peak": 0.03
+  },
+  {
+    "sound": "pop",
+    "at": 3.53,
+    "duration": 0.13,
+    "peak": 0.026
+  },
+  {
+    "sound": "pop",
+    "at": 3.65,
+    "duration": 0.13,
+    "peak": 0.026
+  },
+  {
+    "sound": "tap",
+    "at": 3.78,
+    "duration": 0.13,
+    "peak": 0.091
+  },
+  {
+    "sound": "pop",
+    "at": 3.79,
+    "duration": 0.13,
+    "peak": 0.026
+  },
+  {
+    "sound": "swipe",
+    "at": 7,
+    "duration": 0.28,
+    "peak": 0.03
+  },
+  {
+    "sound": "typing",
+    "at": 7.23,
+    "duration": 0.16,
+    "peak": 0.032
+  },
+  {
+    "sound": "typing",
+    "at": 7.4,
+    "duration": 0.16,
+    "peak": 0.032
+  },
+  {
+    "sound": "typing",
+    "at": 7.7,
+    "duration": 0.1,
+    "peak": 0.032
+  },
+  {
+    "sound": "typing",
+    "at": 7.8,
+    "duration": 0.16,
+    "peak": 0.032
+  },
+  {
+    "sound": "typing",
+    "at": 7.98,
+    "duration": 0.16,
+    "peak": 0.032
+  },
+  {
+    "sound": "typing",
+    "at": 8.2,
+    "duration": 0.16,
+    "peak": 0.032
+  },
+  {
+    "sound": "swipe",
+    "at": 8.72,
+    "duration": 0.36,
+    "peak": 0.055
+  },
+  {
+    "sound": "tap",
+    "at": 9.86,
+    "duration": 0.14,
+    "peak": 0.086
+  },
+  {
+    "sound": "landing-thump",
+    "at": 9.86,
+    "duration": 0.23,
+    "peak": 0.096
+  },
+  {
+    "sound": "swipe",
+    "at": 12,
+    "duration": 0.28,
+    "peak": 0.03
+  },
+  {
+    "sound": "swipe",
+    "at": 13.69,
+    "duration": 0.28,
+    "peak": 0.039
+  },
+  {
+    "sound": "tap",
+    "at": 14.27,
+    "duration": 0.12,
+    "peak": 0.05
+  },
+  {
+    "sound": "swipe",
+    "at": 14.85,
+    "duration": 0.28,
+    "peak": 0.03
+  },
+  {
+    "sound": "typing",
+    "at": 14.85,
+    "duration": 0.72,
+    "peak": 0.038
+  },
+  {
+    "sound": "pop",
+    "at": 15.38,
+    "duration": 0.16,
+    "peak": 0.034
+  },
+  {
+    "sound": "tap",
+    "at": 17.27,
+    "duration": 0.13,
+    "peak": 0.091
+  },
+  {
+    "sound": "swipe",
+    "at": 17.39,
+    "duration": 0.36,
+    "peak": 0.055
+  },
+  {
+    "sound": "tap",
+    "at": 18.53,
+    "duration": 0.14,
+    "peak": 0.086
+  },
+  {
+    "sound": "landing-thump",
+    "at": 18.53,
+    "duration": 0.23,
+    "peak": 0.096
+  },
+  {
+    "sound": "payment-error",
+    "at": 18.75,
+    "duration": 0.3,
+    "peak": 0.077
+  },
+  {
+    "sound": "launch-ping",
+    "at": 20.15,
+    "duration": 0.39,
+    "peak": 0.067
+  },
+  {
+    "sound": "swipe",
+    "at": 20.15,
+    "duration": 0.27,
+    "peak": 0.024
+  },
+  {
+    "sound": "tap",
+    "at": 20.52,
+    "duration": 0.08,
+    "peak": 0.091
+  }
+]

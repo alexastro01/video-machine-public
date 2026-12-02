@@ -1,0 +1,96 @@
+{
+  "id": "norbert-industrial-talk",
+  "width": 3072,
+  "height": 2304,
+  "cellWidth": 768,
+  "cellHeight": 768,
+  "columns": 4,
+  "rows": 3,
+  "frameCount": 12,
+  "frameDurationMs": 200,
+  "crop": {
+    "x": 196,
+    "y": 24,
+    "width": 376,
+    "height": 737
+  },
+  "cells": [
+    {
+      "left": 196,
+      "top": 30,
+      "right": 571,
+      "bottom": 760
+    },
+    {
+      "left": 197,
+      "top": 40,
+      "right": 570,
+      "bottom": 760
+    },
+    {
+      "left": 197,
+      "top": 54,
+      "right": 570,
+      "bottom": 760
+    },
+    {
+      "left": 197,
+      "top": 63,
+      "right": 569,
+      "bottom": 760
+    },
+    {
+      "left": 197,
+      "top": 41,
+      "right": 571,
+      "bottom": 760
+    },
+    {
+      "left": 197,
+      "top": 28,
+      "right": 570,
+      "bottom": 760
+    },
+    {
+      "left": 197,
+      "top": 27,
+      "right": 570,
+      "bottom": 760
+    },
+    {
+      "left": 197,
+      "top": 27,
+      "right": 570,
+      "bottom": 760
+    },
+    {
+      "left": 197,
+      "top": 24,
+      "right": 571,
+      "bottom": 760
+    },
+    {
+      "left": 198,
+      "top": 24,
+      "right": 570,
+      "bottom": 760
+    },
+    {
+      "left": 197,
+      "top": 24,
+      "right": 570,
+      "bottom": 760
+    },
+    {
+      "left": 197,
+      "top": 24,
+      "right": 570,
+      "bottom": 760
+    }
+  ],
+  "background": false,
+  "worldHeight": 2.822982216142271,
+  "source": "output/imagegen/immortal-film-v2/norbert-industrial-talk/norbert-industrial-talk.gif",
+  "nativeAnimation": true,
+  "playback": "finite action then hold"
+}

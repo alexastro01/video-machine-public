@@ -1,0 +1,163 @@
+{
+  "source": "public/episodes/make-no-mistakes/voices/twist-take3.wav",
+  "sha256": "8a460abb12558452d2473e82ddf07f55ded2a77e33622f2445a1ff20f5ec489c",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "IN A WHOLE YEAR THAT DATEBASE HAD ONLY ONE TOP LEVEL EMERGENCY WHEN IN ITS GENERATION LAUNCHED OVER A HUNDRED MILLION PEOPLE SIGNED UP IN A WEEK AND WRITES JUMPED MORE THAN TEN TIMES",
+  "words": [
+    {
+      "text": "In",
+      "start": 1.4825,
+      "end": 1.5225
+    },
+    {
+      "text": "a",
+      "start": 1.5825,
+      "end": 1.6025
+    },
+    {
+      "text": "whole",
+      "start": 1.7025,
+      "end": 1.9425
+    },
+    {
+      "text": "year,",
+      "start": 2.0225,
+      "end": 2.2625
+    },
+    {
+      "text": "that",
+      "start": 2.5025,
+      "end": 2.6625
+    },
+    {
+      "text": "database",
+      "start": 2.7425,
+      "end": 3.1625
+    },
+    {
+      "text": "had",
+      "start": 3.2425,
+      "end": 3.3825
+    },
+    {
+      "text": "only",
+      "start": 3.6425,
+      "end": 3.8625
+    },
+    {
+      "text": "one",
+      "start": 4.1225,
+      "end": 4.2425
+    },
+    {
+      "text": "top-level",
+      "start": 4.3425,
+      "end": 4.8425
+    },
+    {
+      "text": "emergency:",
+      "start": 4.9025,
+      "end": 5.4025
+    },
+    {
+      "text": "when",
+      "start": 5.7225,
+      "end": 5.8225
+    },
+    {
+      "text": "image",
+      "start": 5.9825,
+      "end": 6.1825
+    },
+    {
+      "text": "generation",
+      "start": 6.2425,
+      "end": 6.7625
+    },
+    {
+      "text": "launched,",
+      "start": 6.8425,
+      "end": 7.1225
+    },
+    {
+      "text": "over",
+      "start": 7.3025,
+      "end": 7.4425
+    },
+    {
+      "text": "100",
+      "start": 7.7225,
+      "end": 8.1025
+    },
+    {
+      "text": "million",
+      "start": 8.1825,
+      "end": 8.5025
+    },
+    {
+      "text": "people",
+      "start": 8.5825,
+      "end": 8.8625
+    },
+    {
+      "text": "signed",
+      "start": 8.9825,
+      "end": 9.2625
+    },
+    {
+      "text": "up",
+      "start": 9.3625,
+      "end": 9.4025
+    },
+    {
+      "text": "in",
+      "start": 9.5425,
+      "end": 9.5825
+    },
+    {
+      "text": "a",
+      "start": 9.6625,
+      "end": 9.6825
+    },
+    {
+      "text": "week,",
+      "start": 9.7625,
+      "end": 9.9625
+    },
+    {
+      "text": "and",
+      "start": 10.5625,
+      "end": 10.6225
+    },
+    {
+      "text": "writes",
+      "start": 10.6825,
+      "end": 10.9825
+    },
+    {
+      "text": "jumped",
+      "start": 11.1225,
+      "end": 11.3825
+    },
+    {
+      "text": "more",
+      "start": 11.4625,
+      "end": 11.6625
+    },
+    {
+      "text": "than",
+      "start": 11.7225,
+      "end": 11.8425
+    },
+    {
+      "text": "ten",
+      "start": 11.9825,
+      "end": 12.2025
+    },
+    {
+      "text": "times.",
+      "start": 12.3425,
+      "end": 12.7625
+    }
+  ]
+}

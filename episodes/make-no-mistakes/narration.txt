@@ -1,0 +1,35 @@
+Typing 'MAKE NO MISTAKES' in caps literally costs double. And it doesn't even work. But 4 other words can.
+
+Your message hits Cloudflare, then OpenAI checks who you are and whether you've hit your limit.
+
+'Make no mistakes' does not get you past rate limits.
+
+Let's follow one prompt and see how it's checked, read, answered and saved.
+
+The model reads chunks called tokens. 'Make no mistakes' is three of them.
+
+Yell it in caps, and it's six.
+
+Then, the GPUs. Your prompt is batched with others, and the model predicts your answer one token at a time.
+
+It doesn't know how its sentence ends either. Just like you in standup.
+
+Then, streaming. Pieces of the answer are sent as they're ready. That's why the answer types itself out.
+
+It's not being dramatic. It just hasn't thought of the next word yet.
+
+Finally, the database. ChatGPT's core PostgreSQL database has just one main server taking all the writes.
+
+One database, doing everyone's homework.
+
+Nearly 50 read copies around the world handle the reading, and a pooler called PgBouncer cut connection time from 50 milliseconds to 5.
+
+And OpenAI's actual rule is: no new tables. Even OpenAI has a database nobody's allowed to touch.
+
+So it's a front door that checks you, a tokenizer that chops you up, GPUs that guess one token at a time, a stream that ships it live, and one very tired database.
+
+In a whole year, that database had only one top-level emergency: when image generation launched, over 100 million people signed up in a week, and writes jumped more than ten times.
+
+So does 'make no mistakes' work? To the model, it's three more tokens. But OpenAI's GPT-5 launch post says 'think hard about this' can route you to a thinking model.
+
+...Not that I'm telling you what to type.

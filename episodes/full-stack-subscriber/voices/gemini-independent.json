@@ -1,0 +1,63 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 4.239999771118164,
+  "text": "Same done. What do you put on your CV?",
+  "words": [
+    {
+      "word": "Same",
+      "start": 0,
+      "end": 0.8399999737739563
+    },
+    {
+      "word": "done",
+      "start": 0.8399999737739563,
+      "end": 1.8600000143051147
+    },
+    {
+      "word": "What",
+      "start": 2.0799999237060547,
+      "end": 2.640000104904175
+    },
+    {
+      "word": "do",
+      "start": 2.640000104904175,
+      "end": 2.799999952316284
+    },
+    {
+      "word": "you",
+      "start": 2.799999952316284,
+      "end": 2.9200000762939453
+    },
+    {
+      "word": "put",
+      "start": 2.9200000762939453,
+      "end": 3.0799999237060547
+    },
+    {
+      "word": "on",
+      "start": 3.0799999237060547,
+      "end": 3.259999990463257
+    },
+    {
+      "word": "your",
+      "start": 3.259999990463257,
+      "end": 3.5399999618530273
+    },
+    {
+      "word": "CV",
+      "start": 3.5399999618530273,
+      "end": 3.8399999141693115
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 5
+  },
+  "sourceFile": "public/episodes/full-stack-subscriber/source-gemini-take-1.mp3",
+  "sourceSha256": "8cfbffe3fa1326482e595b936895df7d5d30032513a07ef11db74942e3b0ad3f",
+  "model": "whisper-1",
+  "requestId": "req_221247267c254dcb913130e3408bac0d",
+  "createdAt": "2026-11-17T08:55:34.282Z",
+  "automaticRetries": 0
+}

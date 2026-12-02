@@ -2,7 +2,7 @@
 
 **Project** {{projectName}} (`{{projectId}}`). [Project script examples and style]({{styleGuide}}) · [Profile]({{profile}}) · [Cast and voices]({{cast}})
 
-## Creative direction
+## Robert’s direction
 
 | Decision | For this episode |
 | --- | --- |
@@ -10,7 +10,7 @@
 | Topic, supplied script or exact lines | |
 | Reference cut and the moment to borrow | |
 | Must-keep details or exceptions to channel defaults | |
-| Review choice for this video | |
+| Robert’s review choice for this video | |
 
 ## Proposed treatment
 

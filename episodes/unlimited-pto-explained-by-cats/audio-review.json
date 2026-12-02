@@ -1,0 +1,39 @@
+{
+  "meters": {
+    "narration": {
+      "channels": 1,
+      "sampleRate": 48000,
+      "samples": 1752000,
+      "integratedLUFS": -17.69,
+      "truePeakDBTP": -2.0
+    },
+    "effects": {
+      "channels": 1,
+      "sampleRate": 48000,
+      "samples": 1752000,
+      "integratedLUFS": -43.05,
+      "truePeakDBTP": -17.0
+    },
+    "music": {
+      "channels": 2,
+      "sampleRate": 48000,
+      "samples": 1752000,
+      "integratedLUFS": -30.49,
+      "truePeakDBTP": -13.93
+    },
+    "mix": {
+      "channels": 2,
+      "sampleRate": 48000,
+      "samples": 1752000,
+      "integratedLUFS": -14.64,
+      "truePeakDBTP": -1.04
+    }
+  },
+  "zoomAccentMeasuredSeconds": 2.83,
+  "originalNarrationPCM": "Bit-for-bit match for every original sample after the 144,000-sample intro.",
+  "mixTranscription": {
+    "model": "Whisper small.en (local, independent transcription)",
+    "text": "Unlimited paid time off. Explained by Cat. Cat gets a new job. Unlimited paid time off. No set number of vacation days. Same paycheck. Cat packs sunglasses. Tuna. Back up tuna. Cat picks two weeks in July. Before hitting send, Cat checks the team calendar. Tabby took a Friday. Mittens took half a Friday. Boss Cat went to the vet and joined the meeting in a cone. Cat changes two weeks to one week. One week to Friday. Deletes Friday. Friday comes. Cats in the suitcase eating tuna. Suitcase is under the desk.",
+    "review": "All lines are present. The independent recognizer spaced backup as back up and transcribed Cat’s as Cats."
+  }
+}

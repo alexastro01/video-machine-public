@@ -1,0 +1,20 @@
+[
+  {
+    "id": "pop",
+    "file": "public/episodes/shower-singing/sfx/pop.mp3",
+    "copiedFrom": "public/episodes/ok-message-motion/sfx/pop.mp3",
+    "originalSource": "Robert local SFX library, see episodes/ok-message-motion/assets/sfx-ledger.json"
+  },
+  {
+    "id": "tap",
+    "file": "public/episodes/shower-singing/sfx/tap.wav",
+    "copiedFrom": "public/episodes/ok-message-motion/sfx/tap.wav",
+    "originalSource": "Robert local SFX library, see episodes/ok-message-motion/assets/sfx-ledger.json"
+  },
+  {
+    "id": "swipe",
+    "file": "public/episodes/shower-singing/sfx/swipe.wav",
+    "copiedFrom": "public/episodes/ok-message-motion/sfx/swipe.wav",
+    "originalSource": "Robert local SFX library, see episodes/ok-message-motion/assets/sfx-ledger.json"
+  }
+]

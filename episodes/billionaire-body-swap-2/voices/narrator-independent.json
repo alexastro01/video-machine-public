@@ -1,0 +1,68 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 4.320000171661377,
+  "text": "You swapped bodies with a billionaire! He won't swap back.",
+  "words": [
+    {
+      "word": "You",
+      "start": 0,
+      "end": 0.41999998688697815
+    },
+    {
+      "word": "swapped",
+      "start": 0.41999998688697815,
+      "end": 0.7200000286102295
+    },
+    {
+      "word": "bodies",
+      "start": 0.7200000286102295,
+      "end": 1.2000000476837158
+    },
+    {
+      "word": "with",
+      "start": 1.2000000476837158,
+      "end": 1.4600000381469727
+    },
+    {
+      "word": "a",
+      "start": 1.4600000381469727,
+      "end": 1.7599999904632568
+    },
+    {
+      "word": "billionaire",
+      "start": 1.7599999904632568,
+      "end": 2.200000047683716
+    },
+    {
+      "word": "He",
+      "start": 2.9000000953674316,
+      "end": 3.059999942779541
+    },
+    {
+      "word": "won't",
+      "start": 3.059999942779541,
+      "end": 3.319999933242798
+    },
+    {
+      "word": "swap",
+      "start": 3.319999933242798,
+      "end": 3.619999885559082
+    },
+    {
+      "word": "back",
+      "start": 3.619999885559082,
+      "end": 4.059999942779541
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 5
+  },
+  "sourceFile": "public/episodes/billionaire-body-swap-2/source-narrator-take-1.mp3",
+  "sourceSha256": "dac3e1d20725d7ce9296eb751d9365da3150e7060ab766ea39ea7ebd14bd0b1f",
+  "model": "whisper-1",
+  "requestId": "req_4076e0a0b17f462cb8bff327241735ca",
+  "createdAt": "2026-11-15T16:36:40.061Z",
+  "automaticRetries": 0
+}

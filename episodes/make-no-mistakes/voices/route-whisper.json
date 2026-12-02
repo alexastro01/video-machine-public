@@ -1,0 +1,83 @@
+{
+  "text": " Let's follow one prompt and see how it's checked. Read, answered, and saved.",
+  "words": [
+    {
+      "word": " Let's",
+      "start": 2.1399999999999992,
+      "end": 2.78,
+      "probability": 0.9217696785926819
+    },
+    {
+      "word": " follow",
+      "start": 2.78,
+      "end": 3.02,
+      "probability": 0.9906501770019531
+    },
+    {
+      "word": " one",
+      "start": 3.02,
+      "end": 3.36,
+      "probability": 0.9876981377601624
+    },
+    {
+      "word": " prompt",
+      "start": 3.36,
+      "end": 3.74,
+      "probability": 0.9902730584144592
+    },
+    {
+      "word": " and",
+      "start": 3.74,
+      "end": 4.06,
+      "probability": 0.9612815380096436
+    },
+    {
+      "word": " see",
+      "start": 4.06,
+      "end": 4.28,
+      "probability": 0.9979619979858398
+    },
+    {
+      "word": " how",
+      "start": 4.28,
+      "end": 4.52,
+      "probability": 0.9976282715797424
+    },
+    {
+      "word": " it's",
+      "start": 4.52,
+      "end": 4.78,
+      "probability": 0.9651329517364502
+    },
+    {
+      "word": " checked.",
+      "start": 4.78,
+      "end": 5.16,
+      "probability": 0.9957263469696045
+    },
+    {
+      "word": " Read,",
+      "start": 5.86,
+      "end": 6.02,
+      "probability": 0.44978296756744385
+    },
+    {
+      "word": " answered,",
+      "start": 6.44,
+      "end": 6.84,
+      "probability": 0.8672579526901245
+    },
+    {
+      "word": " and",
+      "start": 7.16,
+      "end": 7.18,
+      "probability": 0.7544183135032654
+    },
+    {
+      "word": " saved.",
+      "start": 7.18,
+      "end": 7.4,
+      "probability": 0.26265043020248413
+    }
+  ]
+}

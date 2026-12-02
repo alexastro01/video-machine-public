@@ -1,0 +1,9 @@
+{
+  "source": "public/episodes/billionaire-body-swap-2/source-mosquito-long.wav",
+  "provenance": "episodes/billionaire-body-swap-2/assets/music-source-v2.json",
+  "mode": "One constant gain, matching the earlier series mix.",
+  "gainDb": -11.85,
+  "duration": 34.2,
+  "ducking": false,
+  "edgeTaperMilliseconds": 5
+}

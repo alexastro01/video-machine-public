@@ -1,0 +1,43 @@
+{
+  "requestedChanges": [
+    "1.2x playback with synced captions",
+    "Review the complete work",
+    "Shorter spoken setup and opening motion"
+  ],
+  "removedLine": "Apparently, I can sing.",
+  "newOpening": "The wet sung performance starts at 0; the dry version arrives before 2 seconds.",
+  "beats": [
+    {
+      "beat": "wet singing",
+      "deliveryStart": 0.0
+    },
+    {
+      "beat": "dry reveal",
+      "deliveryStart": 1.944
+    },
+    {
+      "beat": "reaction",
+      "deliveryStart": 3.444
+    },
+    {
+      "beat": "same recording proof",
+      "deliveryStart": 4.792
+    },
+    {
+      "beat": "tiles explanation",
+      "deliveryStart": 6.333
+    },
+    {
+      "beat": "bathroom punchline",
+      "deliveryStart": 21.694
+    }
+  ],
+  "authoringChecks": {
+    "lintPassed": true,
+    "testsPassed": 63,
+    "episodeCheckPassed": true
+  },
+  "encodedDeliveryReviewed": true,
+  "userApproved": false,
+  "review": "episodes/shower-singing/motion-review-v3.md"
+}

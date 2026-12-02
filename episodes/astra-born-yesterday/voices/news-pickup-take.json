@@ -1,0 +1,16 @@
+{
+  "provider": "OpenAI API",
+  "endpoint": "/v1/audio/speech",
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "coral",
+  "input": "GPT-6.2 Astra is the worst model ever released. At least, that's what people are saying on Twitter.",
+  "instructions": "Read this like a young woman calmly reading a headline aloud to a friend, brisk, casual and deadpan. Fit it into one breath in five seconds. Keep \"GPT-six-point-two-Astra\" flowing together, without pauses around the name. Carry straight through the full stop into the attribution. Clear speech, no dramatic emphasis or pauses.",
+  "response_format": "wav",
+  "speed": 1,
+  "createdAt": "2026-11-18T15:19:12.900Z",
+  "requestId": "req_c13139c820804bcbaf666065f1ecc214",
+  "sourceFile": "public/episodes/astra-born-yesterday/voices/news-pickup.wav",
+  "automaticRetries": 0,
+  "disclosure": "Narration generated with OpenAI's coral AI voice.",
+  "documentation": "https://developers.openai.com/api/docs/guides/text-to-speech"
+}

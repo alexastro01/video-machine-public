@@ -1,0 +1,56 @@
+{
+  "revision": 4,
+  "source": "renders/inventions-since-2000/inventions-since-2000-v3.mp4",
+  "normalOutput": "renders/inventions-since-2000/inventions-since-2000-v3.mp4",
+  "speedOutput": "renders/inventions-since-2000/inventions-since-2000-v4-1p1x.mp4",
+  "speed": 1.1,
+  "fps": 30,
+  "sourceDuration": 406.4,
+  "sourceFrames": 12192,
+  "duration": 369.4545454545454,
+  "frames": 11084,
+  "audioSource": "public/episodes/inventions-since-2000/delivery-mix.wav",
+  "audioMaster": "public/episodes/inventions-since-2000/delivery-mix-1.1x.wav",
+  "audioMetadata": "episodes/inventions-since-2000/delivery-loudness-1.1x.json",
+  "timingFolder": "episodes/inventions-since-2000/delivery-1.1x",
+  "patches": [],
+  "changes": [
+    "1.1x delivery from the corrected normal-speed v3.",
+    "Caption times scaled directly from the selected 1x take using the same factor."
+  ],
+  "userApproved": false,
+  "assembled": true,
+  "method": "Fresh 1.1x delivery from the corrected normal-speed source; exact rational video clock, pitch-preserved audio and caption times scaled from the selected source take.",
+  "files": {
+    "renders/inventions-since-2000/inventions-since-2000-v4-1p1x.mp4": {
+      "bytes": 222755985,
+      "sha256": "82e0948eba6eefae97a0b0948e945f7dfb86cc86cd656aca1886f4af93276a6e"
+    }
+  },
+  "verified": {
+    "at": "2026-11-10T18:54:25.841325+00:00",
+    "playbackSpeed": 1.1,
+    "sourceDuration": 406.4,
+    "duration": 369.466016,
+    "frames": 11084,
+    "width": 1920,
+    "height": 1080,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "audioSampleRate": "48000",
+    "pixelFormat": "yuv420p",
+    "colorSpace": "bt709",
+    "colorRange": "tv",
+    "decodedWithoutErrors": true,
+    "integratedLufs": -14,
+    "truePeakDbfs": -0.2,
+    "captionWords": 881,
+    "captionCues": 529,
+    "audioMuxAlignmentMaxOffsetMs": 0.0,
+    "timingFields": [
+      "startMs",
+      "endMs",
+      "timestampMs"
+    ]
+  }
+}

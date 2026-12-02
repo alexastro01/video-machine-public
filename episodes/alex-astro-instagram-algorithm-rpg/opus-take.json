@@ -1,0 +1,163 @@
+{
+  "source": ".cache/instagram-rpg/opus-1.mp3",
+  "sha256": "daa8a6fdb9f1b772df7c4691e52d8c0e74a2de7e15c59a21d2dfcaf81072154a",
+  "method": "wav2vec2 full CTC path, 20 ms stride",
+  "words": [
+    {
+      "text": "Wrong.",
+      "start": 0.2425,
+      "end": 0.5825
+    },
+    {
+      "text": "It’s",
+      "start": 1.1025,
+      "end": 1.2425
+    },
+    {
+      "text": "not",
+      "start": 1.3425,
+      "end": 1.5025
+    },
+    {
+      "text": "one",
+      "start": 1.7425,
+      "end": 1.8425
+    },
+    {
+      "text": "algorithm.",
+      "start": 1.9625,
+      "end": 2.4225
+    },
+    {
+      "text": "It’s",
+      "start": 2.8025,
+      "end": 2.9225
+    },
+    {
+      "text": "a",
+      "start": 2.9825,
+      "end": 3.0025
+    },
+    {
+      "text": "whole",
+      "start": 3.0825,
+      "end": 3.2625
+    },
+    {
+      "text": "family.",
+      "start": 3.3625,
+      "end": 3.8425
+    },
+    {
+      "text": "Feed,",
+      "start": 4.4425,
+      "end": 4.7225
+    },
+    {
+      "text": "Stories,",
+      "start": 4.9825,
+      "end": 5.4625
+    },
+    {
+      "text": "Explore,",
+      "start": 5.6425,
+      "end": 6.1225
+    },
+    {
+      "text": "Reels.",
+      "start": 6.3825,
+      "end": 6.7425
+    },
+    {
+      "text": "Each",
+      "start": 7.3025,
+      "end": 7.4625
+    },
+    {
+      "text": "one",
+      "start": 7.6025,
+      "end": 7.7025
+    },
+    {
+      "text": "has",
+      "start": 7.8025,
+      "end": 7.9425
+    },
+    {
+      "text": "its",
+      "start": 8.0225,
+      "end": 8.1425
+    },
+    {
+      "text": "own",
+      "start": 8.3025,
+      "end": 8.4425
+    },
+    {
+      "text": "say.",
+      "start": 8.5625,
+      "end": 8.8025
+    },
+    {
+      "text": "Your",
+      "start": 9.3225,
+      "end": 9.4825
+    },
+    {
+      "text": "Reel",
+      "start": 9.5425,
+      "end": 9.7225
+    },
+    {
+      "text": "takes",
+      "start": 9.8025,
+      "end": 10.0425
+    },
+    {
+      "text": "this",
+      "start": 10.1225,
+      "end": 10.2825
+    },
+    {
+      "text": "road…",
+      "start": 10.3825,
+      "end": 10.6025
+    },
+    {
+      "text": "and",
+      "start": 10.9425,
+      "end": 11.0225
+    },
+    {
+      "text": "three",
+      "start": 11.1625,
+      "end": 11.4225
+    },
+    {
+      "text": "gates",
+      "start": 11.5025,
+      "end": 11.8025
+    },
+    {
+      "text": "stand",
+      "start": 11.9025,
+      "end": 12.1625
+    },
+    {
+      "text": "in",
+      "start": 12.2425,
+      "end": 12.2825
+    },
+    {
+      "text": "the",
+      "start": 12.3425,
+      "end": 12.4025
+    },
+    {
+      "text": "way.",
+      "start": 12.4625,
+      "end": 12.7625
+    }
+  ],
+  "independent": "WRONG IT'S NOT ONE ALGARITHM IT'S A WHOLE FAMILY FEED STORIES EXPLORE REALS EACH ONE HAS ITS OWN SAY YOUR REAL TAKES THIS ROAD AND THREE GATES STAND IN THE WAY"
+}

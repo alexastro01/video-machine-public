@@ -1,0 +1,418 @@
+{
+  "sourceTake": 1,
+  "words": [
+    {
+      "text": "One",
+      "start": 0.0,
+      "end": 0.379747,
+      "speaker": "narrator",
+      "line": "swap"
+    },
+    {
+      "text": "handshake,",
+      "start": 0.379747,
+      "end": 0.873418,
+      "speaker": "narrator",
+      "line": "swap"
+    },
+    {
+      "text": "and",
+      "start": 0.873418,
+      "end": 1.158228,
+      "speaker": "narrator",
+      "line": "swap"
+    },
+    {
+      "text": "you",
+      "start": 1.158228,
+      "end": 1.424051,
+      "speaker": "narrator",
+      "line": "swap"
+    },
+    {
+      "text": "swap",
+      "start": 1.424051,
+      "end": 1.651899,
+      "speaker": "narrator",
+      "line": "swap"
+    },
+    {
+      "text": "bodies",
+      "start": 1.651899,
+      "end": 1.974683,
+      "speaker": "narrator",
+      "line": "swap"
+    },
+    {
+      "text": "with",
+      "start": 1.974683,
+      "end": 2.202532,
+      "speaker": "narrator",
+      "line": "swap"
+    },
+    {
+      "text": "a",
+      "start": 2.202532,
+      "end": 2.468354,
+      "speaker": "narrator",
+      "line": "swap"
+    },
+    {
+      "text": "billionaire.",
+      "start": 2.468354,
+      "end": 2.810127,
+      "speaker": "narrator",
+      "line": "swap"
+    },
+    {
+      "text": "His",
+      "start": 3.399156,
+      "end": 3.475105,
+      "speaker": "narrator",
+      "line": "cars"
+    },
+    {
+      "text": "cars.",
+      "start": 3.475105,
+      "end": 3.911814,
+      "speaker": "narrator",
+      "line": "cars"
+    },
+    {
+      "text": "His",
+      "start": 4.161604,
+      "end": 4.617299,
+      "speaker": "narrator",
+      "line": "jet"
+    },
+    {
+      "text": "jet.",
+      "start": 4.617299,
+      "end": 4.655274,
+      "speaker": "narrator",
+      "line": "jet"
+    },
+    {
+      "text": "His",
+      "start": 4.842616,
+      "end": 5.184388,
+      "speaker": "narrator",
+      "line": "money"
+    },
+    {
+      "text": "money.",
+      "start": 5.184388,
+      "end": 5.450211,
+      "speaker": "narrator",
+      "line": "money"
+    },
+    {
+      "text": "All",
+      "start": 5.847046,
+      "end": 6.131857,
+      "speaker": "narrator",
+      "line": "yours"
+    },
+    {
+      "text": "yours.",
+      "start": 6.131857,
+      "end": 6.587553,
+      "speaker": "narrator",
+      "line": "yours"
+    },
+    {
+      "text": "Fourteen",
+      "start": 7.0,
+      "end": 7.56,
+      "speaker": "assistant",
+      "line": "schedule"
+    },
+    {
+      "text": "meetings.",
+      "start": 7.56,
+      "end": 8.06,
+      "speaker": "assistant",
+      "line": "schedule"
+    },
+    {
+      "text": "No",
+      "start": 8.7,
+      "end": 8.76,
+      "speaker": "assistant",
+      "line": "schedule"
+    },
+    {
+      "text": "lunch",
+      "start": 8.76,
+      "end": 9.02,
+      "speaker": "assistant",
+      "line": "schedule"
+    },
+    {
+      "text": "break.",
+      "start": 9.02,
+      "end": 9.32,
+      "speaker": "assistant",
+      "line": "schedule"
+    },
+    {
+      "text": "I'm",
+      "start": 10.066667,
+      "end": 10.426667,
+      "speaker": "rich",
+      "line": "boss"
+    },
+    {
+      "text": "the",
+      "start": 10.426667,
+      "end": 10.706667,
+      "speaker": "rich",
+      "line": "boss"
+    },
+    {
+      "text": "boss!",
+      "start": 10.706667,
+      "end": 11.866667,
+      "speaker": "rich",
+      "line": "boss"
+    },
+    {
+      "text": "Great.",
+      "start": 12.776667,
+      "end": 12.916667,
+      "speaker": "assistant",
+      "line": "waiting"
+    },
+    {
+      "text": "They're",
+      "start": 13.296667,
+      "end": 13.456667,
+      "speaker": "assistant",
+      "line": "waiting"
+    },
+    {
+      "text": "all",
+      "start": 13.456667,
+      "end": 13.796667,
+      "speaker": "assistant",
+      "line": "waiting"
+    },
+    {
+      "text": "waiting",
+      "start": 13.796667,
+      "end": 13.956667,
+      "speaker": "assistant",
+      "line": "waiting"
+    },
+    {
+      "text": "for",
+      "start": 13.956667,
+      "end": 14.276667,
+      "speaker": "assistant",
+      "line": "waiting"
+    },
+    {
+      "text": "you.",
+      "start": 14.276667,
+      "end": 14.456667,
+      "speaker": "assistant",
+      "line": "waiting"
+    },
+    {
+      "text": "You",
+      "start": 15.57,
+      "end": 15.91,
+      "speaker": "narrator",
+      "line": "home"
+    },
+    {
+      "text": "sneak",
+      "start": 15.91,
+      "end": 16.05,
+      "speaker": "narrator",
+      "line": "home"
+    },
+    {
+      "text": "out",
+      "start": 16.05,
+      "end": 16.47,
+      "speaker": "narrator",
+      "line": "home"
+    },
+    {
+      "text": "and",
+      "start": 16.47,
+      "end": 16.83,
+      "speaker": "narrator",
+      "line": "home"
+    },
+    {
+      "text": "go",
+      "start": 16.83,
+      "end": 17.07,
+      "speaker": "narrator",
+      "line": "home"
+    },
+    {
+      "text": "home.",
+      "start": 17.07,
+      "end": 17.31,
+      "speaker": "narrator",
+      "line": "home"
+    },
+    {
+      "text": "Can",
+      "start": 18.033333,
+      "end": 18.433333,
+      "speaker": "mum",
+      "line": "help"
+    },
+    {
+      "text": "I",
+      "start": 18.433333,
+      "end": 18.693333,
+      "speaker": "mum",
+      "line": "help"
+    },
+    {
+      "text": "help",
+      "start": 18.693333,
+      "end": 19.033333,
+      "speaker": "mum",
+      "line": "help"
+    },
+    {
+      "text": "you?",
+      "start": 19.033333,
+      "end": 19.293333,
+      "speaker": "mum",
+      "line": "help"
+    },
+    {
+      "text": "Mum,",
+      "start": 20.083333,
+      "end": 20.183333,
+      "speaker": "rich",
+      "line": "its-me"
+    },
+    {
+      "text": "it's",
+      "start": 20.563333,
+      "end": 20.723333,
+      "speaker": "rich",
+      "line": "its-me"
+    },
+    {
+      "text": "me.",
+      "start": 20.723333,
+      "end": 21.363334,
+      "speaker": "rich",
+      "line": "its-me"
+    },
+    {
+      "text": "My",
+      "start": 22.343333,
+      "end": 22.523333,
+      "speaker": "mum",
+      "line": "inside"
+    },
+    {
+      "text": "son's",
+      "start": 22.523333,
+      "end": 22.843333,
+      "speaker": "mum",
+      "line": "inside"
+    },
+    {
+      "text": "already",
+      "start": 22.843333,
+      "end": 23.163333,
+      "speaker": "mum",
+      "line": "inside"
+    },
+    {
+      "text": "inside.",
+      "start": 23.163333,
+      "end": 23.603333,
+      "speaker": "mum",
+      "line": "inside"
+    },
+    {
+      "text": "Deal's",
+      "start": 25.046667,
+      "end": 25.246666,
+      "speaker": "rich",
+      "line": "hand"
+    },
+    {
+      "text": "off.",
+      "start": 25.246666,
+      "end": 25.586667,
+      "speaker": "rich",
+      "line": "hand"
+    },
+    {
+      "text": "Shake",
+      "start": 26.046667,
+      "end": 26.066667,
+      "speaker": "rich",
+      "line": "hand"
+    },
+    {
+      "text": "my",
+      "start": 26.066667,
+      "end": 26.306666,
+      "speaker": "rich",
+      "line": "hand"
+    },
+    {
+      "text": "hand.",
+      "start": 26.306666,
+      "end": 26.546667,
+      "speaker": "rich",
+      "line": "hand"
+    },
+    {
+      "text": "Keep",
+      "start": 27.166667,
+      "end": 27.526667,
+      "speaker": "miko",
+      "line": "pancakes"
+    },
+    {
+      "text": "it.",
+      "start": 27.526667,
+      "end": 27.786667,
+      "speaker": "miko",
+      "line": "pancakes"
+    },
+    {
+      "text": "Your",
+      "start": 27.866667,
+      "end": 28.246667,
+      "speaker": "miko",
+      "line": "pancakes"
+    },
+    {
+      "text": "mum's",
+      "start": 28.246667,
+      "end": 28.566667,
+      "speaker": "miko",
+      "line": "pancakes"
+    },
+    {
+      "text": "making",
+      "start": 28.566667,
+      "end": 28.746667,
+      "speaker": "miko",
+      "line": "pancakes"
+    },
+    {
+      "text": "pancakes.",
+      "start": 28.746667,
+      "end": 29.266667,
+      "speaker": "miko",
+      "line": "pancakes"
+    }
+  ]
+}

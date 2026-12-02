@@ -1,0 +1,51 @@
+{
+  "sourceSha256": "25e726de0040e9f55899073e6e205bd10645ecc088352fbddc725bf6ba4d706c",
+  "method": "wav2vec2 ASR base 960h, full CTC Viterbi path on the selected WAV, 20 ms stride",
+  "words": [
+    {
+      "text": "I",
+      "start": 0.1625,
+      "end": 0.1825
+    },
+    {
+      "text": "was",
+      "start": 0.2825,
+      "end": 0.4025
+    },
+    {
+      "text": "born",
+      "start": 0.5225,
+      "end": 0.8425
+    },
+    {
+      "text": "YESTERDAY!",
+      "start": 1.3225,
+      "end": 2.0025
+    },
+    {
+      "text": "Am",
+      "start": 2.6625,
+      "end": 2.7025
+    },
+    {
+      "text": "I",
+      "start": 2.8825,
+      "end": 2.9025
+    },
+    {
+      "text": "really",
+      "start": 3.1025,
+      "end": 3.4225
+    },
+    {
+      "text": "that",
+      "start": 3.5025,
+      "end": 3.6425
+    },
+    {
+      "text": "bad?!",
+      "start": 3.7625,
+      "end": 4.2625
+    }
+  ]
+}

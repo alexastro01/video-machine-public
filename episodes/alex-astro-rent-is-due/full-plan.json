@@ -1,0 +1,52 @@
+{
+  "fps": 60,
+  "bounceHeight": 40,
+  "bounces": [
+    {"line": 0, "word": "You"}, {"line": 0, "word": "code"},
+    {"line": 1, "word": "actually"}, {"line": 1, "word": "ChatGPT"},
+    {"line": 2, "word": "ChatGPT"}, {"line": 2, "word": "dead"}, {"line": 2, "word": "Claude"},
+    {"line": 3, "word": "Claude"}, {"line": 3, "word": "ChatGPT"}, {"line": 3, "word": "again"},
+    {"line": 4, "word": "dropped"}, {"line": 4, "word": "everything"}, {"line": 4, "word": "use"},
+    {"line": 5, "word": "You"}, {"line": 5, "word": "job"},
+    {"line": 6, "word": "But"}, {"line": 6, "word": "jobs"},
+    {"line": 7, "word": "know"}, {"line": 7, "word": "AI"},
+    {"line": 8, "word": "actually"}, {"line": 8, "word": "going"}, {"line": 8, "word": "everything"},
+    {"line": 9, "word": "automates"}, {"line": 9, "word": "now"},
+    {"line": 10, "word": "Claude"},
+    {"line": 11, "word": "rent"}
+  ],
+  "cards": [
+    {"line": 0, "label": "Learn to code", "accent": "#a3dfbd", "graphics": [{"file": "icons/code-xml.svg"}], "sound": "pop"},
+    {"line": 1, "word": "use", "label": "Use ChatGPT", "accent": "#91dec8", "graphics": [{"file": "logos/chatgpt.svg", "size": 134}]},
+    {"line": 2, "word": "Use", "label": "Use Claude", "accent": "#f1ae90", "graphics": [{"file": "logos/claude.svg"}]},
+    {"line": 3, "word": "Use", "label": "Back to ChatGPT", "accent": "#a6ccff", "graphics": [{"file": "logos/chatgpt.svg", "size": 134}]},
+    {"line": 4, "label": "Opus 5.5 drops", "accent": "#f7d787", "graphics": [{"file": "logos/claude.svg"}], "sound": "pop"},
+    {"line": 5, "word": "get", "label": "Get a job", "accent": "#a1dfbc", "graphics": [{"file": "icons/briefcase-business.svg"}]},
+    {"line": 6, "word": "no", "label": "No jobs", "accent": "#f5a3ae", "graphics": [{"file": "icons/file-x.svg"}]},
+    {"line": 7, "word": "jobs", "label": "Jobs with AI", "accent": "#cbb2fa", "graphics": [{"file": "icons/briefcase-business.svg"}, {"file": "icons/bot.svg"}]},
+    {"line": 8, "word": "automate", "label": "Automate everything", "accent": "#f7b094", "graphics": [{"file": "icons/workflow.svg"}], "sound": "pop"},
+    {"line": 9, "word": "one", "label": "You automate it", "accent": "#b3caff", "graphics": [{"file": "icons/user-cog.svg"}]},
+    {"line": 10, "word": "Claude", "label": "Make videos?", "accent": "#ecc1a6", "graphics": [{"file": "logos/claude.svg"}, {"file": "icons/clapperboard.svg"}]},
+    {"line": 11, "word": "rent", "label": "Rent due", "accent": "#f796a2", "graphics": [{"file": "icons/receipt-text.svg"}], "sound": "pop", "resetStack": true}
+  ],
+  "reactions": [
+    {"line": 0, "pose": "smirk"},
+    {"line": 1, "pose": "scrunch", "gesture": "flinch"},
+    {"line": 2, "word": "dead", "pose": "watery-eyes", "gesture": "slump"},
+    {"line": 3, "word": "dead", "pose": "panic", "gesture": "flinch"},
+    {"line": 4, "pose": "panic", "gesture": "shake"},
+    {"line": 4, "word": "everything", "pose": "yell"},
+    {"line": 4, "word": "you", "pose": "panic"},
+    {"line": 5, "word": "job", "pose": "smirk"},
+    {"line": 6, "word": "no", "pose": "tears", "gesture": "slump"},
+    {"line": 7, "word": "jobs", "pose": "watery-eyes", "gesture": "flinch"},
+    {"line": 8, "word": "everything", "pose": "yell"},
+    {"line": 9, "word": "one", "pose": "scrunch", "gesture": "flinch"},
+    {"line": 10, "word": "videos", "pose": "panic", "gesture": "flinch"},
+    {"line": 11, "pose": "coffee-stare", "gesture": "slump"}
+  ],
+  "captionSizes": [
+    [3, 2], [2, 2], [1, 3, 2], [4, 3], [3, 3, 3, 2],
+    [3, 2], [3, 3], [3, 3, 4], [2, 4, 2], [3, 3, 3], [3, 2, 2], [3, 3]
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "flowId": "D3FPYfAPxyu2nqR6vvV1",
+  "assets": [
+    {
+      "file": "public/episodes/start-the-task/source-narrator-take-1.mp3",
+      "id": "Ns7FyzNz3LZnpx1ddL0s",
+      "model": "eleven_v4",
+      "duration": 28.16,
+      "price": {
+        "credits": 512.9487,
+        "price_cents": 9.32634,
+        "cost_fiat_currency": "usd"
+      },
+      "sha256": "e215a1e1b52d24957357ee9a32175f71fec388e22daaea33845d8930c1d5678c"
+    },
+    {
+      "file": "public/episodes/start-the-task/source-narrator-take-2.mp3",
+      "id": "DzSdfbVZ1gf3CqZ4qthK",
+      "model": "eleven_v4",
+      "duration": 28.48,
+      "price": {
+        "credits": 512.9487,
+        "price_cents": 9.32634,
+        "cost_fiat_currency": "usd"
+      },
+      "sha256": "6d5735aa7e4eb2209c5a0c348c4d5e3cafed9290fb2532aa6700cf5d33f91396"
+    },
+    {
+      "file": "public/episodes/start-the-task/music-takes/take-1.mp3",
+      "id": "Du0amJprNk0kcAC5hjXG",
+      "model": "eleven_music_v2",
+      "duration": 45,
+      "price": {
+        "credits": 674.85,
+        "price_cents": 12.27,
+        "cost_fiat_currency": "usd"
+      },
+      "sha256": "b0f92f07ca71f405f34aebd10e81b3b072ab309930e18dada570e7df4dd11cfe"
+    },
+    {
+      "file": "public/episodes/start-the-task/music-takes/take-2.mp3",
+      "id": "yVRzoj99LfoV7fCIC5mG",
+      "model": "eleven_music_v2",
+      "duration": 45,
+      "price": {
+        "credits": 674.85,
+        "price_cents": 12.27,
+        "cost_fiat_currency": "usd"
+      },
+      "sha256": "63fd520947abc7ed5bf76d2496974f1bf913c53d26ad9bdd5f01546036539adf"
+    },
+    {
+      "file": "public/episodes/start-the-task/music-takes/take-3.mp3",
+      "id": "dCasMIEtzqHgswLy458j",
+      "model": "eleven_music_v2",
+      "duration": 45,
+      "price": {
+        "credits": 674.85,
+        "price_cents": 12.27,
+        "cost_fiat_currency": "usd"
+      },
+      "sha256": "88de7a1289c86ce1ad48f7e943873ae9878c88987d30367cf978c7fff57821ad"
+    },
+    {
+      "file": "public/episodes/start-the-task/music-takes/take-4.mp3",
+      "id": "MreqvBidkDSAMky7PnQN",
+      "model": "eleven_music_v2",
+      "duration": 45,
+      "price": {
+        "credits": 674.85,
+        "price_cents": 12.27,
+        "cost_fiat_currency": "usd"
+      },
+      "sha256": "180a571fbecff221a1344358bf48cf23083b72498a041d14f60aae1d900abb62"
+    }
+  ]
+}

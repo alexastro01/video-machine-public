@@ -1,0 +1,65 @@
+{
+  "bedroom": [
+    {
+      "file": "bedroom-v2.mp4",
+      "sourceStart": 0.0,
+      "duration": 8.0,
+      "frames": 240,
+      "sourceResolution": [
+        1920,
+        1080
+      ],
+      "samples": 48
+    }
+  ],
+  "phone": [
+    {
+      "file": "phone-v2.mp4",
+      "sourceStart": 0.0,
+      "duration": 8.0,
+      "frames": 240,
+      "sourceResolution": [
+        1920,
+        1080
+      ],
+      "samples": 48
+    }
+  ],
+  "map": [
+    {
+      "file": "map-v2.mp4",
+      "sourceStart": 0.0,
+      "duration": 3.6,
+      "frames": 108,
+      "sourceResolution": [
+        1920,
+        1080
+      ],
+      "samples": 48
+    }
+  ],
+  "dna": [
+    {
+      "file": "dna-guide-v2.mp4",
+      "sourceStart": 0.0,
+      "duration": 2.533333333333333,
+      "frames": 76,
+      "sourceResolution": [
+        1920,
+        1080
+      ],
+      "samples": 48
+    },
+    {
+      "file": "dna-cut-v2.mp4",
+      "sourceStart": 5.0,
+      "duration": 1.6333333333333333,
+      "frames": 49,
+      "sourceResolution": [
+        1920,
+        1080
+      ],
+      "samples": 48
+    }
+  ]
+}

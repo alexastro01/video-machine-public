@@ -1,0 +1,15 @@
+{
+  "expectedWords": 36,
+  "recognizedWords": 36,
+  "differences": [
+    {
+      "index": 16,
+      "expected": "i",
+      "recognized": "id"
+    }
+  ],
+  "wholeMixTranscript": "transcript-encoded-v1.json",
+  "isolatedLineTranscript": "transcript-encoded-pay-v1.json",
+  "sourceTranscript": "voices/miko-independent.json",
+  "resolution": "The full encoded mix and isolated mix crop read I\u2019d; the exact unmixed source reads I. Retain the intended source text I pay people for that. No words are missing. This is an unresolved contraction-level ASR variation; no listening claim is made."
+}

@@ -1,0 +1,37 @@
+{
+  "ok": true,
+  "outputDir": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/cover-final",
+  "frames": [
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/cover-final/frame-00-at-4.8s.png",
+      "time": 4.8
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/cover-final/frame-01-at-5s.png",
+      "time": 5
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/cover-final/frame-02-at-5.3s.png",
+      "time": 5.3
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/cover-final/frame-03-at-5.4s.png",
+      "time": 5.4
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/cover-final/frame-04-at-6.13s.png",
+      "time": 6.13
+    }
+  ],
+  "contactSheets": [
+    "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/cover-final/contact-sheet.jpg"
+  ],
+  "_meta": {
+    "version": "0.9.23",
+    "latestVersion": "0.9.30",
+    "updateAvailable": true,
+    "checkedAt": "2026-11-10T15:19:58.993Z",
+    "skillsOutdated": 2,
+    "skillsMissing": 0
+  }
+}

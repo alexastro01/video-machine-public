@@ -1,0 +1,58 @@
+{
+  "source": "public/episodes/make-no-mistakes/voices/tease-take3.wav",
+  "sha256": "b6553ff8c5785cf85abbaa1f7eb02723d5407b5c8756c799c7034e9a9f73fbde",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "AND IT DOESN'T EVEN WORK BUT FOUR OTHEIR WORDS CAN",
+  "words": [
+    {
+      "text": "And",
+      "start": 1.9425,
+      "end": 2.0225
+    },
+    {
+      "text": "it",
+      "start": 2.0625,
+      "end": 2.1225
+    },
+    {
+      "text": "doesn't",
+      "start": 2.1625,
+      "end": 2.4025
+    },
+    {
+      "text": "even",
+      "start": 2.4425,
+      "end": 2.5825
+    },
+    {
+      "text": "work.",
+      "start": 2.6625,
+      "end": 2.8425
+    },
+    {
+      "text": "But",
+      "start": 3.3225,
+      "end": 3.4225
+    },
+    {
+      "text": "4",
+      "start": 3.5025,
+      "end": 3.6825
+    },
+    {
+      "text": "other",
+      "start": 3.7425,
+      "end": 3.9225
+    },
+    {
+      "text": "words",
+      "start": 3.9625,
+      "end": 4.2025
+    },
+    {
+      "text": "can.",
+      "start": 4.2625,
+      "end": 4.4825
+    }
+  ]
+}

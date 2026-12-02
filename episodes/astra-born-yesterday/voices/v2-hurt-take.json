@@ -1,0 +1,31 @@
+{
+  "provider": "OpenAI API",
+  "endpoint": "/v1/audio/speech",
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "coral",
+  "input": "…So I really am the worst.",
+  "instructions": "Perform Astra, a bright, high-voiced teenage girl in a gentle anime comedy. Stay in your light speaking head voice. Play one quick disbelieving question to yourself, colored by hurt, then let 'worst' fall a little. Small and spoken, with clear high ringing vowels, a single connected sentence under two seconds. Start on the word 'So'.",
+  "response_format": "wav",
+  "speed": 1,
+  "createdAt": "2026-11-18T15:55:48.312Z",
+  "requestId": "req_79b33e01495d41f4b61647a57f52e19e",
+  "sourceFile": "public/episodes/astra-born-yesterday/voices/v2-hurt-raw.wav",
+  "automaticRetries": 0,
+  "disclosure": "Narration generated with OpenAI's coral AI voice.",
+  "documentation": "https://developers.openai.com/api/docs/guides/text-to-speech",
+  "sourceSha256": "d19cbdc4c4e28e1b6384dcdc508935f1d6e241a951c2b39eabcc0a22225af411",
+  "selectedFile": "public/episodes/astra-born-yesterday/voices/v2-hurt.wav",
+  "selectedSha256": "7b3d70441615cbbb66fb28b11a7817b8d08680a4eac622939e7b8c58142e27b0",
+  "processing": {
+    "method": "Praat pitch-synchronous overlap-add",
+    "praatCommand": "Change gender",
+    "pitchFloorHz": 90,
+    "pitchCeilingHz": 640,
+    "formantRatio": 1.09,
+    "targetMedianHz": 246,
+    "rangeFactor": 1.03,
+    "durationFactor": 1,
+    "measuredRawMedianHz": 180.3,
+    "measuredSelectedMedianHz": 245.6
+  }
+}

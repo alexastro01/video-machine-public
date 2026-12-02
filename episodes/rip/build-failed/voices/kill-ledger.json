@@ -1,0 +1,23 @@
+{
+  "source": "public/episodes/rip/build-failed/voices/kill-ledger.wav",
+  "sha256": "9c4244bc74ca9814b0fbf5f03e329932940f5c86edefeeb06d01bc5d8881a46e",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "CLODAL DECOUNTING",
+  "words": [
+    {
+      "text": "Claude",
+      "start": 1.4225,
+      "end": 1.7025
+    },
+    {
+      "text": "killed",
+      "start": 1.7825,
+      "end": 2.0225
+    },
+    {
+      "text": "accounting.",
+      "start": 2.0825,
+      "end": 2.5825
+    }
+  ]
+}

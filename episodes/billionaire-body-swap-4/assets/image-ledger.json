@@ -1,0 +1,36 @@
+[
+  {
+    "id": "mum",
+    "reference": "/Users/robert/Documents/ChatGPT/video-machine/public/episodes/billionaire-body-swap-2/art/mum-question.png",
+    "promptFile": "episodes/billionaire-body-swap-4/assets/mum-prompt.txt",
+    "output": "output/imagegen/billionaire-swap-4/mum-sheet.png",
+    "provider": "OpenAI API using the imagegen skill CLI",
+    "model": "gpt-image-2",
+    "quality": "high",
+    "size": [
+      2048,
+      2048
+    ],
+    "images": 1,
+    "poses": 4,
+    "sha256": "f3d6a7899c477b088ac75b3d40acdf1b3607eb18c24dc7d4d1e93bfc803515f5",
+    "reportedCost": null
+  },
+  {
+    "id": "teacher",
+    "reference": "/Users/robert/Documents/ChatGPT/video-machine/public/episodes/billionaire-body-swap-3/art/teacher-point.png",
+    "promptFile": "episodes/billionaire-body-swap-4/assets/teacher-prompt.txt",
+    "output": "output/imagegen/billionaire-swap-4/teacher-sheet.png",
+    "provider": "OpenAI API using the imagegen skill CLI",
+    "model": "gpt-image-2",
+    "quality": "high",
+    "size": [
+      2048,
+      2048
+    ],
+    "images": 1,
+    "poses": 4,
+    "sha256": "b9adff8d6e937fdd80dd51b464795758ee67b142d48b935857111743e3cf7ca2",
+    "reportedCost": null
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "source": "public/episodes/rip/voices/monday.wav",
+  "sha256": "63349dff64deeecdeddd62490f78c80fc7d8c555f60d944c10499ca2e93db920",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "I'LL BE DAC MONDAY",
+  "words": [
+    {
+      "text": "…I'll",
+      "start": 0.4425,
+      "end": 0.6225
+    },
+    {
+      "text": "be",
+      "start": 0.7225,
+      "end": 0.8625
+    },
+    {
+      "text": "back",
+      "start": 1.0225,
+      "end": 1.3025
+    },
+    {
+      "text": "Monday.",
+      "start": 1.7225,
+      "end": 2.1425
+    }
+  ]
+}

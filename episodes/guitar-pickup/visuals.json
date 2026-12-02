@@ -1,0 +1,116 @@
+{
+  "version": 5,
+  "worldFile": "world-v5.mp4",
+  "blenderSource": "blender/scripts/guitar_short_v5.py",
+  "blendFile": "blender/guitar-pickup/guitar-v5.blend",
+  "frameDir": "public/episodes/guitar-pickup/blender-v5",
+  "stringZ": 1.18,
+  "poleTopZ": 1.1326,
+  "stringAmplitude": 0.025,
+  "pickupReviewInterval": [
+    11.066666666666666,
+    18.166666666666668
+  ],
+  "focusEvents": {
+    "magnetCaps": 11.167,
+    "magnetiseString": 11.9,
+    "stringDetail": 12.617,
+    "pluck": 13.583,
+    "fieldReveal": 14.35,
+    "fieldDetail": 14.7,
+    "coilDetail": 16.2,
+    "currentTrace": 16.2,
+    "nylon": 18.1666666667
+  },
+  "cameraBeats": [
+    {
+      "id": "magnet",
+      "at": 11.066666666666666,
+      "position": [
+        1.9,
+        -3.1,
+        2.3
+      ],
+      "target": [
+        0,
+        -0.2,
+        1.12
+      ],
+      "lens": 39,
+      "character": false
+    },
+    {
+      "id": "steel",
+      "at": 12.617,
+      "position": [
+        0.7,
+        -1.6,
+        1.85
+      ],
+      "target": [
+        -0.3,
+        0.12,
+        1.16
+      ],
+      "lens": 43,
+      "character": false
+    },
+    {
+      "id": "field",
+      "at": 14.7,
+      "position": [
+        1.1,
+        -2.0,
+        1.8
+      ],
+      "target": [
+        -0.1,
+        0.05,
+        1.13
+      ],
+      "lens": 43,
+      "character": false
+    },
+    {
+      "id": "coil",
+      "at": 16.2,
+      "position": [
+        1.15,
+        -2.1,
+        1.55
+      ],
+      "target": [
+        0,
+        0.15,
+        1.07
+      ],
+      "lens": 44,
+      "character": false
+    }
+  ],
+  "lighting": {
+    "macroKeyWatts": 350,
+    "macroFillWatts": 60,
+    "magnetAccentWatts": 12,
+    "stringAccentWatts": 8,
+    "coilAccentWatts": 18,
+    "macroRimWatts": 300
+  },
+  "motion": "Only the first steel string moves, in two damped lateral plucks. Field paths reveal once without vertical scaling. A narrow current tracer draws through the copper. The 11.067\u201318.167s explanation uses object views; existing Miko actions remain outside that interval.",
+  "preserve": "Narration, captions, all audio stems, strumming GIFs, cable ride, amplifier, speaker and picture loop are retained. Lower strings affect guitar macro views from 3.467 to 21.5 seconds.",
+  "pickupZScale": 0.26,
+  "pickupBaseZ": 1.0,
+  "bodyTopZ": 1.01,
+  "nylonCharacterPosition": [
+    0.6,
+    -1.1,
+    1.015
+  ],
+  "reviewFix": "Keep Miko clear of the active pole during the nylon control; retain static blue field paths and remove the warm coil trace.",
+  "stringCharacterPosition": [
+    -0.95,
+    0.1,
+    1.015
+  ],
+  "revision5": "Move Miko clear of the strings in frames 143\u2013235. Retain camera, GIF timing, all other world frames and user-edited music."
+}

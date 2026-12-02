@@ -1,0 +1,68 @@
+{
+  "generationId": "dFqs0vODxOPcHOREZaRY",
+  "sourceGenerationId": "7TSj06W74IrlkL9PMWkX",
+  "model": "eleven_scribe_v1",
+  "text": "[casual] Opus, quick check before I ship?\n\n[curious] Any change?",
+  "words": [
+    {
+      "text": "[casual]",
+      "type": "word",
+      "start": 0,
+      "end": 0.067
+    },
+    {
+      "text": "Opus,",
+      "type": "word",
+      "start": 0.08,
+      "end": 0.8
+    },
+    {
+      "text": "quick",
+      "type": "word",
+      "start": 0.88,
+      "end": 1.04
+    },
+    {
+      "text": "check",
+      "type": "word",
+      "start": 1.16,
+      "end": 1.28
+    },
+    {
+      "text": "before",
+      "type": "word",
+      "start": 1.4,
+      "end": 1.52
+    },
+    {
+      "text": "I",
+      "type": "word",
+      "start": 1.6,
+      "end": 1.68
+    },
+    {
+      "text": "ship?",
+      "type": "word",
+      "start": 1.8,
+      "end": 2.32
+    },
+    {
+      "text": "[curious]",
+      "type": "word",
+      "start": 2.4,
+      "end": 2.496
+    },
+    {
+      "text": "Any",
+      "type": "word",
+      "start": 2.528,
+      "end": 2.56
+    },
+    {
+      "text": "change?",
+      "type": "word",
+      "start": 2.64,
+      "end": 3.28
+    }
+  ]
+}

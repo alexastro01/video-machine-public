@@ -1,0 +1,7 @@
+{
+  "source": "public/episodes/absolutely-right/narration.wav",
+  "model": "wav2vec2 ASR base 960h",
+  "measuredRightFrame": 157,
+  "counterFrame": 158,
+  "rightOnsetSeconds": 2.6225
+}

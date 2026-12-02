@@ -1,0 +1,93 @@
+{
+  "generation_id": "jkrg0BfKdHcLRXIqOqXA",
+  "text": "Show your working. You can use a pencil. Who's giving you the answers?",
+  "model_id": "eleven_scribe_v1",
+  "word_count": 13,
+  "words": [
+    {
+      "text": "Show",
+      "type": "word",
+      "start": 0.18,
+      "end": 0.38
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 0.48,
+      "end": 0.6
+    },
+    {
+      "text": "working.",
+      "type": "word",
+      "start": 0.72,
+      "end": 1.24
+    },
+    {
+      "text": "You",
+      "type": "word",
+      "start": 1.94,
+      "end": 2.04
+    },
+    {
+      "text": "can",
+      "type": "word",
+      "start": 2.08,
+      "end": 2.2
+    },
+    {
+      "text": "use",
+      "type": "word",
+      "start": 2.26,
+      "end": 2.38
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 2.42,
+      "end": 2.48
+    },
+    {
+      "text": "pencil.",
+      "type": "word",
+      "start": 2.52,
+      "end": 2.98
+    },
+    {
+      "text": "Who's",
+      "type": "word",
+      "start": 3.48,
+      "end": 3.74
+    },
+    {
+      "text": "giving",
+      "type": "word",
+      "start": 3.78,
+      "end": 4
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 4.04,
+      "end": 4.14
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 4.18,
+      "end": 4.26
+    },
+    {
+      "text": "answers?",
+      "type": "word",
+      "start": 4.34,
+      "end": 4.9
+    }
+  ],
+  "language_code": "eng",
+  "language_probability": 0.8857839703559875,
+  "spoken_duration_secs": 4.9,
+  "product_link": {
+    "product": "speech_to_text",
+    "url": "https://elevenlabs.io/app/speech-to-text?mode=switchWorkspace&oobCode=47b8ee1f4f434d38b4836163b167a776"
+  }
+}

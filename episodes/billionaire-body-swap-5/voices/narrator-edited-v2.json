@@ -1,0 +1,101 @@
+{
+  "text": "Your new face opens his phone. Eight billion pounds. Protected by Mister Nibbles.",
+  "model_id": "eleven_scribe_v1",
+  "sourceEditedFrom": "public/episodes/billionaire-body-swap-5/source-narrator-take-1.mp3",
+  "sourceSegments": [
+    {
+      "line": "hook",
+      "sourceStart": 0.09104166666666667,
+      "sourceEnd": 2.09,
+      "editedStart": 0.0,
+      "editedEnd": 1.9989583333333334
+    },
+    {
+      "line": "payoff",
+      "sourceStart": 6.656166666666667,
+      "sourceEnd": 10.31,
+      "editedStart": 2.3989583333333333,
+      "editedEnd": 6.052791666666667
+    }
+  ],
+  "words": [
+    {
+      "text": "Your",
+      "type": "word",
+      "start": 0.068958,
+      "end": 0.168958
+    },
+    {
+      "text": "new",
+      "type": "word",
+      "start": 0.268958,
+      "end": 0.448958
+    },
+    {
+      "text": "face",
+      "type": "word",
+      "start": 0.608958,
+      "end": 0.888958
+    },
+    {
+      "text": "opens",
+      "type": "word",
+      "start": 1.028958,
+      "end": 1.288958
+    },
+    {
+      "text": "his",
+      "type": "word",
+      "start": 1.328958,
+      "end": 1.448958
+    },
+    {
+      "text": "phone.",
+      "type": "word",
+      "start": 1.528958,
+      "end": 1.908958
+    },
+    {
+      "text": "\"Eight",
+      "type": "word",
+      "start": 2.402792,
+      "end": 2.702792
+    },
+    {
+      "text": "billion",
+      "type": "word",
+      "start": 2.862792,
+      "end": 3.222792
+    },
+    {
+      "text": "pounds,",
+      "type": "word",
+      "start": 3.342792,
+      "end": 3.842792
+    },
+    {
+      "text": "protected",
+      "type": "word",
+      "start": 4.302792,
+      "end": 4.822792
+    },
+    {
+      "text": "by",
+      "type": "word",
+      "start": 4.902792,
+      "end": 5.102792
+    },
+    {
+      "text": "Mister",
+      "type": "word",
+      "start": 5.162792,
+      "end": 5.222792
+    },
+    {
+      "text": "Nibbles.\"",
+      "type": "word",
+      "start": 5.522792,
+      "end": 5.962792
+    }
+  ]
+}

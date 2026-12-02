@@ -1,0 +1,394 @@
+{
+  "sourceTake": 1,
+  "provider": "ElevenLabs Scribe",
+  "generationId": "kd3ywMC8kNYVvrabsd5D",
+  "sourceNode": "u6Npls2gPBQvkAmAT6L3",
+  "text": "[startled] What?\n\n[hesitant] I…\n\n[quietly] Worked.\n\n[thoughtful] So I tried to make one week feel longer.\n\nNew route. New food. Finally called Grandma.\n\nSunday came just as fast.\n\nI thought it hadn’t worked.\n\nThen I thought back.\n\nMonday: I got lost.\n\nTuesday: terrible soup.\n\nWednesday: Grandma laughing at her own joke.\n\nThe week still flew.\n\n[softly] But this time, I remembered where it went.",
+  "words": [
+    {
+      "text": "[startled]",
+      "type": "word",
+      "start": 0,
+      "end": 0.064
+    },
+    {
+      "text": "What?",
+      "type": "word",
+      "start": 0.08,
+      "end": 0.68
+    },
+    {
+      "text": "[hesitant]",
+      "type": "word",
+      "start": 0.96,
+      "end": 1.147
+    },
+    {
+      "text": "I…",
+      "type": "word",
+      "start": 1.2,
+      "end": 1.84
+    },
+    {
+      "text": "[quietly]",
+      "type": "word",
+      "start": 2.16,
+      "end": 2.587
+    },
+    {
+      "text": "Worked.",
+      "type": "word",
+      "start": 2.693,
+      "end": 3.32
+    },
+    {
+      "text": "[thoughtful]",
+      "type": "word",
+      "start": 3.6,
+      "end": 3.867
+    },
+    {
+      "text": "So",
+      "type": "word",
+      "start": 3.92,
+      "end": 4.24
+    },
+    {
+      "text": "I",
+      "type": "word",
+      "start": 4.48,
+      "end": 4.64
+    },
+    {
+      "text": "tried",
+      "type": "word",
+      "start": 4.72,
+      "end": 4.96
+    },
+    {
+      "text": "to",
+      "type": "word",
+      "start": 5,
+      "end": 5.04
+    },
+    {
+      "text": "make",
+      "type": "word",
+      "start": 5.12,
+      "end": 5.36
+    },
+    {
+      "text": "one",
+      "type": "word",
+      "start": 5.44,
+      "end": 5.6
+    },
+    {
+      "text": "week",
+      "type": "word",
+      "start": 5.68,
+      "end": 5.92
+    },
+    {
+      "text": "feel",
+      "type": "word",
+      "start": 6.04,
+      "end": 6.16
+    },
+    {
+      "text": "longer.",
+      "type": "word",
+      "start": 6.32,
+      "end": 7
+    },
+    {
+      "text": "New",
+      "type": "word",
+      "start": 7.28,
+      "end": 7.44
+    },
+    {
+      "text": "route.",
+      "type": "word",
+      "start": 7.52,
+      "end": 8.12
+    },
+    {
+      "text": "New",
+      "type": "word",
+      "start": 8.32,
+      "end": 8.48
+    },
+    {
+      "text": "food.",
+      "type": "word",
+      "start": 8.64,
+      "end": 9.04
+    },
+    {
+      "text": "Finally",
+      "type": "word",
+      "start": 9.52,
+      "end": 10
+    },
+    {
+      "text": "called",
+      "type": "word",
+      "start": 10.08,
+      "end": 10.32
+    },
+    {
+      "text": "Grandma.",
+      "type": "word",
+      "start": 10.4,
+      "end": 10.96
+    },
+    {
+      "text": "Sunday",
+      "type": "word",
+      "start": 11.44,
+      "end": 11.84
+    },
+    {
+      "text": "came",
+      "type": "word",
+      "start": 11.92,
+      "end": 12.24
+    },
+    {
+      "text": "just",
+      "type": "word",
+      "start": 12.32,
+      "end": 12.56
+    },
+    {
+      "text": "as",
+      "type": "word",
+      "start": 12.64,
+      "end": 12.72
+    },
+    {
+      "text": "fast.",
+      "type": "word",
+      "start": 12.8,
+      "end": 13.68
+    },
+    {
+      "text": "I",
+      "type": "word",
+      "start": 13.76,
+      "end": 13.84
+    },
+    {
+      "text": "thought",
+      "type": "word",
+      "start": 13.92,
+      "end": 14.08
+    },
+    {
+      "text": "it",
+      "type": "word",
+      "start": 14.16,
+      "end": 14.24
+    },
+    {
+      "text": "hadn’t",
+      "type": "word",
+      "start": 14.32,
+      "end": 14.56
+    },
+    {
+      "text": "worked.",
+      "type": "word",
+      "start": 14.76,
+      "end": 15.44
+    },
+    {
+      "text": "Then",
+      "type": "word",
+      "start": 15.6,
+      "end": 15.76
+    },
+    {
+      "text": "I",
+      "type": "word",
+      "start": 16,
+      "end": 16.16
+    },
+    {
+      "text": "thought",
+      "type": "word",
+      "start": 16.28,
+      "end": 16.4
+    },
+    {
+      "text": "back.",
+      "type": "word",
+      "start": 16.6,
+      "end": 17.08
+    },
+    {
+      "text": "Monday:",
+      "type": "word",
+      "start": 17.36,
+      "end": 18.16
+    },
+    {
+      "text": "I",
+      "type": "word",
+      "start": 18.2,
+      "end": 18.24
+    },
+    {
+      "text": "got",
+      "type": "word",
+      "start": 18.32,
+      "end": 18.56
+    },
+    {
+      "text": "lost.",
+      "type": "word",
+      "start": 18.8,
+      "end": 19.44
+    },
+    {
+      "text": "Tuesday:",
+      "type": "word",
+      "start": 19.72,
+      "end": 20.32
+    },
+    {
+      "text": "terrible",
+      "type": "word",
+      "start": 20.4,
+      "end": 20.96
+    },
+    {
+      "text": "soup.",
+      "type": "word",
+      "start": 21.12,
+      "end": 21.84
+    },
+    {
+      "text": "Wednesday:",
+      "type": "word",
+      "start": 22.12,
+      "end": 22.72
+    },
+    {
+      "text": "Grandma",
+      "type": "word",
+      "start": 22.88,
+      "end": 23.28
+    },
+    {
+      "text": "laughing",
+      "type": "word",
+      "start": 23.36,
+      "end": 23.76
+    },
+    {
+      "text": "at",
+      "type": "word",
+      "start": 23.8,
+      "end": 23.84
+    },
+    {
+      "text": "her",
+      "type": "word",
+      "start": 23.92,
+      "end": 24
+    },
+    {
+      "text": "own",
+      "type": "word",
+      "start": 24.08,
+      "end": 24.16
+    },
+    {
+      "text": "joke.",
+      "type": "word",
+      "start": 24.32,
+      "end": 25.12
+    },
+    {
+      "text": "The",
+      "type": "word",
+      "start": 25.16,
+      "end": 25.2
+    },
+    {
+      "text": "week",
+      "type": "word",
+      "start": 25.28,
+      "end": 25.52
+    },
+    {
+      "text": "still",
+      "type": "word",
+      "start": 25.6,
+      "end": 25.92
+    },
+    {
+      "text": "flew.",
+      "type": "word",
+      "start": 26,
+      "end": 26.64
+    },
+    {
+      "text": "[softly]",
+      "type": "word",
+      "start": 26.88,
+      "end": 26.987
+    },
+    {
+      "text": "But",
+      "type": "word",
+      "start": 27.013,
+      "end": 27.04
+    },
+    {
+      "text": "this",
+      "type": "word",
+      "start": 27.12,
+      "end": 27.28
+    },
+    {
+      "text": "time,",
+      "type": "word",
+      "start": 27.36,
+      "end": 28
+    },
+    {
+      "text": "I",
+      "type": "word",
+      "start": 28.08,
+      "end": 28.16
+    },
+    {
+      "text": "remembered",
+      "type": "word",
+      "start": 28.36,
+      "end": 28.72
+    },
+    {
+      "text": "where",
+      "type": "word",
+      "start": 28.8,
+      "end": 28.88
+    },
+    {
+      "text": "it",
+      "type": "word",
+      "start": 28.96,
+      "end": 29.04
+    },
+    {
+      "text": "went.",
+      "type": "word",
+      "start": 29.2,
+      "end": 29.68
+    }
+  ],
+  "spokenDurationSeconds": 29.68
+}

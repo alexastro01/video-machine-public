@@ -1,0 +1,16 @@
+{
+  "provider": "OpenAI API",
+  "endpoint": "/v1/audio/speech",
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "cedar",
+  "input": "Your friend eats everything… and stays lean. How? In nineteen ninety-nine, scientists gave sixteen people a thousand extra calories a day for eight weeks. Fat gain? From point three six kilos… to four point two three. One big difference was NEAT: movement outside exercise. Fidgeting. Pacing. Standing. One person's increase reached six hundred ninety-two calories a day. That's all their extra everyday movement, not leg tapping alone. So while you're watching his pizza… watch his feet. Tag that restless friend.",
+  "instructions": "A warm, naturally masculine conversational science storyteller with clear, neutral English. Sound curious and amused by the pizza friend, then precise during the experiment. Read exactly the supplied words, with no added introduction, laughter, sound effects or music. Keep a steady, clear speaking pace near 130 words per minute, roughly 37 seconds for this passage. Small natural pauses only. Stress the contrast between point three six and four point two three. Say NEAT as the word neat. Give Fidgeting, Pacing and Standing distinct short beats. Make the qualification about all everyday movement easy to understand. End Tag that restless friend with a friendly invitation. We apply 1.1 times playback afterward, so do not rush the source recording.",
+  "response_format": "wav",
+  "speed": 1,
+  "createdAt": "2026-11-10T22:43:06.015Z",
+  "requestId": "req_7d6c4e53e4ba46038a5924882c8e93b4",
+  "sourceFile": "public/episodes/restless-friend/openai-cedar-take-1.wav",
+  "automaticRetries": 0,
+  "disclosure": "Narration generated with OpenAI's Cedar AI voice.",
+  "documentation": "https://developers.openai.com/api/docs/guides/text-to-speech"
+}

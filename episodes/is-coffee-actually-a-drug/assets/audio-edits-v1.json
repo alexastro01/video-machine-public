@@ -1,0 +1,17 @@
+{
+  "narration": {
+    "source": "source-take-1.mp3",
+    "rate": 1,
+    "sourceIn": 0,
+    "sourceOut": 35.44
+  },
+  "music": {
+    "source": "source-music.mp3",
+    "sourceIn": 9.16,
+    "sourceOut": 44.82666666666667,
+    "rate": 1,
+    "loop": false
+  },
+  "mix": "mix.wav",
+  "targetIntegratedLufs": -16
+}

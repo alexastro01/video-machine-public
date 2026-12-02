@@ -1,0 +1,83 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 5.199999809265137,
+  "text": "Show you're working. You can use a pencil. Who's giving you the answers?",
+  "words": [
+    {
+      "word": "Show",
+      "start": 0,
+      "end": 0.4000000059604645
+    },
+    {
+      "word": "you're",
+      "start": 0.4000000059604645,
+      "end": 0.6800000071525574
+    },
+    {
+      "word": "working",
+      "start": 0.6800000071525574,
+      "end": 1.2000000476837158
+    },
+    {
+      "word": "You",
+      "start": 2,
+      "end": 2.0399999618530273
+    },
+    {
+      "word": "can",
+      "start": 2.0399999618530273,
+      "end": 2.2799999713897705
+    },
+    {
+      "word": "use",
+      "start": 2.2799999713897705,
+      "end": 2.380000114440918
+    },
+    {
+      "word": "a",
+      "start": 2.380000114440918,
+      "end": 2.9800000190734863
+    },
+    {
+      "word": "pencil",
+      "start": 2.9800000190734863,
+      "end": 2.9800000190734863
+    },
+    {
+      "word": "Who's",
+      "start": 3.5199999809265137,
+      "end": 3.7799999713897705
+    },
+    {
+      "word": "giving",
+      "start": 3.7799999713897705,
+      "end": 4
+    },
+    {
+      "word": "you",
+      "start": 4,
+      "end": 4.199999809265137
+    },
+    {
+      "word": "the",
+      "start": 4.199999809265137,
+      "end": 4.539999961853027
+    },
+    {
+      "word": "answers",
+      "start": 4.539999961853027,
+      "end": 4.659999847412109
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 6
+  },
+  "sourceFile": "public/episodes/billionaire-body-swap-3/source-teacher-take-1.mp3",
+  "sourceSha256": "71c9ac793da079845e2d952e9055890994fa7862a1fc68fb9f32dcd46f740a44",
+  "model": "whisper-1",
+  "requestId": "req_e88e832a768c44029b966e75d4d06005",
+  "createdAt": "2026-11-15T21:30:27.096Z",
+  "automaticRetries": 0
+}

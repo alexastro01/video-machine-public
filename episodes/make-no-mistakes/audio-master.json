@@ -1,0 +1,15 @@
+{
+  "gainDb": 1.3500000000000014,
+  "preGain": {
+    "input_i": "-17.35",
+    "input_tp": "-3.96",
+    "input_lra": "4.00",
+    "input_thresh": "-27.50",
+    "output_i": "-16.08",
+    "output_tp": "-2.59",
+    "output_lra": "3.90",
+    "output_thresh": "-26.23",
+    "normalization_type": "dynamic",
+    "target_offset": "0.08"
+  }
+}

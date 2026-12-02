@@ -1,0 +1,47 @@
+{
+  "file": "renders/profile-checks/profile-checks-v2-mylovin.mp4",
+  "sourceVideo": "renders/profile-checks/profile-checks-v1.mp4",
+  "sha256": "fa14730a31a81d4ad2ee149bdeb238cbe32c938de072c503fe47c99cb96e9157",
+  "videoStreamSha256": "8349cf6d931fe787be4c33ebd3e212d7617609d9c1cfb8ad5b8ccb5d43f56939",
+  "videoStreamMatchesV1": true,
+  "preservedStems": {
+    "narration.wav": "4909ddb57eb483aa3582723bf0d196d0de17ab576505735d484cb82f5fc028d6",
+    "effects.wav": "5481ce55d4068278f50712d64a9f83e47b4ecbcd3d3b5fad9a99a60b3178f9ff"
+  },
+  "effectsStereoRouting": "Mono copied at full level to left and right, matching the source Remotion mix.",
+  "music": "episodes/profile-checks/music.wav",
+  "musicProvenance": "episodes/profile-checks/assets/music-mylovin.json",
+  "musicGainAutomation": "none",
+  "duration": 24.3,
+  "pictureReencoded": false,
+  "verifiedAt": "2026-11-15T13:45:21.016002+00:00",
+  "verification": {
+    "playbackSpeed": 1,
+    "sourceDuration": 24.3,
+    "duration": 24.3,
+    "frames": 1458,
+    "width": 1080,
+    "height": 1920,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "audioSampleRate": "48000",
+    "pixelFormat": "yuv420p",
+    "colorSpace": "bt709",
+    "colorRange": "tv",
+    "decodedWithoutErrors": true,
+    "integratedLufs": -17.5,
+    "truePeakDbfs": -4.6
+  },
+  "lint": "passed",
+  "tests": {
+    "passed": 74,
+    "failed": 0
+  },
+  "episodeCheck": "passed",
+  "speechCheck": {
+    "wholeMixWordsRecognized": 48,
+    "repeatedWordCrop": "episodes/profile-checks/transcript-delete2-v2-mylovin.json",
+    "wordsVerifiedWithCrop": 49
+  },
+  "userApproval": "pending"
+}

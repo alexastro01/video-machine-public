@@ -1,0 +1,195 @@
+{
+  "jolt": {
+    "source": "public/episodes/where-did-my-year-go/animations/jolt/jolt.gif",
+    "movie": "public/episodes/where-did-my-year-go/animations/jolt/jolt.mp4",
+    "nativeFrames": 12,
+    "sourceFrameMs": 120,
+    "nativeDuration": 1.44,
+    "packagedFrames": 39,
+    "duration": 1.3,
+    "processing": "Native frame boundaries unchanged; nearest-neighbor scaling and 30fps frame selection.",
+    "recoveredCellWidth": null,
+    "cropBox": null,
+    "columnCropBoxes": null,
+    "generatedInterpolation": false,
+    "finiteAction": true,
+    "poses": {
+      "what": 15
+    }
+  },
+  "turn": {
+    "source": "public/episodes/where-did-my-year-go/animations/turn/turn.gif",
+    "movie": "public/episodes/where-did-my-year-go/animations/turn/turn.mp4",
+    "nativeFrames": 12,
+    "sourceFrameMs": 170,
+    "nativeDuration": 2.04,
+    "packagedFrames": 56,
+    "duration": 1.866667,
+    "processing": "Native frame boundaries unchanged; nearest-neighbor scaling and 30fps frame selection.",
+    "recoveredCellWidth": null,
+    "cropBox": null,
+    "columnCropBoxes": null,
+    "generatedInterpolation": false,
+    "finiteAction": true,
+    "poses": {}
+  },
+  "lost": {
+    "source": "public/episodes/where-did-my-year-go/animations/lost/lost.gif",
+    "movie": "public/episodes/where-did-my-year-go/animations/lost/lost.mp4",
+    "nativeFrames": 12,
+    "sourceFrameMs": 130,
+    "nativeDuration": 1.56,
+    "packagedFrames": 43,
+    "duration": 1.433333,
+    "processing": "Native frame boundaries unchanged; nearest-neighbor scaling and 30fps frame selection.",
+    "recoveredCellWidth": null,
+    "cropBox": null,
+    "columnCropBoxes": null,
+    "generatedInterpolation": false,
+    "finiteAction": true,
+    "poses": {}
+  },
+  "soup-taste": {
+    "source": "public/episodes/where-did-my-year-go/animations/soup-taste/soup-taste.gif",
+    "movie": "public/episodes/where-did-my-year-go/animations/soup-taste/soup-taste.mp4",
+    "nativeFrames": 12,
+    "sourceFrameMs": 180,
+    "nativeDuration": 2.16,
+    "packagedFrames": 60,
+    "duration": 2.0,
+    "processing": "Native frame boundaries unchanged; nearest-neighbor scaling and 30fps frame selection.",
+    "recoveredCellWidth": null,
+    "cropBox": null,
+    "columnCropBoxes": null,
+    "generatedInterpolation": false,
+    "finiteAction": true,
+    "poses": {
+      "grimace": 40
+    }
+  },
+  "connect": {
+    "source": "public/episodes/where-did-my-year-go/animations/connect/connect.gif",
+    "movie": "public/episodes/where-did-my-year-go/animations/connect/connect.mp4",
+    "nativeFrames": 12,
+    "sourceFrameMs": 180,
+    "nativeDuration": 2.16,
+    "packagedFrames": 60,
+    "duration": 2.0,
+    "processing": "Native frame boundaries unchanged; nearest-neighbor scaling and 30fps frame selection.",
+    "recoveredCellWidth": null,
+    "cropBox": null,
+    "columnCropBoxes": null,
+    "generatedInterpolation": false,
+    "finiteAction": true,
+    "poses": {}
+  },
+  "recall": {
+    "source": "public/episodes/where-did-my-year-go/animations/recall/recall.gif",
+    "movie": "public/episodes/where-did-my-year-go/animations/recall/recall.mp4",
+    "nativeFrames": 12,
+    "sourceFrameMs": 180,
+    "nativeDuration": 2.16,
+    "packagedFrames": 60,
+    "duration": 2.0,
+    "processing": "Cropped the inspected intact portrait in each column to remove repeated edge strips and stabilize framing.",
+    "recoveredCellWidth": null,
+    "cropBox": null,
+    "columnCropBoxes": [
+      [
+        54,
+        150,
+        454,
+        862
+      ],
+      [
+        0,
+        150,
+        400,
+        862
+      ],
+      [
+        54,
+        150,
+        454,
+        862
+      ],
+      [
+        110,
+        150,
+        510,
+        862
+      ]
+    ],
+    "generatedInterpolation": false,
+    "finiteAction": true,
+    "poses": {
+      "down": 42
+    }
+  },
+  "sunrise": {
+    "source": "public/episodes/where-did-my-year-go/animations/sunrise/sunrise.gif",
+    "movie": "public/episodes/where-did-my-year-go/animations/sunrise/sunrise.mp4",
+    "nativeFrames": 12,
+    "sourceFrameMs": 180,
+    "nativeDuration": 2.16,
+    "packagedFrames": 60,
+    "duration": 2.0,
+    "processing": "Native frame boundaries unchanged; nearest-neighbor scaling and 30fps frame selection.",
+    "recoveredCellWidth": null,
+    "cropBox": null,
+    "columnCropBoxes": null,
+    "generatedInterpolation": false,
+    "finiteAction": true,
+    "poses": {}
+  },
+  "call-laughs": {
+    "source": "public/episodes/where-did-my-year-go/animations/call-laughs/call-laughs.gif",
+    "movie": "public/episodes/where-did-my-year-go/animations/call-laughs/call-laughs.mp4",
+    "nativeFrames": 12,
+    "sourceFrameMs": 140,
+    "nativeDuration": 1.68,
+    "packagedFrames": 50,
+    "duration": 1.666667,
+    "processing": "Recovered generated row cells and cropped portrait bounds.",
+    "recoveredCellWidth": 454,
+    "cropBox": [
+      2,
+      0,
+      452,
+      800
+    ],
+    "columnCropBoxes": null,
+    "generatedInterpolation": false,
+    "finiteAction": true,
+    "poses": {}
+  },
+  "admission-v2": {
+    "source": "public/episodes/where-did-my-year-go/animations/admission-v2/admission-v2.gif",
+    "movie": "public/episodes/where-did-my-year-go/animations/admission-v2/admission-v2.mp4",
+    "nativeFrames": 12,
+    "sourceFrameMs": 250,
+    "nativeDuration": 3.0,
+    "packagedFrames": 90,
+    "duration": 3.0,
+    "processing": "Recovered generated row cells and cropped portrait bounds.",
+    "recoveredCellWidth": 454,
+    "cropBox": [
+      8,
+      110,
+      449,
+      894
+    ],
+    "columnCropBoxes": null,
+    "generatedInterpolation": false,
+    "finiteAction": true,
+    "poses": {}
+  },
+  "set-down": {
+    "movie": "public/episodes/where-did-my-year-go/animations/set-down/set-down.mp4",
+    "source": "public/episodes/time-speeds-up/animations/phone-set-down/phone-set-down.gif",
+    "duration": 1.68,
+    "nativeFrames": 12,
+    "finiteAction": true,
+    "reused": true
+  }
+}

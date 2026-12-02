@@ -1,0 +1,1390 @@
+{
+  "ok": true,
+  "outputDir": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes",
+  "frames": [
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-01-at-0.3s.png",
+      "time": 0.3,
+      "role": "beat",
+      "label": "hook"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-02-at-1.084s.png",
+      "time": 1.084,
+      "role": "beat",
+      "label": "hook mid"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-03-at-2.467s.png",
+      "time": 2.467,
+      "role": "beat",
+      "label": "ice"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-04-at-3.034s.png",
+      "time": 3.034,
+      "role": "beat",
+      "label": "ice mid"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-05-at-4.2s.png",
+      "time": 4.2,
+      "role": "beat",
+      "label": "dive"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-06-at-5s.png",
+      "time": 5,
+      "role": "beat",
+      "label": "magnetron"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-07-at-6.134s.png",
+      "time": 6.134,
+      "role": "beat",
+      "label": "magnetron mid"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-08-at-7.867s.png",
+      "time": 7.867,
+      "role": "beat",
+      "label": "feed"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-09-at-8.717s.png",
+      "time": 8.717,
+      "role": "beat",
+      "label": "feed mid"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-10-at-10.167s.png",
+      "time": 10.167,
+      "role": "beat",
+      "label": "water"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-11-at-11.267s.png",
+      "time": 11.267,
+      "role": "beat",
+      "label": "water mid"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-12-at-12.967s.png",
+      "time": 12.967,
+      "role": "beat",
+      "label": "field"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-13-at-14.6s.png",
+      "time": 14.6,
+      "role": "beat",
+      "label": "field mid"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-14-at-16.833s.png",
+      "time": 16.833,
+      "role": "beat",
+      "label": "follow"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-15-at-18.067s.png",
+      "time": 18.067,
+      "role": "beat",
+      "label": "heat"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-16-at-19.267s.png",
+      "time": 19.267,
+      "role": "beat",
+      "label": "heat mid"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-17-at-21.067s.png",
+      "time": 21.067,
+      "role": "beat",
+      "label": "soup"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-18-at-22s.png",
+      "time": 22,
+      "role": "beat",
+      "label": "soup mid"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-19-at-23.533s.png",
+      "time": 23.533,
+      "role": "beat",
+      "label": "lattice"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-20-at-25.2s.png",
+      "time": 25.2,
+      "role": "beat",
+      "label": "lattice mid"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-21-at-27.467s.png",
+      "time": 27.467,
+      "role": "beat",
+      "label": "defrost"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-22-at-29.317s.png",
+      "time": 29.317,
+      "role": "beat",
+      "label": "defrost mid"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-23-at-31.767s.png",
+      "time": 31.767,
+      "role": "beat",
+      "label": "door"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-24-at-32.8s.png",
+      "time": 32.8,
+      "role": "beat",
+      "label": "door mid"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-25-at-34.433s.png",
+      "time": 34.433,
+      "role": "beat",
+      "label": "light"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-26-at-35.017s.png",
+      "time": 35.017,
+      "role": "beat",
+      "label": "light mid"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-27-at-36.2s.png",
+      "time": 36.2,
+      "role": "beat",
+      "label": "hotspots"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-28-at-37.217s.png",
+      "time": 37.217,
+      "role": "beat",
+      "label": "hotspots mid"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-29-at-38.833s.png",
+      "time": 38.833,
+      "role": "beat",
+      "label": "ride"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-30-at-40.317s.png",
+      "time": 40.317,
+      "role": "beat",
+      "label": "ride mid"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-31-at-42.4s.png",
+      "time": 42.4,
+      "role": "beat",
+      "label": "closer"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-32-at-43s.png",
+      "time": 43,
+      "role": "beat",
+      "label": "closer mid"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-33-at-44.2s.png",
+      "time": 44.2,
+      "role": "beat",
+      "label": "loop"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-01-1-at-1.967s.png",
+      "time": 1.967,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-01-2-at-2.067s.png",
+      "time": 2.067,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-01-3-at-2.167s.png",
+      "time": 2.167,
+      "role": "seam",
+      "label": "cut hook -> ice"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-01-4-at-2.267s.png",
+      "time": 2.267,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-01-5-at-2.367s.png",
+      "time": 2.367,
+      "role": "seam",
+      "label": "+0.2"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-02-1-at-3.7s.png",
+      "time": 3.7,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-02-2-at-3.8s.png",
+      "time": 3.8,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-02-3-at-3.9s.png",
+      "time": 3.9,
+      "role": "seam",
+      "label": "cut ice -> dive"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-02-4-at-4s.png",
+      "time": 4,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-02-5-at-4.1s.png",
+      "time": 4.1,
+      "role": "seam",
+      "label": "+0.2"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-03-1-at-4.5s.png",
+      "time": 4.5,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-03-2-at-4.6s.png",
+      "time": 4.6,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-03-3-at-4.7s.png",
+      "time": 4.7,
+      "role": "seam",
+      "label": "cut dive -> magnetron"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-03-4-at-4.8s.png",
+      "time": 4.8,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-03-5-at-4.9s.png",
+      "time": 4.9,
+      "role": "seam",
+      "label": "+0.2"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-04-1-at-7.367s.png",
+      "time": 7.367,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-04-2-at-7.467s.png",
+      "time": 7.467,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-04-3-at-7.567s.png",
+      "time": 7.567,
+      "role": "seam",
+      "label": "cut magnetron -> feed"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-04-4-at-7.667s.png",
+      "time": 7.667,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-04-5-at-7.767s.png",
+      "time": 7.767,
+      "role": "seam",
+      "label": "+0.2"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-05-1-at-9.667s.png",
+      "time": 9.667,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-05-2-at-9.767s.png",
+      "time": 9.767,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-05-3-at-9.867s.png",
+      "time": 9.867,
+      "role": "seam",
+      "label": "cut feed -> water"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-05-4-at-9.967s.png",
+      "time": 9.967,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-05-5-at-10.067s.png",
+      "time": 10.067,
+      "role": "seam",
+      "label": "+0.2"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-06-1-at-12.467s.png",
+      "time": 12.467,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-06-2-at-12.567s.png",
+      "time": 12.567,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-06-3-at-12.667s.png",
+      "time": 12.667,
+      "role": "seam",
+      "label": "cut water -> field"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-06-4-at-12.767s.png",
+      "time": 12.767,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-06-5-at-12.867s.png",
+      "time": 12.867,
+      "role": "seam",
+      "label": "+0.2"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-07-1-at-16.333s.png",
+      "time": 16.333,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-07-2-at-16.433s.png",
+      "time": 16.433,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-07-3-at-16.533s.png",
+      "time": 16.533,
+      "role": "seam",
+      "label": "cut field -> follow"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-07-4-at-16.633s.png",
+      "time": 16.633,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-07-5-at-16.733s.png",
+      "time": 16.733,
+      "role": "seam",
+      "label": "+0.2"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-08-1-at-17.567s.png",
+      "time": 17.567,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-08-2-at-17.667s.png",
+      "time": 17.667,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-08-3-at-17.767s.png",
+      "time": 17.767,
+      "role": "seam",
+      "label": "cut follow -> heat"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-08-4-at-17.867s.png",
+      "time": 17.867,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-08-5-at-17.967s.png",
+      "time": 17.967,
+      "role": "seam",
+      "label": "+0.2"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-09-1-at-20.567s.png",
+      "time": 20.567,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-09-2-at-20.667s.png",
+      "time": 20.667,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-09-3-at-20.767s.png",
+      "time": 20.767,
+      "role": "seam",
+      "label": "cut heat -> soup"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-09-4-at-20.867s.png",
+      "time": 20.867,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-09-5-at-20.967s.png",
+      "time": 20.967,
+      "role": "seam",
+      "label": "+0.2"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-10-1-at-23.033s.png",
+      "time": 23.033,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-10-2-at-23.133s.png",
+      "time": 23.133,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-10-3-at-23.233s.png",
+      "time": 23.233,
+      "role": "seam",
+      "label": "cut soup -> lattice"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-10-4-at-23.333s.png",
+      "time": 23.333,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-10-5-at-23.433s.png",
+      "time": 23.433,
+      "role": "seam",
+      "label": "+0.2"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-11-1-at-26.967s.png",
+      "time": 26.967,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-11-2-at-27.067s.png",
+      "time": 27.067,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-11-3-at-27.167s.png",
+      "time": 27.167,
+      "role": "seam",
+      "label": "cut lattice -> defrost"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-11-4-at-27.267s.png",
+      "time": 27.267,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-11-5-at-27.367s.png",
+      "time": 27.367,
+      "role": "seam",
+      "label": "+0.2"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-12-1-at-31.267s.png",
+      "time": 31.267,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-12-2-at-31.367s.png",
+      "time": 31.367,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-12-3-at-31.467s.png",
+      "time": 31.467,
+      "role": "seam",
+      "label": "cut defrost -> door"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-12-4-at-31.567s.png",
+      "time": 31.567,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-12-5-at-31.667s.png",
+      "time": 31.667,
+      "role": "seam",
+      "label": "+0.2"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-13-1-at-33.933s.png",
+      "time": 33.933,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-13-2-at-34.033s.png",
+      "time": 34.033,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-13-3-at-34.133s.png",
+      "time": 34.133,
+      "role": "seam",
+      "label": "cut door -> light"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-13-4-at-34.233s.png",
+      "time": 34.233,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-13-5-at-34.333s.png",
+      "time": 34.333,
+      "role": "seam",
+      "label": "+0.2"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-14-1-at-35.7s.png",
+      "time": 35.7,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-14-2-at-35.8s.png",
+      "time": 35.8,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-14-3-at-35.9s.png",
+      "time": 35.9,
+      "role": "seam",
+      "label": "cut light -> hotspots"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-14-4-at-36s.png",
+      "time": 36,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-14-5-at-36.1s.png",
+      "time": 36.1,
+      "role": "seam",
+      "label": "+0.2"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-15-1-at-38.333s.png",
+      "time": 38.333,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-15-2-at-38.433s.png",
+      "time": 38.433,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-15-3-at-38.533s.png",
+      "time": 38.533,
+      "role": "seam",
+      "label": "cut hotspots -> ride"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-15-4-at-38.633s.png",
+      "time": 38.633,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-15-5-at-38.733s.png",
+      "time": 38.733,
+      "role": "seam",
+      "label": "+0.2"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-16-1-at-41.9s.png",
+      "time": 41.9,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-16-2-at-42s.png",
+      "time": 42,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-16-3-at-42.1s.png",
+      "time": 42.1,
+      "role": "seam",
+      "label": "cut ride -> closer"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-16-4-at-42.2s.png",
+      "time": 42.2,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-16-5-at-42.3s.png",
+      "time": 42.3,
+      "role": "seam",
+      "label": "+0.2"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-17-1-at-43.7s.png",
+      "time": 43.7,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-17-2-at-43.8s.png",
+      "time": 43.8,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-17-3-at-43.9s.png",
+      "time": 43.9,
+      "role": "seam",
+      "label": "cut closer -> loop"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-17-4-at-44s.png",
+      "time": 44,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-17-5-at-44.1s.png",
+      "time": 44.1,
+      "role": "seam",
+      "label": "+0.2"
+    }
+  ],
+  "cleared": {
+    "count": 141,
+    "note": "cleared 141 stills from an earlier run in /Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes"
+  },
+  "contactSheets": [
+    "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-beats-1.jpg",
+    "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-beats-2.jpg",
+    "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-beats-3.jpg",
+    "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-01.jpg",
+    "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-02.jpg",
+    "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-03.jpg",
+    "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-04.jpg",
+    "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-05.jpg",
+    "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-06.jpg",
+    "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-07.jpg",
+    "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-08.jpg",
+    "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-09.jpg",
+    "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-10.jpg",
+    "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-11.jpg",
+    "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-12.jpg",
+    "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-13.jpg",
+    "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-14.jpg",
+    "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-15.jpg",
+    "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-16.jpg",
+    "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-17.jpg",
+    "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-phone-1.jpg",
+    "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-phone-2.jpg",
+    "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-phone-3.jpg"
+  ],
+  "review": {
+    "window": [
+      0,
+      45
+    ],
+    "scenes": [
+      {
+        "id": "hook",
+        "start": 0,
+        "end": 2.167
+      },
+      {
+        "id": "ice",
+        "start": 2.167,
+        "end": 3.9
+      },
+      {
+        "id": "dive",
+        "start": 3.9,
+        "end": 4.7
+      },
+      {
+        "id": "magnetron",
+        "start": 4.7,
+        "end": 7.567
+      },
+      {
+        "id": "feed",
+        "start": 7.567,
+        "end": 9.867
+      },
+      {
+        "id": "water",
+        "start": 9.867,
+        "end": 12.667
+      },
+      {
+        "id": "field",
+        "start": 12.667,
+        "end": 16.533
+      },
+      {
+        "id": "follow",
+        "start": 16.533,
+        "end": 17.767
+      },
+      {
+        "id": "heat",
+        "start": 17.767,
+        "end": 20.767
+      },
+      {
+        "id": "soup",
+        "start": 20.767,
+        "end": 23.233
+      },
+      {
+        "id": "lattice",
+        "start": 23.233,
+        "end": 27.167
+      },
+      {
+        "id": "defrost",
+        "start": 27.167,
+        "end": 31.467
+      },
+      {
+        "id": "door",
+        "start": 31.467,
+        "end": 34.133
+      },
+      {
+        "id": "light",
+        "start": 34.133,
+        "end": 35.9
+      },
+      {
+        "id": "hotspots",
+        "start": 35.9,
+        "end": 38.533
+      },
+      {
+        "id": "ride",
+        "start": 38.533,
+        "end": 42.1
+      },
+      {
+        "id": "closer",
+        "start": 42.1,
+        "end": 43.9
+      },
+      {
+        "id": "loop",
+        "start": 43.9,
+        "end": 45
+      }
+    ],
+    "beats": [
+      {
+        "time": 0.3,
+        "label": "hook",
+        "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-01-at-0.3s.png"
+      },
+      {
+        "time": 1.084,
+        "label": "hook mid",
+        "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-02-at-1.084s.png"
+      },
+      {
+        "time": 2.467,
+        "label": "ice",
+        "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-03-at-2.467s.png"
+      },
+      {
+        "time": 3.034,
+        "label": "ice mid",
+        "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-04-at-3.034s.png"
+      },
+      {
+        "time": 4.2,
+        "label": "dive",
+        "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-05-at-4.2s.png"
+      },
+      {
+        "time": 5,
+        "label": "magnetron",
+        "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-06-at-5s.png"
+      },
+      {
+        "time": 6.134,
+        "label": "magnetron mid",
+        "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-07-at-6.134s.png"
+      },
+      {
+        "time": 7.867,
+        "label": "feed",
+        "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-08-at-7.867s.png"
+      },
+      {
+        "time": 8.717,
+        "label": "feed mid",
+        "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-09-at-8.717s.png"
+      },
+      {
+        "time": 10.167,
+        "label": "water",
+        "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-10-at-10.167s.png"
+      },
+      {
+        "time": 11.267,
+        "label": "water mid",
+        "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-11-at-11.267s.png"
+      },
+      {
+        "time": 12.967,
+        "label": "field",
+        "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-12-at-12.967s.png"
+      },
+      {
+        "time": 14.6,
+        "label": "field mid",
+        "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-13-at-14.6s.png"
+      },
+      {
+        "time": 16.833,
+        "label": "follow",
+        "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-14-at-16.833s.png"
+      },
+      {
+        "time": 18.067,
+        "label": "heat",
+        "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-15-at-18.067s.png"
+      },
+      {
+        "time": 19.267,
+        "label": "heat mid",
+        "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-16-at-19.267s.png"
+      },
+      {
+        "time": 21.067,
+        "label": "soup",
+        "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-17-at-21.067s.png"
+      },
+      {
+        "time": 22,
+        "label": "soup mid",
+        "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-18-at-22s.png"
+      },
+      {
+        "time": 23.533,
+        "label": "lattice",
+        "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-19-at-23.533s.png"
+      },
+      {
+        "time": 25.2,
+        "label": "lattice mid",
+        "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-20-at-25.2s.png"
+      },
+      {
+        "time": 27.467,
+        "label": "defrost",
+        "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-21-at-27.467s.png"
+      },
+      {
+        "time": 29.317,
+        "label": "defrost mid",
+        "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-22-at-29.317s.png"
+      },
+      {
+        "time": 31.767,
+        "label": "door",
+        "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-23-at-31.767s.png"
+      },
+      {
+        "time": 32.8,
+        "label": "door mid",
+        "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-24-at-32.8s.png"
+      },
+      {
+        "time": 34.433,
+        "label": "light",
+        "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-25-at-34.433s.png"
+      },
+      {
+        "time": 35.017,
+        "label": "light mid",
+        "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-26-at-35.017s.png"
+      },
+      {
+        "time": 36.2,
+        "label": "hotspots",
+        "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-27-at-36.2s.png"
+      },
+      {
+        "time": 37.217,
+        "label": "hotspots mid",
+        "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-28-at-37.217s.png"
+      },
+      {
+        "time": 38.833,
+        "label": "ride",
+        "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-29-at-38.833s.png"
+      },
+      {
+        "time": 40.317,
+        "label": "ride mid",
+        "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-30-at-40.317s.png"
+      },
+      {
+        "time": 42.4,
+        "label": "closer",
+        "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-31-at-42.4s.png"
+      },
+      {
+        "time": 43,
+        "label": "closer mid",
+        "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-32-at-43s.png"
+      },
+      {
+        "time": 44.2,
+        "label": "loop",
+        "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/beat-33-at-44.2s.png"
+      }
+    ],
+    "seams": [
+      {
+        "time": 2.167,
+        "from": "hook",
+        "to": "ice",
+        "times": [
+          1.967,
+          2.067,
+          2.167,
+          2.267,
+          2.367
+        ],
+        "paths": [
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-01-1-at-1.967s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-01-2-at-2.067s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-01-3-at-2.167s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-01-4-at-2.267s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-01-5-at-2.367s.png"
+        ],
+        "sheet": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-01.jpg"
+      },
+      {
+        "time": 3.9,
+        "from": "ice",
+        "to": "dive",
+        "times": [
+          3.7,
+          3.8,
+          3.9,
+          4,
+          4.1
+        ],
+        "paths": [
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-02-1-at-3.7s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-02-2-at-3.8s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-02-3-at-3.9s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-02-4-at-4s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-02-5-at-4.1s.png"
+        ],
+        "sheet": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-02.jpg"
+      },
+      {
+        "time": 4.7,
+        "from": "dive",
+        "to": "magnetron",
+        "times": [
+          4.5,
+          4.6,
+          4.7,
+          4.8,
+          4.9
+        ],
+        "paths": [
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-03-1-at-4.5s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-03-2-at-4.6s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-03-3-at-4.7s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-03-4-at-4.8s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-03-5-at-4.9s.png"
+        ],
+        "sheet": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-03.jpg"
+      },
+      {
+        "time": 7.567,
+        "from": "magnetron",
+        "to": "feed",
+        "times": [
+          7.367,
+          7.467,
+          7.567,
+          7.667,
+          7.767
+        ],
+        "paths": [
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-04-1-at-7.367s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-04-2-at-7.467s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-04-3-at-7.567s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-04-4-at-7.667s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-04-5-at-7.767s.png"
+        ],
+        "sheet": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-04.jpg"
+      },
+      {
+        "time": 9.867,
+        "from": "feed",
+        "to": "water",
+        "times": [
+          9.667,
+          9.767,
+          9.867,
+          9.967,
+          10.067
+        ],
+        "paths": [
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-05-1-at-9.667s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-05-2-at-9.767s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-05-3-at-9.867s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-05-4-at-9.967s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-05-5-at-10.067s.png"
+        ],
+        "sheet": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-05.jpg"
+      },
+      {
+        "time": 12.667,
+        "from": "water",
+        "to": "field",
+        "times": [
+          12.467,
+          12.567,
+          12.667,
+          12.767,
+          12.867
+        ],
+        "paths": [
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-06-1-at-12.467s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-06-2-at-12.567s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-06-3-at-12.667s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-06-4-at-12.767s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-06-5-at-12.867s.png"
+        ],
+        "sheet": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-06.jpg"
+      },
+      {
+        "time": 16.533,
+        "from": "field",
+        "to": "follow",
+        "times": [
+          16.333,
+          16.433,
+          16.533,
+          16.633,
+          16.733
+        ],
+        "paths": [
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-07-1-at-16.333s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-07-2-at-16.433s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-07-3-at-16.533s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-07-4-at-16.633s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-07-5-at-16.733s.png"
+        ],
+        "sheet": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-07.jpg"
+      },
+      {
+        "time": 17.767,
+        "from": "follow",
+        "to": "heat",
+        "times": [
+          17.567,
+          17.667,
+          17.767,
+          17.867,
+          17.967
+        ],
+        "paths": [
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-08-1-at-17.567s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-08-2-at-17.667s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-08-3-at-17.767s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-08-4-at-17.867s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-08-5-at-17.967s.png"
+        ],
+        "sheet": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-08.jpg"
+      },
+      {
+        "time": 20.767,
+        "from": "heat",
+        "to": "soup",
+        "times": [
+          20.567,
+          20.667,
+          20.767,
+          20.867,
+          20.967
+        ],
+        "paths": [
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-09-1-at-20.567s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-09-2-at-20.667s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-09-3-at-20.767s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-09-4-at-20.867s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-09-5-at-20.967s.png"
+        ],
+        "sheet": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-09.jpg"
+      },
+      {
+        "time": 23.233,
+        "from": "soup",
+        "to": "lattice",
+        "times": [
+          23.033,
+          23.133,
+          23.233,
+          23.333,
+          23.433
+        ],
+        "paths": [
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-10-1-at-23.033s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-10-2-at-23.133s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-10-3-at-23.233s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-10-4-at-23.333s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-10-5-at-23.433s.png"
+        ],
+        "sheet": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-10.jpg"
+      },
+      {
+        "time": 27.167,
+        "from": "lattice",
+        "to": "defrost",
+        "times": [
+          26.967,
+          27.067,
+          27.167,
+          27.267,
+          27.367
+        ],
+        "paths": [
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-11-1-at-26.967s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-11-2-at-27.067s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-11-3-at-27.167s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-11-4-at-27.267s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-11-5-at-27.367s.png"
+        ],
+        "sheet": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-11.jpg"
+      },
+      {
+        "time": 31.467,
+        "from": "defrost",
+        "to": "door",
+        "times": [
+          31.267,
+          31.367,
+          31.467,
+          31.567,
+          31.667
+        ],
+        "paths": [
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-12-1-at-31.267s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-12-2-at-31.367s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-12-3-at-31.467s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-12-4-at-31.567s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-12-5-at-31.667s.png"
+        ],
+        "sheet": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-12.jpg"
+      },
+      {
+        "time": 34.133,
+        "from": "door",
+        "to": "light",
+        "times": [
+          33.933,
+          34.033,
+          34.133,
+          34.233,
+          34.333
+        ],
+        "paths": [
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-13-1-at-33.933s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-13-2-at-34.033s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-13-3-at-34.133s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-13-4-at-34.233s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-13-5-at-34.333s.png"
+        ],
+        "sheet": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-13.jpg"
+      },
+      {
+        "time": 35.9,
+        "from": "light",
+        "to": "hotspots",
+        "times": [
+          35.7,
+          35.8,
+          35.9,
+          36,
+          36.1
+        ],
+        "paths": [
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-14-1-at-35.7s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-14-2-at-35.8s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-14-3-at-35.9s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-14-4-at-36s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-14-5-at-36.1s.png"
+        ],
+        "sheet": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-14.jpg"
+      },
+      {
+        "time": 38.533,
+        "from": "hotspots",
+        "to": "ride",
+        "times": [
+          38.333,
+          38.433,
+          38.533,
+          38.633,
+          38.733
+        ],
+        "paths": [
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-15-1-at-38.333s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-15-2-at-38.433s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-15-3-at-38.533s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-15-4-at-38.633s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-15-5-at-38.733s.png"
+        ],
+        "sheet": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-15.jpg"
+      },
+      {
+        "time": 42.1,
+        "from": "ride",
+        "to": "closer",
+        "times": [
+          41.9,
+          42,
+          42.1,
+          42.2,
+          42.3
+        ],
+        "paths": [
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-16-1-at-41.9s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-16-2-at-42s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-16-3-at-42.1s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-16-4-at-42.2s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-16-5-at-42.3s.png"
+        ],
+        "sheet": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-16.jpg"
+      },
+      {
+        "time": 43.9,
+        "from": "closer",
+        "to": "loop",
+        "times": [
+          43.7,
+          43.8,
+          43.9,
+          44,
+          44.1
+        ],
+        "paths": [
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-17-1-at-43.7s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-17-2-at-43.8s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-17-3-at-43.9s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-17-4-at-44s.png",
+          "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/seam-17-5-at-44.1s.png"
+        ],
+        "sheet": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-17.jpg"
+      }
+    ],
+    "sheets": {
+      "beats": [
+        "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-beats-1.jpg",
+        "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-beats-2.jpg",
+        "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-beats-3.jpg"
+      ],
+      "seams": [
+        "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-01.jpg",
+        "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-02.jpg",
+        "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-03.jpg",
+        "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-04.jpg",
+        "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-05.jpg",
+        "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-06.jpg",
+        "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-07.jpg",
+        "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-08.jpg",
+        "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-09.jpg",
+        "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-10.jpg",
+        "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-11.jpg",
+        "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-12.jpg",
+        "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-13.jpg",
+        "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-14.jpg",
+        "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-15.jpg",
+        "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-16.jpg",
+        "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-seam-17.jpg"
+      ],
+      "phone": [
+        "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-phone-1.jpg",
+        "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-phone-2.jpg",
+        "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/hyperframes/review-phone-3.jpg"
+      ]
+    },
+    "notes": []
+  },
+  "_meta": {
+    "version": "0.9.23",
+    "latestVersion": "0.9.30",
+    "updateAvailable": true,
+    "checkedAt": "2026-11-10T15:19:58.993Z",
+    "skillsOutdated": 2,
+    "skillsMissing": 0
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "width": 2048,
+  "height": 2048,
+  "columns": 2,
+  "rows": 2,
+  "cellWidth": 1024,
+  "cellHeight": 1024,
+  "cells": [
+    {
+      "left": 90,
+      "top": 43,
+      "right": 786,
+      "bottom": 975,
+      "originX": 0,
+      "originY": 0,
+      "pixels": 270466
+    },
+    {
+      "left": 298,
+      "top": 51,
+      "right": 808,
+      "bottom": 975,
+      "originX": 1024,
+      "originY": 0,
+      "pixels": 241589
+    },
+    {
+      "left": 229,
+      "top": 66,
+      "right": 826,
+      "bottom": 975,
+      "originX": 0,
+      "originY": 1024,
+      "pixels": 241896
+    },
+    {
+      "left": 380,
+      "top": 110,
+      "right": 939,
+      "bottom": 975,
+      "originX": 1024,
+      "originY": 1024,
+      "pixels": 227976
+    }
+  ],
+  "individualPoses": {
+    "wet": {
+      "file": "episodes/happens-for-a-reason/art/miko-wet-v1.png",
+      "width": 705,
+      "height": 941,
+      "footY": 937,
+      "pivotX": 426,
+      "index": 0
+    },
+    "hopeful": {
+      "file": "episodes/happens-for-a-reason/art/miko-hopeful-v1.png",
+      "width": 519,
+      "height": 933,
+      "footY": 929,
+      "pivotX": 218,
+      "index": 1
+    },
+    "baffled": {
+      "file": "episodes/happens-for-a-reason/art/miko-baffled-v1.png",
+      "width": 606,
+      "height": 918,
+      "footY": 914,
+      "pivotX": 287,
+      "index": 2
+    },
+    "seated": {
+      "file": "episodes/happens-for-a-reason/art/miko-seated-v1.png",
+      "width": 568,
+      "height": 874,
+      "footY": 870,
+      "pivotX": 136,
+      "index": 3
+    }
+  },
+  "rescaled": false
+}

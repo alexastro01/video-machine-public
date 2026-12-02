@@ -1,0 +1,32 @@
+{
+  "key": {
+    "source": "Clicks/Click_02.wav",
+    "trimStart": 0,
+    "trimDuration": 0.15,
+    "peakDbfs": -14
+  },
+  "pop": {
+    "source": "mix/floraphonic-ui-pop-up-5-197889.mp3",
+    "trimStart": 0.01,
+    "trimDuration": 0.078,
+    "peakDbfs": -16
+  },
+  "swipe": {
+    "source": "Swishes/Sharp swoosh.wav",
+    "trimStart": 0.01,
+    "trimDuration": 0.32,
+    "peakDbfs": -19
+  },
+  "wrong": {
+    "source": "Digital HUD Interface Sounds/Wrong.wav",
+    "trimStart": 0,
+    "trimDuration": 0.32,
+    "peakDbfs": -18
+  },
+  "right": {
+    "source": "Digital HUD Interface Sounds/Right (bells).wav",
+    "trimStart": 0,
+    "trimDuration": 0.46,
+    "peakDbfs": -20
+  }
+}

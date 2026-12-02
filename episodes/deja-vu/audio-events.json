@@ -1,0 +1,189 @@
+{
+  "duration": 12.0,
+  "seed": 31337,
+  "events": [
+    {
+      "name": "footstep",
+      "at": 9.953
+    },
+    {
+      "name": "footstep",
+      "at": 10.253
+    },
+    {
+      "name": "footstep",
+      "at": 10.553
+    },
+    {
+      "name": "footstep",
+      "at": 10.853
+    },
+    {
+      "name": "footstep",
+      "at": 11.153
+    },
+    {
+      "name": "footstep",
+      "at": 11.453
+    },
+    {
+      "name": "footstep",
+      "at": 11.753
+    },
+    {
+      "name": "footstep",
+      "at": 0.0
+    },
+    {
+      "name": "footstep",
+      "at": 0.2
+    },
+    {
+      "name": "freeze-stinger",
+      "at": 0.02
+    },
+    {
+      "name": "offscreen-shimmer",
+      "at": 1.95
+    },
+    {
+      "name": "smoke-poof",
+      "at": 2.933
+    },
+    {
+      "name": "magic-tinkle",
+      "at": 3.033
+    },
+    {
+      "name": "really-pop",
+      "at": 3.943
+    },
+    {
+      "name": "no-deflate",
+      "at": 4.52
+    },
+    {
+      "name": "wand-whoosh",
+      "at": 5.083
+    },
+    {
+      "name": "wire-sweep",
+      "at": 5.408
+    },
+    {
+      "name": "wire-tick",
+      "at": 5.408
+    },
+    {
+      "name": "wire-tick",
+      "at": 5.463
+    },
+    {
+      "name": "wire-tick",
+      "at": 5.518
+    },
+    {
+      "name": "wire-tick",
+      "at": 5.573
+    },
+    {
+      "name": "wire-tick",
+      "at": 5.628
+    },
+    {
+      "name": "wire-tick",
+      "at": 5.683
+    },
+    {
+      "name": "wire-tick",
+      "at": 5.738
+    },
+    {
+      "name": "wire-tick",
+      "at": 5.793
+    },
+    {
+      "name": "wire-tick",
+      "at": 5.848
+    },
+    {
+      "name": "wire-tick",
+      "at": 5.903
+    },
+    {
+      "name": "ghost-swell",
+      "at": 5.808
+    },
+    {
+      "name": "familiar-chime",
+      "at": 6.892
+    },
+    {
+      "name": "memory-glitch",
+      "at": 7.758
+    },
+    {
+      "name": "memory-glitch",
+      "at": 7.828
+    },
+    {
+      "name": "memory-glitch",
+      "at": 7.898
+    },
+    {
+      "name": "memory-glitch",
+      "at": 7.968
+    },
+    {
+      "name": "memory-glitch",
+      "at": 8.038
+    },
+    {
+      "name": "memory-glitch",
+      "at": 8.108
+    },
+    {
+      "name": "restore-whoosh",
+      "at": 8.683
+    },
+    {
+      "name": "restore-chord",
+      "at": 9.133
+    },
+    {
+      "name": "door-latch",
+      "at": 9.833
+    },
+    {
+      "name": "door-creak",
+      "at": 9.863
+    },
+    {
+      "name": "street-swell",
+      "at": 9.833
+    },
+    {
+      "name": "cup-clink",
+      "at": 1.1
+    },
+    {
+      "name": "cup-clink",
+      "at": 10.7
+    }
+  ],
+  "loopSeamSampleJump": 0.0074,
+  "loudnessInput": {
+    "input_i": "-15.89",
+    "input_tp": "-0.41",
+    "input_lra": "0.80",
+    "input_thresh": "-25.95",
+    "output_i": "-14.33",
+    "output_tp": "-1.50",
+    "output_lra": "1.90",
+    "output_thresh": "-24.37",
+    "normalization_type": "dynamic",
+    "target_offset": "0.33"
+  },
+  "music": "synthesised locally; phase-continuous pad (whole cycles per loop) and circular pluck grid",
+  "ducking": "dialogue envelope, music -55%, effects -35%"
+}

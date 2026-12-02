@@ -1,0 +1,33 @@
+{
+  "source": "public/episodes/rip/voices/security.wav",
+  "sha256": "c97a40e3d80770cfeebebd78dfe58d2293b8b1f9e1ff6582536b3b7edac13ef1",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "I SAID IT COULD HELP",
+  "words": [
+    {
+      "text": "I",
+      "start": 0.3225,
+      "end": 0.3425
+    },
+    {
+      "text": "said",
+      "start": 0.5025,
+      "end": 0.8025
+    },
+    {
+      "text": "it",
+      "start": 1.2625,
+      "end": 1.3225
+    },
+    {
+      "text": "could",
+      "start": 1.5225,
+      "end": 1.8225
+    },
+    {
+      "text": "help!",
+      "start": 2.0825,
+      "end": 2.3025
+    }
+  ]
+}

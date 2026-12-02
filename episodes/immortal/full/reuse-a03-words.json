@@ -1,0 +1,48 @@
+{
+  "sourceFile": "public/episodes/immortal/reuse-v1/a03.wav",
+  "sourceTake": 1,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.11,
+      "end": 0.77,
+      "speaker": "officer",
+      "line": "a03"
+    },
+    {
+      "text": "painting",
+      "start": 0.832,
+      "end": 1.33,
+      "speaker": "officer",
+      "line": "a03"
+    },
+    {
+      "text": "is",
+      "start": 1.437,
+      "end": 1.65,
+      "speaker": "officer",
+      "line": "a03"
+    },
+    {
+      "text": "in",
+      "start": 1.677,
+      "end": 1.73,
+      "speaker": "officer",
+      "line": "a03"
+    },
+    {
+      "text": "a",
+      "start": 1.81,
+      "end": 1.89,
+      "speaker": "officer",
+      "line": "a03"
+    },
+    {
+      "text": "museum.",
+      "start": 1.97,
+      "end": 2.768645,
+      "speaker": "officer",
+      "line": "a03"
+    }
+  ]
+}

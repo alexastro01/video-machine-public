@@ -1,0 +1,131 @@
+{
+  "method": "Bundled imagegen chroma-key helper, soft matte 36\u2013130, magenta despill, no feather; original source sheets preserved.",
+  "poses": {
+    "kai-four": [
+      {
+        "index": 0,
+        "sourceBox": [
+          231,
+          44,
+          763,
+          1024
+        ],
+        "file": "public/episodes/restless-friend/art/kai-four-0.png"
+      },
+      {
+        "index": 1,
+        "sourceBox": [
+          142,
+          44,
+          642,
+          1024
+        ],
+        "file": "public/episodes/restless-friend/art/kai-four-1.png"
+      },
+      {
+        "index": 2,
+        "sourceBox": [
+          260,
+          0,
+          805,
+          939
+        ],
+        "file": "public/episodes/restless-friend/art/kai-four-2.png"
+      },
+      {
+        "index": 3,
+        "sourceBox": [
+          265,
+          0,
+          629,
+          950
+        ],
+        "file": "public/episodes/restless-friend/art/kai-four-3.png"
+      }
+    ],
+    "miko-salad-four": [
+      {
+        "index": 0,
+        "sourceBox": [
+          329,
+          40,
+          850,
+          1024
+        ],
+        "file": "public/episodes/restless-friend/art/miko-salad-four-0.png"
+      },
+      {
+        "index": 1,
+        "sourceBox": [
+          182,
+          57,
+          708,
+          1024
+        ],
+        "file": "public/episodes/restless-friend/art/miko-salad-four-1.png"
+      },
+      {
+        "index": 2,
+        "sourceBox": [
+          330,
+          0,
+          801,
+          877
+        ],
+        "file": "public/episodes/restless-friend/art/miko-salad-four-2.png"
+      },
+      {
+        "index": 3,
+        "sourceBox": [
+          195,
+          0,
+          707,
+          834
+        ],
+        "file": "public/episodes/restless-friend/art/miko-salad-four-3.png"
+      }
+    ],
+    "scientist-four": [
+      {
+        "index": 0,
+        "sourceBox": [
+          311,
+          46,
+          759,
+          960
+        ],
+        "file": "public/episodes/restless-friend/art/scientist-four-0.png"
+      },
+      {
+        "index": 1,
+        "sourceBox": [
+          66,
+          78,
+          674,
+          946
+        ],
+        "file": "public/episodes/restless-friend/art/scientist-four-1.png"
+      },
+      {
+        "index": 2,
+        "sourceBox": [
+          332,
+          23,
+          714,
+          938
+        ],
+        "file": "public/episodes/restless-friend/art/scientist-four-2.png"
+      },
+      {
+        "index": 3,
+        "sourceBox": [
+          223,
+          25,
+          746,
+          938
+        ],
+        "file": "public/episodes/restless-friend/art/scientist-four-3.png"
+      }
+    ]
+  }
+}

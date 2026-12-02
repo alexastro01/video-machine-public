@@ -1,0 +1,48 @@
+{
+  "sourceTake": 1,
+  "sourceFile": "public/episodes/immortal/source-messenger-take-1.mp3",
+  "words": [
+    {
+      "text": "[shouting]",
+      "type": "word",
+      "start": 0,
+      "end": 0.14
+    },
+    {
+      "text": "They've",
+      "type": "word",
+      "start": 0.144,
+      "end": 0.24
+    },
+    {
+      "text": "overthrown",
+      "type": "word",
+      "start": 0.288,
+      "end": 0.72
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 0.76,
+      "end": 0.88
+    },
+    {
+      "text": "emperor",
+      "type": "word",
+      "start": 0.93,
+      "end": 1.28
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 1.333,
+      "end": 1.44
+    },
+    {
+      "text": "Ravenna!",
+      "type": "word",
+      "start": 1.5,
+      "end": 2.32
+    }
+  ]
+}

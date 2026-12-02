@@ -1,0 +1,62 @@
+[
+  {
+    "frame": 193,
+    "at": 3.216666666666667,
+    "source": "pop",
+    "event": "loaded"
+  },
+  {
+    "frame": 360,
+    "at": 6.0,
+    "source": "tap",
+    "event": "click1"
+  },
+  {
+    "frame": 413,
+    "at": 6.883333333333334,
+    "source": "tap",
+    "event": "click2"
+  },
+  {
+    "frame": 470,
+    "at": 7.833333333333333,
+    "source": "tap",
+    "event": "click3"
+  },
+  {
+    "frame": 649,
+    "at": 10.816666666666666,
+    "source": "tap",
+    "event": "grab"
+  },
+  {
+    "frame": 656,
+    "at": 10.933333333333334,
+    "source": "swipe",
+    "event": "grab"
+  },
+  {
+    "frame": 764,
+    "at": 12.733333333333333,
+    "source": "swipe",
+    "event": "tug"
+  },
+  {
+    "frame": 794,
+    "at": 13.233333333333333,
+    "source": "pop",
+    "event": "release"
+  },
+  {
+    "frame": 914,
+    "at": 15.233333333333333,
+    "source": "tap",
+    "event": "fileName"
+  },
+  {
+    "frame": 1004,
+    "at": 16.733333333333334,
+    "source": "swipe",
+    "event": "darkMode"
+  }
+]

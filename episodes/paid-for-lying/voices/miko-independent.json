@@ -1,0 +1,123 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 9.920000076293945,
+  "text": "I love Mondays. I passed my exams. I have no debt. I'll take it. Keep the change. Thanks. Love your haircut.",
+  "words": [
+    {
+      "word": "I",
+      "start": 0,
+      "end": 0.3799999952316284
+    },
+    {
+      "word": "love",
+      "start": 0.3799999952316284,
+      "end": 0.7200000286102295
+    },
+    {
+      "word": "Mondays",
+      "start": 0.7200000286102295,
+      "end": 1.2599999904632568
+    },
+    {
+      "word": "I",
+      "start": 1.899999976158142,
+      "end": 2.119999885559082
+    },
+    {
+      "word": "passed",
+      "start": 2.119999885559082,
+      "end": 2.299999952316284
+    },
+    {
+      "word": "my",
+      "start": 2.299999952316284,
+      "end": 2.619999885559082
+    },
+    {
+      "word": "exams",
+      "start": 2.619999885559082,
+      "end": 3
+    },
+    {
+      "word": "I",
+      "start": 3.700000047683716,
+      "end": 3.859999895095825
+    },
+    {
+      "word": "have",
+      "start": 3.859999895095825,
+      "end": 4.039999961853027
+    },
+    {
+      "word": "no",
+      "start": 4.039999961853027,
+      "end": 4.5
+    },
+    {
+      "word": "debt",
+      "start": 4.5,
+      "end": 4.800000190734863
+    },
+    {
+      "word": "I'll",
+      "start": 5.519999980926514,
+      "end": 5.739999771118164
+    },
+    {
+      "word": "take",
+      "start": 5.739999771118164,
+      "end": 5.840000152587891
+    },
+    {
+      "word": "it",
+      "start": 5.840000152587891,
+      "end": 6.260000228881836
+    },
+    {
+      "word": "Keep",
+      "start": 6.679999828338623,
+      "end": 6.760000228881836
+    },
+    {
+      "word": "the",
+      "start": 6.760000228881836,
+      "end": 6.940000057220459
+    },
+    {
+      "word": "change",
+      "start": 6.940000057220459,
+      "end": 7.300000190734863
+    },
+    {
+      "word": "Thanks",
+      "start": 8.0600004196167,
+      "end": 8.479999542236328
+    },
+    {
+      "word": "Love",
+      "start": 9.100000381469727,
+      "end": 9.180000305175781
+    },
+    {
+      "word": "your",
+      "start": 9.180000305175781,
+      "end": 9.380000114440918
+    },
+    {
+      "word": "haircut",
+      "start": 9.380000114440918,
+      "end": 9.699999809265137
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 10
+  },
+  "sourceFile": "public/episodes/paid-for-lying/source-miko-take-1.mp3",
+  "sourceSha256": "8d2edce5bd7f93c7f74d36b4c33a66bcd1be34a02b9017516cd66667e1c9648a",
+  "model": "whisper-1",
+  "requestId": "req_c7bdcfa37ecf47f28db7c6be85fc1c2f",
+  "createdAt": "2026-11-13T11:35:23.495Z",
+  "automaticRetries": 0
+}

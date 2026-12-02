@@ -1,0 +1,322 @@
+{
+  "generation_id": "60G3TgwlSNy5Lzjnp2vX",
+  "text": "Is your girlfriend a Chinese spy? Quick test.\n\nIs she way out of your league?\n\nDo you work in AI?\n\nDoes she look at your GPU the way she never looks at you?\n\nDid you meet in a bar in Taipei?\n\nBro... if she's a ten, you're an asset.\n\nTest complete.",
+  "model_id": "eleven_scribe_v1",
+  "word_count": 51,
+  "words": [
+    {
+      "text": "Is",
+      "type": "word",
+      "start": 0,
+      "end": 0.16
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 0.208,
+      "end": 0.4
+    },
+    {
+      "text": "girlfriend",
+      "type": "word",
+      "start": 0.444,
+      "end": 0.88
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 0.96,
+      "end": 1.04
+    },
+    {
+      "text": "Chinese",
+      "type": "word",
+      "start": 1.1,
+      "end": 1.52
+    },
+    {
+      "text": "spy?",
+      "type": "word",
+      "start": 1.64,
+      "end": 2.32
+    },
+    {
+      "text": "Quick",
+      "type": "word",
+      "start": 2.453,
+      "end": 3.12
+    },
+    {
+      "text": "test.",
+      "type": "word",
+      "start": 3.216,
+      "end": 3.601
+    },
+    {
+      "text": "Is",
+      "type": "word",
+      "start": 3.84,
+      "end": 4.32
+    },
+    {
+      "text": "she",
+      "type": "word",
+      "start": 4.38,
+      "end": 4.56
+    },
+    {
+      "text": "way",
+      "type": "word",
+      "start": 4.66,
+      "end": 4.96
+    },
+    {
+      "text": "out",
+      "type": "word",
+      "start": 5.02,
+      "end": 5.2
+    },
+    {
+      "text": "of",
+      "type": "word",
+      "start": 5.227,
+      "end": 5.28
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 5.312,
+      "end": 5.44
+    },
+    {
+      "text": "league?",
+      "type": "word",
+      "start": 5.486,
+      "end": 6.08
+    },
+    {
+      "text": "Do",
+      "type": "word",
+      "start": 6.32,
+      "end": 6.8
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 6.82,
+      "end": 6.88
+    },
+    {
+      "text": "work",
+      "type": "word",
+      "start": 6.928,
+      "end": 7.12
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 7.147,
+      "end": 7.2
+    },
+    {
+      "text": "AI?",
+      "type": "word",
+      "start": 7.32,
+      "end": 8.2
+    },
+    {
+      "text": "Does",
+      "type": "word",
+      "start": 8.288,
+      "end": 8.64
+    },
+    {
+      "text": "she",
+      "type": "word",
+      "start": 8.66,
+      "end": 8.72
+    },
+    {
+      "text": "look",
+      "type": "word",
+      "start": 8.752,
+      "end": 8.88
+    },
+    {
+      "text": "at",
+      "type": "word",
+      "start": 8.907,
+      "end": 8.96
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 8.992,
+      "end": 9.12
+    },
+    {
+      "text": "GPU",
+      "type": "word",
+      "start": 9.24,
+      "end": 9.76
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 9.78,
+      "end": 9.84
+    },
+    {
+      "text": "way",
+      "type": "word",
+      "start": 9.88,
+      "end": 10
+    },
+    {
+      "text": "she",
+      "type": "word",
+      "start": 10.06,
+      "end": 10.24
+    },
+    {
+      "text": "never",
+      "type": "word",
+      "start": 10.293,
+      "end": 10.56
+    },
+    {
+      "text": "looks",
+      "type": "word",
+      "start": 10.6,
+      "end": 10.8
+    },
+    {
+      "text": "at",
+      "type": "word",
+      "start": 10.827,
+      "end": 10.88
+    },
+    {
+      "text": "you?",
+      "type": "word",
+      "start": 10.96,
+      "end": 11.52
+    },
+    {
+      "text": "Did",
+      "type": "word",
+      "start": 11.7,
+      "end": 12.24
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 12.26,
+      "end": 12.32
+    },
+    {
+      "text": "meet",
+      "type": "word",
+      "start": 12.368,
+      "end": 12.56
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 12.587,
+      "end": 12.64
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 12.72,
+      "end": 12.8
+    },
+    {
+      "text": "bar",
+      "type": "word",
+      "start": 12.88,
+      "end": 13.12
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 13.173,
+      "end": 13.28
+    },
+    {
+      "text": "Taipei?",
+      "type": "word",
+      "start": 13.371,
+      "end": 13.92
+    },
+    {
+      "text": "Bro...",
+      "type": "word",
+      "start": 14.28,
+      "end": 15.76
+    },
+    {
+      "text": "if",
+      "type": "word",
+      "start": 15.813,
+      "end": 15.92
+    },
+    {
+      "text": "she's",
+      "type": "word",
+      "start": 15.98,
+      "end": 16.24
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 16.34,
+      "end": 16.44
+    },
+    {
+      "text": "ten,",
+      "type": "word",
+      "start": 16.49,
+      "end": 16.96
+    },
+    {
+      "text": "you're",
+      "type": "word",
+      "start": 17,
+      "end": 17.2
+    },
+    {
+      "text": "an",
+      "type": "word",
+      "start": 17.253,
+      "end": 17.36
+    },
+    {
+      "text": "asset.",
+      "type": "word",
+      "start": 17.427,
+      "end": 17.92
+    },
+    {
+      "text": "Test",
+      "type": "word",
+      "start": 18.128,
+      "end": 18.96
+    },
+    {
+      "text": "complete.",
+      "type": "word",
+      "start": 19.013,
+      "end": 19.68
+    }
+  ],
+  "spoken_duration_secs": 19.68,
+  "source": {
+    "kind": "audio"
+  },
+  "product_link": {
+    "product": "speech_to_text",
+    "url": "https://elevenlabs.io/app/speech-to-text?mode=switchWorkspace&oobCode=47b8ee1f4f434d38b4836163b167a776"
+  }
+}

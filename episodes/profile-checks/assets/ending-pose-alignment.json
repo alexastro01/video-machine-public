@@ -1,0 +1,17 @@
+{
+  "miko-talk": {
+    "frame": 11,
+    "footCenterX": 242.16277162771627,
+    "headCenterX": 238.05425163524433,
+    "bottom": 485,
+    "scale": 0.8459958932238193
+  },
+  "miko-panic": {
+    "frame": 0,
+    "footCenterX": 240.54548929663608,
+    "headCenterX": 248.34637215345688,
+    "bottom": 497,
+    "scale": 0.8459958932238193
+  },
+  "talkToIdleOffset": -1.3682142102772863
+}

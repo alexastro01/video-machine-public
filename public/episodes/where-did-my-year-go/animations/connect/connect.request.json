@@ -1,0 +1,19 @@
+{
+  "nativeAnimation": true,
+  "endpoint": "/v1/images/edits",
+  "request": {
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Animate the attached keyframe as ONE finite character action in exactly 12 coherent frames. Keep the camera/background perfectly registered and the exact same Miko identity, anatomy, hair, blue clothing, red scarf and controlled illustrated pixel-art texture. No cuts, text, labels, camera moves, flashes, loops, floating feet, duplicated hands, new objects or outfit changes. Miko taps the dark phone screen once with his RIGHT index finger, lowers that hand to his lap, then raises the SAME phone with his LEFT hand to his LEFT ear. He starts listening with a neutral, slightly tentative expression. Exactly two hands and one phone. No strong smile, laughter or outcome yet. End with the phone at his left ear, right hand resting.\n",
+    "output_format": "gif",
+    "frame_count": 12,
+    "frame_duration_ms": 180,
+    "size": "512x912",
+    "quality": "medium",
+    "n": 1,
+    "background": "opaque"
+  },
+  "reference": "output/imagegen/where-did-my-year-go-v1/call-start.png",
+  "referenceSHA256": "4a2efcf990dff909bced7066e174586adb4dbdc83c32b9d7000e47aae00c8961",
+  "startedAt": "2026-11-12T17:04:16.075Z",
+  "automaticRetries": 0
+}

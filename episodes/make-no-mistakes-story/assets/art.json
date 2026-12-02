@@ -1,0 +1,67 @@
+[
+  {
+    "source": "output/imagegen/make-no-mistakes/front-story/astra.png",
+    "prompt": "episodes/make-no-mistakes-story/assets/front-expressions.txt",
+    "reference": "public/episodes/astra-born-yesterday/portraits/doubt.webp",
+    "model": "gpt-image-2",
+    "size": [
+      2048,
+      2048
+    ],
+    "outputs": [
+      "receive",
+      "inspect",
+      "send",
+      "puff"
+    ],
+    "sha256": "3f6f06e4af10515b0a676ecea89a08745a21f1892e2a296a7f306eb523d252b0"
+  },
+  {
+    "source": "output/imagegen/make-no-mistakes/front-story/alex-night.png",
+    "prompt": "episodes/make-no-mistakes-story/assets/alex-night.txt",
+    "reference": "public/episodes/astra-born-yesterday/portraits/alex.webp",
+    "model": "gpt-image-2",
+    "size": [
+      1536,
+      2048
+    ],
+    "outputs": [
+      "desk",
+      "sleep"
+    ],
+    "sha256": "b05d35bd94634b0f5db90c3b2bb63a69206c38409cd250f4362ce2a9f7d9a1e3"
+  },
+  {
+    "source": "output/imagegen/make-no-mistakes/front-story/alex-fall.png",
+    "prompt": "episodes/make-no-mistakes-story/assets/alex-fall.txt",
+    "reference": "output/imagegen/make-no-mistakes/front-story/alex-night.png",
+    "model": "gpt-image-2",
+    "size": [
+      1536,
+      2048
+    ],
+    "outputs": [
+      "fall1",
+      "fall2"
+    ],
+    "sha256": "81915e9e01309ce607dc0c8723a565e7bc6939cb8b533b12538406a264949e51"
+  },
+  {
+    "source": "public/episodes/make-no-mistakes/blossom.svg",
+    "sourceUrl": "https://images.ctfassets.net/kftzwdyauwt9/3hUGLn3ypllZ0oa01qOYVq/28e8188e6f11b84c3e876569d492734f/Blossom_Light.svg",
+    "sha256": "fd32c8fc44798065b8bae26e23684ae39cafdee00877f797ad2cced5fb82bf81",
+    "generator": "blender/scripts/mistakes_opening.py",
+    "renderer": "Blender 5.2.3 LTS, Cycles",
+    "outputs": [
+      "opening/socket.png",
+      "opening/wafer.png",
+      "opening/lid.png",
+      "opening/charge.png"
+    ],
+    "size": [
+      1152,
+      1152
+    ],
+    "animation": "Remotion moves the three machined layers and fills the extruded blossom as request envelopes arrive."
+  }
+]

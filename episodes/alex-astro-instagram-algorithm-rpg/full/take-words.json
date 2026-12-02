@@ -1,0 +1,675 @@
+{
+  "alex-hook": {
+    "file": "public/episodes/alex-astro-instagram-algorithm-rpg/takes/alex.mp3",
+    "sha256": "628ccd414fc076847dad55e2f413de9a80edfd1c870b237f738a2277c3d737f3",
+    "words": [
+      {
+        "text": "Twelve",
+        "start": 0.0825,
+        "end": 0.4425
+      },
+      {
+        "text": "views?!",
+        "start": 0.5625,
+        "end": 0.9425
+      },
+      {
+        "text": "The",
+        "start": 1.4825,
+        "end": 1.5625
+      },
+      {
+        "text": "algorithm’s",
+        "start": 1.6425,
+        "end": 2.1025
+      },
+      {
+        "text": "got",
+        "start": 2.1425,
+        "end": 2.2825
+      },
+      {
+        "text": "it",
+        "start": 2.3625,
+        "end": 2.4025
+      },
+      {
+        "text": "in",
+        "start": 2.4625,
+        "end": 2.5025
+      },
+      {
+        "text": "for",
+        "start": 2.6225,
+        "end": 2.7225
+      },
+      {
+        "text": "me!",
+        "start": 2.9425,
+        "end": 2.9825
+      }
+    ],
+    "ctcText": "TWELVE VIEWS THE ALGAROTM'S GOT IT IN FOR ME"
+  },
+  "opus-journey": {
+    "file": "public/episodes/alex-astro-instagram-algorithm-rpg/full/takes/opus-journey.mp3",
+    "sha256": "b499bf2c7d465bd305e0843b13b6e90c64745361bbbc8548bffd686bb2d6b37c",
+    "words": [
+      {
+        "text": "Wrong.",
+        "start": 0.2025,
+        "end": 0.5025
+      },
+      {
+        "text": "It’s",
+        "start": 0.9825,
+        "end": 1.1025
+      },
+      {
+        "text": "not",
+        "start": 1.1625,
+        "end": 1.3025
+      },
+      {
+        "text": "one",
+        "start": 1.5425,
+        "end": 1.6425
+      },
+      {
+        "text": "algorithm.",
+        "start": 1.8025,
+        "end": 2.2625
+      },
+      {
+        "text": "It’s",
+        "start": 2.6025,
+        "end": 2.7025
+      },
+      {
+        "text": "a",
+        "start": 2.7425,
+        "end": 2.7625
+      },
+      {
+        "text": "whole",
+        "start": 2.8025,
+        "end": 2.9625
+      },
+      {
+        "text": "family.",
+        "start": 3.0825,
+        "end": 3.5025
+      },
+      {
+        "text": "Feed,",
+        "start": 4.0625,
+        "end": 4.3425
+      },
+      {
+        "text": "Stories,",
+        "start": 4.6225,
+        "end": 5.1025
+      },
+      {
+        "text": "Explore,",
+        "start": 5.2825,
+        "end": 5.7625
+      },
+      {
+        "text": "Reels.",
+        "start": 6.0425,
+        "end": 6.4025
+      },
+      {
+        "text": "Each",
+        "start": 6.8625,
+        "end": 7.0225
+      },
+      {
+        "text": "one",
+        "start": 7.1425,
+        "end": 7.2425
+      },
+      {
+        "text": "has",
+        "start": 7.3425,
+        "end": 7.4625
+      },
+      {
+        "text": "its",
+        "start": 7.5425,
+        "end": 7.6425
+      },
+      {
+        "text": "own",
+        "start": 7.7425,
+        "end": 7.8625
+      },
+      {
+        "text": "say.",
+        "start": 7.9625,
+        "end": 8.1825
+      },
+      {
+        "text": "Your",
+        "start": 8.7825,
+        "end": 8.9225
+      },
+      {
+        "text": "Reel",
+        "start": 8.9825,
+        "end": 9.1825
+      },
+      {
+        "text": "takes",
+        "start": 9.2625,
+        "end": 9.4825
+      },
+      {
+        "text": "this",
+        "start": 9.5625,
+        "end": 9.7225
+      },
+      {
+        "text": "road…",
+        "start": 9.8225,
+        "end": 10.0225
+      },
+      {
+        "text": "and",
+        "start": 10.3825,
+        "end": 10.4425
+      },
+      {
+        "text": "three",
+        "start": 10.6025,
+        "end": 10.8425
+      },
+      {
+        "text": "gates",
+        "start": 10.9025,
+        "end": 11.2025
+      },
+      {
+        "text": "stand",
+        "start": 11.3025,
+        "end": 11.5625
+      },
+      {
+        "text": "in",
+        "start": 11.6225,
+        "end": 11.6625
+      },
+      {
+        "text": "the",
+        "start": 11.7225,
+        "end": 11.7825
+      },
+      {
+        "text": "way.",
+        "start": 11.8225,
+        "end": 11.9825
+      },
+      {
+        "text": "Gate",
+        "start": 12.5625,
+        "end": 12.7625
+      },
+      {
+        "text": "one",
+        "start": 12.9025,
+        "end": 13.0225
+      },
+      {
+        "text": "is",
+        "start": 13.1825,
+        "end": 13.2425
+      },
+      {
+        "text": "the",
+        "start": 13.3025,
+        "end": 13.3825
+      },
+      {
+        "text": "hourglass.",
+        "start": 13.4625,
+        "end": 14.0625
+      },
+      {
+        "text": "How",
+        "start": 14.5025,
+        "end": 14.6025
+      },
+      {
+        "text": "long",
+        "start": 14.6425,
+        "end": 14.8025
+      },
+      {
+        "text": "do",
+        "start": 14.8225,
+        "end": 14.8825
+      },
+      {
+        "text": "they",
+        "start": 14.9425,
+        "end": 15.0425
+      },
+      {
+        "text": "stay?",
+        "start": 15.1225,
+        "end": 15.4025
+      },
+      {
+        "text": "If",
+        "start": 15.9625,
+        "end": 16.0025
+      },
+      {
+        "text": "they",
+        "start": 16.0425,
+        "end": 16.1425
+      },
+      {
+        "text": "watch",
+        "start": 16.2025,
+        "end": 16.3825
+      },
+      {
+        "text": "till",
+        "start": 16.4225,
+        "end": 16.5625
+      },
+      {
+        "text": "the",
+        "start": 16.5825,
+        "end": 16.6625
+      },
+      {
+        "text": "end,",
+        "start": 16.7625,
+        "end": 16.8825
+      },
+      {
+        "text": "the",
+        "start": 17.1825,
+        "end": 17.2625
+      },
+      {
+        "text": "gate",
+        "start": 17.3225,
+        "end": 17.5425
+      },
+      {
+        "text": "swings",
+        "start": 17.6225,
+        "end": 17.9025
+      },
+      {
+        "text": "your",
+        "start": 17.9425,
+        "end": 18.1225
+      },
+      {
+        "text": "way.",
+        "start": 18.1825,
+        "end": 18.3625
+      },
+      {
+        "text": "Next",
+        "start": 18.9625,
+        "end": 19.2425
+      },
+      {
+        "text": "is",
+        "start": 19.3825,
+        "end": 19.4425
+      },
+      {
+        "text": "the",
+        "start": 19.5025,
+        "end": 19.5625
+      },
+      {
+        "text": "heart",
+        "start": 19.6425,
+        "end": 19.8225
+      },
+      {
+        "text": "shrine.",
+        "start": 19.9025,
+        "end": 20.2025
+      },
+      {
+        "text": "Likes",
+        "start": 20.6425,
+        "end": 20.8825
+      },
+      {
+        "text": "count",
+        "start": 20.9425,
+        "end": 21.1225
+      },
+      {
+        "text": "here",
+        "start": 21.1825,
+        "end": 21.3025
+      },
+      {
+        "text": "too.",
+        "start": 21.3825,
+        "end": 21.5425
+      },
+      {
+        "text": "They",
+        "start": 22.0825,
+        "end": 22.1825
+      },
+      {
+        "text": "weigh",
+        "start": 22.2425,
+        "end": 22.3625
+      },
+      {
+        "text": "a",
+        "start": 22.4425,
+        "end": 22.4625
+      },
+      {
+        "text": "bit",
+        "start": 22.5625,
+        "end": 22.7425
+      },
+      {
+        "text": "more",
+        "start": 22.8025,
+        "end": 23.0025
+      },
+      {
+        "text": "with",
+        "start": 23.0425,
+        "end": 23.1625
+      },
+      {
+        "text": "the",
+        "start": 23.2025,
+        "end": 23.2625
+      },
+      {
+        "text": "folks",
+        "start": 23.3225,
+        "end": 23.5225
+      },
+      {
+        "text": "who",
+        "start": 23.5425,
+        "end": 23.6225
+      },
+      {
+        "text": "follow",
+        "start": 23.7025,
+        "end": 23.9625
+      },
+      {
+        "text": "you.",
+        "start": 24.0225,
+        "end": 24.1425
+      },
+      {
+        "text": "Last",
+        "start": 24.7425,
+        "end": 25.0625
+      },
+      {
+        "text": "is",
+        "start": 25.2025,
+        "end": 25.2625
+      },
+      {
+        "text": "the",
+        "start": 25.3225,
+        "end": 25.3825
+      },
+      {
+        "text": "portal,",
+        "start": 25.4625,
+        "end": 25.8025
+      },
+      {
+        "text": "the",
+        "start": 26.0625,
+        "end": 26.1425
+      },
+      {
+        "text": "plane-shaped",
+        "start": 26.2025,
+        "end": 26.8025
+      },
+      {
+        "text": "door.",
+        "start": 26.8825,
+        "end": 27.1225
+      },
+      {
+        "text": "When",
+        "start": 27.6425,
+        "end": 27.7425
+      },
+      {
+        "text": "someone",
+        "start": 27.8025,
+        "end": 28.0625
+      },
+      {
+        "text": "sends",
+        "start": 28.1025,
+        "end": 28.3025
+      },
+      {
+        "text": "your",
+        "start": 28.3225,
+        "end": 28.4425
+      },
+      {
+        "text": "Reel,",
+        "start": 28.5025,
+        "end": 28.7025
+      },
+      {
+        "text": "it",
+        "start": 29.0025,
+        "end": 29.0625
+      },
+      {
+        "text": "reaches",
+        "start": 29.1025,
+        "end": 29.3825
+      },
+      {
+        "text": "strangers",
+        "start": 29.4625,
+        "end": 29.9225
+      },
+      {
+        "text": "more.",
+        "start": 29.9825,
+        "end": 30.1825
+      },
+      {
+        "text": "So",
+        "start": 30.7025,
+        "end": 30.7825
+      },
+      {
+        "text": "watch",
+        "start": 30.9025,
+        "end": 31.1225
+      },
+      {
+        "text": "time,",
+        "start": 31.2025,
+        "end": 31.4225
+      },
+      {
+        "text": "likes",
+        "start": 31.6225,
+        "end": 31.8825
+      },
+      {
+        "text": "and",
+        "start": 32.0225,
+        "end": 32.0825
+      },
+      {
+        "text": "sends,",
+        "start": 32.1625,
+        "end": 32.4825
+      },
+      {
+        "text": "the",
+        "start": 32.7825,
+        "end": 32.8625
+      },
+      {
+        "text": "big",
+        "start": 32.9025,
+        "end": 33.0425
+      },
+      {
+        "text": "three,",
+        "start": 33.1225,
+        "end": 33.3425
+      },
+      {
+        "text": "straight",
+        "start": 33.7625,
+        "end": 34.0025
+      },
+      {
+        "text": "from",
+        "start": 34.0425,
+        "end": 34.1425
+      },
+      {
+        "text": "the",
+        "start": 34.1825,
+        "end": 34.2425
+      },
+      {
+        "text": "head",
+        "start": 34.2825,
+        "end": 34.3825
+      },
+      {
+        "text": "of",
+        "start": 34.4225,
+        "end": 34.4625
+      },
+      {
+        "text": "Instagram,",
+        "start": 34.5225,
+        "end": 34.9825
+      },
+      {
+        "text": "Mosseri.",
+        "start": 35.3225,
+        "end": 35.8625
+      }
+    ],
+    "ctcText": "WRONG IT'S NOT ONE ALGARYTHM IT'S A WHOLE FAMILY FEED STORIES EXPLORE REELS EACH ONE HAS ITS OWN SAY YOUR REEL TAKES THIS ROAD AND THREE GATES STAND IN THE WAY GATE ONE IS THE OUR GLASS HOW LONG DO THEY STAY IF THEY WATCH TILL THE END THE GATES SWINGS YOUR WAY NEXT IS THE HEART SHRINE LIKES COUNT HERE TOO THEY WAIY A BIT MORE WITH THE FOLKS WHO FOLLOW YOU LAST IS THE PORTAL THE PLAIN SHAPED DOOR WHEN SOME ONE SENDS YOUR REEL IT REACHES STRANGERS MORE SO WATCHTIME LIKES AND SCENDS THE BIG THREE STRAIGHT FROM THE HEAD OF INSTOGRAM MUSSERRY"
+  },
+  "alex-question": {
+    "file": "public/episodes/alex-astro-instagram-algorithm-rpg/full/takes/alex-question.mp3",
+    "sha256": "ef6cd404c9ade0107d4d2cdb75a28298f3c7211fde77f9c75f286c377e4eb0d1",
+    "words": [
+      {
+        "text": "So",
+        "start": 0.2825,
+        "end": 0.4025
+      },
+      {
+        "text": "the",
+        "start": 0.5225,
+        "end": 0.6225
+      },
+      {
+        "text": "secret",
+        "start": 0.7225,
+        "end": 1.1025
+      },
+      {
+        "text": "is…",
+        "start": 1.2025,
+        "end": 1.2625
+      },
+      {
+        "text": "people",
+        "start": 1.8425,
+        "end": 2.1025
+      },
+      {
+        "text": "pressing",
+        "start": 2.2625,
+        "end": 2.6225
+      },
+      {
+        "text": "send?",
+        "start": 2.8225,
+        "end": 3.2825
+      }
+    ],
+    "ctcText": "SO THE SECRET IS PEOPLE PRESSING SEND"
+  },
+  "opus-friend": {
+    "file": "public/episodes/alex-astro-instagram-algorithm-rpg/full/takes/opus-friend.mp3",
+    "sha256": "4a64b00d59ebb44bffddb599612d8a3de616c19bd15472d9b10d30375b8c6581",
+    "words": [
+      {
+        "text": "…Which",
+        "start": 0.3425,
+        "end": 0.5225
+      },
+      {
+        "text": "you",
+        "start": 0.6625,
+        "end": 0.7625
+      },
+      {
+        "text": "could",
+        "start": 0.8425,
+        "end": 1.0025
+      },
+      {
+        "text": "do.",
+        "start": 1.0625,
+        "end": 1.2225
+      },
+      {
+        "text": "Right",
+        "start": 1.8425,
+        "end": 2.0025
+      },
+      {
+        "text": "now.",
+        "start": 2.0425,
+        "end": 2.2225
+      },
+      {
+        "text": "To",
+        "start": 2.7625,
+        "end": 2.8625
+      },
+      {
+        "text": "a",
+        "start": 2.9625,
+        "end": 2.9825
+      },
+      {
+        "text": "friend.",
+        "start": 3.0425,
+        "end": 3.3225
+      }
+    ],
+    "ctcText": "WHICH YOU COULD DO RIGHT NOW TO A FRIEND"
+  }
+}

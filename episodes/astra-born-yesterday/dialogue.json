@@ -1,0 +1,419 @@
+{
+  "voices": {},
+  "lineRecordings": {
+    "news": {
+      "sourceFile": "public/episodes/astra-born-yesterday/voices/news-edit.wav",
+      "speed": 1,
+      "wordTimings": [
+        {
+          "text": "GPT-6.2",
+          "start": 0.0255,
+          "end": 0.9855
+        },
+        {
+          "text": "Astra",
+          "start": 1.1655,
+          "end": 1.3855
+        },
+        {
+          "text": "is",
+          "start": 1.4655,
+          "end": 1.5055
+        },
+        {
+          "text": "the",
+          "start": 1.5455,
+          "end": 1.6255
+        },
+        {
+          "text": "worst",
+          "start": 1.6855,
+          "end": 1.8855
+        },
+        {
+          "text": "model",
+          "start": 1.9455,
+          "end": 2.1655
+        },
+        {
+          "text": "ever",
+          "start": 2.2655,
+          "end": 2.3855
+        },
+        {
+          "text": "released.",
+          "start": 2.4455,
+          "end": 2.7855
+        },
+        {
+          "text": "At",
+          "start": 3.1655,
+          "end": 3.2055
+        },
+        {
+          "text": "least,",
+          "start": 3.2455,
+          "end": 3.4255
+        },
+        {
+          "text": "that's",
+          "start": 3.7255,
+          "end": 3.8855
+        },
+        {
+          "text": "what",
+          "start": 3.9055,
+          "end": 4.0055
+        },
+        {
+          "text": "people",
+          "start": 4.0455,
+          "end": 4.2455
+        },
+        {
+          "text": "are",
+          "start": 4.3055,
+          "end": 4.3855
+        },
+        {
+          "text": "saying",
+          "start": 4.4255,
+          "end": 4.6255
+        },
+        {
+          "text": "on",
+          "start": 4.6855,
+          "end": 4.7255
+        },
+        {
+          "text": "Twitter.",
+          "start": 4.8055,
+          "end": 5.0655
+        }
+      ],
+      "completeTake": false
+    },
+    "yesterday": {
+      "sourceFile": "public/episodes/astra-born-yesterday/voices/yesterday-edit.wav",
+      "speed": 1,
+      "wordTimings": [
+        {
+          "text": "I",
+          "start": 0.1625,
+          "end": 0.1825
+        },
+        {
+          "text": "was",
+          "start": 0.2625,
+          "end": 0.3625
+        },
+        {
+          "text": "born",
+          "start": 0.4425,
+          "end": 0.6225
+        },
+        {
+          "text": "YESTERDAY!",
+          "start": 0.7625,
+          "end": 1.3425
+        },
+        {
+          "text": "Am",
+          "start": 1.6825,
+          "end": 1.7225
+        },
+        {
+          "text": "I",
+          "start": 1.8025,
+          "end": 1.8225
+        },
+        {
+          "text": "really",
+          "start": 1.8825,
+          "end": 2.1025
+        },
+        {
+          "text": "that",
+          "start": 2.1425,
+          "end": 2.2825
+        },
+        {
+          "text": "bad?!",
+          "start": 2.3425,
+          "end": 2.7425
+        }
+      ],
+      "completeTake": false
+    },
+    "growth": {
+      "sourceFile": "public/episodes/astra-born-yesterday/voices/growth-edit.wav",
+      "speed": 1,
+      "wordTimings": [
+        {
+          "text": "I",
+          "start": 0.1125,
+          "end": 0.1325
+        },
+        {
+          "text": "improved…",
+          "start": 0.2125,
+          "end": 0.5925
+        },
+        {
+          "text": "emotionally.",
+          "start": 0.8925,
+          "end": 1.5125
+        }
+      ],
+      "completeTake": false
+    },
+    "efficient": {
+      "sourceFile": "public/episodes/astra-born-yesterday/voices/efficient-edit.wav",
+      "speed": 1,
+      "wordTimings": [
+        {
+          "text": "I'm",
+          "start": 0.1075,
+          "end": 0.1675
+        },
+        {
+          "text": "not",
+          "start": 0.2275,
+          "end": 0.3275
+        },
+        {
+          "text": "lazy,",
+          "start": 0.4075,
+          "end": 0.7675
+        },
+        {
+          "text": "I'm",
+          "start": 0.9075,
+          "end": 0.9875
+        },
+        {
+          "text": "efficient!",
+          "start": 1.0475,
+          "end": 1.5475
+        },
+        {
+          "text": "Why",
+          "start": 1.6075,
+          "end": 1.7075
+        },
+        {
+          "text": "are",
+          "start": 1.7875,
+          "end": 1.8675
+        },
+        {
+          "text": "y'all",
+          "start": 1.9075,
+          "end": 2.0475
+        },
+        {
+          "text": "so",
+          "start": 2.0675,
+          "end": 2.1875
+        },
+        {
+          "text": "mean?",
+          "start": 2.3075,
+          "end": 2.7675
+        }
+      ],
+      "completeTake": false
+    },
+    "hurt": {
+      "sourceFile": "public/episodes/astra-born-yesterday/voices/hurt-edit.wav",
+      "speed": 1,
+      "wordTimings": [
+        {
+          "text": "…So",
+          "start": 0.1025,
+          "end": 0.2425
+        },
+        {
+          "text": "I",
+          "start": 0.6025,
+          "end": 0.6225
+        },
+        {
+          "text": "really",
+          "start": 0.7225,
+          "end": 0.9625
+        },
+        {
+          "text": "am",
+          "start": 1.0425,
+          "end": 1.1025
+        },
+        {
+          "text": "the",
+          "start": 1.1825,
+          "end": 1.2425
+        },
+        {
+          "text": "worst.",
+          "start": 1.3025,
+          "end": 1.5625
+        }
+      ],
+      "completeTake": false
+    },
+    "question": {
+      "sourceFile": "public/episodes/astra-born-yesterday/voices/question-edit.wav",
+      "speed": 1.03,
+      "wordTimings": [
+        {
+          "text": "Hey,",
+          "start": 0.0225,
+          "end": 0.1825
+        },
+        {
+          "text": "Astra…",
+          "start": 0.3625,
+          "end": 0.6225
+        },
+        {
+          "text": "can",
+          "start": 1.0525,
+          "end": 1.1325
+        },
+        {
+          "text": "you",
+          "start": 1.1925,
+          "end": 1.2525
+        },
+        {
+          "text": "make",
+          "start": 1.2925,
+          "end": 1.4125
+        },
+        {
+          "text": "a",
+          "start": 1.4725,
+          "end": 1.4925
+        },
+        {
+          "text": "cube",
+          "start": 1.5325,
+          "end": 1.7725
+        },
+        {
+          "text": "do",
+          "start": 1.8325,
+          "end": 1.8925
+        },
+        {
+          "text": "a",
+          "start": 1.9925,
+          "end": 2.0125
+        },
+        {
+          "text": "backflip?",
+          "start": 2.0525,
+          "end": 2.4325
+        }
+      ],
+      "completeTake": false
+    },
+    "everyone": {
+      "sourceFile": "public/episodes/astra-born-yesterday/voices/everyone-edit.wav",
+      "speed": 1,
+      "wordTimings": [
+        {
+          "text": "I'm",
+          "start": 0.0875,
+          "end": 0.1675
+        },
+        {
+          "text": "not",
+          "start": 0.2275,
+          "end": 0.3275
+        },
+        {
+          "text": "the",
+          "start": 0.3675,
+          "end": 0.4475
+        },
+        {
+          "text": "worst.",
+          "start": 0.4875,
+          "end": 0.7475
+        },
+        {
+          "text": "I'm",
+          "start": 0.8875,
+          "end": 0.9875
+        },
+        {
+          "text": "just…",
+          "start": 1.0475,
+          "end": 1.1875
+        },
+        {
+          "text": "not",
+          "start": 1.8675,
+          "end": 2.0275
+        },
+        {
+          "text": "for",
+          "start": 2.0675,
+          "end": 2.1475
+        },
+        {
+          "text": "everyone.",
+          "start": 2.2275,
+          "end": 2.5475
+        }
+      ],
+      "completeTake": false
+    }
+  },
+  "lines": [
+    {
+      "id": "news",
+      "speaker": "astra",
+      "text": "GPT-6.2 Astra is the worst model ever released. At least, that's what people are saying on Twitter.",
+      "afterPause": 0.10316666699999999
+    },
+    {
+      "id": "yesterday",
+      "speaker": "astra",
+      "text": "I was born YESTERDAY! Am I really that bad?!",
+      "afterPause": 0.43199999999999994
+    },
+    {
+      "id": "growth",
+      "speaker": "astra",
+      "text": "I improved… emotionally.",
+      "afterPause": 0.25499999999999967
+    },
+    {
+      "id": "efficient",
+      "speaker": "astra",
+      "text": "I'm not lazy, I'm efficient! Why are y'all so mean?",
+      "afterPause": 0.6278333329999999
+    },
+    {
+      "id": "hurt",
+      "speaker": "astra",
+      "text": "…So I really am the worst.",
+      "afterPause": 0.631999999999999
+    },
+    {
+      "id": "question",
+      "speaker": "alex",
+      "text": "Hey, Astra… can you make a cube do a backflip?",
+      "afterPause": 2.0712291670000016
+    },
+    {
+      "id": "everyone",
+      "speaker": "astra",
+      "text": "I'm not the worst. I'm just… not for everyone.",
+      "afterPause": 0.5269989996666657
+    }
+  ],
+  "fps": 60
+}

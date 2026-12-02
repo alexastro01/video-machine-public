@@ -1,0 +1,8 @@
+{
+  "shot": "plague-water",
+  "startFrame": 4466,
+  "endFrameExclusive": 4686,
+  "frames": 220,
+  "picturePatchFile": "renders/immortal/immortal-water-fix-v2-segment.mp4",
+  "reason": "Remove detached door and cover the exact transition frame. Shot lookup now uses integer frame bounds to avoid floating-point overlaps."
+}

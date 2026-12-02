@@ -1,0 +1,24 @@
+{
+  "signature": {
+    "sourceSha256": "05361f3ee30907cf5aed9bdb507799cd2842d4199bf72e290465fdaa22fca476",
+    "speed": 1.2,
+    "samples": 16256000
+  },
+  "analysis": {
+    "input_i": "-14.18",
+    "input_tp": "-1.50",
+    "input_lra": "2.20",
+    "input_thresh": "-24.43",
+    "output_i": "-14.02",
+    "output_tp": "-1.50",
+    "output_lra": "2.10",
+    "output_thresh": "-24.25",
+    "normalization_type": "dynamic",
+    "target_offset": "0.02"
+  },
+  "method": "Pitch-preserving atempo on the complete source master, followed by two-pass loudness normalization.",
+  "targetLufs": -14,
+  "targetTruePeakDbfs": -1.5,
+  "duration": 338.6666666666667,
+  "master": "public/episodes/inventions-since-2000/delivery-mix-1.2x.wav"
+}

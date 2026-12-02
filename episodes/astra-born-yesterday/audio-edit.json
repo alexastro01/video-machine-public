@@ -1,0 +1,86 @@
+[
+  {
+    "line": "news",
+    "speaker": "astra",
+    "source": "public/episodes/astra-born-yesterday/voices/news-edit.wav",
+    "sourceStart": 0,
+    "sourceEnd": 5.221,
+    "outputStart": 0,
+    "outputEnd": 5.221,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "yesterday",
+    "speaker": "astra",
+    "source": "public/episodes/astra-born-yesterday/voices/yesterday-edit.wav",
+    "sourceStart": 0,
+    "sourceEnd": 2.898,
+    "outputStart": 5.324166667,
+    "outputEnd": 8.222166667,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "growth",
+    "speaker": "astra",
+    "source": "public/episodes/astra-born-yesterday/voices/growth-edit.wav",
+    "sourceStart": 0,
+    "sourceEnd": 1.89,
+    "outputStart": 8.654166667,
+    "outputEnd": 10.544166667,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "efficient",
+    "speaker": "astra",
+    "source": "public/episodes/astra-born-yesterday/voices/efficient-edit.wav",
+    "sourceStart": 0,
+    "sourceEnd": 2.923,
+    "outputStart": 10.799166667,
+    "outputEnd": 13.722166667,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "hurt",
+    "speaker": "astra",
+    "source": "public/episodes/astra-born-yesterday/voices/hurt-edit.wav",
+    "sourceStart": 0,
+    "sourceEnd": 1.668,
+    "outputStart": 14.35,
+    "outputEnd": 16.018,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "question",
+    "speaker": "alex",
+    "source": "public/episodes/astra-born-yesterday/voices/question-edit.wav",
+    "sourceStart": 0,
+    "sourceEnd": 2.56,
+    "outputStart": 16.65,
+    "outputEnd": 19.1354375,
+    "speed": 1.03,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "everyone",
+    "speaker": "astra",
+    "source": "public/episodes/astra-born-yesterday/voices/everyone-edit.wav",
+    "sourceStart": 0,
+    "sourceEnd": 2.633,
+    "outputStart": 21.206666667,
+    "outputEnd": 23.839666667,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  }
+]

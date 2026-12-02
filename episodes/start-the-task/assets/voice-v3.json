@@ -1,0 +1,34 @@
+{
+  "flowId": "D3FPYfAPxyu2nqR6vvV1",
+  "nodeId": "Z3Suuzyb735H1neikL3Z",
+  "voiceId": "S0ypc51SmsvcKXTWvjqJ",
+  "prompt": "[curious] Three coffees. Still zero words?\n[encouraging] Change 'finish the project' to 'open the file.'\nWrite one bad sentence.\n[explaining] In experiments, people delayed tasks less when they thought about them concretely.\n[encouraging] Now pick one action you can do.\n[pleased] There. You started.\n[dry] The coffee was optional.",
+  "assets": [
+    {
+      "file": "public/episodes/start-the-task/source-narrator-v3-take-1.mp3",
+      "generationId": "HinKz5OOo3Y70oQYtVVE",
+      "modelId": "eleven_v4",
+      "duration": 19.28,
+      "price": {
+        "credits": 330.9669,
+        "price_cents": 6.017580000000001,
+        "cost_fiat_currency": "usd"
+      },
+      "sha256": "6d5a2a875864d8f1698128503456e12199f3a00d87c7750f5b231a05e93104bd"
+    },
+    {
+      "file": "public/episodes/start-the-task/source-narrator-v3-take-2.mp3",
+      "generationId": "cqRtfzlBZuYfCbOYwOY0",
+      "modelId": "eleven_v4",
+      "duration": 19.6,
+      "price": {
+        "credits": 330.9669,
+        "price_cents": 6.017580000000001,
+        "cost_fiat_currency": "usd"
+      },
+      "sha256": "5a14ace53e51fc6c5d6579c4f58b9161a5621263b76f2af25e95985ad0a90e17"
+    }
+  ],
+  "selectedTake": 2,
+  "selectionBasis": "Take 2 matches all 43 intended words in both exact-take Scribe and independent transcription. It retains the approved Kai voice."
+}

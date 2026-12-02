@@ -1,0 +1,52 @@
+{
+  "generation_id": "UmPmOEUhNwKfQ9tnzm5w",
+  "text": "Relax. My laptop has integrated graphics.",
+  "model_id": "eleven_scribe_v1",
+  "word_count": 6,
+  "words": [
+    {
+      "text": "Relax.",
+      "type": "word",
+      "start": 0,
+      "end": 0.6
+    },
+    {
+      "text": "My",
+      "type": "word",
+      "start": 0.64,
+      "end": 0.72
+    },
+    {
+      "text": "laptop",
+      "type": "word",
+      "start": 0.766,
+      "end": 1.04
+    },
+    {
+      "text": "has",
+      "type": "word",
+      "start": 1.1,
+      "end": 1.28
+    },
+    {
+      "text": "integrated",
+      "type": "word",
+      "start": 1.324,
+      "end": 1.76
+    },
+    {
+      "text": "graphics.",
+      "type": "word",
+      "start": 1.813,
+      "end": 2.4
+    }
+  ],
+  "spoken_duration_secs": 2.4,
+  "source": {
+    "kind": "audio"
+  },
+  "product_link": {
+    "product": "speech_to_text",
+    "url": "https://elevenlabs.io/app/speech-to-text?mode=switchWorkspace&oobCode=47b8ee1f4f434d38b4836163b167a776"
+  }
+}

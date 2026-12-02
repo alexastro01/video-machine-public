@@ -1,0 +1,131 @@
+{
+  "source": "public/episodes/alex-astro-four-interviews/narration.wav",
+  "words": [
+    {
+      "text": "ONE",
+      "start": 0.05,
+      "end": 0.39,
+      "speaker": "axolotl",
+      "group": "applications"
+    },
+    {
+      "text": "THOUSAND",
+      "start": 0.39,
+      "end": 1.05,
+      "speaker": "axolotl",
+      "group": "applications"
+    },
+    {
+      "text": "DAAAAMN",
+      "start": 1.05,
+      "end": 1.65,
+      "speaker": "axolotl",
+      "group": "applications"
+    },
+    {
+      "text": "APPLICATIONS",
+      "start": 1.65,
+      "end": 2.29,
+      "speaker": "axolotl",
+      "group": "applications"
+    },
+    {
+      "text": "AND",
+      "start": 2.29,
+      "end": 2.61,
+      "speaker": "axolotl",
+      "group": "callbacks"
+    },
+    {
+      "text": "NO",
+      "start": 2.61,
+      "end": 2.89,
+      "speaker": "axolotl",
+      "group": "callbacks"
+    },
+    {
+      "text": "CALLBACKS?!",
+      "start": 2.89,
+      "end": 3.655,
+      "speaker": "axolotl",
+      "group": "callbacks"
+    },
+    {
+      "text": "Finally!",
+      "start": 4.1,
+      "end": 5.112,
+      "speaker": "axolotl",
+      "group": "invite"
+    },
+    {
+      "text": "Tell",
+      "start": 6.28333,
+      "end": 6.54033,
+      "speaker": "ai",
+      "group": "tell"
+    },
+    {
+      "text": "us.",
+      "start": 6.54033,
+      "end": 6.89533,
+      "speaker": "ai",
+      "group": "tell"
+    },
+    {
+      "text": "Why",
+      "start": 7.1,
+      "end": 7.392,
+      "speaker": "ai",
+      "group": "why"
+    },
+    {
+      "text": "would",
+      "start": 7.392,
+      "end": 7.592,
+      "speaker": "ai",
+      "group": "why"
+    },
+    {
+      "text": "you",
+      "start": 7.592,
+      "end": 7.732,
+      "speaker": "ai",
+      "group": "why"
+    },
+    {
+      "text": "want",
+      "start": 7.732,
+      "end": 7.952,
+      "speaker": "ai",
+      "group": "work-here"
+    },
+    {
+      "text": "to",
+      "start": 7.952,
+      "end": 8.232,
+      "speaker": "ai",
+      "group": "work-here"
+    },
+    {
+      "text": "work",
+      "start": 8.232,
+      "end": 8.352,
+      "speaker": "ai",
+      "group": "work-here"
+    },
+    {
+      "text": "here?",
+      "start": 8.352,
+      "end": 8.717,
+      "speaker": "ai",
+      "group": "work-here"
+    },
+    {
+      "text": "F—",
+      "start": 9.1,
+      "end": 9.6,
+      "speaker": "axolotl",
+      "group": "censored"
+    }
+  ]
+}

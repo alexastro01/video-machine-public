@@ -1,0 +1,422 @@
+{
+  "source": "public/episodes/alex-astro-original-vibe-coders/source-alex-take-1.mp3",
+  "sourceSha256": "3d9864e56c6bc9694771ecd67935ccb678e401f93d00ba64438e902f9f953370",
+  "model": "stable-ts/Whisper small.en forced alignment per script paragraph",
+  "words": [
+    {
+      "text": "Product",
+      "start": 0.38,
+      "end": 0.38
+    },
+    {
+      "text": "managers",
+      "start": 0.4,
+      "end": 0.78
+    },
+    {
+      "text": "were",
+      "start": 0.78,
+      "end": 1.08
+    },
+    {
+      "text": "the",
+      "start": 1.08,
+      "end": 1.22
+    },
+    {
+      "text": "original",
+      "start": 1.22,
+      "end": 1.66
+    },
+    {
+      "text": "vibe",
+      "start": 1.66,
+      "end": 2.0
+    },
+    {
+      "text": "coders.",
+      "start": 2.0,
+      "end": 2.3
+    },
+    {
+      "text": "Hear",
+      "start": 3.02,
+      "end": 3.12
+    },
+    {
+      "text": "me",
+      "start": 3.12,
+      "end": 3.26
+    },
+    {
+      "text": "out.",
+      "start": 3.26,
+      "end": 3.36
+    },
+    {
+      "text": "Your",
+      "start": 4.05,
+      "end": 4.11
+    },
+    {
+      "text": "PM",
+      "start": 4.11,
+      "end": 4.41
+    },
+    {
+      "text": "drops",
+      "start": 4.41,
+      "end": 4.69
+    },
+    {
+      "text": "a",
+      "start": 4.69,
+      "end": 4.89
+    },
+    {
+      "text": "ticket.",
+      "start": 4.89,
+      "end": 5.67
+    },
+    {
+      "text": "“Can",
+      "start": 5.67,
+      "end": 5.75
+    },
+    {
+      "text": "we",
+      "start": 5.75,
+      "end": 5.83
+    },
+    {
+      "text": "get",
+      "start": 5.83,
+      "end": 5.95
+    },
+    {
+      "text": "a",
+      "start": 5.95,
+      "end": 6.07
+    },
+    {
+      "text": "dashboard?”",
+      "start": 6.07,
+      "end": 6.67
+    },
+    {
+      "text": "You",
+      "start": 7.19,
+      "end": 7.29
+    },
+    {
+      "text": "build",
+      "start": 7.29,
+      "end": 7.45
+    },
+    {
+      "text": "it.",
+      "start": 7.45,
+      "end": 7.55
+    },
+    {
+      "text": "They",
+      "start": 8.1,
+      "end": 8.16
+    },
+    {
+      "text": "click",
+      "start": 8.16,
+      "end": 8.36
+    },
+    {
+      "text": "around",
+      "start": 8.36,
+      "end": 8.58
+    },
+    {
+      "text": "for",
+      "start": 8.58,
+      "end": 8.76
+    },
+    {
+      "text": "ten",
+      "start": 8.86,
+      "end": 8.98
+    },
+    {
+      "text": "seconds",
+      "start": 8.98,
+      "end": 9.36
+    },
+    {
+      "text": "and",
+      "start": 9.36,
+      "end": 9.54
+    },
+    {
+      "text": "go,",
+      "start": 9.54,
+      "end": 9.78
+    },
+    {
+      "text": "“The",
+      "start": 10.16,
+      "end": 10.26
+    },
+    {
+      "text": "chart",
+      "start": 10.3,
+      "end": 10.52
+    },
+    {
+      "text": "feels",
+      "start": 10.52,
+      "end": 10.82
+    },
+    {
+      "text": "a",
+      "start": 10.82,
+      "end": 11.02
+    },
+    {
+      "text": "bit",
+      "start": 11.02,
+      "end": 11.16
+    },
+    {
+      "text": "busy.”",
+      "start": 11.16,
+      "end": 11.56
+    },
+    {
+      "text": "You",
+      "start": 12.36,
+      "end": 12.4
+    },
+    {
+      "text": "move",
+      "start": 12.4,
+      "end": 12.56
+    },
+    {
+      "text": "the",
+      "start": 12.56,
+      "end": 12.72
+    },
+    {
+      "text": "filters,",
+      "start": 12.72,
+      "end": 13.2
+    },
+    {
+      "text": "send",
+      "start": 13.5,
+      "end": 13.6
+    },
+    {
+      "text": "a",
+      "start": 13.6,
+      "end": 13.74
+    },
+    {
+      "text": "new",
+      "start": 13.74,
+      "end": 13.88
+    },
+    {
+      "text": "link,",
+      "start": 13.88,
+      "end": 14.1
+    },
+    {
+      "text": "and",
+      "start": 14.46,
+      "end": 14.56
+    },
+    {
+      "text": "wait.",
+      "start": 14.56,
+      "end": 14.8
+    },
+    {
+      "text": "They",
+      "start": 15.36,
+      "end": 15.44
+    },
+    {
+      "text": "refresh.",
+      "start": 15.44,
+      "end": 15.84
+    },
+    {
+      "text": "“Looks",
+      "start": 16.36,
+      "end": 16.5
+    },
+    {
+      "text": "good.",
+      "start": 16.5,
+      "end": 16.82
+    },
+    {
+      "text": "Can",
+      "start": 17.3,
+      "end": 17.36
+    },
+    {
+      "text": "we",
+      "start": 17.36,
+      "end": 17.44
+    },
+    {
+      "text": "get",
+      "start": 17.44,
+      "end": 17.52
+    },
+    {
+      "text": "the",
+      "start": 17.52,
+      "end": 17.64
+    },
+    {
+      "text": "next",
+      "start": 17.64,
+      "end": 17.8
+    },
+    {
+      "text": "one",
+      "start": 17.8,
+      "end": 17.94
+    },
+    {
+      "text": "by",
+      "start": 17.94,
+      "end": 18.08
+    },
+    {
+      "text": "lunch?”",
+      "start": 18.08,
+      "end": 18.36
+    },
+    {
+      "text": "At",
+      "start": 18.94,
+      "end": 19.02
+    },
+    {
+      "text": "no",
+      "start": 19.02,
+      "end": 19.34
+    },
+    {
+      "text": "point",
+      "start": 19.34,
+      "end": 19.62
+    },
+    {
+      "text": "did",
+      "start": 19.62,
+      "end": 19.8
+    },
+    {
+      "text": "they",
+      "start": 19.8,
+      "end": 19.94
+    },
+    {
+      "text": "ask",
+      "start": 19.94,
+      "end": 20.16
+    },
+    {
+      "text": "to",
+      "start": 20.16,
+      "end": 20.38
+    },
+    {
+      "text": "see",
+      "start": 20.38,
+      "end": 20.54
+    },
+    {
+      "text": "the",
+      "start": 20.54,
+      "end": 20.7
+    },
+    {
+      "text": "diff.",
+      "start": 20.7,
+      "end": 20.92
+    },
+    {
+      "text": "Anyway,",
+      "start": 21.82,
+      "end": 22.24
+    },
+    {
+      "text": "this",
+      "start": 22.24,
+      "end": 22.32
+    },
+    {
+      "text": "morning",
+      "start": 22.32,
+      "end": 22.54
+    },
+    {
+      "text": "I",
+      "start": 22.54,
+      "end": 22.78
+    },
+    {
+      "text": "opened",
+      "start": 22.78,
+      "end": 23.02
+    },
+    {
+      "text": "Claude",
+      "start": 23.02,
+      "end": 23.34
+    },
+    {
+      "text": "Code",
+      "start": 23.34,
+      "end": 23.62
+    },
+    {
+      "text": "and",
+      "start": 23.62,
+      "end": 23.82
+    },
+    {
+      "text": "typed,",
+      "start": 23.82,
+      "end": 23.92
+    },
+    {
+      "text": "“Can",
+      "start": 24.48,
+      "end": 24.56
+    },
+    {
+      "text": "we",
+      "start": 24.56,
+      "end": 24.66
+    },
+    {
+      "text": "get",
+      "start": 24.66,
+      "end": 24.78
+    },
+    {
+      "text": "a",
+      "start": 24.78,
+      "end": 24.92
+    },
+    {
+      "text": "dashboard?”",
+      "start": 24.92,
+      "end": 25.5
+    }
+  ]
+}

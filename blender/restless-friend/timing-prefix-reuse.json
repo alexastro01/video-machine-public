@@ -1,0 +1,8 @@
+{
+  "source": "frames-timing-draft-v1",
+  "reusedFrames": [
+    0,
+    86
+  ],
+  "reason": "Opening camera, actor frame clocks, geometry and lighting are unchanged throughout this range. All later derived frames will be regenerated after the opening-audio correction."
+}

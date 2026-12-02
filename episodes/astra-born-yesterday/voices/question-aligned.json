@@ -1,0 +1,56 @@
+{
+  "sourceSha256": "37f76370de53bc94f291300c8b2061f5c2495f54a7761e2d0dccafe99b23bdbc",
+  "method": "wav2vec2 ASR base 960h, full CTC Viterbi path on the selected WAV, 20 ms stride",
+  "words": [
+    {
+      "text": "Hey,",
+      "start": 0.0225,
+      "end": 0.1825
+    },
+    {
+      "text": "Astra\u2026",
+      "start": 0.3625,
+      "end": 0.6225
+    },
+    {
+      "text": "can",
+      "start": 1.3225,
+      "end": 1.4025
+    },
+    {
+      "text": "you",
+      "start": 1.4625,
+      "end": 1.5225
+    },
+    {
+      "text": "make",
+      "start": 1.5625,
+      "end": 1.6825
+    },
+    {
+      "text": "a",
+      "start": 1.7425,
+      "end": 1.7625
+    },
+    {
+      "text": "cube",
+      "start": 1.8025,
+      "end": 2.0425
+    },
+    {
+      "text": "do",
+      "start": 2.1025,
+      "end": 2.1625
+    },
+    {
+      "text": "a",
+      "start": 2.2625,
+      "end": 2.2825
+    },
+    {
+      "text": "backflip?",
+      "start": 2.3225,
+      "end": 2.7025
+    }
+  ]
+}

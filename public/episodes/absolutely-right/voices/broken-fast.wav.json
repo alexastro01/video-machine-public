@@ -1,0 +1,16 @@
+{
+  "provider": "OpenAI API",
+  "endpoint": "/v1/audio/speech",
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "ash",
+  "input": "Line 12 is broken.",
+  "instructions": "Young adult American man talking to his coding assistant. Completely natural, brisk conversational pace. Matter of fact, neutral, connected, no pauses between words. Say this short line once as a single beat.",
+  "response_format": "wav",
+  "speed": 1,
+  "createdAt": "2026-11-19T15:10:28.175Z",
+  "requestId": "req_2f8764de5f934b3d87ede9516a5cfcdd",
+  "sourceFile": "public/episodes/absolutely-right/voices/broken-fast.wav",
+  "automaticRetries": 0,
+  "disclosure": "Narration generated with OpenAI's ash AI voice.",
+  "documentation": "https://developers.openai.com/api/docs/guides/text-to-speech"
+}

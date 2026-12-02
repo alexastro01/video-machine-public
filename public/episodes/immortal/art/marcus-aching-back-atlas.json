@@ -1,0 +1,96 @@
+{
+  "id": "marcus-aching-back",
+  "width": 3072,
+  "height": 2304,
+  "cellWidth": 768,
+  "cellHeight": 768,
+  "columns": 4,
+  "rows": 3,
+  "frameCount": 12,
+  "frameDurationMs": 200,
+  "crop": {
+    "x": 215,
+    "y": 19,
+    "width": 343,
+    "height": 733
+  },
+  "cells": [
+    {
+      "left": 222,
+      "top": 50,
+      "right": 533,
+      "bottom": 751
+    },
+    {
+      "left": 224,
+      "top": 38,
+      "right": 531,
+      "bottom": 751
+    },
+    {
+      "left": 226,
+      "top": 23,
+      "right": 531,
+      "bottom": 751
+    },
+    {
+      "left": 225,
+      "top": 21,
+      "right": 530,
+      "bottom": 751
+    },
+    {
+      "left": 216,
+      "top": 20,
+      "right": 532,
+      "bottom": 749
+    },
+    {
+      "left": 215,
+      "top": 20,
+      "right": 531,
+      "bottom": 749
+    },
+    {
+      "left": 215,
+      "top": 20,
+      "right": 531,
+      "bottom": 749
+    },
+    {
+      "left": 215,
+      "top": 20,
+      "right": 557,
+      "bottom": 749
+    },
+    {
+      "left": 216,
+      "top": 20,
+      "right": 532,
+      "bottom": 748
+    },
+    {
+      "left": 217,
+      "top": 20,
+      "right": 531,
+      "bottom": 748
+    },
+    {
+      "left": 218,
+      "top": 19,
+      "right": 531,
+      "bottom": 748
+    },
+    {
+      "left": 219,
+      "top": 19,
+      "right": 530,
+      "bottom": 748
+    }
+  ],
+  "background": false,
+  "worldHeight": 2.9236467236467236,
+  "source": "output/imagegen/immortal-film-v2/marcus-aching-back/marcus-aching-back.gif",
+  "nativeAnimation": true,
+  "playback": "finite action then hold"
+}

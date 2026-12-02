@@ -1,0 +1,71 @@
+{
+  "generation_id": "Ovi3kZaheFQZ0S8la4RA",
+  "text": "You're the only healthy man in the village. That's witchcraft.",
+  "word_count": 10,
+  "spoken_duration_secs": 3.84,
+  "words": [
+    {
+      "text": "You're",
+      "type": "word",
+      "start": 0,
+      "end": 0.16
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 0.2,
+      "end": 0.32
+    },
+    {
+      "text": "only",
+      "type": "word",
+      "start": 0.384,
+      "end": 0.64
+    },
+    {
+      "text": "healthy",
+      "type": "word",
+      "start": 0.69,
+      "end": 1.04
+    },
+    {
+      "text": "man",
+      "type": "word",
+      "start": 1.14,
+      "end": 1.44
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 1.52,
+      "end": 1.68
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 1.7,
+      "end": 1.76
+    },
+    {
+      "text": "village.",
+      "type": "word",
+      "start": 1.84,
+      "end": 2.401
+    },
+    {
+      "text": "That's",
+      "type": "word",
+      "start": 2.496,
+      "end": 2.96
+    },
+    {
+      "text": "witchcraft.",
+      "type": "word",
+      "start": 3.013,
+      "end": 3.84
+    }
+  ],
+  "sourceTake": 1,
+  "sourceFile": "public/episodes/immortal/source-priest-full-take-1.mp3",
+  "removedDirectionTags": []
+}

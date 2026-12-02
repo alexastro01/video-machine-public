@@ -1,0 +1,643 @@
+{
+  "version": 1,
+  "id": "alex-astro-rent-is-due",
+  "project": "alex-astro",
+  "title": "Rent Is Due",
+  "premise": "The axolotl races through contradictory career advice before a bill comes due.",
+  "fiction": true,
+  "renderer": "remotion",
+  "world": "alex-presenter",
+  "closingFade": false,
+  "aspectRatio": "9:16",
+  "fps": 60,
+  "duration": 8.816666666666666,
+  "cast": [
+    "axolotl"
+  ],
+  "audio": {
+    "narration": "episodes/alex-astro-rent-is-due/opening/narration.wav",
+    "effects": "episodes/alex-astro-rent-is-due/opening/effects.wav",
+    "music": "episodes/alex-astro-rent-is-due/opening/music.wav",
+    "narrationOffset": 0,
+    "narrationTail": 0.052197
+  },
+  "scenes": [
+    {
+      "id": "advice-1",
+      "label": "Learn to code",
+      "set": "developer-ui",
+      "action": "reveal",
+      "anchor": "You",
+      "start": 0.0,
+      "duration": 1.55
+    },
+    {
+      "id": "advice-2",
+      "label": "Use ChatGPT",
+      "set": "developer-ui",
+      "action": "reveal",
+      "anchor": "No,",
+      "start": 1.55,
+      "duration": 2.1666666666666665
+    },
+    {
+      "id": "advice-3",
+      "label": "Use Claude",
+      "set": "developer-ui",
+      "action": "reveal",
+      "anchor": "Actually,",
+      "start": 3.716666666666667,
+      "duration": 1.4
+    },
+    {
+      "id": "advice-4",
+      "label": "Back to ChatGPT",
+      "set": "developer-ui",
+      "action": "reveal",
+      "anchor": "Now",
+      "start": 5.116666666666666,
+      "duration": 1.15
+    },
+    {
+      "id": "advice-5",
+      "label": "Use Opus 5.5",
+      "set": "developer-ui",
+      "action": "reveal",
+      "anchor": "Opus",
+      "start": 6.266666666666667,
+      "duration": 2.55
+    }
+  ],
+  "presenterEdit": {
+    "advice": {
+      "cards": [
+        {
+          "start": 0,
+          "label": "Learn to code",
+          "mark": ">_",
+          "accent": "#a3dfbd"
+        },
+        {
+          "start": 93,
+          "label": "Use ChatGPT",
+          "mark": "↳",
+          "accent": "#91dec8"
+        },
+        {
+          "start": 223,
+          "label": "Use Claude",
+          "mark": "↳",
+          "accent": "#f1ae90"
+        },
+        {
+          "start": 307,
+          "label": "Back to ChatGPT",
+          "mark": "↳",
+          "accent": "#a6ccff"
+        },
+        {
+          "start": 376,
+          "label": "Use Opus 5.5",
+          "mark": "✦",
+          "accent": "#f7d787"
+        }
+      ]
+    },
+    "poses": {
+      "assets": {
+        "panic": {
+          "image": "episodes/alex-astro-rent-is-due/media/axolotl/panic.png",
+          "mouth": {
+            "box": [
+              0.43381180223285487,
+              0.45614035087719296,
+              0.10207336523125997,
+              0.06060606060606061
+            ],
+            "frames": [
+              "episodes/alex-astro-rent-is-due/media/axolotl/panic-mouth-1.png",
+              "episodes/alex-astro-rent-is-due/media/axolotl/panic-mouth-2.png",
+              "episodes/alex-astro-rent-is-due/media/axolotl/panic-mouth-3.png"
+            ]
+          }
+        },
+        "scrunch": {
+          "image": "episodes/alex-astro-rent-is-due/media/axolotl/scrunch.png",
+          "mouth": {
+            "box": [
+              0.37320574162679426,
+              0.42424242424242425,
+              0.05422647527910686,
+              0.09888357256778309
+            ],
+            "frames": [
+              "episodes/alex-astro-rent-is-due/media/axolotl/scrunch-mouth-1.png",
+              "episodes/alex-astro-rent-is-due/media/axolotl/scrunch-mouth-2.png",
+              "episodes/alex-astro-rent-is-due/media/axolotl/scrunch-mouth-3.png"
+            ]
+          }
+        },
+        "smirk": {
+          "image": "episodes/alex-astro-rent-is-due/media/axolotl/smirk.png",
+          "mouth": {
+            "box": [
+              0.39553429027113235,
+              0.4178628389154705,
+              0.1722488038277512,
+              0.08931419457735247
+            ],
+            "frames": [
+              "episodes/alex-astro-rent-is-due/media/axolotl/smirk-mouth-1.png",
+              "episodes/alex-astro-rent-is-due/media/axolotl/smirk-mouth-2.png",
+              "episodes/alex-astro-rent-is-due/media/axolotl/smirk-mouth-3.png"
+            ]
+          }
+        },
+        "watery-eyes": {
+          "image": "episodes/alex-astro-rent-is-due/media/axolotl/watery-eyes.png",
+          "mouth": {
+            "box": [
+              0.38596491228070173,
+              0.44657097288676234,
+              0.15311004784688995,
+              0.08293460925039872
+            ],
+            "frames": [
+              "episodes/alex-astro-rent-is-due/media/axolotl/watery-eyes-mouth-1.png",
+              "episodes/alex-astro-rent-is-due/media/axolotl/watery-eyes-mouth-2.png",
+              "episodes/alex-astro-rent-is-due/media/axolotl/watery-eyes-mouth-3.png"
+            ]
+          }
+        },
+        "yell": {
+          "image": "episodes/alex-astro-rent-is-due/media/axolotl/yell.png"
+        }
+      },
+      "cues": [
+        {
+          "start": 0,
+          "pose": "smirk"
+        },
+        {
+          "start": 93,
+          "pose": "scrunch"
+        },
+        {
+          "start": 223,
+          "pose": "watery-eyes"
+        },
+        {
+          "start": 307,
+          "pose": "panic"
+        },
+        {
+          "start": 449,
+          "pose": "yell"
+        },
+        {
+          "start": 462,
+          "pose": "panic"
+        }
+      ],
+      "lift": 23
+    },
+    "words": [
+      {
+        "text": "You",
+        "start": 0.08,
+        "end": 0.16
+      },
+      {
+        "text": "should",
+        "start": 0.16,
+        "end": 0.3
+      },
+      {
+        "text": "learn",
+        "start": 0.3,
+        "end": 0.42
+      },
+      {
+        "text": "to",
+        "start": 0.42,
+        "end": 0.52
+      },
+      {
+        "text": "code.",
+        "start": 0.52,
+        "end": 0.74
+      },
+      {
+        "text": "No,",
+        "start": 0.94282,
+        "end": 1.14282
+      },
+      {
+        "text": "actually,",
+        "start": 1.14282,
+        "end": 1.48282
+      },
+      {
+        "text": "use",
+        "start": 1.54282,
+        "end": 1.60283
+      },
+      {
+        "text": "ChatGPT.",
+        "start": 1.60283,
+        "end": 1.98282
+      },
+      {
+        "text": "Actually,",
+        "start": 2.5773,
+        "end": 2.7573
+      },
+      {
+        "text": "ChatGPT",
+        "start": 2.7573,
+        "end": 3.0973
+      },
+      {
+        "text": "is",
+        "start": 3.0973,
+        "end": 3.2973
+      },
+      {
+        "text": "dead.",
+        "start": 3.2973,
+        "end": 3.6773
+      },
+      {
+        "text": "Use",
+        "start": 3.7173,
+        "end": 3.7773
+      },
+      {
+        "text": "Claude.",
+        "start": 3.7773,
+        "end": 4.1173
+      },
+      {
+        "text": "Now",
+        "start": 4.3485,
+        "end": 4.3685
+      },
+      {
+        "text": "Claude",
+        "start": 4.3685,
+        "end": 4.5885
+      },
+      {
+        "text": "is",
+        "start": 4.5885,
+        "end": 4.7285
+      },
+      {
+        "text": "dead.",
+        "start": 4.7285,
+        "end": 4.8285
+      },
+      {
+        "text": "Use",
+        "start": 5.1085,
+        "end": 5.1485
+      },
+      {
+        "text": "ChatGPT",
+        "start": 5.1485,
+        "end": 5.6085
+      },
+      {
+        "text": "again.",
+        "start": 5.6085,
+        "end": 5.8685
+      },
+      {
+        "text": "Opus",
+        "start": 6.26447,
+        "end": 6.36447
+      },
+      {
+        "text": "5.5",
+        "start": 6.36447,
+        "end": 6.90447
+      },
+      {
+        "text": "dropped,",
+        "start": 6.90447,
+        "end": 7.24447
+      },
+      {
+        "text": "it",
+        "start": 7.249,
+        "end": 7.322
+      },
+      {
+        "text": "changes",
+        "start": 7.322,
+        "end": 7.48447
+      },
+      {
+        "text": "everything,",
+        "start": 7.48447,
+        "end": 8.06447
+      },
+      {
+        "text": "you",
+        "start": 8.10447,
+        "end": 8.14447
+      },
+      {
+        "text": "have",
+        "start": 8.14447,
+        "end": 8.36447
+      },
+      {
+        "text": "to",
+        "start": 8.36447,
+        "end": 8.50447
+      },
+      {
+        "text": "use",
+        "start": 8.50447,
+        "end": 8.62447
+      },
+      {
+        "text": "it.",
+        "start": 8.62447,
+        "end": 8.76447
+      }
+    ],
+    "mouth": [
+      0,
+      1,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      2,
+      1,
+      2,
+      3,
+      3,
+      2,
+      2,
+      1,
+      1,
+      0,
+      0,
+      3,
+      3,
+      3,
+      3,
+      2,
+      0,
+      0,
+      3,
+      3,
+      3,
+      1,
+      2,
+      2,
+      3,
+      3,
+      3,
+      2,
+      1,
+      2,
+      3,
+      3,
+      3,
+      2,
+      1,
+      2,
+      2,
+      3,
+      3,
+      2,
+      1,
+      2,
+      3,
+      1,
+      2,
+      2,
+      1,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      0,
+      0,
+      3,
+      3,
+      3,
+      1,
+      2,
+      2,
+      3,
+      3,
+      3,
+      2,
+      1,
+      1,
+      2,
+      3,
+      3,
+      3,
+      1,
+      2,
+      3,
+      2,
+      3,
+      3,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      2,
+      1,
+      1,
+      2,
+      3,
+      3,
+      3,
+      2,
+      0,
+      1,
+      0,
+      0,
+      2,
+      3,
+      3,
+      3,
+      2,
+      1,
+      1,
+      1,
+      2,
+      3,
+      3,
+      3,
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      3,
+      3,
+      1,
+      1,
+      1,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      1,
+      1,
+      3,
+      2,
+      2,
+      0,
+      1,
+      0,
+      0,
+      2,
+      3,
+      3,
+      3,
+      1,
+      2,
+      3,
+      3,
+      3,
+      1,
+      2,
+      3,
+      2,
+      2,
+      3,
+      1,
+      2,
+      2,
+      3,
+      3,
+      3,
+      2,
+      1,
+      2,
+      2,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      2,
+      1,
+      3,
+      3,
+      2,
+      3,
+      3,
+      2,
+      1,
+      3,
+      3,
+      3,
+      2,
+      0,
+      2,
+      3,
+      3,
+      2,
+      1,
+      1,
+      3,
+      3,
+      3,
+      3,
+      2,
+      1,
+      2,
+      3,
+      3,
+      3,
+      1,
+      2,
+      2,
+      3,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      2,
+      1,
+      0,
+      0,
+      3,
+      3,
+      2,
+      2,
+      3,
+      3,
+      3,
+      2,
+      1,
+      3,
+      2,
+      2,
+      2,
+      3,
+      3,
+      2,
+      1,
+      1,
+      1,
+      3,
+      3,
+      1,
+      1,
+      1,
+      2,
+      3,
+      2,
+      3,
+      3,
+      2,
+      2,
+      2,
+      2,
+      1,
+      0,
+      0
+    ],
+    "accents": [],
+    "blinks": [],
+    "warmFrame": 307,
+    "mixFile": "opening/mix.wav"
+  }
+}

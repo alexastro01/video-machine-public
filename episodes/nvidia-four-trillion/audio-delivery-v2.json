@@ -1,0 +1,11 @@
+{
+  "videoStreamSha256Before": "bbb3fba133e608140db1208bd2a405bdd8ee5317e80f5578cec20279f7b885c1",
+  "videoStreamSha256After": "bbb3fba133e608140db1208bd2a405bdd8ee5317e80f5578cec20279f7b885c1",
+  "pictureUnchanged": true,
+  "audioSource": "public/episodes/nvidia-four-trillion/mix.wav",
+  "audioSourceSha256": "3a0b695b6791b6a1d67106f7bc23126285377d305022b35bfc1baebcae9bce1d",
+  "audioCodec": "aac",
+  "audioBitrate": 192000,
+  "channels": 2,
+  "archivedOriginal": "output/nvidia-four-trillion/nvidia-v2-render-original-audio.mp4"
+}

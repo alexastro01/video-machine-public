@@ -1,0 +1,146 @@
+{
+  "sourceFile": "public/episodes/immortal/reuse-v1/d01.wav",
+  "sourceTake": 1,
+  "words": [
+    {
+      "text": "Ravenna,",
+      "start": 0.065083,
+      "end": 0.945084,
+      "speaker": "narrator",
+      "line": "d01"
+    },
+    {
+      "text": "Italy.",
+      "start": 1.185084,
+      "end": 1.505084,
+      "speaker": "narrator",
+      "line": "d01"
+    },
+    {
+      "text": "The",
+      "start": 2.145083,
+      "end": 2.225083,
+      "speaker": "narrator",
+      "line": "d01"
+    },
+    {
+      "text": "year",
+      "start": 2.305084,
+      "end": 2.625084,
+      "speaker": "narrator",
+      "line": "d01"
+    },
+    {
+      "text": "is",
+      "start": 2.785083,
+      "end": 2.945084,
+      "speaker": "narrator",
+      "line": "d01"
+    },
+    {
+      "text": "476.",
+      "start": 3.025084,
+      "end": 4.385083,
+      "speaker": "narrator",
+      "line": "d01"
+    },
+    {
+      "text": "Norbert",
+      "start": 4.945084,
+      "end": 5.425083,
+      "speaker": "narrator",
+      "line": "d01"
+    },
+    {
+      "text": "is",
+      "start": 5.505084,
+      "end": 5.665084,
+      "speaker": "narrator",
+      "line": "d01"
+    },
+    {
+      "text": "22,",
+      "start": 5.825083,
+      "end": 6.785083,
+      "speaker": "narrator",
+      "line": "d01"
+    },
+    {
+      "text": "farming",
+      "start": 6.865083,
+      "end": 7.265084,
+      "speaker": "narrator",
+      "line": "d01"
+    },
+    {
+      "text": "with",
+      "start": 7.345084,
+      "end": 7.425083,
+      "speaker": "narrator",
+      "line": "d01"
+    },
+    {
+      "text": "his",
+      "start": 7.545083,
+      "end": 7.665084,
+      "speaker": "narrator",
+      "line": "d01"
+    },
+    {
+      "text": "best",
+      "start": 7.785083,
+      "end": 7.905083,
+      "speaker": "narrator",
+      "line": "d01"
+    },
+    {
+      "text": "friend",
+      "start": 7.985084,
+      "end": 8.225083,
+      "speaker": "narrator",
+      "line": "d01"
+    },
+    {
+      "text": "Marcus,",
+      "start": 8.385083,
+      "end": 9.105083,
+      "speaker": "narrator",
+      "line": "d01"
+    },
+    {
+      "text": "when",
+      "start": 9.185084,
+      "end": 9.265083,
+      "speaker": "narrator",
+      "line": "d01"
+    },
+    {
+      "text": "a",
+      "start": 9.305084,
+      "end": 9.345084,
+      "speaker": "narrator",
+      "line": "d01"
+    },
+    {
+      "text": "messenger",
+      "start": 9.425083,
+      "end": 9.905083,
+      "speaker": "narrator",
+      "line": "d01"
+    },
+    {
+      "text": "brings",
+      "start": 9.985084,
+      "end": 10.225084,
+      "speaker": "narrator",
+      "line": "d01"
+    },
+    {
+      "text": "news.",
+      "start": 10.385083,
+      "end": 11.065083,
+      "speaker": "narrator",
+      "line": "d01"
+    }
+  ]
+}

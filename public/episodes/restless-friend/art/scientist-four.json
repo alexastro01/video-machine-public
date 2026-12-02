@@ -1,0 +1,42 @@
+[
+  {
+    "index": 0,
+    "sourceBox": [
+      311,
+      46,
+      759,
+      960
+    ],
+    "file": "public/episodes/restless-friend/art/scientist-four-0.png"
+  },
+  {
+    "index": 1,
+    "sourceBox": [
+      66,
+      78,
+      674,
+      946
+    ],
+    "file": "public/episodes/restless-friend/art/scientist-four-1.png"
+  },
+  {
+    "index": 2,
+    "sourceBox": [
+      332,
+      23,
+      714,
+      938
+    ],
+    "file": "public/episodes/restless-friend/art/scientist-four-2.png"
+  },
+  {
+    "index": 3,
+    "sourceBox": [
+      223,
+      25,
+      746,
+      938
+    ],
+    "file": "public/episodes/restless-friend/art/scientist-four-3.png"
+  }
+]

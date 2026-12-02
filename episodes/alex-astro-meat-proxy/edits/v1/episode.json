@@ -1,0 +1,235 @@
+{
+  "version": 1,
+  "project": "alex-astro",
+  "renderer": "remotion",
+  "hook": "none",
+  "world": "meat-proxy",
+  "pixelArt": "v1",
+  "closingFade": false,
+  "meatProxyEdit": {
+    "portraits": {
+      "relay": "episodes/alex-astro-meat-proxy/art/relay.png",
+      "teammate": "episodes/alex-astro-meat-proxy/art/teammate.png"
+    },
+    "copy": {
+      "question": "Can we ship on Friday?",
+      "draft": "Friday works.",
+      "corrected": "Friday’s frozen. Monday is clear."
+    },
+    "beats": {
+      "ask": 244,
+      "paste": 350,
+      "draft": 527,
+      "send": 600,
+      "open": 719,
+      "frozen": 859,
+      "forward": 1055,
+      "same": 1138,
+      "checking": 1298,
+      "redraft": 1446,
+      "route": 1571,
+      "rewrite": 1716,
+      "monday": 1687
+    },
+    "sounds": [
+      {
+        "file": "episodes/alex-astro-meat-proxy/sfx/swoosh.wav",
+        "frame": 16,
+        "trim": 0.092,
+        "duration": 0.24,
+        "gain": 0.12
+      },
+      {
+        "file": "episodes/alex-astro-meat-proxy/sfx/pop.mp3",
+        "frame": 178,
+        "trim": 0.01,
+        "duration": 0.078,
+        "gain": 0.19
+      },
+      {
+        "file": "episodes/alex-astro-meat-proxy/sfx/click.wav",
+        "frame": 354,
+        "trim": 0,
+        "duration": 0.14,
+        "gain": 0.16
+      },
+      {
+        "file": "episodes/alex-astro-meat-proxy/sfx/pop.mp3",
+        "frame": 527,
+        "trim": 0.01,
+        "duration": 0.078,
+        "gain": 0.19
+      },
+      {
+        "file": "episodes/alex-astro-meat-proxy/sfx/pop.mp3",
+        "frame": 665,
+        "trim": 0.01,
+        "duration": 0.078,
+        "gain": 0.19
+      },
+      {
+        "file": "episodes/alex-astro-meat-proxy/sfx/swoosh.wav",
+        "frame": 720,
+        "trim": 0.074,
+        "duration": 0.28,
+        "gain": 0.13
+      },
+      {
+        "file": "episodes/alex-astro-meat-proxy/sfx/click.wav",
+        "frame": 859,
+        "trim": 0,
+        "duration": 0.14,
+        "gain": 0.2
+      },
+      {
+        "file": "episodes/alex-astro-meat-proxy/sfx/pop.mp3",
+        "frame": 1138,
+        "trim": 0.01,
+        "duration": 0.078,
+        "gain": 0.2
+      },
+      {
+        "file": "episodes/alex-astro-meat-proxy/sfx/swoosh.wav",
+        "frame": 1361,
+        "trim": 0.075,
+        "duration": 0.26,
+        "gain": 0.14
+      },
+      {
+        "file": "episodes/alex-astro-meat-proxy/sfx/pop.mp3",
+        "frame": 1446,
+        "trim": 0.01,
+        "duration": 0.078,
+        "gain": 0.16
+      },
+      {
+        "file": "episodes/alex-astro-meat-proxy/sfx/swoosh.wav",
+        "frame": 1592,
+        "trim": 0.094,
+        "duration": 0.32,
+        "gain": 0.115
+      },
+      {
+        "file": "episodes/alex-astro-meat-proxy/sfx/pop.mp3",
+        "frame": 1651,
+        "trim": 0.01,
+        "duration": 0.078,
+        "gain": 0.22
+      },
+      {
+        "file": "episodes/alex-astro-meat-proxy/sfx/click.wav",
+        "frame": 1716,
+        "trim": 0,
+        "duration": 0.14,
+        "gain": 0.18
+      },
+      {
+        "file": "episodes/alex-astro-meat-proxy/sfx/pop.mp3",
+        "frame": 1687,
+        "trim": 0.01,
+        "duration": 0.078,
+        "gain": 0.19
+      },
+      {
+        "file": "episodes/alex-astro-meat-proxy/sfx/pop.mp3",
+        "frame": 1994,
+        "trim": 0.01,
+        "duration": 0.078,
+        "gain": 0.23
+      }
+    ]
+  },
+  "id": "alex-astro-meat-proxy",
+  "title": "Are we all just meat proxies now?",
+  "number": 1,
+  "shadowLeadSeconds": 0,
+  "premise": "A software team runs the same release question through AI twice. The second relay checks the release calendar before answering.",
+  "fiction": true,
+  "duration": 37.5,
+  "aspectRatio": "9:16",
+  "fps": 60,
+  "cast": [],
+  "audio": {
+    "narration": "episodes/alex-astro-meat-proxy/narration.wav",
+    "music": "episodes/alex-astro-meat-proxy/music.wav",
+    "effects": "episodes/alex-astro-meat-proxy/effects.wav",
+    "narrationOffset": 0,
+    "narrationTail": 0.54,
+    "narrationTrimStart": 0.08,
+    "pauses": []
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "set": "developer-ui",
+      "specimen": "none",
+      "action": "reveal",
+      "start": 0,
+      "duration": 2.7666666666666666,
+      "anchor": "Are we all just",
+      "focus": [],
+      "label": "Opening question",
+      "timeOfDay": "day"
+    },
+    {
+      "id": "relay",
+      "set": "developer-ui",
+      "specimen": "none",
+      "action": "reveal",
+      "start": 2.7666666666666666,
+      "duration": 8.516666666666666,
+      "anchor": "Your teammate asks",
+      "focus": [],
+      "label": "The first handoff",
+      "timeOfDay": "day"
+    },
+    {
+      "id": "freeze",
+      "set": "developer-ui",
+      "specimen": "none",
+      "action": "reveal",
+      "start": 11.283333333333333,
+      "duration": 4.083333333333334,
+      "anchor": "Then your teammate opens",
+      "focus": [],
+      "label": "The release freeze",
+      "timeOfDay": "day"
+    },
+    {
+      "id": "proxy",
+      "set": "developer-ui",
+      "specimen": "none",
+      "action": "reveal",
+      "start": 15.366666666666667,
+      "duration": 7.300000000000001,
+      "anchor": "That’s a meat proxy",
+      "focus": [],
+      "label": "The unchanged answer",
+      "timeOfDay": "day"
+    },
+    {
+      "id": "replay",
+      "set": "developer-ui",
+      "specimen": "none",
+      "action": "reveal",
+      "start": 22.666666666666668,
+      "duration": 9.25,
+      "anchor": "Run it again",
+      "focus": [],
+      "label": "Check the calendar",
+      "timeOfDay": "day"
+    },
+    {
+      "id": "payoff",
+      "set": "developer-ui",
+      "specimen": "none",
+      "action": "reveal",
+      "start": 31.916666666666668,
+      "duration": 5.583333333333332,
+      "anchor": "Same question",
+      "focus": [],
+      "label": "A date the team can use",
+      "timeOfDay": "day"
+    }
+  ]
+}

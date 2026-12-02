@@ -1,0 +1,10 @@
+{
+  "originalTake": 3,
+  "replacementLineTake": 4,
+  "compositeTake": 4,
+  "originalReplacedStart": 7.720000000000001,
+  "originalReplacedEnd": 13.32,
+  "patchDecodedDuration": 7.2,
+  "wordCount": 33,
+  "reason": "Two independent local recognizers read and clouds in take 3; the clearer IN clouds retake transcribes correctly."
+}

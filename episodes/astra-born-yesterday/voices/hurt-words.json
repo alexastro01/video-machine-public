@@ -1,0 +1,48 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 2.5999999046325684,
+  "text": "So I really am the worst.",
+  "words": [
+    {
+      "word": "So",
+      "start": 0,
+      "end": 0.3400000035762787
+    },
+    {
+      "word": "I",
+      "start": 0.3400000035762787,
+      "end": 0.5600000023841858
+    },
+    {
+      "word": "really",
+      "start": 0.5600000023841858,
+      "end": 0.8600000143051147
+    },
+    {
+      "word": "am",
+      "start": 0.8600000143051147,
+      "end": 1.2999999523162842
+    },
+    {
+      "word": "the",
+      "start": 1.2999999523162842,
+      "end": 1.8600000143051147
+    },
+    {
+      "word": "worst",
+      "start": 1.8600000143051147,
+      "end": 2.180000066757202
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 3
+  },
+  "sourceFile": "public/episodes/astra-born-yesterday/voices/hurt.wav",
+  "sourceSha256": "8dac06f8fbf7363ff5c634064071b240b5c709df7168a25704148e9bbb3af9d1",
+  "model": "whisper-1",
+  "requestId": "req_7083155779084bce9f7d5e93681d8c3f",
+  "createdAt": "2026-11-18T15:16:20.828Z",
+  "automaticRetries": 0
+}

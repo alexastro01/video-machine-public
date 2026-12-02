@@ -12,14 +12,33 @@
     "astra",
     "gemini"
   ],
+  "finishedExport": "renders/alex-astro-instagram-algorithm-rpg/instagram-algorithm-quest-v1.mp4",
+  "finishedVideoApproval": "pending",
+  "latestReview": "episodes/alex-astro-instagram-algorithm-rpg/review.md",
+  "voiceDefaults": {
+    "opus": {
+      "provider": "ElevenLabs",
+      "name": "Jessica - Playful, Bright, Warm",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "model": "eleven_v4",
+      "selectedOn": "2026-11-21",
+      "referenceExport": "renders/alex-astro-instagram-algorithm-rpg/instagram-algorithm-quest-v1.mp4",
+      "selectedBy": "production under Robert’s delegated voice choice",
+      "style": "Warm, bright conversational delivery with natural pauses.",
+      "approvedByUser": false
+    }
+  },
   "characterStagingGuidance": {
     "requestedOn": "2026-11-17",
     "sourceEpisode": "ai-review-loop",
     "note": "Characters can stand freely in the scene; assistant windows are optional when the story calls for them."
   },
   "visualIdentity": {
+    "selectedByUser": true,
+    "selectedOn": "2026-11-21",
     "primary": "Pixel characters with field captions",
     "accent": "Full-color anime chat heads on a neutral blurred lower third, returning for dialogue through the final exchange",
-    "sourceEpisode": "alex-astro-instagram-algorithm-rpg"
+    "sourceEpisode": "alex-astro-instagram-algorithm-rpg",
+    "pacingReference": "episodes/alex-astro-job-market-hell/review.md#feedback-after-posting"
   }
 }

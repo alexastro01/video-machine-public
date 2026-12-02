@@ -1,0 +1,141 @@
+{
+  "fps": 30,
+  "narrationSpeed": 1,
+  "voices": {
+    "narrator": {
+      "take": 1,
+      "sourceFile": "public/episodes/billionaire-body-swap-4/source-narrator-v2-take-1.mp3",
+      "words": "voices/narrator-v2-scribe.json"
+    },
+    "young": {
+      "take": 1,
+      "sourceFile": "public/episodes/billionaire-body-swap-4/source-young-take-1.mp3",
+      "words": "voices/young-scribe.json"
+    },
+    "mum": {
+      "take": 1,
+      "sourceFile": "public/episodes/billionaire-body-swap-4/source-mum-take-1.mp3",
+      "words": "voices/mum-scribe.json"
+    },
+    "teacher": {
+      "take": 1,
+      "sourceFile": "public/episodes/billionaire-body-swap-4/source-teacher-take-1.mp3",
+      "words": "voices/teacher-scribe.json"
+    },
+    "narratorCta": {
+      "take": 1,
+      "sourceFile": "public/episodes/billionaire-body-swap-4/source-cta-take-1.mp3",
+      "words": "voices/cta-scribe.json"
+    }
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "speaker": "narrator",
+      "text": "You swapped bodies with a billionaire. He's at your parents' evening.",
+      "afterPause": 0.1
+    },
+    {
+      "id": "lawyer",
+      "speaker": "young",
+      "text": "Can I send my lawyer?",
+      "afterPause": 0.18
+    },
+    {
+      "id": "stay",
+      "speaker": "mum",
+      "text": "You can stay right there.",
+      "afterPause": 0.25
+    },
+    {
+      "id": "internship",
+      "speaker": "teacher",
+      "text": "He called group work an unpaid internship.",
+      "afterPause": 0.2
+    },
+    {
+      "id": "talent",
+      "speaker": "young",
+      "text": "I was developing talent.",
+      "afterPause": 0.2
+    },
+    {
+      "id": "partner",
+      "speaker": "teacher",
+      "text": "He made his partner do all the work.",
+      "afterPause": 0.18
+    },
+    {
+      "id": "exposure",
+      "speaker": "young",
+      "text": "I offered him exposure.",
+      "afterPause": 0.22
+    },
+    {
+      "id": "familiar",
+      "speaker": "mum",
+      "text": "Sounds familiar. He calls pocket money a salary.",
+      "afterPause": 0.35
+    },
+    {
+      "id": "fire",
+      "speaker": "teacher",
+      "text": "Then he tried to fire the sports teacher.",
+      "afterPause": 0.18
+    },
+    {
+      "id": "why",
+      "speaker": "mum",
+      "text": "Why?",
+      "afterPause": 0.15
+    },
+    {
+      "id": "performance",
+      "speaker": "young",
+      "text": "Poor performance.",
+      "afterPause": 0.18
+    },
+    {
+      "id": "last",
+      "speaker": "mum",
+      "text": "You came last. In your own team.",
+      "afterPause": 0.18
+    },
+    {
+      "id": "exactly",
+      "speaker": "young",
+      "text": "Exactly.",
+      "afterPause": 0.36
+    },
+    {
+      "id": "manager",
+      "speaker": "teacher",
+      "text": "And after I took his phone, he asked to speak to my manager.",
+      "afterPause": 0.24
+    },
+    {
+      "id": "procedure",
+      "speaker": "young",
+      "text": "Standard procedure.",
+      "afterPause": 0.34
+    },
+    {
+      "id": "trip",
+      "speaker": "teacher",
+      "text": "Finally, he tried to expense the school trip.",
+      "afterPause": 0.48
+    },
+    {
+      "id": "worked",
+      "speaker": "mum",
+      "text": "Did it work?",
+      "afterPause": 2.15
+    },
+    {
+      "id": "cta",
+      "speaker": "narratorCta",
+      "text": "What part of your life would break this billionaire?",
+      "afterPause": 1.1
+    }
+  ]
+}

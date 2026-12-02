@@ -1,0 +1,68 @@
+{
+  "generation_id": "7g6fqOZN1AFod8nDd0GC",
+  "text": "What part of your life would break this billionaire?",
+  "model_id": "eleven_scribe_v1",
+  "word_count": 9,
+  "words": [
+    {
+      "text": "What",
+      "type": "word",
+      "start": 0.16,
+      "end": 0.3
+    },
+    {
+      "text": "part",
+      "type": "word",
+      "start": 0.42,
+      "end": 0.58
+    },
+    {
+      "text": "of",
+      "type": "word",
+      "start": 0.62,
+      "end": 0.7
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 0.74,
+      "end": 0.84
+    },
+    {
+      "text": "life",
+      "type": "word",
+      "start": 0.98,
+      "end": 1.22
+    },
+    {
+      "text": "would",
+      "type": "word",
+      "start": 1.24,
+      "end": 1.46
+    },
+    {
+      "text": "break",
+      "type": "word",
+      "start": 1.5,
+      "end": 1.82
+    },
+    {
+      "text": "this",
+      "type": "word",
+      "start": 1.86,
+      "end": 2.08
+    },
+    {
+      "text": "billionaire?",
+      "type": "word",
+      "start": 2.12,
+      "end": 2.64
+    }
+  ],
+  "language_code": "eng",
+  "language_probability": 0.9369763135910034,
+  "spoken_duration_secs": 2.64,
+  "sourceFile": "public/episodes/billionaire-body-swap-4/source-cta-take-1.mp3",
+  "sourceTake": 1,
+  "sourceSha256": "56416efe6f5cd4b0af2ec8e5f47520a5274f775becb6de9b8c793713ac225317"
+}

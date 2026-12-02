@@ -1,0 +1,31 @@
+{
+  "provider": "OpenAI API",
+  "endpoint": "/v1/audio/speech",
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "coral",
+  "input": "GPT-6.2 Astra is the worst model ever released. At least, that's what people are saying on Twitter.",
+  "instructions": "You are performing Astra, the teenage anime heroine of a comedy short, as a girl doing a school livestream. Give her a clearly feminine, youthful speaking voice. Use bright, light head resonance, a clear high register, lively melodic inflections and an easy American accent. Her small quick consonants and playful pitch lifts should sound like unforced conversation. Keep this voice for the entire line, including its lowest notes. She's trying to sound matter-of-fact while reading a mean post about herself. Straight-faced delivery in her own girlish voice. Talk briskly as if reading a headline to a friend; keep the name connected and the aside about Twitter light. Pronounce GPT-6.2 as G P T six point two. Say only the supplied line.",
+  "response_format": "wav",
+  "speed": 1,
+  "createdAt": "2026-11-18T15:54:30.594Z",
+  "requestId": "req_805710ec7b5449fb9f823dcd957b4eee",
+  "sourceFile": "public/episodes/astra-born-yesterday/voices/v2-news-raw.wav",
+  "automaticRetries": 0,
+  "disclosure": "Narration generated with OpenAI's coral AI voice.",
+  "documentation": "https://developers.openai.com/api/docs/guides/text-to-speech",
+  "sourceSha256": "ba5315ed57f6dfc67fccd41671d488f3606cc9a5ae1be002d42e040fe3d7bdbb",
+  "selectedFile": "public/episodes/astra-born-yesterday/voices/v2-news.wav",
+  "selectedSha256": "efeff7e08a3846501f14757b126ab1c827eef3278fa54d00e3743f68bf210688",
+  "processing": {
+    "method": "Praat pitch-synchronous overlap-add",
+    "praatCommand": "Change gender",
+    "pitchFloorHz": 90,
+    "pitchCeilingHz": 640,
+    "formantRatio": 1.1,
+    "targetMedianHz": 268,
+    "rangeFactor": 1.05,
+    "durationFactor": 1,
+    "measuredRawMedianHz": 206.6,
+    "measuredSelectedMedianHz": 268.2
+  }
+}

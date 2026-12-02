@@ -33,8 +33,9 @@ if (!Number.isInteger(concurrency) || concurrency < 1 || concurrency > 16)
 command(process.execPath, ["--import", "tsx", "scripts/check.ts", id]);
 const captions = json<Caption[]>(`episodes/${id}/captions.json`);
 const portrait = portraitFormat(episode.aspectRatio, flags);
+const format = portrait ? "portrait" : "landscape";
 const named = [...flags].find((f) => f.startsWith("--name="))?.slice(7);
-const stem = exportStem(named, portrait ? "portrait" : "landscape");
+const stem = exportStem(named, format);
 const range = [...flags]
   .find((f) => f.startsWith("--range="))
   ?.slice(8)
@@ -58,6 +59,20 @@ const inputProps = {
   audioEnabled: true,
 };
 const out = path.resolve("renders", id);
+const preview = flags.has("--preview");
+const calibration = flags.has("--calibration");
+const renderKind = range
+  ? "segment"
+  : calibration
+    ? "calibration"
+    : preview
+      ? "preview"
+      : undefined;
+const output = path.join(
+  out,
+  `${stem}${renderKind ? `-${renderKind}` : ""}.mp4`,
+);
+const renderStage = `${renderKind ?? format}Render`;
 if (episode.renderer === "hyperframes") {
   const project = path.resolve(`episodes/${id}/hyperframes`);
   assertHyperframesDimensions(
@@ -92,14 +107,13 @@ if (episode.renderer === "hyperframes") {
     );
   } else {
     mkdirSync(out, { recursive: true });
-    const output = `${out}/${stem}${range ? "-segment" : flags.has("--calibration") ? "-calibration" : flags.has("--preview") ? "-preview" : ""}.mp4`;
     console.log(
       command("npx", [
         ...cli,
         "render",
         project,
         "--quality",
-        flags.has("--preview") ? "draft" : "delivery",
+        preview ? "draft" : "delivery",
         "--fps",
         String(episode.fps),
         "--workers",
@@ -111,7 +125,7 @@ if (episode.renderer === "hyperframes") {
               "--end",
               String((range[1] + 1) / episode.fps),
             ]
-          : flags.has("--calibration")
+          : calibration
             ? ["--start", "0", "--end", String(Math.min(6, episode.duration))]
             : []),
         "-o",
@@ -119,12 +133,12 @@ if (episode.renderer === "hyperframes") {
       ]),
     );
     normalizeDelivery(output);
-    if (episode.world === "inventions" && !range && !flags.has("--calibration"))
+    if (episode.world === "inventions" && !range && !calibration)
       command("python3", ["scripts/inventions-delivery.py", output]);
-    checkpoint(id, portrait ? "portraitRender" : "landscapeRender", {
+    checkpoint(id, renderStage, {
       output: path.relative(process.cwd(), output),
       renderer: "HyperFrames",
-      format: portrait ? "portrait" : "landscape",
+      format,
     });
     console.log(output);
   }
@@ -221,11 +235,10 @@ if (singleFrame) {
     browserExecutable,
   });
   checkpoint(id, "storyboard", {
-    format: portrait ? "portrait" : "landscape",
+    format,
     images: frames.length,
   });
 } else {
-  const output = `${out}/${stem}${range ? "-segment" : flags.has("--calibration") ? "-calibration" : flags.has("--preview") ? "-preview" : ""}.mp4`;
   let reported = -1;
   await renderMedia({
     serveUrl,
@@ -234,11 +247,11 @@ if (singleFrame) {
     outputLocation: output,
     browserExecutable,
     codec: "h264",
-    crf: flags.has("--preview") ? 23 : cleanFrames ? 16 : 19,
+    crf: preview ? 23 : cleanFrames ? 16 : 19,
     imageFormat: cleanFrames ? "png" : "jpeg",
     pixelFormat: "yuv420p",
     colorSpace: "bt709",
-    scale: flags.has("--preview") ? 0.5 : 1,
+    scale: preview ? 0.5 : 1,
     concurrency,
     // Some installed Chromium builds can capture an incomplete paint through
     // shared memory. Allow a per-render fallback to regular PNG screenshots.
@@ -246,7 +259,7 @@ if (singleFrame) {
       process.env.VIDEO_DISABLE_SHARED_MEMORY_CAPTURE === "1",
     ...(range
       ? { frameRange: range as [number, number] }
-      : flags.has("--calibration")
+      : calibration
         ? {
             frameRange: [
               0,
@@ -266,11 +279,11 @@ if (singleFrame) {
     },
   });
   normalizeDelivery(output);
-  if (["astra-quick-test", "inbox-png", "human-in-the-loop", "astra-born-yesterday", "make-no-mistakes", "make-no-mistakes-story", "absolutely-right", "rip", "final-round", "alex-presenter", "claude-design", "instagram-rpg", "job-market-rpg", "lecture-hall-rpg", "remote-job-rpg"].includes(episode.world) && !range && !flags.has("--calibration")) {
+  if (["astra-quick-test", "inbox-png", "human-in-the-loop", "astra-born-yesterday", "make-no-mistakes", "make-no-mistakes-story", "absolutely-right", "rip", "final-round", "four-interviews", "alex-presenter", "claude-design", "instagram-rpg", "job-market-rpg", "lecture-hall-rpg", "remote-job-rpg"].includes(episode.world) && !range && !calibration) {
     const flat = episode.claudeEdit?.flat;
     const mono = flat || ["instagram-rpg", "job-market-rpg", "lecture-hall-rpg", "remote-job-rpg"].includes(episode.world);
-    muxTimedMaster(output, path.resolve("public/episodes", id, flat ? "v2/mix.wav" : episode.rpgCut === "quest" || episode.jobMarketFull || episode.lectureFull ? "full/mix.wav" : "mix.wav"), episode.duration, output, mono ? 1 : 2);
-    if (episode.world === "rip" && episode.scenes.some((scene) => scene.action === "knock-at-door") && !flags.has("--preview")) {
+    muxTimedMaster(output, path.resolve("public/episodes", id, episode.fourInterviewsCut === "full" ? (episode.fourInterviewsMix ?? "mix-full.wav") : flat ? "v2/mix.wav" : episode.rpgCut === "quest" || episode.jobMarketFull || episode.lectureFull ? "full/mix.wav" : "mix.wav"), episode.duration, output, mono ? 1 : 2);
+    if (episode.world === "rip" && episode.scenes.some((scene) => scene.action === "knock-at-door") && !preview) {
       const foleyCut = output.replace(/\.mp4$/, "-foley.mp4");
       muxTimedMaster(
         output,
@@ -280,22 +293,10 @@ if (singleFrame) {
       );
     }
   }
-  checkpoint(
-    id,
-    range
-      ? "segmentRender"
-      : flags.has("--calibration")
-        ? "calibrationRender"
-        : flags.has("--preview")
-          ? "previewRender"
-          : portrait
-            ? "portraitRender"
-            : "landscapeRender",
-    {
-      output: path.relative(process.cwd(), output),
-      preview: flags.has("--preview"),
-      format: portrait ? "portrait" : "landscape",
-    },
-  );
+  checkpoint(id, renderStage, {
+    output: path.relative(process.cwd(), output),
+    preview,
+    format,
+  });
   console.log(output);
 }

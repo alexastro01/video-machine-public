@@ -1,0 +1,83 @@
+{
+  "sourceFile": "public/episodes/immortal/reuse-v1/a04.wav",
+  "sourceTake": 1,
+  "words": [
+    {
+      "text": "Norbert",
+      "start": 0.16,
+      "end": 0.56,
+      "speaker": "narrator",
+      "line": "a04"
+    },
+    {
+      "text": "had",
+      "start": 0.64,
+      "end": 0.8,
+      "speaker": "narrator",
+      "line": "a04"
+    },
+    {
+      "text": "survived",
+      "start": 0.920001,
+      "end": 1.359999,
+      "speaker": "narrator",
+      "line": "a04"
+    },
+    {
+      "text": "fifteen",
+      "start": 1.519999,
+      "end": 2.08,
+      "speaker": "narrator",
+      "line": "a04"
+    },
+    {
+      "text": "centuries.",
+      "start": 2.32,
+      "end": 3.359999,
+      "speaker": "narrator",
+      "line": "a04"
+    },
+    {
+      "text": "Airport",
+      "start": 3.680001,
+      "end": 4.08,
+      "speaker": "narrator",
+      "line": "a04"
+    },
+    {
+      "text": "security",
+      "start": 4.4,
+      "end": 4.72,
+      "speaker": "narrator",
+      "line": "a04"
+    },
+    {
+      "text": "was",
+      "start": 4.840001,
+      "end": 4.96,
+      "speaker": "narrator",
+      "line": "a04"
+    },
+    {
+      "text": "proving",
+      "start": 5.04,
+      "end": 5.440001,
+      "speaker": "narrator",
+      "line": "a04"
+    },
+    {
+      "text": "more",
+      "start": 5.599999,
+      "end": 5.84,
+      "speaker": "narrator",
+      "line": "a04"
+    },
+    {
+      "text": "difficult.",
+      "start": 5.919999,
+      "end": 6.688709,
+      "speaker": "narrator",
+      "line": "a04"
+    }
+  ]
+}

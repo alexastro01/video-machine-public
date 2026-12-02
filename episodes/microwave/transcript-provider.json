@@ -1,0 +1,787 @@
+{
+  "sourceTake": 2,
+  "model": "eleven_scribe_v1",
+  "generationId": "bX34NDighgyopCcALHNp",
+  "words": [
+    {
+      "text": "[curious]",
+      "type": "word",
+      "start": 0,
+      "end": 0.128
+    },
+    {
+      "text": "Your",
+      "type": "word",
+      "start": 0.16,
+      "end": 0.32
+    },
+    {
+      "text": "microwave",
+      "type": "word",
+      "start": 0.4,
+      "end": 0.96
+    },
+    {
+      "text": "heats",
+      "type": "word",
+      "start": 1.04,
+      "end": 1.36
+    },
+    {
+      "text": "soup",
+      "type": "word",
+      "start": 1.52,
+      "end": 1.68
+    },
+    {
+      "text": "fast.",
+      "type": "word",
+      "start": 1.84,
+      "end": 2.6
+    },
+    {
+      "text": "But",
+      "type": "word",
+      "start": 2.8,
+      "end": 2.96
+    },
+    {
+      "text": "ice?",
+      "type": "word",
+      "start": 3.12,
+      "end": 3.84
+    },
+    {
+      "text": "Barely.",
+      "type": "word",
+      "start": 4.08,
+      "end": 4.8
+    },
+    {
+      "text": "Let's",
+      "type": "word",
+      "start": 5.04,
+      "end": 5.2
+    },
+    {
+      "text": "go",
+      "type": "word",
+      "start": 5.28,
+      "end": 5.36
+    },
+    {
+      "text": "inside.",
+      "type": "word",
+      "start": 5.6,
+      "end": 6.12
+    },
+    {
+      "text": "Behind",
+      "type": "word",
+      "start": 6.4,
+      "end": 6.72
+    },
+    {
+      "text": "this",
+      "type": "word",
+      "start": 6.84,
+      "end": 6.96
+    },
+    {
+      "text": "wall,",
+      "type": "word",
+      "start": 7.04,
+      "end": 7.48
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 7.6,
+      "end": 7.68
+    },
+    {
+      "text": "magnetron",
+      "type": "word",
+      "start": 7.76,
+      "end": 8.4
+    },
+    {
+      "text": "makes",
+      "type": "word",
+      "start": 8.56,
+      "end": 8.72
+    },
+    {
+      "text": "microwaves.",
+      "type": "word",
+      "start": 8.8,
+      "end": 9.76
+    },
+    {
+      "text": "Like",
+      "type": "word",
+      "start": 9.92,
+      "end": 10.08
+    },
+    {
+      "text": "Wi-Fi,",
+      "type": "word",
+      "start": 10.16,
+      "end": 10.76
+    },
+    {
+      "text": "with",
+      "type": "word",
+      "start": 10.88,
+      "end": 11.04
+    },
+    {
+      "text": "far",
+      "type": "word",
+      "start": 11.2,
+      "end": 11.52
+    },
+    {
+      "text": "more",
+      "type": "word",
+      "start": 11.6,
+      "end": 11.76
+    },
+    {
+      "text": "power.",
+      "type": "word",
+      "start": 11.84,
+      "end": 12.56
+    },
+    {
+      "text": "Water",
+      "type": "word",
+      "start": 12.88,
+      "end": 13.12
+    },
+    {
+      "text": "molecules",
+      "type": "word",
+      "start": 13.2,
+      "end": 13.76
+    },
+    {
+      "text": "have",
+      "type": "word",
+      "start": 13.84,
+      "end": 14.08
+    },
+    {
+      "text": "positive",
+      "type": "word",
+      "start": 14.36,
+      "end": 14.64
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 14.72,
+      "end": 14.88
+    },
+    {
+      "text": "negative",
+      "type": "word",
+      "start": 14.96,
+      "end": 15.36
+    },
+    {
+      "text": "ends.",
+      "type": "word",
+      "start": 15.44,
+      "end": 16.12
+    },
+    {
+      "text": "The",
+      "type": "word",
+      "start": 16.32,
+      "end": 16.4
+    },
+    {
+      "text": "electric",
+      "type": "word",
+      "start": 16.48,
+      "end": 16.88
+    },
+    {
+      "text": "field",
+      "type": "word",
+      "start": 17.04,
+      "end": 17.28
+    },
+    {
+      "text": "oscillates",
+      "type": "word",
+      "start": 17.44,
+      "end": 17.92
+    },
+    {
+      "text": "2.45",
+      "type": "word",
+      "start": 18,
+      "end": 19.12
+    },
+    {
+      "text": "billion",
+      "type": "word",
+      "start": 19.36,
+      "end": 19.76
+    },
+    {
+      "text": "times",
+      "type": "word",
+      "start": 19.84,
+      "end": 20.16
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 20.24,
+      "end": 20.32
+    },
+    {
+      "text": "second.",
+      "type": "word",
+      "start": 20.4,
+      "end": 21.08
+    },
+    {
+      "text": "They",
+      "type": "word",
+      "start": 21.28,
+      "end": 21.36
+    },
+    {
+      "text": "try",
+      "type": "word",
+      "start": 21.44,
+      "end": 21.68
+    },
+    {
+      "text": "to",
+      "type": "word",
+      "start": 21.76,
+      "end": 21.84
+    },
+    {
+      "text": "follow.",
+      "type": "word",
+      "start": 21.92,
+      "end": 22.32
+    },
+    {
+      "text": "As",
+      "type": "word",
+      "start": 22.8,
+      "end": 22.96
+    },
+    {
+      "text": "they",
+      "type": "word",
+      "start": 23.04,
+      "end": 23.12
+    },
+    {
+      "text": "jostle",
+      "type": "word",
+      "start": 23.2,
+      "end": 23.52
+    },
+    {
+      "text": "their",
+      "type": "word",
+      "start": 23.6,
+      "end": 23.68
+    },
+    {
+      "text": "neighbours,",
+      "type": "word",
+      "start": 23.76,
+      "end": 24.48
+    },
+    {
+      "text": "that",
+      "type": "word",
+      "start": 24.56,
+      "end": 24.72
+    },
+    {
+      "text": "energy",
+      "type": "word",
+      "start": 24.88,
+      "end": 25.28
+    },
+    {
+      "text": "becomes",
+      "type": "word",
+      "start": 25.36,
+      "end": 25.76
+    },
+    {
+      "text": "heat.",
+      "type": "word",
+      "start": 25.92,
+      "end": 26.32
+    },
+    {
+      "text": "The",
+      "type": "word",
+      "start": 26.72,
+      "end": 26.8
+    },
+    {
+      "text": "soup",
+      "type": "word",
+      "start": 26.88,
+      "end": 27.12
+    },
+    {
+      "text": "warms",
+      "type": "word",
+      "start": 27.2,
+      "end": 27.52
+    },
+    {
+      "text": "first,",
+      "type": "word",
+      "start": 27.68,
+      "end": 28.32
+    },
+    {
+      "text": "then",
+      "type": "word",
+      "start": 28.4,
+      "end": 28.64
+    },
+    {
+      "text": "heats",
+      "type": "word",
+      "start": 28.72,
+      "end": 28.96
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 29.04,
+      "end": 29.08
+    },
+    {
+      "text": "bowl.",
+      "type": "word",
+      "start": 29.12,
+      "end": 29.52
+    },
+    {
+      "text": "But",
+      "type": "word",
+      "start": 29.92,
+      "end": 30.08
+    },
+    {
+      "text": "ice",
+      "type": "word",
+      "start": 30.24,
+      "end": 30.56
+    },
+    {
+      "text": "locks",
+      "type": "word",
+      "start": 30.8,
+      "end": 31.04
+    },
+    {
+      "text": "those",
+      "type": "word",
+      "start": 31.12,
+      "end": 31.28
+    },
+    {
+      "text": "molecules",
+      "type": "word",
+      "start": 31.36,
+      "end": 31.76
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 31.84,
+      "end": 31.88
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 31.92,
+      "end": 32
+    },
+    {
+      "text": "crystal.",
+      "type": "word",
+      "start": 32.08,
+      "end": 32.72
+    },
+    {
+      "text": "It",
+      "type": "word",
+      "start": 32.88,
+      "end": 32.96
+    },
+    {
+      "text": "absorbs",
+      "type": "word",
+      "start": 33.08,
+      "end": 33.52
+    },
+    {
+      "text": "much",
+      "type": "word",
+      "start": 33.68,
+      "end": 33.92
+    },
+    {
+      "text": "less.",
+      "type": "word",
+      "start": 34,
+      "end": 34.64
+    },
+    {
+      "text": "Defrost",
+      "type": "word",
+      "start": 34.88,
+      "end": 35.52
+    },
+    {
+      "text": "often",
+      "type": "word",
+      "start": 35.6,
+      "end": 35.92
+    },
+    {
+      "text": "pulses",
+      "type": "word",
+      "start": 36,
+      "end": 36.4
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 36.48,
+      "end": 36.56
+    },
+    {
+      "text": "power,",
+      "type": "word",
+      "start": 36.64,
+      "end": 37.2
+    },
+    {
+      "text": "giving",
+      "type": "word",
+      "start": 37.28,
+      "end": 37.52
+    },
+    {
+      "text": "heat",
+      "type": "word",
+      "start": 37.6,
+      "end": 37.84
+    },
+    {
+      "text": "time",
+      "type": "word",
+      "start": 37.92,
+      "end": 38.16
+    },
+    {
+      "text": "to",
+      "type": "word",
+      "start": 38.24,
+      "end": 38.32
+    },
+    {
+      "text": "spread",
+      "type": "word",
+      "start": 38.4,
+      "end": 38.72
+    },
+    {
+      "text": "from",
+      "type": "word",
+      "start": 38.8,
+      "end": 38.96
+    },
+    {
+      "text": "melted",
+      "type": "word",
+      "start": 39,
+      "end": 39.28
+    },
+    {
+      "text": "patches.",
+      "type": "word",
+      "start": 39.36,
+      "end": 40.32
+    },
+    {
+      "text": "The",
+      "type": "word",
+      "start": 40.4,
+      "end": 40.48
+    },
+    {
+      "text": "door's",
+      "type": "word",
+      "start": 40.56,
+      "end": 40.96
+    },
+    {
+      "text": "metal",
+      "type": "word",
+      "start": 41.12,
+      "end": 41.28
+    },
+    {
+      "text": "mesh",
+      "type": "word",
+      "start": 41.36,
+      "end": 41.68
+    },
+    {
+      "text": "blocks",
+      "type": "word",
+      "start": 41.76,
+      "end": 42.08
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 42.16,
+      "end": 42.24
+    },
+    {
+      "text": "long",
+      "type": "word",
+      "start": 42.32,
+      "end": 42.4
+    },
+    {
+      "text": "microwaves.",
+      "type": "word",
+      "start": 42.48,
+      "end": 43.52
+    },
+    {
+      "text": "Tiny",
+      "type": "word",
+      "start": 43.68,
+      "end": 43.84
+    },
+    {
+      "text": "light",
+      "type": "word",
+      "start": 43.92,
+      "end": 44.16
+    },
+    {
+      "text": "waves",
+      "type": "word",
+      "start": 44.24,
+      "end": 44.48
+    },
+    {
+      "text": "get",
+      "type": "word",
+      "start": 44.6,
+      "end": 44.72
+    },
+    {
+      "text": "through.",
+      "type": "word",
+      "start": 44.88,
+      "end": 45.52
+    },
+    {
+      "text": "Inside,",
+      "type": "word",
+      "start": 45.84,
+      "end": 46.32
+    },
+    {
+      "text": "reflected",
+      "type": "word",
+      "start": 46.44,
+      "end": 46.88
+    },
+    {
+      "text": "waves",
+      "type": "word",
+      "start": 46.96,
+      "end": 47.36
+    },
+    {
+      "text": "make",
+      "type": "word",
+      "start": 47.44,
+      "end": 47.6
+    },
+    {
+      "text": "hot",
+      "type": "word",
+      "start": 47.68,
+      "end": 47.92
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 48,
+      "end": 48.16
+    },
+    {
+      "text": "cold",
+      "type": "word",
+      "start": 48.24,
+      "end": 48.48
+    },
+    {
+      "text": "spots.",
+      "type": "word",
+      "start": 48.72,
+      "end": 49.36
+    },
+    {
+      "text": "The",
+      "type": "word",
+      "start": 49.4,
+      "end": 49.44
+    },
+    {
+      "text": "spinning",
+      "type": "word",
+      "start": 49.52,
+      "end": 49.84
+    },
+    {
+      "text": "plate",
+      "type": "word",
+      "start": 49.92,
+      "end": 50.24
+    },
+    {
+      "text": "moves",
+      "type": "word",
+      "start": 50.32,
+      "end": 50.64
+    },
+    {
+      "text": "food",
+      "type": "word",
+      "start": 50.72,
+      "end": 50.96
+    },
+    {
+      "text": "through",
+      "type": "word",
+      "start": 51.04,
+      "end": 51.28
+    },
+    {
+      "text": "them,",
+      "type": "word",
+      "start": 51.36,
+      "end": 51.76
+    },
+    {
+      "text": "helping",
+      "type": "word",
+      "start": 51.88,
+      "end": 52.08
+    },
+    {
+      "text": "it",
+      "type": "word",
+      "start": 52.16,
+      "end": 52.24
+    },
+    {
+      "text": "heat",
+      "type": "word",
+      "start": 52.32,
+      "end": 52.48
+    },
+    {
+      "text": "more",
+      "type": "word",
+      "start": 52.56,
+      "end": 52.8
+    },
+    {
+      "text": "evenly.",
+      "type": "word",
+      "start": 52.96,
+      "end": 53.76
+    },
+    {
+      "text": "Ding.",
+      "type": "word",
+      "start": 53.92,
+      "end": 54.32
+    },
+    {
+      "text": "Still",
+      "type": "word",
+      "start": 54.8,
+      "end": 55.04
+    },
+    {
+      "text": "frozen",
+      "type": "word",
+      "start": 55.12,
+      "end": 55.44
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 55.52,
+      "end": 55.56
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 55.6,
+      "end": 55.64
+    },
+    {
+      "text": "middle?",
+      "type": "word",
+      "start": 55.68,
+      "end": 56.24
+    },
+    {
+      "text": "Now",
+      "type": "word",
+      "start": 56.48,
+      "end": 56.72
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 56.8,
+      "end": 56.88
+    },
+    {
+      "text": "know",
+      "type": "word",
+      "start": 56.96,
+      "end": 57.04
+    },
+    {
+      "text": "why.",
+      "type": "word",
+      "start": 57.12,
+      "end": 57.76
+    }
+  ]
+}

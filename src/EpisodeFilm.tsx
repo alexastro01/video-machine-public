@@ -31,14 +31,18 @@ import { QuickTestFilm } from "./quick-test/QuickTestFilm";
 import { InboxFilm } from "./inbox-png/InboxFilm";
 import { HumanInTheLoopFilm } from "./human-in-the-loop/HumanInTheLoopFilm";
 import { PresenterFilm } from "./alex-presenter/Film";
+import { WitpathFilm } from "./witpath/Film";
 import { InstagramQuest } from "./instagram-rpg/quest/Film";
 import { JobMarketFilm } from "./job-market/Film";
 import { JobMarketOpening } from "./job-market/Opening";
 import { RemoteJobOpening } from "./remote-job/Opening";
+import { TierBoardOpening } from "./tier-board/Opening";
 import { LectureHallFilm } from "./lecture-hall/Film";
 import { InstagramRpgFilm } from "./instagram-rpg/Film";
 import { ClaudeDesignFilm } from "./claude-design/Film";
 import { FlatClaudeFilm } from "./claude-flat/Film";
+import { FourInterviewsFullFilm } from "./four-interviews/FullFilm";
+import { FourInterviewsFilm } from "./four-interviews/Film";
 import { FinalRoundFilm } from "./final-round/Film";
 import { RipFilm } from "./rip/Film";
 import { AbsolutelyRightFilm } from "./absolutely-right/Film";
@@ -49,6 +53,8 @@ import { CoffeeFilm } from "./coffee/CoffeeFilm";
 import { ShareLedgerFilm } from "./share-ledger/Film";
 import { BeerFilm } from "./beer/BeerFilm";
 import { NvidiaFilm } from "./nvidia/NvidiaFilm";
+import { MeatProxyFilm } from "./meat-proxy/Film";
+import { CatsFilm } from "./explained-by-cats/CatsFilm";
 
 export type FilmProps = {
   episode: Episode;
@@ -71,6 +77,17 @@ export const EpisodeFilm = ({
   const { fps } = useVideoConfig();
   const pages = useMemo(() => captionPages(captions), [captions]);
   const time = frame / fps;
+  if (episode.world === "explained-by-cats")
+    return (
+      <AbsoluteFill style={{ backgroundColor: "white" }}>
+        <CatsFilm episode={episode} frame={frame} captions={captions} showCaptions={showCaptions} />
+        {audioEnabled && <Audio src={staticFile(`episodes/${episode.id}/mix.wav`)} />}
+      </AbsoluteFill>
+    );
+  if (episode.world === "meat-proxy")
+    return <MeatProxyFilm episode={episode} captions={captions} showCaptions={showCaptions} audioEnabled={audioEnabled} />;
+  if (episode.world === "tier-board")
+    return <TierBoardOpening episode={episode} showCaptions={showCaptions} audioEnabled={audioEnabled} />;
   if (episode.world === "share-ledger")
     return <ShareLedgerFilm episodeId={episode.id} captions={captions} showCaptions={showCaptions} audioEnabled={audioEnabled} />;
   if (episode.world === "lecture-hall-rpg")
@@ -96,8 +113,14 @@ export const EpisodeFilm = ({
   }
   if (episode.world === "alex-presenter") {
     if (!episode.presenterEdit) throw new Error("Run media:prepare to build the presenter edit");
+    if (episode.id === "witpath-for-stroescu")
+      return <WitpathFilm edit={episode.presenterEdit} captions={captions} showCaptions={showCaptions} audioEnabled={audioEnabled} />;
     return <PresenterFilm episodeId={episode.id} edit={episode.presenterEdit} captions={captions} showCaptions={showCaptions} audioEnabled={audioEnabled} />;
   }
+  if (episode.world === "four-interviews" && episode.fourInterviewsCut === "full")
+    return <FourInterviewsFullFilm audioEnabled={audioEnabled} showCaptions={showCaptions} />;
+  if (episode.world === "four-interviews")
+    return <FourInterviewsFilm audioEnabled={audioEnabled} showCaptions={showCaptions} />;
   if (episode.world === "final-round")
     return <FinalRoundFilm showCaptions={showCaptions} audioEnabled={audioEnabled} />;
   if (episode.world === "rip")

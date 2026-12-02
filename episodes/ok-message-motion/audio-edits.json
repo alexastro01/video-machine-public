@@ -1,0 +1,74 @@
+[
+  {
+    "line": "hook",
+    "source": "public/episodes/ok-message-motion/source-narrator-take-1.mp3",
+    "sourceStart": 0,
+    "sourceEnd": 4.57585,
+    "outputStart": 0.0,
+    "outputEnd": 4.575854166666667,
+    "playbackRate": 1
+  },
+  {
+    "line": "reading",
+    "source": "public/episodes/ok-message-motion/source-narrator-take-1.mp3",
+    "sourceStart": 4.787574,
+    "sourceEnd": 9.204989,
+    "outputStart": 4.683333333333334,
+    "outputEnd": 9.100729166666667,
+    "playbackRate": 1
+  },
+  {
+    "line": "imagined",
+    "source": "public/episodes/ok-message-motion/source-angry-okay.mp3",
+    "sourceStart": 0,
+    "sourceEnd": 1.28,
+    "outputStart": 9.266666666666667,
+    "outputEnd": 10.546666666666667,
+    "playbackRate": 1
+  },
+  {
+    "line": "cues",
+    "source": "public/episodes/ok-message-motion/source-narrator-take-1.mp3",
+    "sourceStart": 9.515828,
+    "sourceEnd": 15.293650999999999,
+    "outputStart": 10.75,
+    "outputEnd": 16.5278125,
+    "playbackRate": 1
+  },
+  {
+    "line": "study",
+    "source": "public/episodes/ok-message-motion/source-narrator-take-1.mp3",
+    "sourceStart": 15.534943,
+    "sourceEnd": 20.773628000000002,
+    "outputStart": 16.633333333333333,
+    "outputEnd": 21.872020833333334,
+    "playbackRate": 1
+  },
+  {
+    "line": "reconsider",
+    "source": "public/episodes/ok-message-motion/source-narrator-take-1.mp3",
+    "sourceStart": 20.904966,
+    "sourceEnd": 26.713311,
+    "outputStart": 21.966666666666665,
+    "outputEnd": 27.775020833333333,
+    "playbackRate": 1
+  },
+  {
+    "line": "sender",
+    "source": "public/episodes/ok-message-motion/source-narrator-take-1.mp3",
+    "sourceStart": 26.941474,
+    "sourceEnd": 31.189388,
+    "outputStart": 27.883333333333333,
+    "outputEnd": 32.13125,
+    "playbackRate": 1
+  },
+  {
+    "line": "payoff",
+    "source": "public/episodes/ok-message-motion/source-narrator-take-1.mp3",
+    "sourceStart": 31.382041,
+    "sourceEnd": 34.96,
+    "outputStart": 32.233333333333334,
+    "outputEnd": 35.81129166666667,
+    "playbackRate": 1
+  }
+]

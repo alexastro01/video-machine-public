@@ -1,0 +1,27 @@
+{
+  "provider": "OpenAI",
+  "model": "gpt-live-1",
+  "voiceId": "voice_6afdd1643fa881918f7de7ec65518be3",
+  "voice": "Astra Spark",
+  "sessionId": "live_u1_EltTip3oMcf4TjdqE2WmNuxJM8HJfl6Q",
+  "modelReturned": "gpt-live-1",
+  "returnedVoice": {
+    "id": "voice_6afdd1643fa881918f7de7ec65518be3"
+  },
+  "input": "So does 'make no mistakes' work? To the model, it's three more tokens. But OpenAI's GPT-5 launch post says 'think hard about this' can route you to a thinking model.",
+  "direction": "Ask it honestly and keep moving. Enunciate G P T five. The four quoted words sound like a useful tip to a friend, with no pause inside them.",
+  "instructions": "Perform a line for a friendly vertical tech explainer. You are Astra Spark, the same young adult American anime narrator throughout this short. Her clear, light, warm bell-like soprano stays conversational, composed and close. Speak in flowing phrases at a brisk documentary pace, around 215 to 225 words per minute. Technical explanations are calm and precise. Dry asides are sotto voce. Keep pauses short, articulate whole words. Speak only the supplied line, word for word, once. Ask it honestly and keep moving. Enunciate G P T five. The four quoted words sound like a useful tip to a friend, with no pause inside them.",
+  "transcript": "So does 'make no mistakes' work? To the model, it's three more tokens. But OpenAI's GPT five launch post says 'think hard about this' can route you to a thinking model.",
+  "createdAt": "2026-11-19T10:16:39.646Z",
+  "secondsCaptured": 13.88,
+  "usage": {
+    "seconds": 13
+  },
+  "events": {
+    "session.started": 1,
+    "session.output_audio.delta": 139,
+    "session.output_transcript.delta": 30,
+    "session.instructions.appended": 1,
+    "session.closed": 1
+  }
+}

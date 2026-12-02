@@ -1,0 +1,10 @@
+{
+  "method": "Uniform +2dB gain on the already verified mix; video stream copied unchanged. No speech cuts, speed changes or compression were added.",
+  "gainDb": 2,
+  "videoStreamHashBefore": "SHA256=cf42f7c949300b9ecbd5a499ae05b5de9eb9c9edafe842fc15f91234a96c7a7b",
+  "videoStreamHashAfter": "SHA256=cf42f7c949300b9ecbd5a499ae05b5de9eb9c9edafe842fc15f91234a96c7a7b",
+  "videoPreserved": true,
+  "beforeFile": "renders/beer-feels-good/beer-feels-good-v1-before-delivery-gain.mp4",
+  "deliveryFile": "renders/beer-feels-good/beer-feels-good-v1.mp4",
+  "canonicalSource": "deliveryGainDb in edit.json and the same gain on each Audio component."
+}

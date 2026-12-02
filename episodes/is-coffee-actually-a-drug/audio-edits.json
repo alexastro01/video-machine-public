@@ -1,0 +1,111 @@
+{
+  "narration": {
+    "source": "source-take-1.mp3",
+    "rate": 1,
+    "sourceIn": 0,
+    "sourceOut": 35.44,
+    "deliveryVoiceSeconds": 33.77333333333333,
+    "removedSeconds": 1.666667,
+    "silenceCuts": [
+      {
+        "after": "drug?",
+        "sourceFrames": [
+          134,
+          146
+        ],
+        "sourceStart": 2.2333333333333334,
+        "sourceEnd": 2.433333333333333,
+        "peakDbfs": -66.65
+      },
+      {
+        "after": "one.",
+        "sourceFrames": [
+          239,
+          249
+        ],
+        "sourceStart": 3.9833333333333334,
+        "sourceEnd": 4.15,
+        "peakDbfs": -70.64
+      },
+      {
+        "after": "naturally.",
+        "sourceFrames": [
+          504,
+          517
+        ],
+        "sourceStart": 8.4,
+        "sourceEnd": 8.616666666666667,
+        "peakDbfs": -68.95
+      },
+      {
+        "after": "brain.",
+        "sourceFrames": [
+          810,
+          822
+        ],
+        "sourceStart": 13.5,
+        "sourceEnd": 13.7,
+        "peakDbfs": -70.62
+      },
+      {
+        "after": "sleepy.",
+        "sourceFrames": [
+          1146,
+          1158
+        ],
+        "sourceStart": 19.1,
+        "sourceEnd": 19.3,
+        "peakDbfs": -66.99
+      },
+      {
+        "after": "same seat.",
+        "sourceFrames": [
+          1308,
+          1316
+        ],
+        "sourceStart": 21.8,
+        "sourceEnd": 21.933333333333334,
+        "peakDbfs": -54.19
+      },
+      {
+        "after": "signal.",
+        "sourceFrames": [
+          1520,
+          1532
+        ],
+        "sourceStart": 25.333333333333332,
+        "sourceEnd": 25.533333333333335,
+        "peakDbfs": -68.39
+      },
+      {
+        "after": "missed.",
+        "sourceFrames": [
+          1775,
+          1788
+        ],
+        "sourceStart": 29.583333333333332,
+        "sourceEnd": 29.8,
+        "peakDbfs": -69.81
+      },
+      {
+        "after": "again.",
+        "sourceFrames": [
+          1998,
+          2006
+        ],
+        "sourceStart": 33.3,
+        "sourceEnd": 33.43333333333333,
+        "peakDbfs": -67.73
+      }
+    ]
+  },
+  "music": {
+    "source": "source-music.mp3",
+    "sourceIn": 9.16,
+    "sourceOut": 43.16,
+    "rate": 1,
+    "loop": false
+  },
+  "mix": "mix.wav",
+  "targetIntegratedLufs": -16
+}

@@ -1,0 +1,160 @@
+{
+  "id": "billionaire-body-swap-5",
+  "title": "You Swapped Places with a Billionaire, Part 5",
+  "fiction": true,
+  "aspectRatio": "9:16",
+  "fps": 30,
+  "renderer": "remotion",
+  "style": "Blender + crisp pixel-art world, with supporting Apple-style phone graphics",
+  "sequelTo": "billionaire-body-swap-4",
+  "series": "channel/series/billionaire-swap.md",
+  "targetDurationSeconds": [
+    35,
+    39
+  ],
+  "lines": [
+    {
+      "id": "hook",
+      "speaker": "narrator",
+      "text": "Your new face opens his phone.",
+      "afterPause": 0.12
+    },
+    {
+      "id": "question",
+      "speaker": "viewer",
+      "text": "What was your first pet called?",
+      "afterPause": 0.22
+    },
+    {
+      "id": "assistant",
+      "speaker": "young",
+      "text": "Ask my assistant. She remembers everything.",
+      "afterPause": 0.22
+    },
+    {
+      "id": "six",
+      "speaker": "viewer",
+      "text": "She wasn't there when you were six.",
+      "afterPause": 0.2
+    },
+    {
+      "id": "titan",
+      "speaker": "young",
+      "text": "Titan. It was definitely Titan.",
+      "afterPause": 0.24
+    },
+    {
+      "id": "wrong",
+      "speaker": "viewer",
+      "text": "Wrong.",
+      "afterPause": 0.18
+    },
+    {
+      "id": "caps",
+      "speaker": "young",
+      "text": "Did you try all capitals?",
+      "afterPause": 0.26
+    },
+    {
+      "id": "business",
+      "speaker": "viewer",
+      "text": "You named that tiny hamster Titan?",
+      "afterPause": 0.25
+    },
+    {
+      "id": "office",
+      "speaker": "young",
+      "text": "He had an office.",
+      "afterPause": 0.2
+    },
+    {
+      "id": "cage",
+      "speaker": "viewer",
+      "text": "A cage?",
+      "afterPause": 0.18
+    },
+    {
+      "id": "shoebox",
+      "speaker": "young",
+      "text": "A shoebox. A wheel. More exercise than my board.",
+      "afterPause": 0.27
+    },
+    {
+      "id": "hostage",
+      "speaker": "viewer",
+      "text": "My bank account is being held hostage by a dead hamster.",
+      "afterPause": 0.34
+    },
+    {
+      "id": "nibbles",
+      "speaker": "young",
+      "text": "Oh! Mister Nibbles!",
+      "afterPause": 0.32
+    },
+    {
+      "id": "worked",
+      "speaker": "viewer",
+      "text": "That worked.",
+      "afterPause": 0.25
+    },
+    {
+      "id": "security",
+      "speaker": "young",
+      "text": "He was head of security.",
+      "afterPause": 0.32
+    },
+    {
+      "id": "payoff",
+      "speaker": "narrator",
+      "text": "Eight billion pounds. Protected by Mister Nibbles.",
+      "afterPause": 1.65
+    }
+  ],
+  "narrationSpeed": 1,
+  "music": {
+    "source": "public/episodes/billionaire-body-swap-2/source-mosquito-long.wav",
+    "gainDb": -11.85,
+    "constant": true
+  },
+  "approval": {
+    "productionRequestedByUser": true,
+    "finishedVideo": "pending"
+  },
+  "continuity": {
+    "viewer": "Adult body with red scarf, Chris voice",
+    "formerBillionaire": "Young body without scarf, Charlie voice",
+    "noSwapBackInThisPart": true,
+    "mumDoesNotKnowSwap": true,
+    "bankScreen": "Fictional account and security prompt, not a claim about real banking authentication."
+  },
+  "ui": {
+    "phoneTime": "9:41",
+    "app": "Vault",
+    "question": "First pet’s name?",
+    "answerPlaceholder": "Your answer",
+    "wrong": "Try again",
+    "titan": "Titan",
+    "caps": "TITAN",
+    "correct": "Mister Nibbles",
+    "submit": "Continue",
+    "balanceLabel": "Account balance",
+    "balance": "£8,000,000,000",
+    "memoryLabel": "HEAD OFFICE",
+    "nameplate": "MR NIBBLES",
+    "guardRole": "SECURITY"
+  },
+  "measuredDurationSeconds": 36.53333333333333,
+  "assets": {
+    "blenderSource": "blender/billionaire-body-swap-5/billionaire-swap-5.blend",
+    "localModel": "episodes/billionaire-body-swap-5/swap-stage-5.glb",
+    "poseManifest": "episodes/billionaire-body-swap-5/assets/poses.json",
+    "nativeActions": "episodes/billionaire-body-swap-5/assets/animations.json"
+  },
+  "opening": {
+    "version": 2,
+    "faceInsertSeconds": 1.1,
+    "questionInsertSeconds": 0.65,
+    "narrationChange": "Keep only the first opening sentence from the original take. Display the account value during face recognition and cut directly to the personal question.",
+    "keepEnding": true
+  }
+}

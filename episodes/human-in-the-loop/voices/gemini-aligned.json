@@ -1,0 +1,26 @@
+{
+  "sourceSha256": "f5e5a621a7e2e4018a11fc562c49351b0f66df8ffcf3878382d2b44ca73d5bae",
+  "method": "wav2vec2 ASR base 960h, full CTC Viterbi path on the selected MP3, 20 ms stride",
+  "words": [
+    {
+      "text": "We",
+      "start": 0.1025,
+      "end": 0.2025
+    },
+    {
+      "text": "review",
+      "start": 0.3225,
+      "end": 0.6025
+    },
+    {
+      "text": "each",
+      "start": 0.7225,
+      "end": 0.8625
+    },
+    {
+      "text": "other.",
+      "start": 0.9425,
+      "end": 1.2025
+    }
+  ]
+}

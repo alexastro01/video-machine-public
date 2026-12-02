@@ -1,0 +1,211 @@
+{
+  "date": "2026-11-14",
+  "purpose": "Source leads for decision and perception concepts; no trend measurement or media generation",
+  "totalCostUsd": 0,
+  "calls": [
+    {
+      "topic": "ikea",
+      "callId": "1daf137449494249a7b8576992e4b7c0",
+      "endpoint": "treg.web.search",
+      "costUsd": 0,
+      "servedBy": "tinyfish.web.search",
+      "results": [
+        {
+          "title": "The IKEA effect: When labor leads to love - Norton - 2012",
+          "url": "https://myscp.onlinelibrary.wiley.com/doi/abs/10.1016/j.jcps.2011.08.002",
+          "snippet": "by MI Norton · 2012 · Cited by 2190 — We show that labor leads to love only when labor results in successful completion of tasks; when participants built and then destroyed their ..."
+        },
+        {
+          "title": "When Labor Leads to Love by Michael I. Norton, Daniel Mochon, Dan Ariely :: SSRN",
+          "url": "http://papers.ssrn.com/sol3/papers.cfm?abstract_id=1777100",
+          "snippet": "of experts, and expected others to share their opinions. Our account suggests that labor leads to increased valuation only when labor results in successful completion of tasks; thus when"
+        },
+        {
+          "title": "The ‘IKEA Effect’: When Labor Leads to Love",
+          "url": "http://hbswk.hbs.edu/item/the-ikea-effect-when-labor-leads-to-love",
+          "snippet": "to share their opinions. Our account suggests that labor leads to increased valuation only when labor results in successful completion of tasks; thus when participants built and then destroyed"
+        },
+        {
+          "title": "Research Report The IKEA effect: When labor leads to love",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S1057740811000829",
+          "snippet": "by MI Norton · 2012 · Cited by 2190 — We show that labor leads to love only when labor results in successful completion of tasks; when participants built and then destroyed their creations, or ..."
+        },
+        {
+          "title": "The Epistemic IKEA effect",
+          "url": "https://tomstafford.substack.com/p/the-epistemic-ikea-effect",
+          "snippet": "Norton, M. I., Mochon, D., & Ariely, D. (2012). [The IKEA effect: When labor leads to love](https://www.sciencedirect.com/science/article/abs/pii/S1057740811000829). *Journal of consumer psychology*,"
+        }
+      ]
+    },
+    {
+      "topic": "ownership",
+      "callId": "a3ff7e1f8af94dbd967e23934bed2a8e",
+      "endpoint": "treg.web.search",
+      "costUsd": 0,
+      "servedBy": "tinyfish.web.search",
+      "results": [
+        {
+          "title": "The Endowment Effect: Why We Overvalue What We Own",
+          "url": "https://yukaichou.com/gamification-study/endowment-effect-forces-ownership-possession/",
+          "snippet": "Kahneman, Knetsch, and Thaler (1990) gave Cornell students a $6 coffee mug, and within minutes, those students valued it roughly twice as high ..."
+        },
+        {
+          "title": "Anomalies: The Endowment Effect, Loss Aversion, and Status Quo Bias",
+          "url": "https://kahneman.scholar.princeton.edu/document/9",
+          "snippet": "Kahneman, Daniel, Jack L. Knetsch, and\nRichard Thaler, \"Experimental Tests of the\nEndowment Effect and the Coase Theorem,\"\nJournal of Polttual Economy, December 1990,\n98, 1325-1348."
+        },
+        {
+          "title": "Endowment Effect",
+          "url": "https://www.coglode.com/research/endowment-effect",
+          "snippet": "A classic experiment was done by Kahneman, Knetsch & Thaler (1990) on the Endowment Effect. People were each given a coffee mug and then given the choice to ..."
+        },
+        {
+          "title": "Experimental tests of the endowment effect",
+          "url": "https://sciencedirect.com/science/article/pii/S016726819600858X",
+          "snippet": "This suggests that any 'house money' income effect on mug valuation is nil (Thaler and Johnson, 1990)."
+        },
+        {
+          "title": "Endowment Effect: Name Your Price in the Demo | Psychology.com",
+          "url": "https://psychology.com/biases/endowment-effect",
+          "snippet": "1. Kahneman, D., Knetsch, J. L., & Thaler, R. H. (1990). Experimental tests of the endowment effect and the Coase theorem. Journal of Political Economy, 98(6), 1325-1348."
+        }
+      ]
+    },
+    {
+      "topic": "mirror",
+      "callId": "867b0d1b37624fcb9a348b15b9f1e078",
+      "endpoint": "treg.web.search",
+      "costUsd": 0,
+      "servedBy": "tinyfish.web.search",
+      "results": [
+        {
+          "title": "Why Your Photos Don't Look Like You",
+          "url": "https://psychologytoday.com/us/blog/the-clarity/202209/why-your-photos-dont-look-like-you",
+          "snippet": "Mita, T. H., Dermer, M., & Knight, J. (1977). Reversed facial images and the mere-exposure hypothesis. Journal of Personality and Social Psychology, 35(8), 597–601."
+        },
+        {
+          "title": "We prefer our mirror faces, and our friends tend to prefer the other",
+          "url": "https://worldofpsychology.com/en/essays/mirror-face-and-recorded-voice-self-familiarity-mita-1977",
+          "snippet": "In 1977 Theodore Mita, Marshall Dermer and Jeffrey Knight of the University of Wisconsin-Milwaukee published in the Journal of Personality and Social Psychology a study on \"mere exposure\": the"
+        },
+        {
+          "title": "psycnet.apa.org/record/1979-31008-001",
+          "url": "https://psycnet.apa.org/record/1979-31008-001",
+          "snippet": "by TH Mita · 1977 · Cited by 253 — Citation. Mita, T. H., Dermer, M., & Knight, J. (1977). Reversed facial ... Abstract. Tested the mere-exposure hypothesis with 33 female undergraduates ..."
+        },
+        {
+          "title": "Reversed Facial Images and the Mere-Exposure Hypothesis",
+          "url": "https://www.semanticscholar.org/paper/Reversed-Facial-Images-and-the-Mere-Exposure-Mita-Dermer/0925666a88a9475a6c24bce0bbb2a406a21b6eb1",
+          "snippet": "The mere-exposure hypothesis was tested in a new context in which the plausibility of a demand-characteristics explanation was minimized."
+        },
+        {
+          "title": "Reversed facial images and the mere-exposure hypothesis",
+          "url": "https://academia.edu/73045549/Reversed_facial_images_and_the_mere_exposure_hypothesis",
+          "snippet": "1977, Journal of Personality and Social Psychology"
+        }
+      ]
+    },
+    {
+      "topic": "voice",
+      "callId": "93197b06fdf94b0792bf0733ecf842cf",
+      "endpoint": "treg.web.search",
+      "costUsd": 0,
+      "servedBy": "tinyfish.web.search",
+      "results": [
+        {
+          "title": "Neural representations of own-voice in the human auditory cortex",
+          "url": "https://nature.com/articles/s41598-020-80095-6",
+          "snippet": "14. Kimura, M. & Yotsumoto, Y. Auditory traits of “own voice”. *PLoS ONE* **13**, e0199443 (2018)."
+        },
+        {
+          "title": "Re: own voice versus recorded voice perception",
+          "url": "https://auditory.org/mhonarc/2009/msg00350.html",
+          "snippet": "My own thoughts are that this has to do with the fact that we hear our own voice via a combination of air and bone conducted sound while the recorded voice would be via air conduction alone. I imagine"
+        },
+        {
+          "title": "Auditory traits of \"own voice\"",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6019673",
+          "snippet": "discussed as a third sound transmission pathway [33]. The aural cartilage is part of the outer ear and covers half of the exterior auditory canal. The differences between transmission mechanisms"
+        },
+        {
+          "title": "Auditory traits of \"own voice\"",
+          "url": "https://europepmc.org/article/MED/29944698",
+          "snippet": "discussed as a third sound transmission pathway [33]. The aural cartilage is part of the outer ear and covers half of the exterior auditory canal. The differences between transmission mechanisms"
+        },
+        {
+          "title": "The fundamental frequencies of our own voice",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11836694",
+          "snippet": "loudness function [15] and the attenuation characteristics of BC depend on both the frequency and the location of stimulation [16,17]. Reinfeldt __et al__. [18] attempted to quantify the ratio"
+        }
+      ]
+    },
+    {
+      "topic": "shower",
+      "callId": "1183ea58c25d49f7903d0010ece44ca4",
+      "endpoint": "treg.web.search",
+      "costUsd": 0,
+      "servedBy": "tinyfish.web.search",
+      "results": [
+        {
+          "title": "ASA 147th Meeting Lay Language Papers -Intuitive Acoustics: Musicians Find Their Place in New York's Subway Stations",
+          "url": "https://acoustics.org/pressroom/httpdocs/147th/Case2.htm",
+          "snippet": "our voice gets louder. The hard walls - typically made of tile, stone or some kind of rigid, heavy material - contain the sound energy within the shower, allowing a build-up of sound pressure level."
+        },
+        {
+          "title": "PHYSICS 220 LAB: ONE-DIMENSIONAL MOTION",
+          "url": "https://facweb1.redlands.edu/fac/Eric_hill/Phys107/Labs/Phys%20107%20Lab%206%20(Room%20Acoustics)%2013.pdf",
+          "snippet": "PHYSICS 107 LAB #6: SINGING IN THE SHOWER, SINGING\nIN THE CHAPEL:  ROOM ACOUSTICS\n\nYou’ll be able to see how sound moves through the spaces and reverberation\ntimes will be calculated."
+        },
+        {
+          "title": "Bathroom singing",
+          "url": "https://en.wikipedia.org/wiki/Singing_in_the_shower",
+          "snippet": "multiple reflections from walls enrich the sound of one's voice. Small dimensions and hard surfaces of a typical bathroom produce various kinds of standing waves, reverberation and echoes, giving the"
+        },
+        {
+          "title": "The Science of Singing in the Shower",
+          "url": "https://bkl.ca/features/the-science-of-singing-in-the-shower",
+          "snippet": "The hard surfaces of tile floors and walls usually found in washrooms are acoustically reflective. In other words, most of the sound within the space is reflected back into the room. At a glance, this"
+        },
+        {
+          "title": "Bathroom singing",
+          "url": "https://en.wikipedia.org/wiki/Bathroom_singing",
+          "snippet": "Many people sing in the bathroom because the hard wall surfaces, typical bathroom produce various kinds of standing waves, reverberation and echoes, giving the ..."
+        }
+      ]
+    },
+    {
+      "topic": "semantic",
+      "callId": "bbb97ab928184b1093753d3f8adf07b0",
+      "endpoint": "treg.web.search",
+      "costUsd": 0,
+      "servedBy": "tinyfish.web.search",
+      "results": [
+        {
+          "title": "Electrocortical N400 effects of semantic satiation",
+          "url": "https://pure.au.dk/portal/en/publications/d20f7ae3-a9fd-451a-8059-6475922dcd20",
+          "snippet": "Semantic satiation is characterised by the subjective and temporary loss of meaning after high repetition of a prime word. To study the nature of this effect, previous electroencephalography (EEG)"
+        },
+        {
+          "title": "Electrocortical N400 Effects of Semantic Satiation",
+          "url": "http://journal.frontiersin.org/article/10.3389/fpsyg.2017.02117/full",
+          "snippet": "Semantic satiation is characterised by the subjective and temporary loss of meaning after high repetition of a prime word. To study the nature of this effect, previous electroencephalography (EEG)"
+        },
+        {
+          "title": "Electrocortical N400 Effects of Semantic Satiation",
+          "url": "https://europepmc.org/article/MED/29375411",
+          "snippet": "Semantic satiation is characterised by the subjective and temporary loss of meaning after high repetition of a prime word. To study the nature of this effect, previous electroencephalography (EEG)"
+        },
+        {
+          "title": "Electrocortical N400 Effects of Semantic Satiation",
+          "url": "https://laumollerandersen.org/onewebmedia/artikler/fpsyg-wiens.pdf",
+          "snippet": "Semantic satiation is characterised by the subjective and temporary loss of meaning\nafter high repetition of a prime word. To study the nature of this effect, previous\nelectroencephalography (EEG)"
+        },
+        {
+          "title": "Semantic satiation",
+          "url": "https://en.wikipedia.org/wiki/Semantic_satiation",
+          "snippet": "Semantic satiation is a psychological phenomenon in which repetition causes a word or phrase to temporarily lose meaning for the listener, who then perceives the speech as repeated meaningless sounds."
+        }
+      ]
+    }
+  ]
+}

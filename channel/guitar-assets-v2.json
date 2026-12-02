@@ -1,0 +1,86 @@
+{
+  "version": 2,
+  "episode": "guitar-pickup",
+  "delivery": {
+    "seconds": 30,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "narrationSpeed": 1.2
+  },
+  "world": {
+    "source": "blender/scripts/guitar_short_v2.py",
+    "packedBlend": "blender/guitar-pickup/guitar-v2.blend",
+    "config": "blender/guitar-pickup/config-v1.json",
+    "engine": "Blender 5.2.3 Eevee",
+    "renderSize": [
+      540,
+      960
+    ],
+    "deliveryScale": "2x nearest neighbour",
+    "samples": 24,
+    "visuals": "episodes/guitar-pickup/visuals.json",
+    "frames": "public/episodes/guitar-pickup/blender-v2"
+  },
+  "characterSheet": {
+    "mode": "built-in imagegen edit",
+    "reference": "public/pixel/miko-actions-four-v1.png",
+    "original": "/Users/robert/.codex/generated_images/01a1c011-3fd6-7ec0-a057-6dd10b098d93/exec-cdcbf972-f227-45e1-b106-52c49f1bfde0.png",
+    "asset": "public/pixel/guitar-pickup/miko-four-v1.png",
+    "metadata": "public/pixel/guitar-pickup/miko-four-v1.json",
+    "prompt": "Create a production sprite sheet, exactly FOUR poses in a 2 by 2 grid with generous transparent spacing, of the SAME boy from the reference image. Reference is identity/style only. Clean high-quality 2D pixel art, deliberate sharp square pixels, flat shade ramps, dark navy outlines, clear white eyes and black pupils, spiky midnight hair, warm tan skin, muted teal jacket over cream shirt, dark trousers and boots, bright RED scarf. Keep identity, proportions and scale perfectly consistent in all four cells. Full bodies, no clipped hair or feet. Top-left: holding and strumming a small muted honey-gold electric guitar with six strings, curious face, left hand on neck and right hand at strings. Top-right: empty hands, stepping carefully forward and looking down with curious wide eyes, explorer on a giant guitar. Bottom-left: empty hands raised in a puzzled shrug, head tilted, one eyebrow up. Bottom-right: feet braced apart, leaning against a gust from the left, scarf flowing right, delighted surprised face. Same mild frontal three-quarter view for all, never distorted. No captions, labels, borders, background, floor, shadows or extraneous objects. Genuine fully transparent alpha around all four sprites. This is a reusable pixel-character asset for a vertical science video, not a finished poster."
+  },
+  "nativeGifs": [
+    {
+      "role": "guitarist",
+      "source": "output/imagegen/miko-guitar-v1/miko-strum-v1.gif",
+      "atlas": "output/imagegen/miko-guitar-v1/miko-strum-v1-atlas.png",
+      "metadata": "output/imagegen/miko-guitar-v1/miko-strum-v1-atlas.json",
+      "provenance": "output/imagegen/miko-guitar-v1/miko-strum-v1.provenance.json",
+      "promptFile": "channel/guitar-prompts/miko-strum-gif.txt"
+    },
+    {
+      "role": "explorer",
+      "source": "output/imagegen/miko-guitar-explore-v1/explore.gif",
+      "atlas": "output/imagegen/miko-guitar-explore-v1/explore-atlas.png",
+      "metadata": "output/imagegen/miko-guitar-explore-v1/explore-atlas.json",
+      "provenance": "output/imagegen/miko-guitar-explore-v1/explore.provenance.json",
+      "promptFile": "channel/guitar-prompts/miko-explore-gif.txt"
+    },
+    {
+      "role": "wind reaction",
+      "source": "output/imagegen/miko-guitar-wind-v1/wind.gif",
+      "atlas": "output/imagegen/miko-guitar-wind-v1/wind-atlas.png",
+      "metadata": "output/imagegen/miko-guitar-wind-v1/wind-atlas.json",
+      "provenance": "output/imagegen/miko-guitar-wind-v1/wind.provenance.json",
+      "promptFile": "channel/guitar-prompts/miko-wind-gif.txt"
+    }
+  ],
+  "atlasProps": {
+    "source": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m",
+    "selected": "public/pixel/guitar-pickup/atlas/selected.json",
+    "rows": [
+      3404,
+      5416,
+      6927
+    ],
+    "usage": "small studio set dressing, retained at native 16x16"
+  },
+  "audio": {
+    "narration": "episodes/guitar-pickup/narration-provenance.json",
+    "sourceTake": 1,
+    "transcript": "episodes/guitar-pickup/transcript-source.json",
+    "alignment": "Whisper small.en forced alignment, two documented ASR onset fallbacks",
+    "effects": "scripts/guitar-sound.py",
+    "credits": "episodes/guitar-pickup/CREDITS.md",
+    "music": {
+      "source": "public/episodes/brain-upload/source-music.mp3",
+      "provenance": "episodes/brain-upload/music-source.json",
+      "usage": "Reused existing generated score at low level, faded for the final guitar chord"
+    }
+  },
+  "editor": "episodes/guitar-pickup/hyperframes",
+  "approval": "not_recorded",
+  "revision": "Lowered strings and pickup; replaced the 11\u201319s bounce with object detail views, anchored field reveals and local lighting. Existing image sheets, native GIFs, atlas props and audio reused.",
+  "review": "episodes/guitar-pickup/review-v2.md"
+}

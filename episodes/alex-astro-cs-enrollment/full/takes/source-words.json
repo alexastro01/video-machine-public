@@ -1,0 +1,386 @@
+{
+  "aunt": {
+    "source": "aunt.mp3",
+    "sha256": "ecac17bb22cbdcf051cdd4bb7e4fc98a71700aad011e89891d50bbf002162b36",
+    "independentCTC": "SO WHAT DO YOU DO NOW",
+    "words": [
+      {
+        "text": "So…",
+        "start": 0.2225,
+        "end": 0.4825
+      },
+      {
+        "text": "what",
+        "start": 1.2225,
+        "end": 1.3225
+      },
+      {
+        "text": "do",
+        "start": 1.3625,
+        "end": 1.4025
+      },
+      {
+        "text": "you",
+        "start": 1.4625,
+        "end": 1.5425
+      },
+      {
+        "text": "do",
+        "start": 1.5825,
+        "end": 1.6825
+      },
+      {
+        "text": "now?",
+        "start": 1.7625,
+        "end": 2.1225
+      }
+    ]
+  },
+  "between": {
+    "source": "between.mp3",
+    "sha256": "36154df5c6cc340d65ccb5c7239e6211c2c6229cdd9795b7b210bd4a65ed3287",
+    "independentCTC": "I'M BETWEEN JOBS",
+    "words": [
+      {
+        "text": "…I'm",
+        "start": 0.9625,
+        "end": 1.0425
+      },
+      {
+        "text": "between",
+        "start": 1.3825,
+        "end": 1.7225
+      },
+      {
+        "text": "jobs.",
+        "start": 1.8425,
+        "end": 2.2425
+      }
+    ]
+  },
+  "robots": {
+    "source": "robots.mp3",
+    "sha256": "e57658bcf56283dbe65d2764b434685f8c209dee875b8ff947399129529b6fad",
+    "independentCTC": "DID A I TAKE THE BEGINNEAR JOBS",
+    "words": [
+      {
+        "text": "Did",
+        "start": 0.1025,
+        "end": 0.2425
+      },
+      {
+        "text": "AI",
+        "start": 0.4225,
+        "end": 0.6225
+      },
+      {
+        "text": "take",
+        "start": 0.7425,
+        "end": 0.8825
+      },
+      {
+        "text": "the",
+        "start": 0.9425,
+        "end": 1.0025
+      },
+      {
+        "text": "beginner",
+        "start": 1.0625,
+        "end": 1.4425
+      },
+      {
+        "text": "jobs?",
+        "start": 1.5225,
+        "end": 1.8225
+      }
+    ]
+  },
+  "allegedly": {
+    "source": "allegedly.mp3",
+    "sha256": "e68fe6667d4c7b1d4b84d73c0c255d38b6a6fde8730d476017ac9ad319f8eab6",
+    "independentCTC": "UNLEGEDLY UNLEGEDLY",
+    "words": [
+      {
+        "text": "…Allegedly.",
+        "start": 0.2225,
+        "end": 2.6225
+      }
+    ]
+  },
+  "left": {
+    "source": "left.mp3",
+    "sha256": "20aa5ad08cb09070399ffb758dc668a7a33941b155aaec6e13a7c03f9ed8e361",
+    "independentCTC": "EVEN MY STUDY GROUP LEFT",
+    "words": [
+      {
+        "text": "Even",
+        "start": 0.1825,
+        "end": 0.3225
+      },
+      {
+        "text": "my",
+        "start": 0.3825,
+        "end": 0.4625
+      },
+      {
+        "text": "study",
+        "start": 0.6225,
+        "end": 0.9425
+      },
+      {
+        "text": "group",
+        "start": 1.0025,
+        "end": 1.1825
+      },
+      {
+        "text": "left.",
+        "start": 1.2825,
+        "end": 1.5425
+      }
+    ]
+  },
+  "nurse": {
+    "source": "nurse.mp3",
+    "sha256": "bee4a0edcf9a734bdc935343ff22c68af91359cfe490aae068a358ad091e25cc",
+    "independentCTC": "ONE OF THEM'S A NURSE NOW SHE'S THRIVING",
+    "words": [
+      {
+        "text": "One",
+        "start": 0.2825,
+        "end": 0.3625
+      },
+      {
+        "text": "of",
+        "start": 0.4025,
+        "end": 0.4425
+      },
+      {
+        "text": "them's",
+        "start": 0.4825,
+        "end": 0.7025
+      },
+      {
+        "text": "a",
+        "start": 0.7625,
+        "end": 0.7825
+      },
+      {
+        "text": "nurse",
+        "start": 0.8625,
+        "end": 1.1225
+      },
+      {
+        "text": "now.",
+        "start": 1.2225,
+        "end": 1.4025
+      },
+      {
+        "text": "She's",
+        "start": 1.8425,
+        "end": 2.0425
+      },
+      {
+        "text": "thriving.",
+        "start": 2.2225,
+        "end": 3.0225
+      }
+    ]
+  },
+  "rehook": {
+    "source": "rehook.mp3",
+    "sha256": "9717e19d50faacf7e6f9ad9db2a177ddd489eba58889fc78f1a2bb77e02c8090",
+    "independentCTC": "BUT HERE'S WHAT NOBODY'S TELLING YOU",
+    "words": [
+      {
+        "text": "But",
+        "start": 0.1025,
+        "end": 0.1825
+      },
+      {
+        "text": "here's",
+        "start": 0.3025,
+        "end": 0.5825
+      },
+      {
+        "text": "what",
+        "start": 0.6225,
+        "end": 0.7425
+      },
+      {
+        "text": "nobody's",
+        "start": 0.9025,
+        "end": 1.3225
+      },
+      {
+        "text": "telling",
+        "start": 1.4025,
+        "end": 1.7025
+      },
+      {
+        "text": "you.",
+        "start": 1.7625,
+        "end": 1.9625
+      }
+    ]
+  },
+  "graduates": {
+    "source": "graduates.mp3",
+    "sha256": "3a74e0c40cb8c5b641ca02333d2cb5849c43d2999700f149bec979d1e8e22770",
+    "independentCTC": "FEWER STUDENTS NOW MEANS FEWER GRADUATES LATER",
+    "words": [
+      {
+        "text": "Fewer",
+        "start": 0.1625,
+        "end": 0.4225
+      },
+      {
+        "text": "students",
+        "start": 0.5025,
+        "end": 0.8425
+      },
+      {
+        "text": "now…",
+        "start": 0.9425,
+        "end": 1.1425
+      },
+      {
+        "text": "means",
+        "start": 1.6625,
+        "end": 1.8825
+      },
+      {
+        "text": "fewer",
+        "start": 2.0825,
+        "end": 2.3425
+      },
+      {
+        "text": "graduates",
+        "start": 2.4225,
+        "end": 2.8825
+      },
+      {
+        "text": "later.",
+        "start": 2.9425,
+        "end": 3.3025
+      }
+    ]
+  },
+  "rare": {
+    "source": "rare.mp3",
+    "sha256": "0bc0abc6d5b2925033a96cbc84bbb6906f131ae315120ed98c97a1e0bcd6d5ab",
+    "independentCTC": "SO SOON I'M RARE",
+    "words": [
+      {
+        "text": "So",
+        "start": 0.2025,
+        "end": 0.3225
+      },
+      {
+        "text": "soon…",
+        "start": 0.4625,
+        "end": 0.7225
+      },
+      {
+        "text": "I'm",
+        "start": 1.2825,
+        "end": 1.4025
+      },
+      {
+        "text": "rare?",
+        "start": 1.5225,
+        "end": 1.9425
+      }
+    ]
+  },
+  "printer": {
+    "source": "printer.mp3",
+    "sha256": "f8a1663b41ae673c025f78629aaed2ee397a2f5f05d3ee8f34117237d33d4036",
+    "independentCTC": "RARE LARE LIKE A PRINTER THAT WORKS",
+    "words": [
+      {
+        "text": "Rare.",
+        "start": 0.3825,
+        "end": 0.6425
+      },
+      {
+        "text": "Like",
+        "start": 1.3625,
+        "end": 1.6625
+      },
+      {
+        "text": "a",
+        "start": 2.2625,
+        "end": 2.2825
+      },
+      {
+        "text": "printer",
+        "start": 2.5425,
+        "end": 2.8625
+      },
+      {
+        "text": "that",
+        "start": 2.9225,
+        "end": 3.0425
+      },
+      {
+        "text": "works.",
+        "start": 3.0825,
+        "end": 3.3825
+      }
+    ]
+  },
+  "trophy": {
+    "source": "trophy.mp3",
+    "sha256": "f98cf35ace006f9b861f96c7ab1c69a269d3195a00b4e8b4a8acd7ab3ce9d3ef",
+    "independentCTC": "ON TOP OF MY CLASS",
+    "words": [
+      {
+        "text": "I'm",
+        "start": 0.2425,
+        "end": 0.3025
+      },
+      {
+        "text": "top",
+        "start": 0.4625,
+        "end": 0.6625
+      },
+      {
+        "text": "of",
+        "start": 0.7425,
+        "end": 0.7825
+      },
+      {
+        "text": "my",
+        "start": 0.8425,
+        "end": 0.9425
+      },
+      {
+        "text": "class!",
+        "start": 1.0225,
+        "end": 1.4825
+      }
+    ]
+  },
+  "class": {
+    "source": "class.mp3",
+    "sha256": "96c8669d69b54e4bf5c51ffa96e8833265919d3c3c4cebb0d88ac3130a70257b",
+    "independentCTC": "YOU'RE THE CLASS",
+    "words": [
+      {
+        "text": "…You're",
+        "start": 0.2425,
+        "end": 0.4625
+      },
+      {
+        "text": "the",
+        "start": 0.5425,
+        "end": 0.6025
+      },
+      {
+        "text": "class.",
+        "start": 0.6825,
+        "end": 1.1425
+      }
+    ]
+  }
+}

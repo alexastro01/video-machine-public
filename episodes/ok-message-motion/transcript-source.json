@@ -1,0 +1,455 @@
+{
+  "sourceTake": 1,
+  "words": [
+    {
+      "text": "One",
+      "start": 0.0,
+      "end": 0.54,
+      "line": "hook"
+    },
+    {
+      "text": "word.",
+      "start": 0.54,
+      "end": 1.12,
+      "line": "hook"
+    },
+    {
+      "text": "And",
+      "start": 1.64,
+      "end": 1.94,
+      "line": "hook"
+    },
+    {
+      "text": "suddenly",
+      "start": 1.94,
+      "end": 2.38,
+      "line": "hook"
+    },
+    {
+      "text": "you",
+      "start": 2.38,
+      "end": 2.76,
+      "line": "hook"
+    },
+    {
+      "text": "think",
+      "start": 2.76,
+      "end": 2.98,
+      "line": "hook"
+    },
+    {
+      "text": "the",
+      "start": 2.98,
+      "end": 3.2,
+      "line": "hook"
+    },
+    {
+      "text": "relationship",
+      "start": 3.2,
+      "end": 3.58,
+      "line": "hook"
+    },
+    {
+      "text": "is",
+      "start": 3.58,
+      "end": 3.96,
+      "line": "hook"
+    },
+    {
+      "text": "over.",
+      "start": 3.96,
+      "end": 4.42,
+      "line": "hook"
+    },
+    {
+      "text": "You",
+      "start": 4.77333,
+      "end": 5.01576,
+      "line": "reading"
+    },
+    {
+      "text": "read,",
+      "start": 5.01576,
+      "end": 5.47576,
+      "line": "reading"
+    },
+    {
+      "text": "okay.",
+      "start": 6.05576,
+      "end": 6.41576,
+      "line": "reading"
+    },
+    {
+      "text": "In",
+      "start": 6.91576,
+      "end": 7.01576,
+      "line": "reading"
+    },
+    {
+      "text": "your",
+      "start": 7.01576,
+      "end": 7.25576,
+      "line": "reading"
+    },
+    {
+      "text": "head,",
+      "start": 7.25576,
+      "end": 7.65576,
+      "line": "reading"
+    },
+    {
+      "text": "it",
+      "start": 7.91576,
+      "end": 8.05576,
+      "line": "reading"
+    },
+    {
+      "text": "sounds",
+      "start": 8.05576,
+      "end": 8.29576,
+      "line": "reading"
+    },
+    {
+      "text": "like",
+      "start": 8.29576,
+      "end": 8.61576,
+      "line": "reading"
+    },
+    {
+      "text": "this.",
+      "start": 8.61576,
+      "end": 9.19576,
+      "line": "reading"
+    },
+    {
+      "text": "Okay.",
+      "start": 9.266666666666667,
+      "end": 10.326666609446209,
+      "line": "imagined"
+    },
+    {
+      "text": "Text",
+      "start": 10.84,
+      "end": 11.23417,
+      "line": "cues"
+    },
+    {
+      "text": "gives",
+      "start": 11.23417,
+      "end": 11.57417,
+      "line": "cues"
+    },
+    {
+      "text": "you",
+      "start": 11.57417,
+      "end": 11.83417,
+      "line": "cues"
+    },
+    {
+      "text": "words.",
+      "start": 11.83417,
+      "end": 12.25417,
+      "line": "cues"
+    },
+    {
+      "text": "You",
+      "start": 12.7061,
+      "end": 12.85417,
+      "line": "cues"
+    },
+    {
+      "text": "add",
+      "start": 12.85417,
+      "end": 13.09417,
+      "line": "cues"
+    },
+    {
+      "text": "the",
+      "start": 13.09417,
+      "end": 13.35417,
+      "line": "cues"
+    },
+    {
+      "text": "voice,",
+      "start": 13.35417,
+      "end": 13.77417,
+      "line": "cues"
+    },
+    {
+      "text": "the",
+      "start": 14.03417,
+      "end": 14.25417,
+      "line": "cues"
+    },
+    {
+      "text": "face,",
+      "start": 14.25417,
+      "end": 14.69417,
+      "line": "cues"
+    },
+    {
+      "text": "the",
+      "start": 14.93417,
+      "end": 15.17417,
+      "line": "cues"
+    },
+    {
+      "text": "entire",
+      "start": 15.17417,
+      "end": 15.71417,
+      "line": "cues"
+    },
+    {
+      "text": "argument.",
+      "start": 15.71417,
+      "end": 16.31417,
+      "line": "cues"
+    },
+    {
+      "text": "In",
+      "start": 16.72333,
+      "end": 16.85839,
+      "line": "study"
+    },
+    {
+      "text": "an",
+      "start": 16.85839,
+      "end": 17.23839,
+      "line": "study"
+    },
+    {
+      "text": "email",
+      "start": 17.23839,
+      "end": 17.39839,
+      "line": "study"
+    },
+    {
+      "text": "study,",
+      "start": 17.39839,
+      "end": 17.81839,
+      "line": "study"
+    },
+    {
+      "text": "people",
+      "start": 18.25839,
+      "end": 18.47839,
+      "line": "study"
+    },
+    {
+      "text": "overestimated",
+      "start": 18.47839,
+      "end": 19.37839,
+      "line": "study"
+    },
+    {
+      "text": "how",
+      "start": 19.37839,
+      "end": 19.85839,
+      "line": "study"
+    },
+    {
+      "text": "clearly",
+      "start": 19.85839,
+      "end": 20.31839,
+      "line": "study"
+    },
+    {
+      "text": "their",
+      "start": 20.31839,
+      "end": 20.69839,
+      "line": "study"
+    },
+    {
+      "text": "tone",
+      "start": 20.69839,
+      "end": 20.91839,
+      "line": "study"
+    },
+    {
+      "text": "came",
+      "start": 20.91839,
+      "end": 21.21839,
+      "line": "study"
+    },
+    {
+      "text": "across.",
+      "start": 21.21839,
+      "end": 21.67839,
+      "line": "study"
+    },
+    {
+      "text": "So",
+      "start": 22.05667,
+      "end": 22.5217,
+      "line": "reconsider"
+    },
+    {
+      "text": "before",
+      "start": 22.5217,
+      "end": 22.9217,
+      "line": "reconsider"
+    },
+    {
+      "text": "you",
+      "start": 22.9217,
+      "end": 23.3217,
+      "line": "reconsider"
+    },
+    {
+      "text": "turn",
+      "start": 23.3217,
+      "end": 23.6417,
+      "line": "reconsider"
+    },
+    {
+      "text": "okay",
+      "start": 23.6417,
+      "end": 24.3617,
+      "line": "reconsider"
+    },
+    {
+      "text": "into",
+      "start": 24.3617,
+      "end": 24.9217,
+      "line": "reconsider"
+    },
+    {
+      "text": "I",
+      "start": 24.9217,
+      "end": 25.4817,
+      "line": "reconsider"
+    },
+    {
+      "text": "hate",
+      "start": 25.4817,
+      "end": 25.8017,
+      "line": "reconsider"
+    },
+    {
+      "text": "you,",
+      "start": 25.8017,
+      "end": 26.3217,
+      "line": "reconsider"
+    },
+    {
+      "text": "consider",
+      "start": 26.7217,
+      "end": 26.9417,
+      "line": "reconsider"
+    },
+    {
+      "text": "her",
+      "start": 26.9417,
+      "end": 27.3417,
+      "line": "reconsider"
+    },
+    {
+      "text": "side.",
+      "start": 27.3417,
+      "end": 27.7017,
+      "line": "reconsider"
+    },
+    {
+      "text": "She's",
+      "start": 27.97333,
+      "end": 28.28186,
+      "line": "sender"
+    },
+    {
+      "text": "eating",
+      "start": 28.28186,
+      "end": 28.56186,
+      "line": "sender"
+    },
+    {
+      "text": "a",
+      "start": 28.56186,
+      "end": 28.86186,
+      "line": "sender"
+    },
+    {
+      "text": "sandwich,",
+      "start": 28.86186,
+      "end": 29.46186,
+      "line": "sender"
+    },
+    {
+      "text": "typing",
+      "start": 29.75059,
+      "end": 30.08186,
+      "line": "sender"
+    },
+    {
+      "text": "with",
+      "start": 30.08186,
+      "end": 30.36186,
+      "line": "sender"
+    },
+    {
+      "text": "one",
+      "start": 30.36186,
+      "end": 30.92186,
+      "line": "sender"
+    },
+    {
+      "text": "greasy",
+      "start": 30.92186,
+      "end": 31.44186,
+      "line": "sender"
+    },
+    {
+      "text": "finger.",
+      "start": 31.44186,
+      "end": 31.96186,
+      "line": "sender"
+    },
+    {
+      "text": "You're",
+      "start": 32.32333,
+      "end": 32.67129,
+      "line": "payoff"
+    },
+    {
+      "text": "planning",
+      "start": 32.67129,
+      "end": 32.93129,
+      "line": "payoff"
+    },
+    {
+      "text": "a",
+      "start": 32.93129,
+      "end": 33.57129,
+      "line": "payoff"
+    },
+    {
+      "text": "breakup.",
+      "start": 33.57129,
+      "end": 33.59129,
+      "line": "payoff"
+    },
+    {
+      "text": "She's",
+      "start": 34.07129,
+      "end": 34.33129,
+      "line": "payoff"
+    },
+    {
+      "text": "asking",
+      "start": 34.33129,
+      "end": 34.61129,
+      "line": "payoff"
+    },
+    {
+      "text": "for",
+      "start": 34.61129,
+      "end": 35.21129,
+      "line": "payoff"
+    },
+    {
+      "text": "napkins.",
+      "start": 35.21129,
+      "end": 35.39129,
+      "line": "payoff"
+    }
+  ]
+}

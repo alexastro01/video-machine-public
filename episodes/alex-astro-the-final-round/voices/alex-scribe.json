@@ -1,0 +1,103 @@
+{
+  "provider": "ElevenLabs Scribe",
+  "model": "eleven_scribe_v1",
+  "generationId": "bNlR5hD0p4IU36WKcVZw",
+  "text": "[casually confident] She’s running the demo. I’ll take the questions.\n\n[earnest] It used to say “Buy.” I added “now.”",
+  "words": [
+    {
+      "text": "[casually",
+      "start": 0,
+      "end": 0.1
+    },
+    {
+      "text": "confident]",
+      "start": 0.11,
+      "end": 0.14
+    },
+    {
+      "text": "She’s",
+      "start": 0.15,
+      "end": 0.24
+    },
+    {
+      "text": "running",
+      "start": 0.36,
+      "end": 0.48
+    },
+    {
+      "text": "the",
+      "start": 0.56,
+      "end": 0.64
+    },
+    {
+      "text": "demo.",
+      "start": 0.8,
+      "end": 1.16
+    },
+    {
+      "text": "I’ll",
+      "start": 1.36,
+      "end": 1.52
+    },
+    {
+      "text": "take",
+      "start": 1.6,
+      "end": 1.68
+    },
+    {
+      "text": "the",
+      "start": 1.72,
+      "end": 1.76
+    },
+    {
+      "text": "questions.",
+      "start": 1.84,
+      "end": 2.52
+    },
+    {
+      "text": "[earnest]",
+      "start": 2.72,
+      "end": 2.784
+    },
+    {
+      "text": "It",
+      "start": 2.8,
+      "end": 2.96
+    },
+    {
+      "text": "used",
+      "start": 3.04,
+      "end": 3.2
+    },
+    {
+      "text": "to",
+      "start": 3.28,
+      "end": 3.36
+    },
+    {
+      "text": "say",
+      "start": 3.52,
+      "end": 3.68
+    },
+    {
+      "text": "“Buy.”",
+      "start": 3.84,
+      "end": 4.56
+    },
+    {
+      "text": "I",
+      "start": 4.8,
+      "end": 4.907
+    },
+    {
+      "text": "added",
+      "start": 5.013,
+      "end": 5.12
+    },
+    {
+      "text": "“now.”",
+      "start": 5.28,
+      "end": 6
+    }
+  ]
+}

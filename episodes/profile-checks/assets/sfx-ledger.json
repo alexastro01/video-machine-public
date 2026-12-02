@@ -1,0 +1,55 @@
+[
+  {
+    "id": "receive",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/230 mixed sound effcts/Notifikasi iphone.mp3",
+    "file": "public/episodes/profile-checks/sfx/receive.mp3",
+    "sha256": "fb5511e51ff9b084a089b5d152962f25304185a814ad1a3de86b8b9ae2289e38",
+    "provider": "Robert local SFX library",
+    "licenseDocument": null,
+    "copiedFrom": "public/episodes/ok-message-motion/sfx/receive.mp3"
+  },
+  {
+    "id": "pop",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/mix/floraphonic-ui-pop-up-5-197889.mp3",
+    "file": "public/episodes/profile-checks/sfx/pop.mp3",
+    "sha256": "eb83c3604f6501b4f16b9af9dfae04873e6c3ef38ba7e6bf963505f47ef190a3",
+    "provider": "Robert local SFX library",
+    "licenseDocument": null,
+    "copiedFrom": "public/episodes/ok-message-motion/sfx/pop.mp3"
+  },
+  {
+    "id": "swipe",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/mix/Fast whip.wav",
+    "file": "public/episodes/profile-checks/sfx/swipe.wav",
+    "sha256": "0db450b4b4da9cfa51bb8042a3cc2a8be736baeb3225cff83cd0ed69a17977af",
+    "provider": "Robert local SFX library",
+    "licenseDocument": null,
+    "copiedFrom": "public/episodes/ok-message-motion/sfx/swipe.wav"
+  },
+  {
+    "id": "tap",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/Clicks/Click_02.wav",
+    "file": "public/episodes/profile-checks/sfx/tap.wav",
+    "sha256": "74de383e54b0a830327b8870560efa288e4f0c1133f3c63417e9c4465552ea4f",
+    "provider": "Robert local SFX library",
+    "licenseDocument": null,
+    "copiedFrom": "public/episodes/ok-message-motion/sfx/tap.wav"
+  },
+  {
+    "id": "typing",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/336 SFX/MIX/typing_keyboard.mp3",
+    "file": "public/episodes/profile-checks/sfx/typing.mp3",
+    "sha256": "e4530ddd5f37de522a922a5d60ffce2964933063651cbd013875d939111ed80b",
+    "provider": "Robert local SFX library",
+    "licenseDocument": null,
+    "copiedFrom": "public/episodes/ok-message-motion/sfx/typing.mp3"
+  },
+  {
+    "id": "shutter",
+    "file": "public/episodes/profile-checks/sfx/shutter.mp3",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/230 mixed sound effcts/Camera Shutter.mp3",
+    "sha256": "bec4bae9831dcb854ae8a5f83c1dcfaecac1bb19c1e5082efb7735c5309a4bbf",
+    "provider": "Robert local SFX library",
+    "licenseDocument": null
+  }
+]

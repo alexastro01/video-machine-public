@@ -1,0 +1,278 @@
+{
+  "generation_id": "ZYJCMbZFcYiTrtvvOmjP",
+  "text": "I asked AI to fix one typo. Twelve files? It's one button. Fine. Why is there a new framework? Us? It's a login screen. You changed the login system to swap two letters? Great. Did you fix the typo? It still says \"sing in.\"",
+  "model_id": "eleven_scribe_v1",
+  "word_count": 44,
+  "words": [
+    {
+      "text": "I",
+      "type": "word",
+      "start": 0.22,
+      "end": 0.26
+    },
+    {
+      "text": "asked",
+      "type": "word",
+      "start": 0.3,
+      "end": 0.56
+    },
+    {
+      "text": "AI",
+      "type": "word",
+      "start": 0.7,
+      "end": 0.98
+    },
+    {
+      "text": "to",
+      "type": "word",
+      "start": 1.02,
+      "end": 1.12
+    },
+    {
+      "text": "fix",
+      "type": "word",
+      "start": 1.18,
+      "end": 1.34
+    },
+    {
+      "text": "one",
+      "type": "word",
+      "start": 1.58,
+      "end": 1.78
+    },
+    {
+      "text": "typo.",
+      "type": "word",
+      "start": 1.92,
+      "end": 2.36
+    },
+    {
+      "text": "Twelve",
+      "type": "word",
+      "start": 2.9,
+      "end": 3.26
+    },
+    {
+      "text": "files?",
+      "type": "word",
+      "start": 3.42,
+      "end": 3.9
+    },
+    {
+      "text": "It's",
+      "type": "word",
+      "start": 4.3,
+      "end": 4.48
+    },
+    {
+      "text": "one",
+      "type": "word",
+      "start": 4.54,
+      "end": 4.68
+    },
+    {
+      "text": "button.",
+      "type": "word",
+      "start": 4.84,
+      "end": 5.2
+    },
+    {
+      "text": "Fine.",
+      "type": "word",
+      "start": 5.74,
+      "end": 6.06
+    },
+    {
+      "text": "Why",
+      "type": "word",
+      "start": 6.64,
+      "end": 6.76
+    },
+    {
+      "text": "is",
+      "type": "word",
+      "start": 6.8,
+      "end": 6.9
+    },
+    {
+      "text": "there",
+      "type": "word",
+      "start": 6.94,
+      "end": 7.04
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 7.08,
+      "end": 7.12
+    },
+    {
+      "text": "new",
+      "type": "word",
+      "start": 7.14,
+      "end": 7.34
+    },
+    {
+      "text": "framework?",
+      "type": "word",
+      "start": 7.4,
+      "end": 7.88
+    },
+    {
+      "text": "Us?",
+      "type": "word",
+      "start": 8.44,
+      "end": 8.7
+    },
+    {
+      "text": "It's",
+      "type": "word",
+      "start": 9.16,
+      "end": 9.26
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 9.34,
+      "end": 9.4
+    },
+    {
+      "text": "login",
+      "type": "word",
+      "start": 9.46,
+      "end": 9.82
+    },
+    {
+      "text": "screen.",
+      "type": "word",
+      "start": 9.94,
+      "end": 10.3
+    },
+    {
+      "text": "You",
+      "type": "word",
+      "start": 10.76,
+      "end": 10.88
+    },
+    {
+      "text": "changed",
+      "type": "word",
+      "start": 10.94,
+      "end": 11.2
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 11.26,
+      "end": 11.38
+    },
+    {
+      "text": "login",
+      "type": "word",
+      "start": 11.44,
+      "end": 11.74
+    },
+    {
+      "text": "system",
+      "type": "word",
+      "start": 11.84,
+      "end": 12.14
+    },
+    {
+      "text": "to",
+      "type": "word",
+      "start": 12.2,
+      "end": 12.32
+    },
+    {
+      "text": "swap",
+      "type": "word",
+      "start": 12.38,
+      "end": 12.62
+    },
+    {
+      "text": "two",
+      "type": "word",
+      "start": 12.76,
+      "end": 12.94
+    },
+    {
+      "text": "letters?",
+      "type": "word",
+      "start": 13.08,
+      "end": 13.5
+    },
+    {
+      "text": "Great.",
+      "type": "word",
+      "start": 14,
+      "end": 14.3
+    },
+    {
+      "text": "Did",
+      "type": "word",
+      "start": 14.74,
+      "end": 14.84
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 14.88,
+      "end": 14.96
+    },
+    {
+      "text": "fix",
+      "type": "word",
+      "start": 15,
+      "end": 15.16
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 15.2,
+      "end": 15.28
+    },
+    {
+      "text": "typo?",
+      "type": "word",
+      "start": 15.32,
+      "end": 15.64
+    },
+    {
+      "text": "It",
+      "type": "word",
+      "start": 16.16,
+      "end": 16.28
+    },
+    {
+      "text": "still",
+      "type": "word",
+      "start": 16.4,
+      "end": 16.56
+    },
+    {
+      "text": "says",
+      "type": "word",
+      "start": 16.68,
+      "end": 16.98
+    },
+    {
+      "text": "\"sing",
+      "type": "word",
+      "start": 17.1,
+      "end": 17.5
+    },
+    {
+      "text": "in.\"",
+      "type": "word",
+      "start": 17.6,
+      "end": 17.86
+    }
+  ],
+  "language_code": "eng",
+  "language_probability": 0.9585723280906677,
+  "spoken_duration_secs": 17.86,
+  "sourceFile": "public/episodes/ai-typo/source-alex-take-1.mp3",
+  "sourceTake": 1,
+  "sourceSha256": "e52d12bf5bf6298e4da1b02319691956503e38b8f52b7bb6e866f7b73f9cfa69"
+}

@@ -1,0 +1,208 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 21.81999969482422,
+  "text": "Opus, quick check before I ship? Too complicated. Too simple. This needs a factory.  Overengineered. I'll clean it up. Opus, one more review. Let's simplify. Rebuild. Start over. Any change? We've been here for three hours. Much cleaner.",
+  "words": [
+    {
+      "word": "Opus",
+      "start": 0,
+      "end": 0.4000000059604645
+    },
+    {
+      "word": "quick",
+      "start": 0.800000011920929,
+      "end": 1.0199999809265137
+    },
+    {
+      "word": "check",
+      "start": 1.0199999809265137,
+      "end": 1.2400000095367432
+    },
+    {
+      "word": "before",
+      "start": 1.2400000095367432,
+      "end": 1.5
+    },
+    {
+      "word": "I",
+      "start": 1.5,
+      "end": 1.8799999952316284
+    },
+    {
+      "word": "ship",
+      "start": 1.8799999952316284,
+      "end": 1.8799999952316284
+    },
+    {
+      "word": "Too",
+      "start": 2.359999895095825,
+      "end": 2.359999895095825
+    },
+    {
+      "word": "complicated",
+      "start": 2.359999895095825,
+      "end": 3.0799999237060547
+    },
+    {
+      "word": "Too",
+      "start": 3.619999885559082,
+      "end": 3.9600000381469727
+    },
+    {
+      "word": "simple",
+      "start": 3.9600000381469727,
+      "end": 4.380000114440918
+    },
+    {
+      "word": "This",
+      "start": 4.639999866485596,
+      "end": 5.159999847412109
+    },
+    {
+      "word": "needs",
+      "start": 5.159999847412109,
+      "end": 5.400000095367432
+    },
+    {
+      "word": "a",
+      "start": 5.400000095367432,
+      "end": 6.239999771118164
+    },
+    {
+      "word": "factory",
+      "start": 6.239999771118164,
+      "end": 6.239999771118164
+    },
+    {
+      "word": "Overengineered",
+      "start": 7.420000076293945,
+      "end": 8.15999984741211
+    },
+    {
+      "word": "I'll",
+      "start": 8.760000228881836,
+      "end": 9.020000457763672
+    },
+    {
+      "word": "clean",
+      "start": 9.020000457763672,
+      "end": 9.199999809265137
+    },
+    {
+      "word": "it",
+      "start": 9.199999809265137,
+      "end": 9.359999656677246
+    },
+    {
+      "word": "up",
+      "start": 9.359999656677246,
+      "end": 9.699999809265137
+    },
+    {
+      "word": "Opus",
+      "start": 10.300000190734863,
+      "end": 10.779999732971191
+    },
+    {
+      "word": "one",
+      "start": 11.140000343322754,
+      "end": 11.5
+    },
+    {
+      "word": "more",
+      "start": 11.5,
+      "end": 11.739999771118164
+    },
+    {
+      "word": "review",
+      "start": 11.739999771118164,
+      "end": 12.100000381469727
+    },
+    {
+      "word": "Let's",
+      "start": 12.520000457763672,
+      "end": 12.960000038146973
+    },
+    {
+      "word": "simplify",
+      "start": 12.960000038146973,
+      "end": 13.399999618530273
+    },
+    {
+      "word": "Rebuild",
+      "start": 14.260000228881836,
+      "end": 14.5600004196167
+    },
+    {
+      "word": "Start",
+      "start": 15.0600004196167,
+      "end": 15.279999732971191
+    },
+    {
+      "word": "over",
+      "start": 15.279999732971191,
+      "end": 15.619999885559082
+    },
+    {
+      "word": "Any",
+      "start": 16.34000015258789,
+      "end": 16.559999465942383
+    },
+    {
+      "word": "change",
+      "start": 16.559999465942383,
+      "end": 16.899999618530273
+    },
+    {
+      "word": "We've",
+      "start": 17.65999984741211,
+      "end": 18.260000228881836
+    },
+    {
+      "word": "been",
+      "start": 18.260000228881836,
+      "end": 18.3799991607666
+    },
+    {
+      "word": "here",
+      "start": 18.3799991607666,
+      "end": 18.559999465942383
+    },
+    {
+      "word": "for",
+      "start": 18.559999465942383,
+      "end": 18.920000076293945
+    },
+    {
+      "word": "three",
+      "start": 18.920000076293945,
+      "end": 19.18000030517578
+    },
+    {
+      "word": "hours",
+      "start": 19.18000030517578,
+      "end": 19.719999313354492
+    },
+    {
+      "word": "Much",
+      "start": 20.360000610351562,
+      "end": 20.799999237060547
+    },
+    {
+      "word": "cleaner",
+      "start": 20.799999237060547,
+      "end": 21.15999984741211
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 22
+  },
+  "sourceFile": "renders/ai-review-loop/encoded-v4/encoded-speech.wav",
+  "sourceSha256": "ed4a4cc1449f86757b93bfde4c739a215ecacbc1ef6b2d736f95570943307120",
+  "model": "whisper-1",
+  "requestId": "req_dd744c5d724b414ba1b1cdd2161a7d3f",
+  "createdAt": "2026-11-17T19:37:42.491Z",
+  "automaticRetries": 0
+}

@@ -1,0 +1,44 @@
+{
+  "provider": "ElevenLabs MCP",
+  "flowId": "u7qXhaEyLwCxOWWJiZn8",
+  "modelId": "eleven_music_v2",
+  "selectedTake": 1,
+  "generations": [
+    {
+      "generationId": "nwiGSsW8MFsYqSynx0hJ",
+      "duration": 55,
+      "price": {
+        "credits": 899.8,
+        "price_cents": 16.36,
+        "cost_fiat_currency": "usd"
+      }
+    },
+    {
+      "generationId": "dDgdMDpl6uCMjaTWbpfW",
+      "duration": 55,
+      "price": {
+        "credits": 899.8,
+        "price_cents": 16.36,
+        "cost_fiat_currency": "usd"
+      }
+    },
+    {
+      "generationId": "a8jSJfVshshHRZtBv1eR",
+      "duration": 55,
+      "price": {
+        "credits": 899.8,
+        "price_cents": 16.36,
+        "cost_fiat_currency": "usd"
+      }
+    },
+    {
+      "generationId": "THrqhhFT8ab2rgV5lUhH",
+      "duration": 55,
+      "price": {
+        "credits": 899.8,
+        "price_cents": 16.36,
+        "cost_fiat_currency": "usd"
+      }
+    }
+  ]
+}

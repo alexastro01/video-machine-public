@@ -1,0 +1,46 @@
+{
+  "sourceSha256": "6468f73c5576a6f81b82a969b8933822e24676e784cfae08e0ee8adf9ff75d16",
+  "text": "[casual] I write my own now.",
+  "words": [
+    {
+      "text": "[casual]",
+      "type": "word",
+      "start": 0,
+      "end": 0.067
+    },
+    {
+      "text": "I",
+      "type": "word",
+      "start": 0.08,
+      "end": 0.24
+    },
+    {
+      "text": "write",
+      "type": "word",
+      "start": 0.36,
+      "end": 0.48
+    },
+    {
+      "text": "my",
+      "type": "word",
+      "start": 0.56,
+      "end": 0.64
+    },
+    {
+      "text": "own",
+      "type": "word",
+      "start": 0.72,
+      "end": 0.8
+    },
+    {
+      "text": "now.",
+      "type": "word",
+      "start": 0.88,
+      "end": 1.52
+    }
+  ],
+  "model": "eleven_scribe_v1",
+  "flowId": "76yrfHuhcLiFunEj3pWg",
+  "nodeId": "mCcVRrIvH7wQXbXQGjZv",
+  "generationId": "DRBz3gBw1MIjP60VMWSh"
+}

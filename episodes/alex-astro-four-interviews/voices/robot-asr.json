@@ -1,0 +1,63 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 2.9600000381469727,
+  "text": "Tell us, why would you want to work here?",
+  "words": [
+    {
+      "word": "Tell",
+      "start": 0,
+      "end": 0.36000001430511475
+    },
+    {
+      "word": "us",
+      "start": 0.36000001430511475,
+      "end": 0.7400000095367432
+    },
+    {
+      "word": "why",
+      "start": 0.8799999952316284,
+      "end": 1.3799999952316284
+    },
+    {
+      "word": "would",
+      "start": 1.3799999952316284,
+      "end": 1.5800000429153442
+    },
+    {
+      "word": "you",
+      "start": 1.5800000429153442,
+      "end": 1.7200000286102295
+    },
+    {
+      "word": "want",
+      "start": 1.7200000286102295,
+      "end": 1.940000057220459
+    },
+    {
+      "word": "to",
+      "start": 1.940000057220459,
+      "end": 2.2200000286102295
+    },
+    {
+      "word": "work",
+      "start": 2.2200000286102295,
+      "end": 2.3399999141693115
+    },
+    {
+      "word": "here",
+      "start": 2.3399999141693115,
+      "end": 2.640000104904175
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 3
+  },
+  "sourceFile": "/private/tmp/axolotl-four-interviews-work/robot.mp3",
+  "sourceSha256": "ab5780e58f8f346e64d67aaa026a22eda7285326c957f660dae53a4b01915bd4",
+  "model": "whisper-1",
+  "requestId": "req_2b0da2d84a184eafaf0ed8ec90175dcf",
+  "createdAt": "2026-11-24T12:42:59.174Z",
+  "automaticRetries": 0
+}

@@ -1,0 +1,27 @@
+{
+  "provider": "OpenAI",
+  "model": "gpt-live-1",
+  "voiceId": "voice_6afdd1643fa881918f7de7ec65518be3",
+  "voice": "Astra Spark",
+  "sessionId": "live_u2_ElscXp3oMcWDJDeyutX3VLW9OHCbWKy2",
+  "modelReturned": "gpt-live-1",
+  "returnedVoice": {
+    "id": "voice_6afdd1643fa881918f7de7ec65518be3"
+  },
+  "input": "And OpenAI's actual rule is: no new tables. Even OpenAI has a database nobody's allowed to touch.",
+  "direction": "Short pause before no new tables. Let the second sentence sound like an affectionate aside.",
+  "instructions": "Perform a line for a friendly vertical tech explainer. You are Astra Spark, the same young adult American anime narrator throughout this short. Her clear, light, warm bell-like soprano stays conversational, composed and close. Speak in flowing phrases at a brisk documentary pace, around 215 to 225 words per minute. Technical explanations are calm and precise. Dry asides are sotto voce. Keep pauses short, articulate whole words. Speak only the supplied line, word for word, once. Short pause before no new tables. Let the second sentence sound like an affectionate aside.",
+  "transcript": " And OpenAI's actual rule is, no new tables. Even OpenAI has a database nobody's allowed to touch.",
+  "createdAt": "2026-11-19T09:21:38.650Z",
+  "secondsCaptured": 10.24,
+  "usage": {
+    "seconds": 10
+  },
+  "events": {
+    "session.started": 1,
+    "session.output_audio.delta": 103,
+    "session.instructions.appended": 1,
+    "session.output_transcript.delta": 17,
+    "session.closed": 1
+  }
+}

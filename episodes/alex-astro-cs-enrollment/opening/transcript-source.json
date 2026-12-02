@@ -1,0 +1,113 @@
+{
+  "model": "WAV2VEC2_ASR_BASE_960H",
+  "source": "narration.wav",
+  "sha256": "c09083f4f5378c4812497f3810ce11aaafaa025e6013f6ca426ebe250744cd8e",
+  "independentCTC": "NO ONE IS STUDYING COMPUTER SCIENCE ANY MORE ND MOREAND MORBUT WHY THEY TOLD US LEARN TO CODE YOU'RE SET FOR LIFE",
+  "words": [
+    {
+      "text": "No",
+      "start": 0.0825,
+      "end": 0.2025
+    },
+    {
+      "text": "one",
+      "start": 0.3225,
+      "end": 0.4025
+    },
+    {
+      "text": "is",
+      "start": 0.4825,
+      "end": 0.5225
+    },
+    {
+      "text": "studying",
+      "start": 0.6425,
+      "end": 1.0025
+    },
+    {
+      "text": "computer",
+      "start": 1.0625,
+      "end": 1.5025
+    },
+    {
+      "text": "science",
+      "start": 1.5825,
+      "end": 1.9225
+    },
+    {
+      "text": "anymore.",
+      "start": 2.0225,
+      "end": 2.3825
+    },
+    {
+      "text": "…anymore…",
+      "start": 2.4625,
+      "end": 2.7425
+    },
+    {
+      "text": "anymore…",
+      "start": 2.8425,
+      "end": 3.1425
+    },
+    {
+      "text": "…BUT",
+      "start": 3.2625,
+      "end": 3.4025
+    },
+    {
+      "text": "WHY?!",
+      "start": 3.6225,
+      "end": 4.0225
+    },
+    {
+      "text": "They",
+      "start": 4.4025,
+      "end": 4.5425
+    },
+    {
+      "text": "told",
+      "start": 4.6625,
+      "end": 4.9025
+    },
+    {
+      "text": "us:",
+      "start": 5.0225,
+      "end": 5.0825
+    },
+    {
+      "text": "learn",
+      "start": 5.3425,
+      "end": 5.5425
+    },
+    {
+      "text": "to",
+      "start": 5.6225,
+      "end": 5.6825
+    },
+    {
+      "text": "code…",
+      "start": 5.7425,
+      "end": 6.1025
+    },
+    {
+      "text": "you're",
+      "start": 6.3225,
+      "end": 6.5225
+    },
+    {
+      "text": "set",
+      "start": 6.6625,
+      "end": 6.8825
+    },
+    {
+      "text": "for",
+      "start": 6.9625,
+      "end": 7.0825
+    },
+    {
+      "text": "life.",
+      "start": 7.1825,
+      "end": 7.5025
+    }
+  ]
+}

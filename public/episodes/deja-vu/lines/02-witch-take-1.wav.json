@@ -1,0 +1,16 @@
+{
+  "provider": "OpenAI API",
+  "endpoint": "/v1/audio/speech",
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "marin",
+  "input": "You've never been here.",
+  "instructions": "Dry, amused witch speaking from off-screen. Low, confident, a little teasing. Brisk, matter-of-fact. Start immediately.",
+  "response_format": "wav",
+  "speed": 1,
+  "createdAt": "2026-11-11T11:12:26.314Z",
+  "requestId": "req_9c149c924e5c49eabadb6232b1179993",
+  "sourceFile": "public/episodes/deja-vu/lines/02-witch-take-1.wav",
+  "automaticRetries": 0,
+  "disclosure": "Narration generated with OpenAI's marin AI voice.",
+  "documentation": "https://developers.openai.com/api/docs/guides/text-to-speech"
+}

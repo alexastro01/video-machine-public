@@ -1,0 +1,198 @@
+{
+  "graphite": {
+    "file": "public/episodes/nvidia-four-trillion/foley-v3/graphite.wav",
+    "originalLibrary": "1000+UR.FASTEDITOR SFX",
+    "settings": {
+      "source": "336 SFX/MIX/Chalk drowing 1.wav",
+      "startSeconds": 0.022,
+      "lengthSeconds": 0.27,
+      "highpassHz": 400,
+      "lowpassHz": 5800,
+      "speed": 0.81
+    },
+    "originalSHA256": "dd2d229c952d5588bbbc5b0f6ed7b09565eeb4a374dc245e994678a6d8973c66",
+    "selectSHA256": "5cedfa699467ccce2ea1e8a493a92cbeb50d187d522ba272aa45c4b4aa7d90b8"
+  },
+  "slide": {
+    "file": "public/episodes/nvidia-four-trillion/foley-v3/slide.wav",
+    "originalLibrary": "1000+UR.FASTEDITOR SFX",
+    "settings": {
+      "source": "450 cinematic sound effects/mix/freesound_community-object-slide-on-table-65701.mp3",
+      "startSeconds": 1.65,
+      "lengthSeconds": 0.51,
+      "highpassHz": 90,
+      "lowpassHz": 4900,
+      "speed": 1.09
+    },
+    "originalSHA256": "3d7eb48f81683e0d113b48f12d85e5fbe83fd1d781ca1a1cb36291db374460d5",
+    "selectSHA256": "644c8ee9566a8bb0386b3579e4eb8faa7ba68077b1c481d8f8fb36790f3cf9eb"
+  },
+  "latch": {
+    "file": "public/episodes/nvidia-four-trillion/foley-v3/latch.wav",
+    "originalLibrary": "1000+UR.FASTEDITOR SFX",
+    "settings": {
+      "source": "450 cinematic sound effects/mix/lamp-click_on_off-104823.mp3",
+      "startSeconds": 0.395,
+      "lengthSeconds": 0.17,
+      "highpassHz": 85,
+      "lowpassHz": 4600,
+      "speed": 0.75
+    },
+    "originalSHA256": "47a6947392f076abd61d8d4863748a75c83979c193aa86eb1c6de3c7320f7a89",
+    "selectSHA256": "beabed5f45564ac1b8d45535f4f4a6d80899d8511e3990fff7b8ae43a253a162"
+  },
+  "receiver": {
+    "file": "public/episodes/nvidia-four-trillion/foley-v3/receiver.wav",
+    "originalLibrary": "1000+UR.FASTEDITOR SFX",
+    "settings": {
+      "source": "450 cinematic sound effects/mix/lamp-click_on_off-104823.mp3",
+      "startSeconds": 2.34,
+      "lengthSeconds": 0.18,
+      "highpassHz": 70,
+      "lowpassHz": 3600,
+      "speed": 0.68
+    },
+    "originalSHA256": "47a6947392f076abd61d8d4863748a75c83979c193aa86eb1c6de3c7320f7a89",
+    "selectSHA256": "ae2ca92a4bc17c503bb7e6d7871df67663b3a63281369150363aaf0bfc633097"
+  },
+  "driver": {
+    "file": "public/episodes/nvidia-four-trillion/foley-v3/driver.wav",
+    "originalLibrary": "1000+UR.FASTEDITOR SFX",
+    "settings": {
+      "source": "450 cinematic sound effects/mix/wrench-02-101112.mp3",
+      "startSeconds": 0.023,
+      "lengthSeconds": 0.27,
+      "highpassHz": 160,
+      "lowpassHz": 5500,
+      "speed": 1.03
+    },
+    "originalSHA256": "cd4103a123be67395433dae6cac7b1948d4aae97dd508e53c43666849953d29d",
+    "selectSHA256": "46add58311ab032b938f0ea9e28eb2105070411904e16e93fd542a505c8caebf"
+  },
+  "ratchet": {
+    "file": "public/episodes/nvidia-four-trillion/foley-v3/ratchet.wav",
+    "originalLibrary": "1000+UR.FASTEDITOR SFX",
+    "settings": {
+      "source": "450 cinematic sound effects/mix/wrench-01-70483.mp3",
+      "startSeconds": 0.797,
+      "lengthSeconds": 0.21,
+      "highpassHz": 170,
+      "lowpassHz": 5900,
+      "speed": 0.97
+    },
+    "originalSHA256": "7a4334121de0fed4e83ec3d8ed45f38daa5129dd5a43fbeb3c19bb7fccb6d1c1",
+    "selectSHA256": "3cb8d1d4dda85c72015dad5c50cb384e0446730da0f19d110ff23f8f0e3e2686"
+  },
+  "circuit": {
+    "file": "public/episodes/nvidia-four-trillion/foley-v3/circuit.wav",
+    "originalLibrary": "1000+UR.FASTEDITOR SFX",
+    "settings": {
+      "source": "450 cinematic sound effects/Glitch Sound Effects Pack/glitch 04.wav",
+      "startSeconds": 0.135,
+      "lengthSeconds": 0.45,
+      "highpassHz": 130,
+      "lowpassHz": 3800,
+      "speed": 0.91
+    },
+    "originalSHA256": "cef681c17fb0c2a2bf01e71db310bd38bee4b9dd23509f5febfc4a384e5ec2d7",
+    "selectSHA256": "7c910f9b82b6e1a3fc8c80120be8514040da0aff1298f8c8966b756f051f6055"
+  },
+  "case": {
+    "file": "public/episodes/nvidia-four-trillion/foley-v3/case.wav",
+    "originalLibrary": "1000+UR.FASTEDITOR SFX",
+    "settings": {
+      "source": "450 cinematic sound effects/Clicks/Click_06.wav",
+      "startSeconds": 0,
+      "lengthSeconds": 0.23,
+      "highpassHz": 45,
+      "lowpassHz": 2900,
+      "speed": 0.59
+    },
+    "originalSHA256": "a3c58b992e46a236949e1c2cd9cc0e08f7249e01ec43b84b46a7e8d11e6f4117",
+    "selectSHA256": "3873f18cee091a31e3c977baec35f0a91025bdf42858be86c8653d93aee1f82f"
+  },
+  "switch": {
+    "file": "public/episodes/nvidia-four-trillion/foley-v3/switch.wav",
+    "originalLibrary": "1000+UR.FASTEDITOR SFX",
+    "settings": {
+      "source": "450 cinematic sound effects/Buttons/Button_08.wav",
+      "startSeconds": 0,
+      "lengthSeconds": 0.25,
+      "highpassHz": 160,
+      "lowpassHz": 5200,
+      "speed": 0.87
+    },
+    "originalSHA256": "fa27cfd93a24a60f0d59f7a26607c7efa4e73ee110eeb664330cd185971b4dc2",
+    "selectSHA256": "7e93c65a67f13ef5be5cc9d66a0d9734d78ca7168902e66013cc221bf2550ec0"
+  },
+  "china": {
+    "file": "public/episodes/nvidia-four-trillion/foley-v3/china.wav",
+    "originalLibrary": "1000+UR.FASTEDITOR SFX",
+    "settings": {
+      "source": "450 cinematic sound effects/Bells/Bells 02.wav",
+      "startSeconds": 0.132,
+      "lengthSeconds": 0.24,
+      "highpassHz": 650,
+      "lowpassHz": 7400,
+      "speed": 1.29
+    },
+    "originalSHA256": "6465618933fb714f933a1b4fe6fc929b95d1504af2a252a63c623bc7c3709bed",
+    "selectSHA256": "fa5263106e955ee9c99bf173a18551c1d75657f878dbf1ecb579ef41deeb7d33"
+  },
+  "ring": {
+    "file": "public/episodes/nvidia-four-trillion/foley-v3/ring.wav",
+    "originalLibrary": "1000+UR.FASTEDITOR SFX",
+    "settings": {
+      "source": "450 cinematic sound effects/Bells/Bells 02.wav",
+      "startSeconds": 0.128,
+      "lengthSeconds": 1.18,
+      "highpassHz": 210,
+      "lowpassHz": 4600,
+      "speed": 0.78
+    },
+    "originalSHA256": "6465618933fb714f933a1b4fe6fc929b95d1504af2a252a63c623bc7c3709bed",
+    "selectSHA256": "3b74908c07ba5ab52326111fad9d329c65176009ef08208386995082c1367cbe"
+  },
+  "wake": {
+    "file": "public/episodes/nvidia-four-trillion/foley-v3/wake.wav",
+    "originalLibrary": "1000+UR.FASTEDITOR SFX",
+    "settings": {
+      "source": "450 cinematic sound effects/Cinematic Sub Drop/Cinematic Sub Drop - 03.wav",
+      "startSeconds": 0.028,
+      "lengthSeconds": 1.23,
+      "highpassHz": 42,
+      "lowpassHz": 920,
+      "speed": 1.0
+    },
+    "originalSHA256": "d3370e24526c7a0fd46d13f67c3aaff568f9b551736d1828842a9498103724de",
+    "selectSHA256": "0607bc535c6ce9da861f6cb4c3b0677dc0d2b33446f72e81a0f81095d8f9886b"
+  },
+  "scan": {
+    "file": "public/episodes/nvidia-four-trillion/foley-v3/scan.wav",
+    "originalLibrary": "1000+UR.FASTEDITOR SFX",
+    "settings": {
+      "source": "450 cinematic sound effects/Digital HUD Interface Sounds/HUD Screen - 01.wav",
+      "startSeconds": 0.06,
+      "lengthSeconds": 0.68,
+      "highpassHz": 330,
+      "lowpassHz": 5300,
+      "speed": 1.12
+    },
+    "originalSHA256": "817af9a3bc408e8fb33698337589ee12d3c379bb4b92d2cfd20a45bb5f9229f1",
+    "selectSHA256": "ad6d45756e62f94f1bc438cbc172cd510c009ef36fecf22fa5c3eab3eab02d4f"
+  },
+  "node": {
+    "file": "public/episodes/nvidia-four-trillion/foley-v3/node.wav",
+    "originalLibrary": "1000+UR.FASTEDITOR SFX",
+    "settings": {
+      "source": "450 cinematic sound effects/Digital HUD Interface Sounds/Select - 02.wav",
+      "startSeconds": 0.032,
+      "lengthSeconds": 0.43,
+      "highpassHz": 400,
+      "lowpassHz": 5300,
+      "speed": 0.93
+    },
+    "originalSHA256": "c8d9d55755ad4ee93598d2ac1be0242ac62990b012f8634d5450f385c3b72cd3",
+    "selectSHA256": "280c00945cf17802cb84434b64d6d68f4a409c818b14d10c11d92c55bce45357"
+  }
+}

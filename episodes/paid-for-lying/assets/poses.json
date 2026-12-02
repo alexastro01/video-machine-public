@@ -1,0 +1,178 @@
+{
+  "miko-talk": {
+    "file": "episodes/paid-for-lying/art/miko-talk.png",
+    "width": 484,
+    "height": 840,
+    "pivotX": 185.5,
+    "footY": 834,
+    "worldHeight": 2.48,
+    "sourceCell": [
+      0,
+      0
+    ],
+    "sourceCrop": [
+      308,
+      66,
+      792,
+      906
+    ],
+    "hand": [
+      416.57979897033584,
+      440.0284383427311
+    ]
+  },
+  "miko-proud": {
+    "file": "episodes/paid-for-lying/art/miko-proud.png",
+    "width": 523,
+    "height": 843,
+    "pivotX": 216.5,
+    "footY": 837,
+    "worldHeight": 2.48,
+    "sourceCell": [
+      1024,
+      0
+    ],
+    "sourceCrop": [
+      220,
+      73,
+      743,
+      916
+    ],
+    "hand": [
+      444.8825204699181,
+      454.77910288358845
+    ]
+  },
+  "miko-run": {
+    "file": "episodes/paid-for-lying/art/miko-run.png",
+    "width": 546,
+    "height": 807,
+    "pivotX": 406.5,
+    "footY": 801,
+    "worldHeight": 2.48,
+    "sourceCell": [
+      0,
+      1024
+    ],
+    "sourceCrop": [
+      257,
+      35,
+      803,
+      842
+    ],
+    "hand": [
+      505.88923395445136,
+      352.98343685300205
+    ]
+  },
+  "miko-panic": {
+    "file": "episodes/paid-for-lying/art/miko-panic.png",
+    "width": 533,
+    "height": 794,
+    "pivotX": 221.0,
+    "footY": 788,
+    "worldHeight": 2.48,
+    "sourceCell": [
+      1024,
+      1024
+    ],
+    "sourceCrop": [
+      216,
+      51,
+      749,
+      845
+    ],
+    "hand": [
+      467.3840985442329,
+      402.812616648003
+    ]
+  },
+  "cashier-idle": {
+    "file": "episodes/paid-for-lying/art/cashier-idle.png",
+    "width": 457,
+    "height": 946,
+    "pivotX": 277.0,
+    "footY": 940,
+    "worldHeight": 2.35,
+    "sourceCell": [
+      0,
+      0
+    ],
+    "sourceCrop": [
+      267,
+      14,
+      724,
+      960
+    ],
+    "hand": [
+      397.5541463414634,
+      579.0241114982579
+    ]
+  },
+  "cashier-talk": {
+    "file": "episodes/paid-for-lying/art/cashier-talk.png",
+    "width": 499,
+    "height": 948,
+    "pivotX": 305.0,
+    "footY": 942,
+    "worldHeight": 2.35,
+    "sourceCell": [
+      1024,
+      0
+    ],
+    "sourceCrop": [
+      143,
+      12,
+      642,
+      960
+    ],
+    "hand": [
+      422.0376095423564,
+      497.5437560856865
+    ]
+  },
+  "cashier-receive": {
+    "file": "episodes/paid-for-lying/art/cashier-receive.png",
+    "width": 436,
+    "height": 942,
+    "pivotX": 249.5,
+    "footY": 936,
+    "worldHeight": 2.35,
+    "sourceCell": [
+      0,
+      1024
+    ],
+    "sourceCrop": [
+      292,
+      10,
+      728,
+      952
+    ],
+    "hand": [
+      324.12409546496474,
+      435.957705964313
+    ]
+  },
+  "cashier-hair": {
+    "file": "episodes/paid-for-lying/art/cashier-hair.png",
+    "width": 400,
+    "height": 940,
+    "pivotX": 188.0,
+    "footY": 934,
+    "worldHeight": 2.35,
+    "sourceCell": [
+      1024,
+      1024
+    ],
+    "sourceCrop": [
+      262,
+      14,
+      662,
+      954
+    ],
+    "hand": [
+      200.7539039335837,
+      374.1830401265072
+    ]
+  }
+}

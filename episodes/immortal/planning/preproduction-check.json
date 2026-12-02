@@ -1,0 +1,28 @@
+{
+  "status": "preproduction-consistency-checks-passed",
+  "jsonFilesParsed": 11,
+  "scriptBeatCount": 97,
+  "spokenWords": 880,
+  "sampleShots": 24,
+  "sampleSeconds": 88,
+  "assetCounts": {
+    "stills": 38,
+    "gifs": 38,
+    "sampleStills": 15,
+    "sampleGifs": 9
+  },
+  "sourceCopiesVerified": true,
+  "documentLinksVerified": true,
+  "noTemporaryProviderLinksOrSecretsInPlanningFiles": true,
+  "paidMediaSpendUsd": 0,
+  "renderValidation": "Not applicable yet: there is no authored render timeline or generated media.",
+  "repositoryChecks": {
+    "lint": "passed",
+    "tests": {
+      "passed": 42,
+      "failed": 0
+    },
+    "episodeCheck": "Not run: render authoring has not begun."
+  },
+  "checkedAt": "2026-11-11T16:43:37.547346+00:00"
+}

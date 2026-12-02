@@ -1,0 +1,88 @@
+{
+  "source": "public/episodes/make-no-mistakes/voices/front-take3.wav",
+  "sha256": "2b213a7db292147f161ad00f9036d7a2f22888432e46003b179b8f51fdb614a6",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "YOUR MESSAGE HITS CLOUD FLARE THEN OPEN A EYE CHECKS WHO YOU ARE AND WHETHER YOU'VE HIT YOUR LIMIT",
+  "words": [
+    {
+      "text": "Your",
+      "start": 1.7225,
+      "end": 1.8625
+    },
+    {
+      "text": "message",
+      "start": 1.9225,
+      "end": 2.2425
+    },
+    {
+      "text": "hits",
+      "start": 2.2825,
+      "end": 2.4425
+    },
+    {
+      "text": "Cloudflare,",
+      "start": 2.5025,
+      "end": 3.1425
+    },
+    {
+      "text": "then",
+      "start": 3.3625,
+      "end": 3.4825
+    },
+    {
+      "text": "OpenAI",
+      "start": 3.6625,
+      "end": 4.1225
+    },
+    {
+      "text": "checks",
+      "start": 4.2825,
+      "end": 4.5025
+    },
+    {
+      "text": "who",
+      "start": 4.5425,
+      "end": 4.6225
+    },
+    {
+      "text": "you",
+      "start": 4.7025,
+      "end": 4.7825
+    },
+    {
+      "text": "are",
+      "start": 4.9625,
+      "end": 5.0625
+    },
+    {
+      "text": "and",
+      "start": 5.3025,
+      "end": 5.3825
+    },
+    {
+      "text": "whether",
+      "start": 5.4425,
+      "end": 5.6825
+    },
+    {
+      "text": "you've",
+      "start": 5.7225,
+      "end": 5.8625
+    },
+    {
+      "text": "hit",
+      "start": 5.9025,
+      "end": 6.0225
+    },
+    {
+      "text": "your",
+      "start": 6.0625,
+      "end": 6.1825
+    },
+    {
+      "text": "limit.",
+      "start": 6.2625,
+      "end": 6.4825
+    }
+  ]
+}

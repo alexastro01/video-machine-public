@@ -4,6 +4,26 @@
   width: 1102px;
   height: 1102px;
 }
+.ap-presenter-close {
+  transform: translate(46px, -367px) scale(2.42);
+  transform-origin: 508px 1138px;
+}
+.ap-reaction.by-portrait img {
+  image-rendering: pixelated;
+}
+.ap-reaction-close {
+  transform: translate(-20px, -228px) scale(1.89);
+  transform-origin: 540px 1140px;
+}
+.ap-close-captions.by-captions {
+  top: 1330px;
+}
+.ap-point-down {
+  margin-left: 12px;
+  font-family: "Apple Color Emoji", "Noto Color Emoji", sans-serif;
+  font-size: 0.9em;
+  -webkit-text-stroke: 0;
+}
 .ap-card {
   position: absolute;
   display: flex;

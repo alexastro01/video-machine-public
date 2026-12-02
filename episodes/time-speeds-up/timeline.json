@@ -1,0 +1,818 @@
+{
+  "id": "time-speeds-up",
+  "duration": 55.2,
+  "fps": 30,
+  "frames": 1656,
+  "shots": [
+    {
+      "id": "candle",
+      "set": "time-bedroom",
+      "action": "blow-candle",
+      "start": 0,
+      "duration": 4.4,
+      "art": "birthday",
+      "animation": "birthday-blow",
+      "description": "Blow, reset, blow again; 26 appears on the cake."
+    },
+    {
+      "id": "text",
+      "set": "time-bedroom",
+      "action": "recall",
+      "start": 4.4,
+      "duration": 2.4,
+      "art": "bedroom",
+      "animation": "phone-scroll",
+      "description": "A friend's message interrupts a December evening."
+    },
+    {
+      "id": "camera-2008",
+      "set": "time-bedroom",
+      "action": "recall",
+      "start": 6.8,
+      "duration": 2.3,
+      "art": "bedroom",
+      "animation": null,
+      "description": "The childhood camera roll is full of distinct memories."
+    },
+    {
+      "id": "camera-2026",
+      "set": "time-bedroom",
+      "action": "recall",
+      "start": 9.1,
+      "duration": 2.7,
+      "art": "bedroom",
+      "animation": null,
+      "description": "This year's camera roll has 11 mostly repetitive screenshots."
+    },
+    {
+      "id": "cant-name-one",
+      "set": "time-bedroom",
+      "action": "recall",
+      "start": 11.8,
+      "duration": 2.2,
+      "art": "bedroom",
+      "animation": null,
+      "description": "The empty-year realization settles on his face."
+    },
+    {
+      "id": "same-laptop",
+      "set": "time-bedroom",
+      "action": "recall",
+      "start": 14,
+      "duration": 1.5,
+      "art": "routine-laptop",
+      "animation": null,
+      "description": "The same laptop fills the frame."
+    },
+    {
+      "id": "same-food",
+      "set": "time-bedroom",
+      "action": "recall",
+      "start": 15.5,
+      "duration": 1.4,
+      "art": "routine-food",
+      "animation": null,
+      "description": "Attention shifts to the same ordinary meal."
+    },
+    {
+      "id": "same-scroll",
+      "set": "time-bedroom",
+      "action": "recall",
+      "start": 16.9,
+      "duration": 1.4,
+      "art": "routine-phone",
+      "animation": null,
+      "description": "The same phone scroll completes the routine."
+    },
+    {
+      "id": "child-memories",
+      "set": "time-shelf",
+      "action": "save-memory",
+      "start": 18.3,
+      "duration": 2.9,
+      "art": "child-shelf",
+      "animation": null,
+      "description": "Childhood jars hold a first swim, first bike and bee sting."
+    },
+    {
+      "id": "adult-memory",
+      "set": "time-shelf",
+      "action": "save-memory",
+      "start": 21.2,
+      "duration": 4.1,
+      "art": "adult-shelf",
+      "animation": null,
+      "description": "One work jar compresses a repetitive year."
+    },
+    {
+      "id": "small-piece",
+      "set": "time-shelf",
+      "action": "recall",
+      "start": 25.3,
+      "duration": 4.7,
+      "art": "adult-shelf",
+      "animation": null,
+      "description": "An exact 20% slice becomes 2%; one theory, not proof."
+    },
+    {
+      "id": "try-something",
+      "set": "time-bedroom",
+      "action": "renew",
+      "start": 30,
+      "duration": 1.7,
+      "art": "bedroom",
+      "animation": "phone-set-down",
+      "description": "He puts the camera roll down and chooses to change the week."
+    },
+    {
+      "id": "one-new-thing",
+      "set": "time-shelf",
+      "action": "save-memory",
+      "start": 31.7,
+      "duration": 2.9,
+      "art": "adult-shelf",
+      "animation": null,
+      "description": "Five empty jars wait for five selected days from his week."
+    },
+    {
+      "id": "day-1",
+      "set": "time-city",
+      "action": "step",
+      "start": 34.6,
+      "duration": 2.0,
+      "art": "route",
+      "animation": null,
+      "description": "A new path leads through an unfamiliar amber street."
+    },
+    {
+      "id": "day-2",
+      "set": "time-city",
+      "action": "eat",
+      "start": 36.6,
+      "duration": 2.0,
+      "art": "food",
+      "animation": "food-taste",
+      "description": "He takes a bite and smiles at the unfamiliar food."
+    },
+    {
+      "id": "day-3",
+      "set": "time-lake",
+      "action": "renew",
+      "start": 38.6,
+      "duration": 2.2,
+      "art": "lake",
+      "animation": "lake-jump",
+      "description": "A short feet-first jump ends in a cold splash."
+    },
+    {
+      "id": "day-4",
+      "set": "time-city",
+      "action": "renew",
+      "start": 40.8,
+      "duration": 2.0,
+      "art": "grandma",
+      "animation": null,
+      "description": "He reconnects with Grandma on the phone."
+    },
+    {
+      "id": "day-5",
+      "set": "time-roof",
+      "action": "renew",
+      "start": 42.8,
+      "duration": 1.7,
+      "art": "roof",
+      "animation": null,
+      "description": "He sits safely on a rooftop as the sun rises."
+    },
+    {
+      "id": "week-shelf",
+      "set": "time-shelf",
+      "action": "save-memory",
+      "start": 44.5,
+      "duration": 2.0,
+      "art": "adult-shelf",
+      "animation": null,
+      "description": "The shelf now contains five distinct moments from the week."
+    },
+    {
+      "id": "holiday-paradox",
+      "set": "time-roof",
+      "action": "recall",
+      "start": 46.5,
+      "duration": 2.9,
+      "art": "roof",
+      "animation": null,
+      "description": "The contrast is named: fast now, longer in memory."
+    },
+    {
+      "id": "kid-returns",
+      "set": "time-roof",
+      "action": "renew",
+      "start": 49.4,
+      "duration": 4.8,
+      "art": "roof",
+      "animation": "roof-child-arrives",
+      "description": "His child self climbs up once and sits beside him."
+    },
+    {
+      "id": "candle-stays",
+      "set": "time-bedroom",
+      "action": "blow-candle",
+      "start": 54.2,
+      "duration": 1.0,
+      "art": "birthday",
+      "animation": null,
+      "description": "The candle remains lit; the picture returns to the opening."
+    }
+  ],
+  "words": [
+    {
+      "text": "Time",
+      "start": 0.16,
+      "end": 0.28,
+      "phrase": "hook"
+    },
+    {
+      "text": "didn't",
+      "start": 0.28,
+      "end": 0.7,
+      "phrase": "hook"
+    },
+    {
+      "text": "speed",
+      "start": 0.96,
+      "end": 1.06,
+      "phrase": "hook"
+    },
+    {
+      "text": "up.",
+      "start": 1.06,
+      "end": 1.3,
+      "phrase": "hook"
+    },
+    {
+      "text": "My",
+      "start": 1.96,
+      "end": 2.1,
+      "phrase": "hook"
+    },
+    {
+      "text": "brain",
+      "start": 2.26,
+      "end": 2.42,
+      "phrase": "hook"
+    },
+    {
+      "text": "just",
+      "start": 2.42,
+      "end": 2.64,
+      "phrase": "hook"
+    },
+    {
+      "text": "stopped",
+      "start": 2.64,
+      "end": 2.9,
+      "phrase": "hook"
+    },
+    {
+      "text": "saving",
+      "start": 2.9,
+      "end": 3.32,
+      "phrase": "hook"
+    },
+    {
+      "text": "it.",
+      "start": 3.32,
+      "end": 3.74,
+      "phrase": "hook"
+    },
+    {
+      "text": "Someone",
+      "start": 4.62,
+      "end": 4.78,
+      "phrase": "question"
+    },
+    {
+      "text": "asked",
+      "start": 4.78,
+      "end": 5.04,
+      "phrase": "question"
+    },
+    {
+      "text": "me",
+      "start": 5.04,
+      "end": 5.22,
+      "phrase": "question"
+    },
+    {
+      "text": "what",
+      "start": 5.22,
+      "end": 5.34,
+      "phrase": "question"
+    },
+    {
+      "text": "I",
+      "start": 5.34,
+      "end": 5.48,
+      "phrase": "question"
+    },
+    {
+      "text": "did",
+      "start": 5.48,
+      "end": 5.72,
+      "phrase": "question"
+    },
+    {
+      "text": "this",
+      "start": 5.72,
+      "end": 5.96,
+      "phrase": "question"
+    },
+    {
+      "text": "year,",
+      "start": 5.96,
+      "end": 6.26,
+      "phrase": "question"
+    },
+    {
+      "text": "and",
+      "start": 10.6,
+      "end": 10.7,
+      "phrase": "empty-year"
+    },
+    {
+      "text": "I",
+      "start": 10.7,
+      "end": 10.84,
+      "phrase": "empty-year"
+    },
+    {
+      "text": "couldn't",
+      "start": 10.9,
+      "end": 11.12,
+      "phrase": "empty-year"
+    },
+    {
+      "text": "name",
+      "start": 11.2,
+      "end": 11.32,
+      "phrase": "empty-year"
+    },
+    {
+      "text": "one",
+      "start": 11.32,
+      "end": 11.72,
+      "phrase": "empty-year"
+    },
+    {
+      "text": "thing.",
+      "start": 11.72,
+      "end": 12.1,
+      "phrase": "empty-year"
+    },
+    {
+      "text": "Same",
+      "start": 14.43,
+      "end": 14.53,
+      "phrase": "laptop"
+    },
+    {
+      "text": "laptop,",
+      "start": 14.53,
+      "end": 14.75,
+      "phrase": "laptop"
+    },
+    {
+      "text": "same",
+      "start": 15.58,
+      "end": 15.86,
+      "phrase": "same-food"
+    },
+    {
+      "text": "food,",
+      "start": 15.86,
+      "end": 16.36,
+      "phrase": "same-food"
+    },
+    {
+      "text": "same",
+      "start": 16.96,
+      "end": 17.24,
+      "phrase": "scroll"
+    },
+    {
+      "text": "scroll.",
+      "start": 17.24,
+      "end": 17.68,
+      "phrase": "scroll"
+    },
+    {
+      "text": "My",
+      "start": 21.44,
+      "end": 21.54,
+      "phrase": "one-day"
+    },
+    {
+      "text": "brain",
+      "start": 21.54,
+      "end": 21.88,
+      "phrase": "one-day"
+    },
+    {
+      "text": "filed",
+      "start": 21.88,
+      "end": 22.18,
+      "phrase": "one-day"
+    },
+    {
+      "text": "the",
+      "start": 22.18,
+      "end": 22.36,
+      "phrase": "one-day"
+    },
+    {
+      "text": "whole",
+      "start": 22.36,
+      "end": 22.76,
+      "phrase": "one-day"
+    },
+    {
+      "text": "year",
+      "start": 22.76,
+      "end": 22.86,
+      "phrase": "one-day"
+    },
+    {
+      "text": "as",
+      "start": 23.14,
+      "end": 23.34,
+      "phrase": "one-day"
+    },
+    {
+      "text": "one",
+      "start": 23.56,
+      "end": 23.7,
+      "phrase": "one-day"
+    },
+    {
+      "text": "day,",
+      "start": 23.7,
+      "end": 24.08,
+      "phrase": "one-day"
+    },
+    {
+      "text": "and",
+      "start": 26.1,
+      "end": 26.5,
+      "phrase": "piece"
+    },
+    {
+      "text": "every",
+      "start": 26.6,
+      "end": 26.9,
+      "phrase": "piece"
+    },
+    {
+      "text": "year",
+      "start": 26.9,
+      "end": 27.24,
+      "phrase": "piece"
+    },
+    {
+      "text": "is",
+      "start": 27.24,
+      "end": 27.52,
+      "phrase": "piece"
+    },
+    {
+      "text": "a",
+      "start": 27.52,
+      "end": 27.72,
+      "phrase": "piece"
+    },
+    {
+      "text": "smaller",
+      "start": 27.72,
+      "end": 28.04,
+      "phrase": "piece"
+    },
+    {
+      "text": "piece",
+      "start": 28.04,
+      "end": 28.4,
+      "phrase": "piece"
+    },
+    {
+      "text": "of",
+      "start": 28.4,
+      "end": 28.62,
+      "phrase": "piece"
+    },
+    {
+      "text": "me.",
+      "start": 28.62,
+      "end": 28.86,
+      "phrase": "piece"
+    },
+    {
+      "text": "So",
+      "start": 30.36,
+      "end": 30.46,
+      "phrase": "try"
+    },
+    {
+      "text": "I",
+      "start": 30.46,
+      "end": 30.6,
+      "phrase": "try"
+    },
+    {
+      "text": "tried",
+      "start": 30.6,
+      "end": 30.82,
+      "phrase": "try"
+    },
+    {
+      "text": "something.",
+      "start": 30.82,
+      "end": 31.1,
+      "phrase": "try"
+    },
+    {
+      "text": "One",
+      "start": 32.02,
+      "end": 32.18,
+      "phrase": "one-new-thing"
+    },
+    {
+      "text": "new",
+      "start": 32.18,
+      "end": 32.4,
+      "phrase": "one-new-thing"
+    },
+    {
+      "text": "thing",
+      "start": 32.4,
+      "end": 32.68,
+      "phrase": "one-new-thing"
+    },
+    {
+      "text": "every",
+      "start": 32.68,
+      "end": 33.18,
+      "phrase": "one-new-thing"
+    },
+    {
+      "text": "day",
+      "start": 33.18,
+      "end": 33.5,
+      "phrase": "one-new-thing"
+    },
+    {
+      "text": "for",
+      "start": 33.5,
+      "end": 33.82,
+      "phrase": "one-new-thing"
+    },
+    {
+      "text": "a",
+      "start": 33.82,
+      "end": 34.0,
+      "phrase": "one-new-thing"
+    },
+    {
+      "text": "week.",
+      "start": 34.0,
+      "end": 34.12,
+      "phrase": "one-new-thing"
+    },
+    {
+      "text": "A",
+      "start": 34.74,
+      "end": 34.9,
+      "phrase": "route"
+    },
+    {
+      "text": "new",
+      "start": 34.96,
+      "end": 35.06,
+      "phrase": "route"
+    },
+    {
+      "text": "route,",
+      "start": 35.06,
+      "end": 35.4,
+      "phrase": "route"
+    },
+    {
+      "text": "a",
+      "start": 36.72,
+      "end": 36.82,
+      "phrase": "food"
+    },
+    {
+      "text": "new",
+      "start": 36.82,
+      "end": 37.0,
+      "phrase": "food"
+    },
+    {
+      "text": "food,",
+      "start": 37.0,
+      "end": 37.38,
+      "phrase": "food"
+    },
+    {
+      "text": "a",
+      "start": 38.6,
+      "end": 38.78,
+      "phrase": "lake"
+    },
+    {
+      "text": "freezing",
+      "start": 39.06,
+      "end": 39.22,
+      "phrase": "lake"
+    },
+    {
+      "text": "lake,",
+      "start": 39.22,
+      "end": 39.64,
+      "phrase": "lake"
+    },
+    {
+      "text": "a",
+      "start": 40.8,
+      "end": 41.02,
+      "phrase": "grandma"
+    },
+    {
+      "text": "call",
+      "start": 41.06,
+      "end": 41.18,
+      "phrase": "grandma"
+    },
+    {
+      "text": "to",
+      "start": 41.18,
+      "end": 41.36,
+      "phrase": "grandma"
+    },
+    {
+      "text": "grandma,",
+      "start": 41.36,
+      "end": 41.68,
+      "phrase": "grandma"
+    },
+    {
+      "text": "a",
+      "start": 42.96,
+      "end": 43.06,
+      "phrase": "sunrise"
+    },
+    {
+      "text": "sunrise.",
+      "start": 43.06,
+      "end": 43.36,
+      "phrase": "sunrise"
+    },
+    {
+      "text": "That",
+      "start": 44.8,
+      "end": 44.94,
+      "phrase": "longer"
+    },
+    {
+      "text": "one",
+      "start": 44.94,
+      "end": 45.32,
+      "phrase": "longer"
+    },
+    {
+      "text": "week",
+      "start": 45.38,
+      "end": 45.64,
+      "phrase": "longer"
+    },
+    {
+      "text": "felt",
+      "start": 45.84,
+      "end": 45.96,
+      "phrase": "longer"
+    },
+    {
+      "text": "longer",
+      "start": 45.96,
+      "end": 46.32,
+      "phrase": "longer"
+    },
+    {
+      "text": "than",
+      "start": 46.32,
+      "end": 46.6,
+      "phrase": "longer"
+    },
+    {
+      "text": "the",
+      "start": 46.66,
+      "end": 46.76,
+      "phrase": "longer"
+    },
+    {
+      "text": "last",
+      "start": 46.76,
+      "end": 46.98,
+      "phrase": "longer"
+    },
+    {
+      "text": "three",
+      "start": 46.98,
+      "end": 47.38,
+      "phrase": "longer"
+    },
+    {
+      "text": "months.",
+      "start": 47.38,
+      "end": 47.78,
+      "phrase": "longer"
+    },
+    {
+      "text": "Do",
+      "start": 49.71,
+      "end": 49.85,
+      "phrase": "today"
+    },
+    {
+      "text": "one",
+      "start": 49.85,
+      "end": 50.19,
+      "phrase": "today"
+    },
+    {
+      "text": "thing",
+      "start": 50.19,
+      "end": 50.45,
+      "phrase": "today"
+    },
+    {
+      "text": "today",
+      "start": 50.45,
+      "end": 50.73,
+      "phrase": "today"
+    },
+    {
+      "text": "you've",
+      "start": 50.73,
+      "end": 51.11,
+      "phrase": "today"
+    },
+    {
+      "text": "never",
+      "start": 51.11,
+      "end": 51.41,
+      "phrase": "today"
+    },
+    {
+      "text": "done.",
+      "start": 51.41,
+      "end": 51.75,
+      "phrase": "today"
+    },
+    {
+      "text": "Then",
+      "start": 52.37,
+      "end": 52.51,
+      "phrase": "tell-me"
+    },
+    {
+      "text": "tell",
+      "start": 52.51,
+      "end": 52.67,
+      "phrase": "tell-me"
+    },
+    {
+      "text": "me",
+      "start": 52.67,
+      "end": 52.79,
+      "phrase": "tell-me"
+    },
+    {
+      "text": "what",
+      "start": 52.79,
+      "end": 52.93,
+      "phrase": "tell-me"
+    },
+    {
+      "text": "it",
+      "start": 52.93,
+      "end": 53.03,
+      "phrase": "tell-me"
+    },
+    {
+      "text": "was.",
+      "start": 53.03,
+      "end": 53.25,
+      "phrase": "tell-me"
+    }
+  ]
+}

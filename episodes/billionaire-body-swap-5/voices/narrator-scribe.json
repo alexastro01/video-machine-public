@@ -1,0 +1,148 @@
+{
+  "generation_id": "LRq3XuyulrvHtEk1fK9c",
+  "text": "Your new face opens his phone. Eight billion pounds? Then the bank asks this: \"Eight billion pounds, protected by Mr. Nibbles.\"",
+  "model_id": "eleven_scribe_v1",
+  "word_count": 21,
+  "words": [
+    {
+      "text": "Your",
+      "type": "word",
+      "start": 0.16,
+      "end": 0.26
+    },
+    {
+      "text": "new",
+      "type": "word",
+      "start": 0.36,
+      "end": 0.54
+    },
+    {
+      "text": "face",
+      "type": "word",
+      "start": 0.7,
+      "end": 0.98
+    },
+    {
+      "text": "opens",
+      "type": "word",
+      "start": 1.12,
+      "end": 1.38
+    },
+    {
+      "text": "his",
+      "type": "word",
+      "start": 1.42,
+      "end": 1.54
+    },
+    {
+      "text": "phone.",
+      "type": "word",
+      "start": 1.62,
+      "end": 2
+    },
+    {
+      "text": "Eight",
+      "type": "word",
+      "start": 2.6,
+      "end": 2.82
+    },
+    {
+      "text": "billion",
+      "type": "word",
+      "start": 3.08,
+      "end": 3.5
+    },
+    {
+      "text": "pounds?",
+      "type": "word",
+      "start": 3.66,
+      "end": 4.26
+    },
+    {
+      "text": "Then",
+      "type": "word",
+      "start": 4.84,
+      "end": 4.98
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 5.04,
+      "end": 5.12
+    },
+    {
+      "text": "bank",
+      "type": "word",
+      "start": 5.16,
+      "end": 5.42
+    },
+    {
+      "text": "asks",
+      "type": "word",
+      "start": 5.52,
+      "end": 5.76
+    },
+    {
+      "text": "this:",
+      "type": "word",
+      "start": 5.88,
+      "end": 6.18
+    },
+    {
+      "text": "\"Eight",
+      "type": "word",
+      "start": 6.66,
+      "end": 6.96
+    },
+    {
+      "text": "billion",
+      "type": "word",
+      "start": 7.12,
+      "end": 7.48
+    },
+    {
+      "text": "pounds,",
+      "type": "word",
+      "start": 7.6,
+      "end": 8.1
+    },
+    {
+      "text": "protected",
+      "type": "word",
+      "start": 8.56,
+      "end": 9.08
+    },
+    {
+      "text": "by",
+      "type": "word",
+      "start": 9.16,
+      "end": 9.36
+    },
+    {
+      "text": "Mister",
+      "type": "word",
+      "start": 9.42,
+      "end": 9.48
+    },
+    {
+      "text": "Nibbles.\"",
+      "type": "word",
+      "start": 9.78,
+      "end": 10.22
+    }
+  ],
+  "language_code": "eng",
+  "language_probability": 0.8776150941848755,
+  "spoken_duration_secs": 10.22,
+  "orthographicNormalizations": [
+    {
+      "index": 19,
+      "from": "Mr.",
+      "to": "Mister",
+      "reason": "Same spoken word; expand the transcriber\u2019s abbreviation without changing its timestamps."
+    }
+  ],
+  "sourceFile": "public/episodes/billionaire-body-swap-5/source-narrator-take-1.mp3",
+  "sourceTake": 1,
+  "sourceSha256": "4e71b6be0b64eed035349e7423d834b12ab909ff70bf5c05aa118d2a748b83d7"
+}

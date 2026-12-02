@@ -1,0 +1,40 @@
+{
+  "sourceSha256": "fa5cafb96cae7b2fae7f93dad1c855f2be576d4b410dcdfc61a3405e28467695",
+  "text": "[matter-of-fact] We review each other.",
+  "words": [
+    {
+      "text": "[matter-of-fact]",
+      "type": "word",
+      "start": 0,
+      "end": 0.147
+    },
+    {
+      "text": "We",
+      "type": "word",
+      "start": 0.16,
+      "end": 0.24
+    },
+    {
+      "text": "review",
+      "type": "word",
+      "start": 0.44,
+      "end": 0.64
+    },
+    {
+      "text": "each",
+      "type": "word",
+      "start": 0.76,
+      "end": 0.88
+    },
+    {
+      "text": "other.",
+      "type": "word",
+      "start": 1.04,
+      "end": 1.6
+    }
+  ],
+  "model": "eleven_scribe_v1",
+  "flowId": "76yrfHuhcLiFunEj3pWg",
+  "nodeId": "9JzfBRZDQoQHoWjDl6Tb",
+  "generationId": "uS6fiFmpbZI2g3bfIHhY"
+}

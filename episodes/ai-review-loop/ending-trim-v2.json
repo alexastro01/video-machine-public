@@ -1,0 +1,21 @@
+{
+  "source": "renders/ai-review-loop/ai-review-loop-v1.mp4",
+  "output": "renders/ai-review-loop/ai-review-loop-v2.mp4",
+  "frames": 1644,
+  "duration": 27.4,
+  "oldEndingHold": 2.1164163333333335,
+  "newEndingHold": 0.33308299999999846,
+  "pictureSource": "First 1644 decoded V1 frames, encoded at H.264 CRF 12; frame count and sampled pixel differences verified.",
+  "pictureReencoded": true,
+  "averageMeanAbsoluteChannelDifference": 0.06640252470970154,
+  "maximumFrameMeanAbsoluteChannelDifference": 0.13609068095684052,
+  "comparisonResolution": [
+    96,
+    170
+  ],
+  "rawNarrationPrefixByteIdentical": true,
+  "captionsAndWordTimesUnchanged": true,
+  "musicClosingFadeSeconds": 0.4,
+  "speechRegenerated": false,
+  "sha256": "fc8ba445ae1ca0bdc7276d9dcc0a102faedf9babd8e0bce767f547a3724aba58"
+}

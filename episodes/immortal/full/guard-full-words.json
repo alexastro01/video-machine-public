@@ -1,0 +1,35 @@
+{
+  "generation_id": "hOxg3BJttfvt5ixDjmN8",
+  "text": "Papers?\n\nDate of birth?",
+  "word_count": 4,
+  "spoken_duration_secs": 1.68,
+  "words": [
+    {
+      "text": "Papers?",
+      "type": "word",
+      "start": 0,
+      "end": 0.76
+    },
+    {
+      "text": "Date",
+      "type": "word",
+      "start": 0.816,
+      "end": 1.04
+    },
+    {
+      "text": "of",
+      "type": "word",
+      "start": 1.067,
+      "end": 1.12
+    },
+    {
+      "text": "birth?",
+      "type": "word",
+      "start": 1.187,
+      "end": 1.68
+    }
+  ],
+  "sourceTake": 1,
+  "sourceFile": "public/episodes/immortal/source-guard-full-take-1.mp3",
+  "removedDirectionTags": []
+}

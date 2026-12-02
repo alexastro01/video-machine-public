@@ -1,0 +1,193 @@
+{
+  "version": 1,
+  "title": "What If You Were Immortal?",
+  "status": "script-draft-for-review",
+  "language": "en",
+  "targetDurationSeconds": [360, 480],
+  "timingStatus": "Estimated only. Lock cuts and captions to selected recordings later.",
+  "chapters": [
+    {
+      "id": "airport-open",
+      "title": "The face in the painting",
+      "year": 2026,
+      "visual": "The scanner is already flashing red on frame 1. An officer turns a screen towards Norbert: his face beside the 1650 portrait. His pet rock travels through the X-ray belt. Keep the officer's identity hidden.",
+      "beats": [
+        {"id": "a01", "speaker": "officer", "text": "Sir... your face matches a painting. From 1650."},
+        {"id": "a02", "speaker": "norbert", "text": "Would you believe I have a twin?", "delivery": "Quick hopeful improvisation, then an uncertain smile."},
+        {"id": "a03", "speaker": "officer", "text": "The painting is in a museum."},
+        {"id": "a04", "speaker": "narrator", "text": "Norbert had survived fifteen centuries. Airport security was proving more difficult."},
+        {"id": "a05", "speaker": "norbert", "text": "Okay. Let me explain. It started with turnips.", "delivery": "Turns to camera. The rock exits the scanner behind him."}
+      ],
+      "transition": "The scanner roller becomes a cart wheel, then a turnip rolls into Norbert's hand. Rewind sound resolves into birds and field work."
+    },
+    {
+      "id": "the-deal",
+      "title": "The deal",
+      "year": 476,
+      "visual": "Late-antique farmland outside Ravenna, then a night chase and the approved witch's hut. Show a cut healing after Norbert signs, not before. The red scarf is his consistent identifying detail.",
+      "beats": [
+        {"id": "d01", "speaker": "narrator", "text": "Ravenna, Italy. The year is 476. Norbert is 22, farming with his best friend Marcus, when a messenger brings news."},
+        {"id": "d02", "speaker": "messenger", "text": "They've overthrown the emperor in Ravenna!"},
+        {"id": "d03", "speaker": "marcus", "text": "Is that bad?"},
+        {"id": "d04", "speaker": "norbert", "text": "For turnips?"},
+        {"id": "d05", "speaker": "narrator", "text": "The turnips survive the political upheaval. Norbert nearly doesn't. That night, a wolf chases him straight into a witch's kitchen."},
+        {"id": "d06", "speaker": "witch", "text": "You're terrified of dying."},
+        {"id": "d07", "speaker": "norbert", "text": "I'm 22. Around here that's basically retired."},
+        {"id": "d08", "speaker": "narrator", "text": "He isn't actually elderly. High childhood mortality dragged down life expectancy. But the wolf hasn't read the statistics."},
+        {"id": "d09", "speaker": "witch", "text": "I can fix that. Forever. Every century or so, when you least expect me, I'll ask one question. Had enough? Say yes, and it ends."},
+        {"id": "d10", "speaker": "norbert", "text": "I will never say yes.", "delivery": "Signs much too confidently."},
+        {"id": "d11", "speaker": "narrator", "text": "No ageing. No fatal illness. His wounds will heal. He checks for hidden fees. There are none that he understands."},
+        {"id": "d12", "speaker": "witch", "text": "For company.", "delivery": "Places the ordinary rock into his hand."},
+        {"id": "d13", "speaker": "norbert", "text": "It's a rock."},
+        {"id": "d14", "speaker": "witch", "text": "It's a good listener."}
+      ],
+      "transition": "The rock settles on the farmhouse table. Match its position as the seasons start changing."
+    },
+    {
+      "id": "marcus",
+      "title": "He doesn't age",
+      "year": 531,
+      "visual": "Repeat a shared field composition while Marcus ages and Norbert remains unchanged. Baskets get harder to lift. Later, Norbert instinctively sets out two cups. The second cup remains unused.",
+      "beats": [
+        {"id": "m01", "speaker": "narrator", "text": "At first, forever is excellent. Cuts close. Winters pass. He never wakes up with a bad back. Marcus, unfortunately, does."},
+        {"id": "m02", "speaker": "marcus", "text": "Norbert... what's your skincare routine?"},
+        {"id": "m03", "speaker": "norbert", "text": "Uh... turnips?"},
+        {"id": "m04", "speaker": "narrator", "text": "The same joke works for years. Then Marcus needs help carrying the basket. Then he stops coming to the field."},
+        {"id": "m05", "speaker": "marcus-old", "text": "You never changed. Not once.", "delivery": "Warm recognition, not an accusation."},
+        {"id": "m06", "speaker": "norbert", "text": "I thought we'd have more time.", "delivery": "Quiet and direct. No sobbing performance."},
+        {"id": "m07", "speaker": "narrator", "text": "By 531, Marcus is gone. Norbert still looks 22. He sets a second cup on the table before remembering."},
+        {"id": "m08", "speaker": "norbert", "text": "Okay. New rule. No more friends."},
+        {"id": "m09", "speaker": "narrator", "text": "He moves whenever his face starts raising questions. New village. New job. Same rock. Same empty chair."},
+        {"id": "m10", "speaker": "witch", "text": "Had enough?", "delivery": "Appears in a later-century haystack scene, after the village moves."},
+        {"id": "m11", "speaker": "norbert", "text": "Nope!"},
+        {"id": "m12", "speaker": "narrator", "text": "Then an entire continent starts coughing. And he doesn't."}
+      ],
+      "quietAction": "A brief cup-placement hesitation remains visibly active, with room tone and the ceramic contact audible."
+    },
+    {
+      "id": "black-death",
+      "title": "The Black Death",
+      "year": 1348,
+      "visual": "Norbert brings water to sick neighbours in an Italian village. No gore or later beaked plague-doctor costume. He leaves a coat beside a covered stretcher and writes his own name on a local burial list. Avoid presenting this as a national registration system.",
+      "beats": [
+        {"id": "b01", "speaker": "narrator", "text": "By 1348, the Black Death is tearing through Europe. Norbert carries water to his neighbours. He waits for a fever. Nothing."},
+        {"id": "b02", "speaker": "priest", "text": "You're the only healthy man in the village. That's witchcraft."},
+        {"id": "b03", "speaker": "norbert", "text": "Technically, yes."},
+        {"id": "b04", "speaker": "narrator", "text": "Explaining the contract seems unwise. So he writes his own name on a burial list, leaves his coat beside a covered stretcher, and slips away."},
+        {"id": "b05", "speaker": "narrator", "text": "He waits to see who comes looking. Nobody does. This time, there is nobody left who knows him."},
+        {"id": "b06", "speaker": "witch", "text": "Had enough?", "delivery": "Gentle, without a comic entrance."},
+        {"id": "b07", "speaker": "norbert", "text": "No. Not yet.", "pauseBeforeSeconds": 3, "delivery": "Watches his thumb move over the rock, then answers."},
+        {"id": "b08", "speaker": "narrator", "text": "He can survive the disease. He can't make himself go back. And soon, disappearing gets harder."}
+      ]
+    },
+    {
+      "id": "paperwork",
+      "title": "The paperwork",
+      "year": 1538,
+      "visual": "English parish desk. Pen, register, a waiting person and a credible readable entry. The naming gag changes the written name rather than placing decorative floating labels around the actor.",
+      "beats": [
+        {"id": "p01", "speaker": "narrator", "text": "England, 1538. Parishes are ordered to record baptisms, marriages and burials. Norbert has spent centuries escaping his past. Now somebody wants it in a book."},
+        {"id": "p02", "speaker": "clerk", "text": "Name? Baptism date? Parents?"},
+        {"id": "p03", "speaker": "norbert", "text": "Norbert. Tuesday. Yes."},
+        {"id": "p04", "speaker": "clerk", "text": "Your surname?"},
+        {"id": "p05", "speaker": "narrator", "text": "He tries Norbertus. Then Norbert the Second. By the next register, he's running out of ideas."},
+        {"id": "p06", "speaker": "clerk", "text": "Norbert Norbertson?"},
+        {"id": "p07", "speaker": "norbert", "text": "Proud family tradition."},
+        {"id": "p08", "speaker": "narrator", "text": "A new name gets him through. Unfortunately, his next mistake comes with a frame."}
+      ]
+    },
+    {
+      "id": "painting",
+      "title": "The painting",
+      "year": 1650,
+      "visual": "Amsterdam canal market and a warm portrait studio. Anna is a distinctive new character. Recreate the thumbnail's portrait identity and gold-versus-blue lighting. Later, a museum visitor sees the painting with Norbert standing in front of it.",
+      "beats": [
+        {"id": "t01", "speaker": "narrator", "text": "Amsterdam, 1650. He meets Anna while arguing over the price of a turnip. She wins. He laughs before he remembers he isn't supposed to get attached."},
+        {"id": "t02", "speaker": "anna", "text": "Do you always carry that rock?"},
+        {"id": "t03", "speaker": "norbert", "text": "He's been through a lot."},
+        {"id": "t04", "speaker": "anna", "text": "He can come too."},
+        {"id": "t05", "speaker": "narrator", "text": "For the first time in over a thousand years, he starts planning next week with another person."},
+        {"id": "t06", "speaker": "anna", "text": "Get your portrait done. For me."},
+        {"id": "t07", "speaker": "painter", "text": "Don't move."},
+        {"id": "t08", "speaker": "norbert", "text": "For how long?"},
+        {"id": "t09", "speaker": "painter", "text": "Yes."},
+        {"id": "t10", "speaker": "narrator", "text": "When she sees the finished painting, she asks one ordinary question."},
+        {"id": "t11", "speaker": "anna", "text": "Will you still be here in ten years?"},
+        {"id": "t12", "speaker": "narrator", "text": "He sees Marcus's empty chair. That night, he packs before she wakes. The portrait stays."},
+        {"id": "t13", "speaker": "norbert", "text": "Eh. Who's ever going to see this again?"},
+        {"id": "t14", "speaker": "narrator", "text": "Centuries later, a museum hangs it at eye level."}
+      ],
+      "continuity": "The finished portrait includes the rock, unchanged face, period clothing and red fabric. Match it exactly on the airport screen later."
+    },
+    {
+      "id": "photography",
+      "title": "The photograph",
+      "year": 1839,
+      "visual": "Early daguerreotype setup. No magnesium flash or modern paper print. The long exposure creates a blurred face on a metal plate while the motionless rock stays sharp.",
+      "beats": [
+        {"id": "f01", "speaker": "narrator", "text": "In 1839, Daguerre's photographic process is announced. A face can now be recorded without a painter. Norbert finds the one comforting detail."},
+        {"id": "f02", "speaker": "photographer", "text": "Hold perfectly still for several minutes."},
+        {"id": "f03", "speaker": "narrator", "text": "He tries. A feather tickles his nose. The sneeze ruins his face and leaves the rock beautifully sharp."},
+        {"id": "f04", "speaker": "norbert", "text": "Perfect. Do it again."},
+        {"id": "f05", "speaker": "narrator", "text": "He buys the plate. But he can't buy every camera that's coming."}
+      ]
+    },
+    {
+      "id": "passports",
+      "title": "Papers, please",
+      "year": 1920,
+      "visual": "A permissive pre-war crossing contrasts with a later passport queue. Date shifts are explicit. The clerk compares a photograph and face. The witch waits behind Norbert.",
+      "beats": [
+        {"id": "s01", "speaker": "narrator", "text": "Before the First World War, British travellers often went abroad without a passport. That changes. In 1920, an international conference agrees a standard passport format."},
+        {"id": "s02", "speaker": "guard", "text": "Papers?"},
+        {"id": "s03", "speaker": "norbert", "text": "I have... a rock."},
+        {"id": "s04", "speaker": "guard", "text": "Date of birth?"},
+        {"id": "s05", "speaker": "norbert", "text": "You want the short answer?"},
+        {"id": "s06", "speaker": "narrator", "text": "Behind him, a familiar woman shuffles forward in the queue."},
+        {"id": "s07", "speaker": "witch", "text": "Had enough?"},
+        {"id": "s08", "speaker": "norbert", "text": "Getting... close."},
+        {"id": "s09", "speaker": "narrator", "text": "Names can change. A photograph keeps asking the same question."}
+      ]
+    },
+    {
+      "id": "the-trap",
+      "title": "The trap",
+      "year": 2026,
+      "visual": "Phone cameras, accidental tags and an absurd family-tree interface. Match the opening airport's positions, scanner direction, portrait crop and lighting. The officer removes her cap to reveal the familiar witch.",
+      "beats": [
+        {"id": "r01", "speaker": "narrator", "text": "By 2026, he isn't dodging one photograph. He's dodging everybody's. A stranger's holiday video. A tagged group photo. A family-tree website that keeps connecting the same face."},
+        {"id": "r02", "speaker": "norbert", "text": "Stop suggesting me as my own ancestor."},
+        {"id": "r03", "speaker": "narrator", "text": "Then he reaches the airport. The portrait is on the officer's screen. The rock rolls out of the X-ray machine."},
+        {"id": "r04", "speaker": "officer", "text": "Explain this."},
+        {"id": "r05", "speaker": "norbert", "text": "You know what? I've had enough.", "delivery": "Exhaustion, not a triumphant punchline."},
+        {"id": "r06", "speaker": "narrator", "text": "The officer removes her cap."},
+        {"id": "r07", "speaker": "witch", "text": "Finally. Fifteen hundred and fifty years."}
+      ],
+      "fictionNote": "The portrait-matching airport and family-tree results are fictional story devices, not claims about real security or ancestry services."
+    },
+    {
+      "id": "the-choice",
+      "title": "Not yet",
+      "year": 2026,
+      "visual": "The child makes room on a bench. Norbert nearly leaves, then sits. A simple rock-paper-scissors game gives him a reason to stay. Only after the decision does the rock make its unmistakable final blink.",
+      "beats": [
+        {"id": "e01", "speaker": "witch", "text": "So? Yes?"},
+        {"id": "e02", "speaker": "kid", "text": "Is that your pet?"},
+        {"id": "e03", "speaker": "norbert", "text": "Yeah. He's fifteen hundred and fifty. I'm fifteen hundred and seventy-two."},
+        {"id": "e04", "speaker": "kid", "text": "Cool. I'm nine."},
+        {"id": "e05", "speaker": "narrator", "text": "The kid makes room on the bench. Norbert starts to walk away. Then he sits down."},
+        {"id": "e06", "speaker": "kid", "text": "Rock, paper, scissors?"},
+        {"id": "e07", "speaker": "norbert", "text": "I've been training for this."},
+        {"id": "e08", "speaker": "narrator", "text": "Someone laughs, and he doesn't start planning how to leave."},
+        {"id": "e09", "speaker": "norbert", "text": "I wasn't scared of dying. I was scared of losing people, so I stopped living."},
+        {"id": "e10", "speaker": "witch", "text": "And now?"},
+        {"id": "e11", "speaker": "norbert", "text": "No. Not yet. But this time I'm making friends."},
+        {"id": "e12", "speaker": "witch", "text": "Good. Your contract auto-renews."},
+        {"id": "e13", "speaker": "narrator", "text": "His next check-in is a hundred years away. For once, he's making plans for tomorrow."},
+        {"id": "e14", "speaker": "kid", "text": "What's your name?"},
+        {"id": "e15", "speaker": "norbert", "text": "Norbert. Just Norbert."}
+      ],
+      "ending": "The rock blinks. A scanner beep recalls the opening. Resolve the musical theme naturally; do not restart the entire airport scene or add a title/end card. A small next-check-in date can appear on the witch's actual contract, not as a floating banner."
+    }
+  ]
+}

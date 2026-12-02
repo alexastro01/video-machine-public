@@ -1,0 +1,24 @@
+{
+  "rate": 1.2,
+  "gapAfterLastWordFrames": 12,
+  "pickupLeadFrames": 5,
+  "holdAfterSpeechFrames": 47,
+  "line": "Comment “design” and I’ll send you everything for free.",
+  "captionEnds": [1, 5, 8],
+  "keywordWord": 1,
+  "postWord": 3,
+  "attachmentWord": 6,
+  "accentWords": [0, 1, 4, 8],
+  "keyword": "design",
+  "speaker": "Alex Astro",
+  "fileTitle": "Design resources",
+  "fileDetail": "References & skills",
+  "thumbnail": "media/serif/00079.jpg",
+  "backThumbnail": "media/flags/00046.jpg",
+  "sounds": {
+    "enter": {"file":"Swishes/Sharp swoosh.wav","in":0.11,"out":0.37,"accent":0.18,"peak":0.052},
+    "key": {"file":"mix/soundreality-ui-tuping-391160.mp3","in":0.105,"out":0.169,"accent":0.121,"peak":0.034},
+    "post": {"file":"Clicks/Click_02.wav","in":0,"out":0.12,"accent":0.00325,"peak":0.07},
+    "attachment": {"file":"mix/floraphonic-ui-pop-up-5-197889.mp3","in":0.010,"out":0.088,"accent":0.025,"peak":0.095}
+  }
+}

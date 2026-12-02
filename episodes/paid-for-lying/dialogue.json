@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "revision": 1,
+  "fps": 30,
+  "voices": {
+    "miko": {"name": "ElevenLabs Charlie", "source": "source-miko-take-1.mp3", "words": "miko-independent.json"},
+    "narrator": {"name": "ElevenLabs Amara", "source": "source-narrator-take-1.mp3", "words": "narrator-independent.json"},
+    "cashier": {"name": "ElevenLabs Chris", "source": "source-cashier-take-1.mp3", "words": "cashier-independent.json"},
+    "mum": {"name": "ElevenLabs Jessica", "source": "source-mum-take-1.mp3", "words": "mum-independent.json"},
+    "pickup": {"name": "ElevenLabs Charlie", "source": "source-pickup-take-1.mp3", "words": "pickup-independent.json"}
+  },
+  "lines": [
+    {"id": "premise", "speaker": "narrator", "text": "You get paid for lying."},
+    {"id": "mondays", "speaker": "miko", "text": "I love Mondays!"},
+    {"id": "exams", "speaker": "miko", "text": "I passed my exams!"},
+    {"id": "debt", "speaker": "miko", "text": "I have no debt!"},
+    {"id": "rule", "speaker": "narrator", "text": "But spend it all in five minutes. Leave any, and everyone you lie to gets the truth."},
+    {"id": "buy", "speaker": "miko", "text": "I'll take it."},
+    {"id": "card", "speaker": "cashier", "text": "Card only."},
+    {"id": "rush", "speaker": "narrator", "text": "By the time you find a shop that takes cash, you've got ten seconds."},
+    {"id": "change", "speaker": "miko", "text": "Keep the change."},
+    {"id": "relief", "speaker": "pickup", "text": "That's all of it."},
+    {"id": "compliment", "speaker": "cashier", "text": "Nice scarf."},
+    {"id": "thanks", "speaker": "miko", "text": "Thanks. Love your haircut."},
+    {"id": "wait", "speaker": "pickup", "text": "No, wait!"},
+    {"id": "mum", "speaker": "mum", "text": "You FAILED your exams?"}
+  ],
+  "music": {
+    "source": "public/episodes/girlfriend-spy-test/source-music.mp3",
+    "provenance": "episodes/girlfriend-spy-test/music-provenance.json",
+    "lufs": -25.5,
+    "fadeSeconds": 2.2
+  }
+}

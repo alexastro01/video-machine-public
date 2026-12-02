@@ -1,0 +1,40 @@
+{
+  "dinner-room": [
+    "output/imagegen/alex-astro-cs-enrollment/empty-hall.png"
+  ],
+  "career-board": [
+    "output/imagegen/alex-astro-cs-enrollment/empty-hall.png"
+  ],
+  "study-room": [
+    "output/imagegen/alex-astro-cs-enrollment/empty-hall.png"
+  ],
+  "portal-court": [
+    "output/imagegen/alex-astro-cs-enrollment/empty-hall.png"
+  ],
+  "dinner-family": [
+    "public/episodes/alex-astro-cs-enrollment/art/seated.png"
+  ],
+  "study-friends": [
+    "public/episodes/alex-astro-cs-enrollment/art/seated.png"
+  ],
+  "recruiters": [
+    "public/episodes/alex-astro-job-market-hell/art/alex-listen.png"
+  ],
+  "alex-acting": [
+    "public/episodes/alex-astro-job-market-hell/art/alex-listen.png"
+  ],
+  "aunt-chat": [
+    "output/imagegen/alex-astro-job-market-hell/portrait-question.png"
+  ],
+  "opus-chat": [
+    "output/imagegen/alex-astro-job-market-hell/portrait-opus.png"
+  ],
+  "trophy-alex": [
+    "public/episodes/alex-astro-cs-enrollment/full/art/win.png",
+    "public/episodes/alex-astro-cs-enrollment/full/art/trophy.png"
+  ],
+  "opus-aside": [
+    "public/episodes/alex-astro-job-market-hell/art/opus-listen.png",
+    "public/episodes/alex-astro-cs-enrollment/portraits/opus-secret.png"
+  ]
+}

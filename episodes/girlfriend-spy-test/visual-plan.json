@@ -1,0 +1,222 @@
+{
+  "title": "Is Your Girlfriend a Chinese Spy?",
+  "premise": "Miko\u2019s fictional spy-girlfriend checklist escalates until an integrated-graphics laptop makes the girlfriend leave.",
+  "events": {
+    "point": {
+      "line": "hook",
+      "word": "Quick",
+      "offset": -0.045
+    },
+    "leagueCheck": {
+      "line": "league",
+      "word": "league",
+      "offset": 0.05
+    },
+    "aiCheck": {
+      "line": "ai",
+      "word": "AI",
+      "offset": 0.05
+    },
+    "gpuReveal": {
+      "line": "gpu",
+      "word": "GPU",
+      "offset": -0.12
+    },
+    "ignored": {
+      "line": "gpu",
+      "word": "never",
+      "offset": -0.08
+    },
+    "gpuCheck": {
+      "line": "gpu",
+      "word": "you",
+      "last": true,
+      "offset": 0.05
+    },
+    "barMeet": {
+      "line": "taipei",
+      "word": "meet"
+    },
+    "taipeiCheck": {
+      "line": "taipei",
+      "edge": "end",
+      "offset": -0.04
+    },
+    "alarm": {
+      "line": "taipei",
+      "edge": "end",
+      "offset": -0.02
+    },
+    "lower": {
+      "line": "asset"
+    },
+    "asset": {
+      "line": "asset",
+      "word": "asset",
+      "offset": -0.1
+    },
+    "laptop": {
+      "line": "relax"
+    },
+    "chip": {
+      "line": "relax",
+      "word": "integrated",
+      "offset": -0.07
+    },
+    "exit": {
+      "line": "relax",
+      "edge": "end",
+      "offset": -0.11
+    },
+    "door": {
+      "line": "relax",
+      "edge": "end",
+      "offset": 0.07
+    },
+    "smoke": {
+      "line": "relax",
+      "edge": "end",
+      "offset": 0.28
+    },
+    "complete": {
+      "line": "complete"
+    },
+    "loop": {
+      "durationOffset": -0.16
+    },
+    "typing": {
+      "line": "ai",
+      "word": "work",
+      "offset": -0.12
+    }
+  },
+  "shots": [
+    {
+      "id": "hook",
+      "set": "spy-home",
+      "action": "reveal",
+      "anchor": "Is your girlfriend",
+      "description": "Miko is already talking, clipboard in hand; a pen flick starts the test.",
+      "at": {
+        "absolute": 0
+      }
+    },
+    {
+      "id": "point",
+      "set": "spy-home",
+      "action": "warn",
+      "anchor": "Quick test",
+      "description": "A fast image cut puts Miko\u2019s finger straight toward the viewer.",
+      "at": {
+        "event": "point"
+      }
+    },
+    {
+      "id": "league",
+      "set": "spy-home",
+      "action": "meet",
+      "anchor": "Is she way",
+      "description": "The leather-jacket nerd stands proudly beside his confident girlfriend.",
+      "at": {
+        "line": "league",
+        "offset": -0.03
+      }
+    },
+    {
+      "id": "servers",
+      "set": "spy-servers",
+      "action": "tap",
+      "anchor": "Do you work",
+      "description": "Hoodie nerd types; server lights respond, then the second check lands.",
+      "at": {
+        "line": "ai",
+        "offset": -0.03
+      }
+    },
+    {
+      "id": "gpu",
+      "set": "spy-home",
+      "action": "reveal",
+      "anchor": "Does she look",
+      "description": "A detailed dual-fan GPU enters a warm spotlight; her gaze follows it.",
+      "at": {
+        "line": "gpu",
+        "offset": -0.03
+      }
+    },
+    {
+      "id": "ignored",
+      "set": "spy-home",
+      "action": "puzzle",
+      "anchor": "never looks",
+      "description": "The nerd waits for her attention, but she keeps admiring the GPU.",
+      "at": {
+        "event": "ignored"
+      }
+    },
+    {
+      "id": "taipei",
+      "set": "spy-bar",
+      "action": "meet",
+      "anchor": "Did you meet",
+      "description": "The couple at a warm Taipei bar; foreground drinks and a neon reflection.",
+      "at": {
+        "line": "taipei",
+        "offset": -0.03
+      }
+    },
+    {
+      "id": "alarm",
+      "set": "spy-bar",
+      "action": "warn",
+      "anchor": "Taipei",
+      "description": "The fourth green check triggers a compact warning light and alarm.",
+      "at": {
+        "event": "alarm"
+      }
+    },
+    {
+      "id": "asset",
+      "set": "spy-home",
+      "action": "warn",
+      "anchor": "Bro",
+      "description": "Miko lowers his clipboard and delivers the dry verdict to the camera.",
+      "at": {
+        "line": "asset",
+        "offset": -0.02
+      }
+    },
+    {
+      "id": "laptop",
+      "set": "spy-home",
+      "action": "reveal",
+      "anchor": "Relax",
+      "description": "The relieved nerd presents an ordinary laptop, talking with a smug smile.",
+      "at": {
+        "line": "relax",
+        "offset": -0.03
+      }
+    },
+    {
+      "id": "exit",
+      "set": "spy-home",
+      "action": "dodge",
+      "anchor": "graphics",
+      "description": "Her expression changes, she turns and dashes out; smoke and a swinging door remain.",
+      "at": {
+        "event": "exit"
+      }
+    },
+    {
+      "id": "complete",
+      "set": "spy-home",
+      "action": "stop",
+      "anchor": "Test complete",
+      "description": "Miko speaks a deadpan conclusion; the clipboard wipe returns to the opening.",
+      "at": {
+        "line": "complete",
+        "offset": -0.02
+      }
+    }
+  ]
+}

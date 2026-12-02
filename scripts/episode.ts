@@ -100,11 +100,10 @@ if (operation === "projects") {
       ? json<{ project?: string }>(manifest).project
       : undefined,
   );
-  const status = existsSync(production)
-    ? json<Record<string, unknown>>(production)
-    : existsSync(`episodes/${id}/brief.md`)
+  const status =
+    !existsSync(production) && existsSync(`episodes/${id}/brief.md`)
       ? { draft: briefDraft(id) }
-      : { manifest, productionRecord: null };
+      : json<Record<string, unknown>>(production);
   console.log(JSON.stringify({ ...status, project }, null, 2));
 } else if (
   operation === "brief" ||

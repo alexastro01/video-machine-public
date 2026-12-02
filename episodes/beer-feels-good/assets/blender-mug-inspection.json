@@ -1,0 +1,43 @@
+{
+  "asset": "mug",
+  "fps": 60,
+  "range": [
+    1,
+    64
+  ],
+  "worldUp": "+Z",
+  "characterRig": false,
+  "rootMotion": "Stationary prop; authored rotation. Bubble particles rise in local +Z.",
+  "samples": [
+    {
+      "frame": 1,
+      "cameraBounds": [
+        0.20840273797512054,
+        0.12625104188919067,
+        0.789516806602478,
+        0.7918815016746521
+      ],
+      "insideFrame": true
+    },
+    {
+      "frame": 32,
+      "cameraBounds": [
+        0.21879273653030396,
+        0.12989436089992523,
+        0.8100771307945251,
+        0.7881787419319153
+      ],
+      "insideFrame": true
+    },
+    {
+      "frame": 64,
+      "cameraBounds": [
+        0.23493334650993347,
+        0.13555413484573364,
+        0.8250369429588318,
+        0.782886803150177
+      ],
+      "insideFrame": true
+    }
+  ]
+}

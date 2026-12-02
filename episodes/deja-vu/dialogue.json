@@ -1,0 +1,58 @@
+{
+  "voices": {
+    "miko": "ash",
+    "witch": "marin"
+  },
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "lines": [
+    {
+      "id": "01",
+      "speaker": "miko",
+      "voice": "ash",
+      "text": "Wait… I've been here before.",
+      "instructions": "Young man, curious and impulsive. Stopping mid-step in a cafe, suddenly unsettled. Start immediately with no breath. A short drawn-out 'Wait…' then a quick, puzzled 'I've been here before.' Natural, not theatrical."
+    },
+    {
+      "id": "02",
+      "speaker": "witch",
+      "voice": "marin",
+      "text": "You've never been here.",
+      "instructions": "Dry, amused witch speaking from off-screen. Low, confident, a little teasing. Brisk, matter-of-fact. Start immediately."
+    },
+    {
+      "id": "03",
+      "speaker": "witch",
+      "voice": "marin",
+      "text": "Past life?",
+      "instructions": "Dry witch, mock-mysterious, slightly raised eyebrow in the voice. Short and playful, as if offering a tempting idea she doesn't believe."
+    },
+    {
+      "id": "04",
+      "speaker": "miko",
+      "voice": "ash",
+      "text": "Really?!",
+      "instructions": "Young man, wide-eyed, thrilled and hopeful. One quick excited exclamation. Start immediately."
+    },
+    {
+      "id": "05",
+      "speaker": "witch",
+      "voice": "marin",
+      "text": "No.",
+      "instructions": "Dry witch, flat deadpan, instant. One clipped word."
+    },
+    {
+      "id": "06",
+      "speaker": "witch",
+      "voice": "marin",
+      "text": "Same layout as a room you forgot. Familiar, plus no memory, equals déjà vu.",
+      "instructions": "Dry, clever witch explaining briskly and clearly, like revealing a neat trick. Brisk pace with no long pauses. Light emphasis on 'layout', 'familiar', 'no memory' and 'déjà vu'. Pronounce déjà vu the French way: day-zhah voo."
+    },
+    {
+      "id": "07",
+      "speaker": "witch",
+      "voice": "marin",
+      "text": "So next time you walk in and think…",
+      "instructions": "Dry witch, sly and knowing, leading into a punchline. Quick and even. Let the last word trail off as if the next voice finishes the sentence."
+    }
+  ]
+}

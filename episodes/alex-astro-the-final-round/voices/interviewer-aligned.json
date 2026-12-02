@@ -1,0 +1,158 @@
+{
+  "source": "public/episodes/alex-astro-the-final-round/source-interviewer-take-1.mp3",
+  "sha256": "c4db932b9ded5f26a2d68e56563817701972078e9557cb1e64d9045c63d06100",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "YOU BROUGHT YOUR A EYE TO A JOB INTERVIEW WHO WROTE THE BACK END AND WHO FIXED THAT CHECU OUT BUG WE'D LOVE TO TALK SALARY ALEX COULD YOU GIVE US THE ROOM",
+  "words": [
+    {
+      "text": "You",
+      "start": 0.1425,
+      "end": 0.2625
+    },
+    {
+      "text": "brought",
+      "start": 0.3425,
+      "end": 0.5625
+    },
+    {
+      "text": "your",
+      "start": 0.6025,
+      "end": 0.7225
+    },
+    {
+      "text": "AI",
+      "start": 0.9225,
+      "end": 1.2225
+    },
+    {
+      "text": "to",
+      "start": 1.3625,
+      "end": 1.4425
+    },
+    {
+      "text": "a",
+      "start": 1.5425,
+      "end": 1.5625
+    },
+    {
+      "text": "job",
+      "start": 1.6625,
+      "end": 1.9025
+    },
+    {
+      "text": "interview?",
+      "start": 1.9825,
+      "end": 2.3025
+    },
+    {
+      "text": "Who",
+      "start": 2.9025,
+      "end": 3.0025
+    },
+    {
+      "text": "wrote",
+      "start": 3.0425,
+      "end": 3.2025
+    },
+    {
+      "text": "the",
+      "start": 3.2425,
+      "end": 3.3225
+    },
+    {
+      "text": "backend?",
+      "start": 3.3625,
+      "end": 3.8225
+    },
+    {
+      "text": "And",
+      "start": 4.2425,
+      "end": 4.3225
+    },
+    {
+      "text": "who",
+      "start": 4.5825,
+      "end": 4.6825
+    },
+    {
+      "text": "fixed",
+      "start": 4.8025,
+      "end": 5.0225
+    },
+    {
+      "text": "that",
+      "start": 5.0625,
+      "end": 5.1825
+    },
+    {
+      "text": "checkout",
+      "start": 5.2825,
+      "end": 5.6625
+    },
+    {
+      "text": "bug?",
+      "start": 5.7225,
+      "end": 5.9225
+    },
+    {
+      "text": "We’d",
+      "start": 6.4825,
+      "end": 6.6625
+    },
+    {
+      "text": "love",
+      "start": 6.8425,
+      "end": 7.1025
+    },
+    {
+      "text": "to",
+      "start": 7.1825,
+      "end": 7.2425
+    },
+    {
+      "text": "talk",
+      "start": 7.2825,
+      "end": 7.4625
+    },
+    {
+      "text": "salary.",
+      "start": 7.5425,
+      "end": 7.9825
+    },
+    {
+      "text": "Alex,",
+      "start": 8.6025,
+      "end": 8.8025
+    },
+    {
+      "text": "could",
+      "start": 9.1025,
+      "end": 9.2625
+    },
+    {
+      "text": "you",
+      "start": 9.3025,
+      "end": 9.3825
+    },
+    {
+      "text": "give",
+      "start": 9.4425,
+      "end": 9.5625
+    },
+    {
+      "text": "us",
+      "start": 9.6225,
+      "end": 9.6825
+    },
+    {
+      "text": "the",
+      "start": 9.7425,
+      "end": 9.8225
+    },
+    {
+      "text": "room?",
+      "start": 9.8625,
+      "end": 10.0425
+    }
+  ]
+}

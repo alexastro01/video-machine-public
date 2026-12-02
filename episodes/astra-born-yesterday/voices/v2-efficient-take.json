@@ -1,0 +1,31 @@
+{
+  "provider": "OpenAI API",
+  "endpoint": "/v1/audio/speech",
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "coral",
+  "input": "I'm not lazy, I'm efficient! Why are y'all so mean?",
+  "instructions": "You are performing Astra, the teenage anime heroine of a comedy short, as a girl doing a school livestream. Give her a clearly feminine, youthful speaking voice. Use bright, light head resonance, a clear high register, lively melodic inflections and an easy American accent. Her small quick consonants and playful pitch lifts should sound like unforced conversation. Keep this voice for the entire line, including its lowest notes. She's defending herself to her friends. Punch 'efficient' with sassy confidence, then soften immediately into a genuinely stung, incredulous 'Why are y’all so mean?' Give 'mean' a small upward and then falling inflection. Keep the whole thought quick, about three seconds. No sighs, ad libs or laughs. Speak only the supplied words.",
+  "response_format": "wav",
+  "speed": 1,
+  "createdAt": "2026-11-18T15:54:30.527Z",
+  "requestId": "req_de7bd59e99884901bee827ffeb161c82",
+  "sourceFile": "public/episodes/astra-born-yesterday/voices/v2-efficient-raw.wav",
+  "automaticRetries": 0,
+  "disclosure": "Narration generated with OpenAI's coral AI voice.",
+  "documentation": "https://developers.openai.com/api/docs/guides/text-to-speech",
+  "sourceSha256": "418f90b359bd2707bb9c1b9c251bf25c4a49ea41047a9afd172b36d37a56224a",
+  "selectedFile": "public/episodes/astra-born-yesterday/voices/v2-efficient.wav",
+  "selectedSha256": "e5d3527a8c87044997b6fc6272490b4f85876899e501404dea6a3d223dd7e378",
+  "processing": {
+    "method": "Praat pitch-synchronous overlap-add",
+    "praatCommand": "Change gender",
+    "pitchFloorHz": 90,
+    "pitchCeilingHz": 640,
+    "formantRatio": 1.11,
+    "targetMedianHz": 292,
+    "rangeFactor": 1.06,
+    "durationFactor": 1,
+    "measuredRawMedianHz": 198.5,
+    "measuredSelectedMedianHz": 291.0
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "reason": "Remove duplicate release date which overlapped the chapter year.",
+  "shot": "chatgpt-01",
+  "startFrame": 10390,
+  "endFrameExclusive": 10582,
+  "fps": 30,
+  "start": 346.3333333333333,
+  "end": 352.73333333333335,
+  "patchFile": "renders/inventions-since-2000/chatgpt-opening-patch-v1.mp4",
+  "sourceRenderSha256": "b37ba22f3d187a24771b645f5f3d34ff7c87131eb6ab8d6c5b21ad7c6c217b14",
+  "patchSha256": "c220d5ad6e1b486a6e3d0c65361c85c866fabc489534374d2b76274a70f25103",
+  "applied": true,
+  "method": "Frame trim/concat of only the corrected 192-frame shot, followed by a consistent H.264 encode and the local mastered audio. Future renders use corrected native HTML directly."
+}

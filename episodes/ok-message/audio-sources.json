@@ -1,0 +1,16 @@
+{
+  "speech": "voice-provenance.json",
+  "selectedTakes": {
+    "narrator": 1,
+    "imaginedMessage": 5
+  },
+  "transcription": "independent Whisper word timings",
+  "sfx": "assets/sfx-ledger.json",
+  "music": {
+    "sourceEpisode": "girlfriend-spy-test",
+    "localFile": "public/episodes/ok-message/source-music.mp3",
+    "rmsTarget": 0.018,
+    "endFadeSeconds": 0.65
+  },
+  "globalPlaybackRate": 1
+}

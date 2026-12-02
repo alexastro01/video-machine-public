@@ -1,0 +1,33 @@
+{
+  "source": "public/episodes/make-no-mistakes-story/voices/homework-take1.wav",
+  "sha256": "3e3b3fc4f54cebecc97122dbcd5f4e5e99045043c7b85f584d3eedee7c10a8ed",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "ONE SERVER DOING EVERYONE'S HOMEARK",
+  "words": [
+    {
+      "text": "One",
+      "start": 2.3625,
+      "end": 2.4825
+    },
+    {
+      "text": "server,",
+      "start": 2.5625,
+      "end": 2.9225
+    },
+    {
+      "text": "doing",
+      "start": 3.1025,
+      "end": 3.3425
+    },
+    {
+      "text": "everyone's",
+      "start": 3.4425,
+      "end": 3.8425
+    },
+    {
+      "text": "homework.",
+      "start": 3.8825,
+      "end": 4.1825
+    }
+  ]
+}

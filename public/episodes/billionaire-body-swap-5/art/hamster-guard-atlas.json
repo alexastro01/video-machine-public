@@ -1,0 +1,201 @@
+{
+  "nativeModelMotion": true,
+  "processing": "Decoded native GIF; soft #ff00ff matte and despill; source RGB restored inside the 2px-eroded silhouette; no interpolation or motion synthesis. Disconnected matte residue removed without changing subject RGB or motion.",
+  "source": "hamster-guard.gif",
+  "width": 2048,
+  "height": 2048,
+  "columns": 4,
+  "rows": 4,
+  "cellWidth": 512,
+  "cellHeight": 512,
+  "frameCount": 16,
+  "frameDurationMs": 100,
+  "durationSeconds": 1.6,
+  "crop": {
+    "x": 115,
+    "y": 16,
+    "width": 292,
+    "height": 480
+  },
+  "cells": [
+    {
+      "frame": 0,
+      "originX": 0,
+      "originY": 0,
+      "left": 129,
+      "top": 42,
+      "right": 402,
+      "bottom": 490,
+      "pixels": 98948,
+      "durationMs": 100
+    },
+    {
+      "frame": 1,
+      "originX": 512,
+      "originY": 0,
+      "left": 127,
+      "top": 37,
+      "right": 402,
+      "bottom": 490,
+      "pixels": 100379,
+      "durationMs": 100
+    },
+    {
+      "frame": 2,
+      "originX": 1024,
+      "originY": 0,
+      "left": 126,
+      "top": 30,
+      "right": 402,
+      "bottom": 490,
+      "pixels": 101735,
+      "durationMs": 100
+    },
+    {
+      "frame": 3,
+      "originX": 1536,
+      "originY": 0,
+      "left": 119,
+      "top": 29,
+      "right": 401,
+      "bottom": 490,
+      "pixels": 102347,
+      "durationMs": 100
+    },
+    {
+      "frame": 4,
+      "originX": 0,
+      "originY": 512,
+      "left": 119,
+      "top": 30,
+      "right": 402,
+      "bottom": 490,
+      "pixels": 102385,
+      "durationMs": 100
+    },
+    {
+      "frame": 5,
+      "originX": 512,
+      "originY": 512,
+      "left": 119,
+      "top": 20,
+      "right": 402,
+      "bottom": 490,
+      "pixels": 105337,
+      "durationMs": 100
+    },
+    {
+      "frame": 6,
+      "originX": 1024,
+      "originY": 512,
+      "left": 119,
+      "top": 20,
+      "right": 402,
+      "bottom": 490,
+      "pixels": 105776,
+      "durationMs": 100
+    },
+    {
+      "frame": 7,
+      "originX": 1536,
+      "originY": 512,
+      "left": 119,
+      "top": 20,
+      "right": 401,
+      "bottom": 490,
+      "pixels": 105410,
+      "durationMs": 100
+    },
+    {
+      "frame": 8,
+      "originX": 0,
+      "originY": 1024,
+      "left": 119,
+      "top": 26,
+      "right": 402,
+      "bottom": 490,
+      "pixels": 104321,
+      "durationMs": 100
+    },
+    {
+      "frame": 9,
+      "originX": 512,
+      "originY": 1024,
+      "left": 119,
+      "top": 27,
+      "right": 402,
+      "bottom": 490,
+      "pixels": 103269,
+      "durationMs": 100
+    },
+    {
+      "frame": 10,
+      "originX": 1024,
+      "originY": 1024,
+      "left": 119,
+      "top": 30,
+      "right": 402,
+      "bottom": 490,
+      "pixels": 102307,
+      "durationMs": 100
+    },
+    {
+      "frame": 11,
+      "originX": 1536,
+      "originY": 1024,
+      "left": 126,
+      "top": 32,
+      "right": 400,
+      "bottom": 490,
+      "pixels": 100719,
+      "durationMs": 100
+    },
+    {
+      "frame": 12,
+      "originX": 0,
+      "originY": 1536,
+      "left": 129,
+      "top": 35,
+      "right": 402,
+      "bottom": 491,
+      "pixels": 100901,
+      "durationMs": 100
+    },
+    {
+      "frame": 13,
+      "originX": 512,
+      "originY": 1536,
+      "left": 128,
+      "top": 40,
+      "right": 401,
+      "bottom": 491,
+      "pixels": 99741,
+      "durationMs": 100
+    },
+    {
+      "frame": 14,
+      "originX": 1024,
+      "originY": 1536,
+      "left": 127,
+      "top": 41,
+      "right": 401,
+      "bottom": 491,
+      "pixels": 99731,
+      "durationMs": 100
+    },
+    {
+      "frame": 15,
+      "originX": 1536,
+      "originY": 1536,
+      "left": 127,
+      "top": 41,
+      "right": 400,
+      "bottom": 491,
+      "pixels": 99402,
+      "durationMs": 100
+    }
+  ],
+  "clipping": [],
+  "minimumTopMargin": 20,
+  "minimumBottomMargin": 20
+}

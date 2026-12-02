@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "renderer": "hyperframes",
+  "hook": "none",
+  "world": "neat",
+  "pixelArt": "rpg",
+  "closingFade": false,
+  "id": "restless-friend",
+  "title": "Why That Friend Eats Everything and Stays Lean",
+  "number": 8,
+  "shadowLeadSeconds": 0,
+  "premise": "A fictional pair of friends introduces the 1999 NEAT experiment. Exact study extrema, not a leg-tapping calorie promise.",
+  "fiction": true,
+  "duration": 33.833333333333336,
+  "aspectRatio": "9:16",
+  "fps": 30,
+  "cast": [
+    "miko",
+    "kai",
+    "ada"
+  ],
+  "audio": {
+    "narration": "episodes/restless-friend/variants/amara-v4-1p1x/narration.wav",
+    "music": "episodes/restless-friend/variants/amara-v4-1p1x/music.wav",
+    "effects": "episodes/restless-friend/variants/amara-v4-1p1x/effects.wav",
+    "narrationOffset": 0,
+    "narrationTail": 0.25,
+    "narrationTrimStart": 0,
+    "pauses": []
+  },
+  "scenes": [
+    {
+      "id": "pizza",
+      "set": "neat-livingroom",
+      "specimen": "none",
+      "action": "eat",
+      "start": 0,
+      "duration": 3.2666666666666666,
+      "anchor": "Your friend",
+      "actionAnchor": "eats everything",
+      "focus": [],
+      "label": "pizza",
+      "timeOfDay": "evening",
+      "actionCue": 0.6181818181818182
+    },
+    {
+      "id": "question",
+      "set": "neat-livingroom",
+      "specimen": "none",
+      "action": "puzzle",
+      "start": 3.2666666666666666,
+      "duration": 0.6333333333333333,
+      "anchor": "How",
+      "focus": [],
+      "label": "question",
+      "timeOfDay": "evening"
+    },
+    {
+      "id": "experiment",
+      "set": "neat-lab",
+      "specimen": "none",
+      "action": "serve",
+      "start": 3.9,
+      "duration": 6.866666666666667,
+      "anchor": "In nineteen ninety-nine",
+      "focus": [],
+      "label": "experiment",
+      "timeOfDay": "evening"
+    },
+    {
+      "id": "fat-chart",
+      "set": "neat-chart",
+      "specimen": "none",
+      "action": "reveal",
+      "start": 10.766666666666667,
+      "duration": 4.066666666666666,
+      "anchor": "Fat gain",
+      "focus": [],
+      "label": "fat-chart",
+      "timeOfDay": "evening"
+    },
+    {
+      "id": "reveal",
+      "set": "neat-feet",
+      "specimen": "none",
+      "action": "tap",
+      "start": 14.833333333333334,
+      "duration": 4.066666666666665,
+      "anchor": "One big difference",
+      "focus": [],
+      "label": "reveal",
+      "timeOfDay": "evening"
+    },
+    {
+      "id": "movement",
+      "set": "neat-hallway",
+      "specimen": "none",
+      "action": "pace",
+      "start": 18.9,
+      "duration": 2.1333333333333364,
+      "anchor": "Fidgeting",
+      "focus": [],
+      "label": "movement",
+      "timeOfDay": "evening"
+    },
+    {
+      "id": "maximum",
+      "set": "neat-hallway",
+      "specimen": "none",
+      "action": "stand",
+      "start": 21.033333333333335,
+      "duration": 8,
+      "anchor": "One person's increase",
+      "focus": [],
+      "label": "maximum",
+      "timeOfDay": "evening"
+    },
+    {
+      "id": "payoff",
+      "set": "neat-livingroom",
+      "specimen": "none",
+      "action": "tap",
+      "start": 29.033333333333335,
+      "duration": 3.2333333333333307,
+      "anchor": "So while",
+      "focus": [],
+      "label": "payoff",
+      "timeOfDay": "evening"
+    },
+    {
+      "id": "loop",
+      "set": "neat-livingroom",
+      "specimen": "none",
+      "action": "eat",
+      "start": 32.266666666666666,
+      "duration": 1.56666666666667,
+      "anchor": "Tag that restless friend",
+      "focus": [],
+      "label": "loop",
+      "timeOfDay": "evening"
+    }
+  ]
+}

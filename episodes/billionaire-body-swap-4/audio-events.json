@@ -1,0 +1,366 @@
+[
+  {
+    "id": "opening-report-fall",
+    "sound": "swoosh",
+    "start": 0,
+    "duration": 0.22,
+    "peakGain": 0.04
+  },
+  {
+    "id": "report-impact",
+    "sound": "folder",
+    "start": 0.22,
+    "duration": 0.25,
+    "peakGain": 0.08
+  },
+  {
+    "id": "school-hook-cut",
+    "sound": "swoosh",
+    "start": 2.635458,
+    "duration": 0.15,
+    "peakGain": 0.025
+  },
+  {
+    "id": "lawyer-cut",
+    "sound": "swoosh",
+    "start": 4.235458333333333,
+    "duration": 0.15,
+    "peakGain": 0.025
+  },
+  {
+    "id": "stay-cut",
+    "sound": "swoosh",
+    "start": 5.7104583333333325,
+    "duration": 0.15,
+    "peakGain": 0.025
+  },
+  {
+    "id": "internship-cut",
+    "sound": "swoosh",
+    "start": 7.499833333333332,
+    "duration": 0.15,
+    "peakGain": 0.025
+  },
+  {
+    "id": "talent-cut",
+    "sound": "swoosh",
+    "start": 10.512541666666666,
+    "duration": 0.15,
+    "peakGain": 0.025
+  },
+  {
+    "id": "partner-cut",
+    "sound": "swoosh",
+    "start": 12.319479166666666,
+    "duration": 0.15,
+    "peakGain": 0.025
+  },
+  {
+    "id": "exposure-cut",
+    "sound": "swoosh",
+    "start": 14.840916666666665,
+    "duration": 0.15,
+    "peakGain": 0.025
+  },
+  {
+    "id": "familiar-cut",
+    "sound": "swoosh",
+    "start": 16.4094375,
+    "duration": 0.15,
+    "peakGain": 0.025
+  },
+  {
+    "id": "salary-cut",
+    "sound": "swoosh",
+    "start": 18.409729,
+    "duration": 0.15,
+    "peakGain": 0.025
+  },
+  {
+    "id": "fire-cut",
+    "sound": "swoosh",
+    "start": 20.2765,
+    "duration": 0.15,
+    "peakGain": 0.025
+  },
+  {
+    "id": "why-cut",
+    "sound": "swoosh",
+    "start": 22.8210625,
+    "duration": 0.15,
+    "peakGain": 0.025
+  },
+  {
+    "id": "performance-cut",
+    "sound": "swoosh",
+    "start": 23.550520833333334,
+    "duration": 0.15,
+    "peakGain": 0.025
+  },
+  {
+    "id": "last-cut",
+    "sound": "swoosh",
+    "start": 24.8079375,
+    "duration": 0.15,
+    "peakGain": 0.025
+  },
+  {
+    "id": "result-cut",
+    "sound": "swoosh",
+    "start": 25.265583,
+    "duration": 0.15,
+    "peakGain": 0.025
+  },
+  {
+    "id": "exactly-cut",
+    "sound": "swoosh",
+    "start": 27.484250000000003,
+    "duration": 0.15,
+    "peakGain": 0.025
+  },
+  {
+    "id": "manager-cut",
+    "sound": "swoosh",
+    "start": 28.75804166666667,
+    "duration": 0.15,
+    "peakGain": 0.025
+  },
+  {
+    "id": "manager-phone-cut",
+    "sound": "swoosh",
+    "start": 29.776271,
+    "duration": 0.15,
+    "peakGain": 0.025
+  },
+  {
+    "id": "procedure-cut",
+    "sound": "swoosh",
+    "start": 32.163000000000004,
+    "duration": 0.15,
+    "peakGain": 0.025
+  },
+  {
+    "id": "trip-cut",
+    "sound": "swoosh",
+    "start": 33.59441666666667,
+    "duration": 0.15,
+    "peakGain": 0.025
+  },
+  {
+    "id": "expense-cut",
+    "sound": "swoosh",
+    "start": 34.945792,
+    "duration": 0.15,
+    "peakGain": 0.025
+  },
+  {
+    "id": "worked-cut",
+    "sound": "swoosh",
+    "start": 36.96579166666667,
+    "duration": 0.15,
+    "peakGain": 0.025
+  },
+  {
+    "id": "reaction-cut",
+    "sound": "swoosh",
+    "start": 38.61579166666667,
+    "duration": 0.15,
+    "peakGain": 0.018
+  },
+  {
+    "id": "cta-cut",
+    "sound": "swoosh",
+    "start": 39.767562500000004,
+    "duration": 0.15,
+    "peakGain": 0.025
+  },
+  {
+    "id": "report-open",
+    "sound": "folder",
+    "start": 7.3198333333333325,
+    "duration": 0.55,
+    "peakGain": 0.055
+  },
+  {
+    "id": "defensive-palm",
+    "sound": "swoosh",
+    "start": 10.812541666666666,
+    "duration": 0.3,
+    "peakGain": 0.024
+  },
+  {
+    "id": "project-paper-move-0",
+    "sound": "swoosh",
+    "start": 13.050125000000001,
+    "duration": 0.3,
+    "peakGain": 0.018
+  },
+  {
+    "id": "project-paper-land-0",
+    "sound": "tap",
+    "start": 13.530125,
+    "duration": 0.12,
+    "peakGain": 0.045
+  },
+  {
+    "id": "project-paper-move-1",
+    "sound": "swoosh",
+    "start": 13.200125000000002,
+    "duration": 0.3,
+    "peakGain": 0.018
+  },
+  {
+    "id": "project-paper-land-1",
+    "sound": "tap",
+    "start": 13.680125,
+    "duration": 0.12,
+    "peakGain": 0.045
+  },
+  {
+    "id": "project-paper-move-2",
+    "sound": "swoosh",
+    "start": 13.350125000000002,
+    "duration": 0.3,
+    "peakGain": 0.018
+  },
+  {
+    "id": "project-paper-land-2",
+    "sound": "tap",
+    "start": 13.830125,
+    "duration": 0.12,
+    "peakGain": 0.045
+  },
+  {
+    "id": "salary-coin-0",
+    "sound": "tap",
+    "start": 18.849729,
+    "duration": 0.12,
+    "peakGain": 0.055
+  },
+  {
+    "id": "salary-coin-1",
+    "sound": "tap",
+    "start": 18.979729,
+    "duration": 0.12,
+    "peakGain": 0.055
+  },
+  {
+    "id": "salary-coin-2",
+    "sound": "tap",
+    "start": 19.109729,
+    "duration": 0.12,
+    "peakGain": 0.055
+  },
+  {
+    "id": "salary-coin-3",
+    "sound": "tap",
+    "start": 19.239729,
+    "duration": 0.12,
+    "peakGain": 0.055
+  },
+  {
+    "id": "result-last-place",
+    "sound": "tap",
+    "start": 25.785583,
+    "duration": 0.14,
+    "peakGain": 0.065
+  },
+  {
+    "id": "manager-phone-reveal",
+    "sound": "snap",
+    "start": 29.896271000000002,
+    "duration": 0.12,
+    "peakGain": 0.04
+  },
+  {
+    "id": "expense-receipt-turn",
+    "sound": "folder",
+    "start": 34.945792,
+    "duration": 0.35,
+    "peakGain": 0.065
+  },
+  {
+    "id": "hopeful-lean",
+    "sound": "swoosh",
+    "start": 37.085791666666665,
+    "duration": 0.35,
+    "peakGain": 0.022
+  },
+  {
+    "id": "viewer-question-card",
+    "sound": "swoosh",
+    "start": 39.767562500000004,
+    "duration": 0.24,
+    "peakGain": 0.025
+  },
+  {
+    "id": "viewer-question-palm",
+    "sound": "swoosh",
+    "start": 40.0675625,
+    "duration": 0.3,
+    "peakGain": 0.018
+  },
+  {
+    "id": "viewer-question-word-0",
+    "sound": "tap",
+    "start": 39.859417,
+    "duration": 0.08,
+    "peakGain": 0.012
+  },
+  {
+    "id": "viewer-question-word-1",
+    "sound": "tap",
+    "start": 40.119417,
+    "duration": 0.08,
+    "peakGain": 0.012
+  },
+  {
+    "id": "viewer-question-word-2",
+    "sound": "tap",
+    "start": 40.319417,
+    "duration": 0.08,
+    "peakGain": 0.012
+  },
+  {
+    "id": "viewer-question-word-3",
+    "sound": "tap",
+    "start": 40.439417,
+    "duration": 0.08,
+    "peakGain": 0.012
+  },
+  {
+    "id": "viewer-question-word-4",
+    "sound": "tap",
+    "start": 40.679417,
+    "duration": 0.08,
+    "peakGain": 0.012
+  },
+  {
+    "id": "viewer-question-word-5",
+    "sound": "tap",
+    "start": 40.939417,
+    "duration": 0.08,
+    "peakGain": 0.012
+  },
+  {
+    "id": "viewer-question-word-6",
+    "sound": "snap",
+    "start": 41.199417,
+    "duration": 0.08,
+    "peakGain": 0.022
+  },
+  {
+    "id": "viewer-question-word-7",
+    "sound": "tap",
+    "start": 41.559417,
+    "duration": 0.08,
+    "peakGain": 0.012
+  },
+  {
+    "id": "viewer-question-word-8",
+    "sound": "tap",
+    "start": 41.819417,
+    "duration": 0.08,
+    "peakGain": 0.012
+  }
+]

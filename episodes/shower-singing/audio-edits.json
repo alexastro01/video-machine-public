@@ -1,0 +1,74 @@
+[
+  {
+    "line": "reaction",
+    "source": "public/episodes/shower-singing/source-narrator-take-1.mp3",
+    "sourceStart": 2.195147,
+    "sourceEnd": 3.7076640000000003,
+    "outputStart": 4.133333333333334,
+    "outputEnd": 5.645854166666667
+  },
+  {
+    "line": "proof",
+    "source": "public/episodes/shower-singing/source-narrator-take-1.mp3",
+    "sourceStart": 3.9371660000000004,
+    "sourceEnd": 5.680476,
+    "outputStart": 5.75,
+    "outputEnd": 7.4933125
+  },
+  {
+    "line": "tiles",
+    "source": "public/episodes/shower-singing/source-narrator-take-1.mp3",
+    "sourceStart": 6.155193000000001,
+    "sourceEnd": 9.759160999999999,
+    "outputStart": 7.6,
+    "outputEnd": 11.203979166666667
+  },
+  {
+    "line": "tail",
+    "source": "public/episodes/shower-singing/source-narrator-take-1.mp3",
+    "sourceStart": 10.06517,
+    "sourceEnd": 14.174966,
+    "outputStart": 11.3,
+    "outputEnd": 15.409791666666669
+  },
+  {
+    "line": "fullness",
+    "source": "public/episodes/shower-singing/source-narrator-take-1.mp3",
+    "sourceStart": 14.536848,
+    "sourceEnd": 17.293265,
+    "outputStart": 15.516666666666667,
+    "outputEnd": 18.273083333333332
+  },
+  {
+    "line": "swap",
+    "source": "public/episodes/shower-singing/source-narrator-take-1.mp3",
+    "sourceStart": 17.432449000000002,
+    "sourceEnd": 20.213923,
+    "outputStart": 18.366666666666667,
+    "outputEnd": 21.148125
+  },
+  {
+    "line": "absorb",
+    "source": "public/episodes/shower-singing/source-narrator-take-1.mp3",
+    "sourceStart": 20.338707,
+    "sourceEnd": 23.060998,
+    "outputStart": 21.25,
+    "outputEnd": 23.97229166666667
+  },
+  {
+    "line": "same",
+    "source": "public/episodes/shower-singing/source-narrator-take-1.mp3",
+    "sourceStart": 23.311156,
+    "sourceEnd": 25.181837,
+    "outputStart": 24.06666666666667,
+    "outputEnd": 25.937354166666665
+  },
+  {
+    "line": "joke",
+    "source": "public/episodes/shower-singing/source-narrator-take-1.mp3",
+    "sourceStart": 25.472494,
+    "sourceEnd": 27.92,
+    "outputStart": 26.03333333333333,
+    "outputEnd": 28.480833333333337
+  }
+]

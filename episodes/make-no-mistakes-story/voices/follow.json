@@ -1,0 +1,23 @@
+{
+  "source": "public/episodes/make-no-mistakes-story/voices/follow-take1.wav",
+  "sha256": "fb35d799e5995f106babefb0681bdc7e7d539f6e9220e6732353509a118bad58",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "LET'S FOLLOW ONE",
+  "words": [
+    {
+      "text": "Let's",
+      "start": 1.5425,
+      "end": 1.7225
+    },
+    {
+      "text": "follow",
+      "start": 1.8025,
+      "end": 2.1025
+    },
+    {
+      "text": "one.",
+      "start": 2.3025,
+      "end": 2.5225
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+[
+  {
+    "id": "pop",
+    "start": 0,
+    "duration": 0.18,
+    "peakGain": 0.12
+  },
+  {
+    "id": "receive",
+    "start": 0.32,
+    "duration": 0.7,
+    "peakGain": 0.16
+  },
+  {
+    "id": "swipe",
+    "start": 2.5,
+    "duration": 0.35,
+    "peakGain": 0.08
+  },
+  {
+    "id": "swipe",
+    "start": 4.133333333333334,
+    "duration": 0.32,
+    "peakGain": 0.085
+  },
+  {
+    "id": "swipe",
+    "start": 9.65,
+    "duration": 0.32,
+    "peakGain": 0.085
+  },
+  {
+    "id": "swipe",
+    "start": 14.816666666666666,
+    "duration": 0.32,
+    "peakGain": 0.085
+  },
+  {
+    "id": "swipe",
+    "start": 19.466666666666665,
+    "duration": 0.32,
+    "peakGain": 0.085
+  },
+  {
+    "id": "swipe",
+    "start": 24.366666666666667,
+    "duration": 0.32,
+    "peakGain": 0.085
+  },
+  {
+    "id": "swipe",
+    "start": 27.85,
+    "duration": 0.32,
+    "peakGain": 0.085
+  },
+  {
+    "id": "tap",
+    "start": 8.166666666666666,
+    "duration": 0.16,
+    "peakGain": 0.12
+  },
+  {
+    "id": "pop",
+    "start": 12.44835,
+    "duration": 0.18,
+    "peakGain": 0.1
+  },
+  {
+    "id": "pop",
+    "start": 12.82835,
+    "duration": 0.18,
+    "peakGain": 0.1
+  },
+  {
+    "id": "pop",
+    "start": 13.60835,
+    "duration": 0.15,
+    "peakGain": 0.095
+  },
+  {
+    "id": "pop",
+    "start": 13.83835,
+    "duration": 0.15,
+    "peakGain": 0.095
+  },
+  {
+    "id": "pop",
+    "start": 14.06835,
+    "duration": 0.15,
+    "peakGain": 0.095
+  },
+  {
+    "id": "pop",
+    "start": 16.86626,
+    "duration": 0.15,
+    "peakGain": 0.08
+  },
+  {
+    "id": "typing",
+    "start": 19.766666666666666,
+    "duration": 1.15,
+    "peakGain": 0.055
+  },
+  {
+    "id": "tap",
+    "start": 23.35544,
+    "duration": 0.12,
+    "peakGain": 0.1
+  },
+  {
+    "id": "bite",
+    "start": 25.75669,
+    "duration": 0.28,
+    "peakGain": 0.055
+  },
+  {
+    "id": "tap",
+    "start": 27.18669,
+    "duration": 0.12,
+    "peakGain": 0.075
+  },
+  {
+    "id": "receive",
+    "start": 30.289179999999998,
+    "duration": 0.65,
+    "peakGain": 0.16
+  }
+]

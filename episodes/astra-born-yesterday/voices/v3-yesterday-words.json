@@ -1,0 +1,63 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 3.4200000762939453,
+  "text": "I was born yesterday. Am I really that bad?",
+  "words": [
+    {
+      "word": "I",
+      "start": 0,
+      "end": 0.2199999988079071
+    },
+    {
+      "word": "was",
+      "start": 0.2199999988079071,
+      "end": 0.46000000834465027
+    },
+    {
+      "word": "born",
+      "start": 0.46000000834465027,
+      "end": 0.6600000262260437
+    },
+    {
+      "word": "yesterday",
+      "start": 0.6600000262260437,
+      "end": 1.440000057220459
+    },
+    {
+      "word": "Am",
+      "start": 2.259999990463257,
+      "end": 2.299999952316284
+    },
+    {
+      "word": "I",
+      "start": 2.299999952316284,
+      "end": 2.4600000381469727
+    },
+    {
+      "word": "really",
+      "start": 2.4600000381469727,
+      "end": 2.680000066757202
+    },
+    {
+      "word": "that",
+      "start": 2.680000066757202,
+      "end": 2.9200000762939453
+    },
+    {
+      "word": "bad",
+      "start": 2.9200000762939453,
+      "end": 3.259999990463257
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 4
+  },
+  "sourceFile": "public/episodes/astra-born-yesterday/voices/v3-yesterday.wav",
+  "sourceSha256": "0bd66b1df21c9d2487287402c1ccc82fd9917230e81b618f7768c7b86ea08c05",
+  "model": "whisper-1",
+  "requestId": "req_d18e115965ee47649e8b2ca3adc70943",
+  "createdAt": "2026-11-18T16:22:46.259Z",
+  "automaticRetries": 0
+}

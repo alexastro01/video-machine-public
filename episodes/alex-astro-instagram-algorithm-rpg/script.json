@@ -1,0 +1,11 @@
+[
+  {"beat":"hook","target":0,"role":"alex","lines":["Twelve views?! The algorithm’s got it in for me!"],"rhymes":["me"]},
+  {"beat":"split","target":2.3,"role":"opus","lines":["Wrong. It’s not one algorithm. It’s a whole family."],"rhymes":["family"]},
+  {"beat":"crossroads","target":5,"role":"opus","lines":["Feed, Stories, Explore, Reels. Each one has its own say.","Your Reel takes this road… and three gates stand in the way."],"rhymes":["say","way"]},
+  {"beat":"hourglass","target":11,"role":"opus","lines":["Gate one is the hourglass. How long do they stay?","If they watch till the end, the gate swings your way."],"rhymes":["stay","way"]},
+  {"beat":"shrine","target":18,"role":"opus","lines":["Next is the heart shrine. Likes count here too.","They weigh a bit more with the folks who follow you."],"rhymes":["too","you"]},
+  {"beat":"portal","target":25,"role":"opus","lines":["Last is the portal, the plane-shaped door.","When someone sends your Reel, it reaches strangers more."],"rhymes":["door","more"]},
+  {"beat":"recap","target":32,"role":"opus","lines":["So watch time, likes and sends, the big three,","straight from the head of Instagram, Mosseri."],"rhymes":["three","Mosseri"]},
+  {"beat":"payoff","target":39,"role":"alex","lines":["So the secret is… people pressing send?"],"rhymes":["send"]},
+  {"beat":"send","target":42,"role":"opus","lines":["…Which you could do. Right now. To a friend."],"rhymes":["friend"]}
+]

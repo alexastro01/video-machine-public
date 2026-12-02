@@ -5,6 +5,7 @@ import { episodeProject, isVideoProject } from "./video-projects";
 
 export const actionNames = [
   "reveal",
+  "roll-tier-board", "reveal-tier-board", "erase-tier-board",
   "letter-rain",
   "hear-echo", "cheer-in-class", "turn-at-dinner", "snatch-scrolls", "leave-study-group",
   "lean-in", "rush-with-offers", "catch-trophy",
@@ -104,6 +105,8 @@ const focusCueSchema = z.object({
 export const sceneSchema = z.object({
   id: z.string().min(1),
   set: z.enum([
+    "cat-office",
+    "tier-board-studio",
     "lecture-theatre", "lecture-theatre-2019", "family-dining-room",
     "campus-quest-board", "campus-study-room", "future-courtyard",
     "junior-town-gate",
@@ -177,6 +180,9 @@ export const sceneSchema = z.object({
     "neat-chart",
     "neat-feet",
     "neat-hallway",
+    "deja-cafe",
+    "deja-wire",
+    "deja-ghost",
     "fate-street",
     "fate-book",
     "fate-mind",
@@ -295,6 +301,9 @@ export const episodeSchema = z
       .default("none"),
     world: z
       .enum([
+        "explained-by-cats",
+        "tier-board",
+        "meat-proxy",
         "job-market-rpg",
         "remote-job-rpg",
         "lecture-hall-rpg",
@@ -310,6 +319,7 @@ export const episodeSchema = z
         "make-no-mistakes-story",
         "absolutely-right",
         "rip",
+        "four-interviews",
         "final-round",
         "alex-presenter",
         "claude-design",
@@ -355,7 +365,57 @@ export const episodeSchema = z
       .optional(),
     reviewEdit: reviewEditSchema.optional(),
     rpgCut: z.literal("quest").optional(),
+    catEdit: z.object({
+      intro: z.object({
+        zoomFrame: z.number().int().nonnegative(),
+        bodyStartFrame: z.number().int().positive(),
+      }).optional(),
+      phraseStarts: z.array(z.number().int().nonnegative()).min(1),
+      italicStarts: z.array(z.number().int().nonnegative()),
+      wordCues: z.record(z.string(), z.number().int().nonnegative()),
+    }).optional(),
+    fourInterviewsCut: z.enum(["opening", "full"]).optional(),
+    fourInterviewsMix: z.enum(["mix.wav", "mix-full.wav", "mix-full-v2.wav"]).optional(),
     presenterEdit: presenterEditSchema.optional(),
+    meatProxyEdit: z.object({
+      portraits: z.object({ relay: assetPath, teammate: assetPath }),
+      copy: z.object({ question: z.string(), draft: z.string(), corrected: z.string() }),
+      musicEnabled: z.boolean().default(true),
+      opening: z.object({
+        receive: z.number().int().nonnegative(),
+        route: z.number().int().nonnegative(),
+        deliver: z.number().int().nonnegative(),
+      }).optional(),
+      beats: z.object({
+        ask: z.number().int().nonnegative(),
+        paste: z.number().int().nonnegative(),
+        draft: z.number().int().nonnegative(),
+        send: z.number().int().nonnegative(),
+        open: z.number().int().nonnegative(),
+        frozen: z.number().int().nonnegative(),
+        forward: z.number().int().nonnegative(),
+        same: z.number().int().nonnegative(),
+        checking: z.number().int().nonnegative(),
+        redraft: z.number().int().nonnegative(),
+        route: z.number().int().nonnegative(),
+        rewrite: z.number().int().nonnegative(),
+        monday: z.number().int().nonnegative(),
+      }),
+      emphasis: z.object({
+        teammate: z.number().int().nonnegative(),
+        ai: z.number().int().nonnegative(),
+        replayAi: z.number().int().nonnegative(),
+        finishAi: z.number().int().nonnegative(),
+        finishAnswer: z.number().int().nonnegative(),
+      }).optional(),
+      sounds: z.array(z.object({
+        file: assetPath,
+        frame: z.number().int().nonnegative(),
+        trim: z.number().nonnegative(),
+        duration: z.number().positive(),
+        gain: z.number().positive().max(1),
+      })),
+    }).optional(),
     claudeEdit: claudeEditSchema.optional(),
     ukEdit: z
       .object({
@@ -469,6 +529,14 @@ export const episodeSchema = z
         }),
       )
       .optional(),
+    tierBoardOpening: z.object({
+      rollEndFrame: z.number().int().positive(),
+      turnFrame: z.number().int().positive(),
+      wipePasses: z.tuple([
+        z.tuple([z.number().int().positive(), z.number().int().positive()]),
+        z.tuple([z.number().int().positive(), z.number().int().positive()]),
+      ]),
+    }).optional(),
     remoteJobOpening: z.object({
       letterFrame: z.number().int().nonnegative(),
       hallFrame: z.number().int().positive(),
@@ -553,9 +621,11 @@ export const episodeSchema = z
     cast: z
       .array(
         z.enum([
+          "cat", "tabby", "mittens", "boss-cat",
           "astra",
           "gemini",
           "alex",
+          "axolotl",
           "opus",
           "aunt",
           "miko",
@@ -578,7 +648,6 @@ export const episodeSchema = z
           "interviewer",
         ]),
       )
-      .min(1)
       .max(8),
     audio: z.object({
       narration: assetPath,
@@ -599,6 +668,13 @@ export const episodeSchema = z
     scenes: z.array(sceneSchema).min(1),
   })
   .superRefine((episode, ctx) => {
+    if (episode.world === "meat-proxy") {
+      const edit = episode.meatProxyEdit;
+      if (!edit || Object.values(edit.beats).some((frame) => frame >= episode.duration * episode.fps))
+        ctx.addIssue({ code: "custom", path: ["meatProxyEdit"], message: "Set motion cues inside the episode" });
+    } else if (!episode.cast.length) {
+      ctx.addIssue({ code: "custom", path: ["cast"], message: "An episode with an authored cast needs at least one character" });
+    }
     const owner = episodeProject(episode.id);
     if (episode.project && owner && episode.project !== owner)
       ctx.addIssue({

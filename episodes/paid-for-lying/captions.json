@@ -1,0 +1,499 @@
+[
+  {
+    "text": "You",
+    "startMs": 0,
+    "endMs": 180,
+    "timestampMs": 0,
+    "confidence": null
+  },
+  {
+    "text": "get",
+    "startMs": 180,
+    "endMs": 379,
+    "timestampMs": 180,
+    "confidence": null
+  },
+  {
+    "text": "paid",
+    "startMs": 379,
+    "endMs": 631,
+    "timestampMs": 379,
+    "confidence": null
+  },
+  {
+    "text": "for",
+    "startMs": 631,
+    "endMs": 1208,
+    "timestampMs": 631,
+    "confidence": null
+  },
+  {
+    "text": "lying.",
+    "startMs": 1208,
+    "endMs": 1224,
+    "timestampMs": 1208,
+    "confidence": null
+  },
+  {
+    "text": "I",
+    "startMs": 1400,
+    "endMs": 1743,
+    "timestampMs": 1400,
+    "confidence": null
+  },
+  {
+    "text": "love",
+    "startMs": 1743,
+    "endMs": 2049,
+    "timestampMs": 1743,
+    "confidence": null
+  },
+  {
+    "text": "Mondays!",
+    "startMs": 2049,
+    "endMs": 2536,
+    "timestampMs": 2049,
+    "confidence": null
+  },
+  {
+    "text": "I",
+    "startMs": 3222,
+    "endMs": 3420,
+    "timestampMs": 3222,
+    "confidence": null
+  },
+  {
+    "text": "passed",
+    "startMs": 3420,
+    "endMs": 3582,
+    "timestampMs": 3420,
+    "confidence": null
+  },
+  {
+    "text": "my",
+    "startMs": 3582,
+    "endMs": 3871,
+    "timestampMs": 3582,
+    "confidence": null
+  },
+  {
+    "text": "exams!",
+    "startMs": 3871,
+    "endMs": 4213,
+    "timestampMs": 3871,
+    "confidence": null
+  },
+  {
+    "text": "I",
+    "startMs": 4949,
+    "endMs": 5093,
+    "timestampMs": 4949,
+    "confidence": null
+  },
+  {
+    "text": "have",
+    "startMs": 5093,
+    "endMs": 5255,
+    "timestampMs": 5093,
+    "confidence": null
+  },
+  {
+    "text": "no",
+    "startMs": 5255,
+    "endMs": 5670,
+    "timestampMs": 5255,
+    "confidence": null
+  },
+  {
+    "text": "debt!",
+    "startMs": 5670,
+    "endMs": 5941,
+    "timestampMs": 5670,
+    "confidence": null
+  },
+  {
+    "text": "But",
+    "startMs": 7100,
+    "endMs": 7660,
+    "timestampMs": 7100,
+    "confidence": null
+  },
+  {
+    "text": "spend",
+    "startMs": 7660,
+    "endMs": 7920,
+    "timestampMs": 7660,
+    "confidence": null
+  },
+  {
+    "text": "it",
+    "startMs": 7920,
+    "endMs": 8140,
+    "timestampMs": 7920,
+    "confidence": null
+  },
+  {
+    "text": "all",
+    "startMs": 8140,
+    "endMs": 8520,
+    "timestampMs": 8140,
+    "confidence": null
+  },
+  {
+    "text": "in",
+    "startMs": 8520,
+    "endMs": 8800,
+    "timestampMs": 8520,
+    "confidence": null
+  },
+  {
+    "text": "5",
+    "startMs": 8800,
+    "endMs": 9140,
+    "timestampMs": 8800,
+    "confidence": null
+  },
+  {
+    "text": "minutes.",
+    "startMs": 9140,
+    "endMs": 9560,
+    "timestampMs": 9140,
+    "confidence": null
+  },
+  {
+    "text": "Leave",
+    "startMs": 10200,
+    "endMs": 10240,
+    "timestampMs": 10200,
+    "confidence": null
+  },
+  {
+    "text": "any,",
+    "startMs": 10240,
+    "endMs": 10660,
+    "timestampMs": 10240,
+    "confidence": null
+  },
+  {
+    "text": "and",
+    "startMs": 10660,
+    "endMs": 11020,
+    "timestampMs": 10660,
+    "confidence": null
+  },
+  {
+    "text": "everyone",
+    "startMs": 11020,
+    "endMs": 11580,
+    "timestampMs": 11020,
+    "confidence": null
+  },
+  {
+    "text": "you",
+    "startMs": 11580,
+    "endMs": 11840,
+    "timestampMs": 11580,
+    "confidence": null
+  },
+  {
+    "text": "lie",
+    "startMs": 11840,
+    "endMs": 12080,
+    "timestampMs": 11840,
+    "confidence": null
+  },
+  {
+    "text": "to",
+    "startMs": 12080,
+    "endMs": 12440,
+    "timestampMs": 12080,
+    "confidence": null
+  },
+  {
+    "text": "gets",
+    "startMs": 12440,
+    "endMs": 12620,
+    "timestampMs": 12440,
+    "confidence": null
+  },
+  {
+    "text": "the",
+    "startMs": 12620,
+    "endMs": 12920,
+    "timestampMs": 12620,
+    "confidence": null
+  },
+  {
+    "text": "truth.",
+    "startMs": 12920,
+    "endMs": 13260,
+    "timestampMs": 12920,
+    "confidence": null
+  },
+  {
+    "text": "I'll",
+    "startMs": 14227,
+    "endMs": 14447,
+    "timestampMs": 14227,
+    "confidence": null
+  },
+  {
+    "text": "take",
+    "startMs": 14447,
+    "endMs": 14547,
+    "timestampMs": 14447,
+    "confidence": null
+  },
+  {
+    "text": "it.",
+    "startMs": 14547,
+    "endMs": 14967,
+    "timestampMs": 14547,
+    "confidence": null
+  },
+  {
+    "text": "Card",
+    "startMs": 15367,
+    "endMs": 15807,
+    "timestampMs": 15367,
+    "confidence": null
+  },
+  {
+    "text": "only.",
+    "startMs": 15807,
+    "endMs": 16247,
+    "timestampMs": 15807,
+    "confidence": null
+  },
+  {
+    "text": "By",
+    "startMs": 17403,
+    "endMs": 17543,
+    "timestampMs": 17403,
+    "confidence": null
+  },
+  {
+    "text": "the",
+    "startMs": 17543,
+    "endMs": 17703,
+    "timestampMs": 17543,
+    "confidence": null
+  },
+  {
+    "text": "time",
+    "startMs": 17703,
+    "endMs": 17903,
+    "timestampMs": 17703,
+    "confidence": null
+  },
+  {
+    "text": "you",
+    "startMs": 17903,
+    "endMs": 18143,
+    "timestampMs": 17903,
+    "confidence": null
+  },
+  {
+    "text": "find",
+    "startMs": 18143,
+    "endMs": 18243,
+    "timestampMs": 18143,
+    "confidence": null
+  },
+  {
+    "text": "a",
+    "startMs": 18243,
+    "endMs": 18443,
+    "timestampMs": 18243,
+    "confidence": null
+  },
+  {
+    "text": "shop",
+    "startMs": 18443,
+    "endMs": 18603,
+    "timestampMs": 18443,
+    "confidence": null
+  },
+  {
+    "text": "that",
+    "startMs": 18603,
+    "endMs": 18843,
+    "timestampMs": 18603,
+    "confidence": null
+  },
+  {
+    "text": "takes",
+    "startMs": 18843,
+    "endMs": 19043,
+    "timestampMs": 18843,
+    "confidence": null
+  },
+  {
+    "text": "cash,",
+    "startMs": 19043,
+    "endMs": 19503,
+    "timestampMs": 19043,
+    "confidence": null
+  },
+  {
+    "text": "you've",
+    "startMs": 19743,
+    "endMs": 19883,
+    "timestampMs": 19743,
+    "confidence": null
+  },
+  {
+    "text": "got",
+    "startMs": 19883,
+    "endMs": 20143,
+    "timestampMs": 19883,
+    "confidence": null
+  },
+  {
+    "text": "10",
+    "startMs": 20143,
+    "endMs": 20523,
+    "timestampMs": 20143,
+    "confidence": null
+  },
+  {
+    "text": "seconds.",
+    "startMs": 20523,
+    "endMs": 20823,
+    "timestampMs": 20523,
+    "confidence": null
+  },
+  {
+    "text": "Keep",
+    "startMs": 21643,
+    "endMs": 21723,
+    "timestampMs": 21643,
+    "confidence": null
+  },
+  {
+    "text": "the",
+    "startMs": 21723,
+    "endMs": 21903,
+    "timestampMs": 21723,
+    "confidence": null
+  },
+  {
+    "text": "change.",
+    "startMs": 21903,
+    "endMs": 22263,
+    "timestampMs": 21903,
+    "confidence": null
+  },
+  {
+    "text": "That's",
+    "startMs": 23800,
+    "endMs": 24400,
+    "timestampMs": 23800,
+    "confidence": null
+  },
+  {
+    "text": "all",
+    "startMs": 24400,
+    "endMs": 24660,
+    "timestampMs": 24400,
+    "confidence": null
+  },
+  {
+    "text": "of",
+    "startMs": 24660,
+    "endMs": 24840,
+    "timestampMs": 24660,
+    "confidence": null
+  },
+  {
+    "text": "it.",
+    "startMs": 24840,
+    "endMs": 25280,
+    "timestampMs": 24840,
+    "confidence": null
+  },
+  {
+    "text": "Nice",
+    "startMs": 26123,
+    "endMs": 26263,
+    "timestampMs": 26123,
+    "confidence": null
+  },
+  {
+    "text": "scarf.",
+    "startMs": 26263,
+    "endMs": 26703,
+    "timestampMs": 26263,
+    "confidence": null
+  },
+  {
+    "text": "Thanks.",
+    "startMs": 27480,
+    "endMs": 27900,
+    "timestampMs": 27480,
+    "confidence": null
+  },
+  {
+    "text": "Love",
+    "startMs": 28520,
+    "endMs": 28600,
+    "timestampMs": 28520,
+    "confidence": null
+  },
+  {
+    "text": "your",
+    "startMs": 28600,
+    "endMs": 28800,
+    "timestampMs": 28600,
+    "confidence": null
+  },
+  {
+    "text": "haircut.",
+    "startMs": 28800,
+    "endMs": 29120,
+    "timestampMs": 28800,
+    "confidence": null
+  },
+  {
+    "text": "No,",
+    "startMs": 29677,
+    "endMs": 29897,
+    "timestampMs": 29677,
+    "confidence": null
+  },
+  {
+    "text": "wait!",
+    "startMs": 30037,
+    "endMs": 30377,
+    "timestampMs": 30037,
+    "confidence": null
+  },
+  {
+    "text": "You",
+    "startMs": 30867,
+    "endMs": 31207,
+    "timestampMs": 30867,
+    "confidence": null
+  },
+  {
+    "text": "FAILED",
+    "startMs": 31207,
+    "endMs": 31707,
+    "timestampMs": 31207,
+    "confidence": null
+  },
+  {
+    "text": "your",
+    "startMs": 31707,
+    "endMs": 32047,
+    "timestampMs": 31707,
+    "confidence": null
+  },
+  {
+    "text": "exams?",
+    "startMs": 32047,
+    "endMs": 32467,
+    "timestampMs": 32047,
+    "confidence": null
+  }
+]

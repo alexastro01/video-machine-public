@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "characterSheets": {
+    "miko-salad-four": {
+      "source": "output/imagegen/restless-friend-v1/miko-salad-four.png",
+      "prompt": "episodes/restless-friend/prompts/miko-salad-four.txt",
+      "grid": [
+        2,
+        2
+      ],
+      "matte": "#ff00ff"
+    },
+    "kai-four": {
+      "source": "output/imagegen/restless-friend-v1/kai-four.png",
+      "prompt": "episodes/restless-friend/prompts/kai-four.txt",
+      "grid": [
+        2,
+        2
+      ],
+      "matte": "#ff00ff"
+    },
+    "scientist-four": {
+      "source": "output/imagegen/restless-friend-v1/scientist-four.png",
+      "prompt": "episodes/restless-friend/prompts/scientist-four.txt",
+      "grid": [
+        2,
+        2
+      ],
+      "matte": "#ff00ff"
+    }
+  },
+  "styleReference": "public/episodes/inventions-since-2000/art/miko-home-0.png",
+  "nativeGifActionsPlanned": [
+    "kai-pizza-bite",
+    "kai-heel-tap",
+    "miko-salad-reaction"
+  ]
+}

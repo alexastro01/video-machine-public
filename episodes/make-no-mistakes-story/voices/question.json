@@ -1,0 +1,58 @@
+{
+  "source": "public/episodes/make-no-mistakes-story/voices/question-take1.wav",
+  "sha256": "c93fe70f6464847e09625782241d3d72c9eea5ba19dad325e9cdec0827ba8e13",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "HOW DOES OPEN A I HANDLE OVER TWO POINT FIVE BILLION MESSAGES THE DAY",
+  "words": [
+    {
+      "text": "How",
+      "start": 2.2825,
+      "end": 2.4025
+    },
+    {
+      "text": "does",
+      "start": 2.4625,
+      "end": 2.6225
+    },
+    {
+      "text": "OpenAI",
+      "start": 2.8025,
+      "end": 3.3025
+    },
+    {
+      "text": "handle",
+      "start": 3.4825,
+      "end": 3.8225
+    },
+    {
+      "text": "over",
+      "start": 3.9425,
+      "end": 4.0825
+    },
+    {
+      "text": "2.5",
+      "start": 4.2225,
+      "end": 5.0425
+    },
+    {
+      "text": "billion",
+      "start": 5.1625,
+      "end": 5.5025
+    },
+    {
+      "text": "messages",
+      "start": 5.5825,
+      "end": 6.0225
+    },
+    {
+      "text": "a",
+      "start": 6.1625,
+      "end": 6.1825
+    },
+    {
+      "text": "day?",
+      "start": 6.2425,
+      "end": 6.4225
+    }
+  ]
+}

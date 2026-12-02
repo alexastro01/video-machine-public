@@ -1,0 +1,361 @@
+{
+  "fps": 60,
+  "narrationSpeed": 1,
+  "voices": {},
+  "lines": [
+    {
+      "id": "hook",
+      "speaker": "alex",
+      "text": "One bug left. Oh, a new model dropped.",
+      "afterPause": 0.03
+    },
+    {
+      "id": "rank",
+      "speaker": "alex",
+      "text": "Number one on a benchmark I’ve never heard of. One quick test.",
+      "afterPause": 0.34
+    },
+    {
+      "id": "prompt",
+      "speaker": "alex",
+      "text": "Make a cube do a backflip.",
+      "afterPause": 1.44
+    },
+    {
+      "id": "awe",
+      "speaker": "alex",
+      "text": "This changes everything.",
+      "afterPause": 0.2
+    },
+    {
+      "id": "fix",
+      "speaker": "alex",
+      "text": "Okay, now fix the Pay button.",
+      "afterPause": 0.68
+    },
+    {
+      "id": "rebuilt",
+      "speaker": "astra",
+      "text": "I rebuilt the whole checkout.",
+      "afterPause": 0.135
+    },
+    {
+      "id": "payment",
+      "speaker": "alex",
+      "text": "Can it take a payment?",
+      "afterPause": 0.77
+    },
+    {
+      "id": "backflip",
+      "speaker": "astra",
+      "text": "The backflip works.",
+      "afterPause": 0.42999791666666665
+    }
+  ],
+  "lineRecordings": {
+    "hook": {
+      "sourceFile": "public/episodes/astra-one-quick-test/source-alex-take-1.mp3",
+      "sourceStart": 0,
+      "sourceEnd": 3.02,
+      "wordTimings": [
+        {
+          "text": "One",
+          "start": 0,
+          "end": 0.3199999928474426
+        },
+        {
+          "text": "bug",
+          "start": 0.3199999928474426,
+          "end": 0.5199999809265137
+        },
+        {
+          "text": "left.",
+          "start": 0.5199999809265137,
+          "end": 0.9399999976158142
+        },
+        {
+          "text": "Oh,",
+          "start": 1.5,
+          "end": 1.8200000524520874
+        },
+        {
+          "text": "a",
+          "start": 1.899999976158142,
+          "end": 2.1600000858306885
+        },
+        {
+          "text": "new",
+          "start": 2.1600000858306885,
+          "end": 2.2799999713897705
+        },
+        {
+          "text": "model",
+          "start": 2.2799999713897705,
+          "end": 2.559999942779541
+        },
+        {
+          "text": "dropped.",
+          "start": 2.559999942779541,
+          "end": 2.98
+        }
+      ],
+      "completeTake": false
+    },
+    "rank": {
+      "sourceFile": "public/episodes/astra-one-quick-test/source-alex-take-1.mp3",
+      "sourceStart": 3.34,
+      "sourceEnd": 7.13,
+      "wordTimings": [
+        {
+          "text": "Number",
+          "start": 3.385,
+          "end": 3.6600000858306885
+        },
+        {
+          "text": "one",
+          "start": 3.6600000858306885,
+          "end": 4
+        },
+        {
+          "text": "on",
+          "start": 4,
+          "end": 4.139999866485596
+        },
+        {
+          "text": "a",
+          "start": 4.139999866485596,
+          "end": 4.420000076293945
+        },
+        {
+          "text": "benchmark",
+          "start": 4.420000076293945,
+          "end": 4.619999885559082
+        },
+        {
+          "text": "I’ve",
+          "start": 4.619999885559082,
+          "end": 5.039999961853027
+        },
+        {
+          "text": "never",
+          "start": 5.039999961853027,
+          "end": 5.340000152587891
+        },
+        {
+          "text": "heard",
+          "start": 5.340000152587891,
+          "end": 5.539999961853027
+        },
+        {
+          "text": "of.",
+          "start": 5.539999961853027,
+          "end": 5.920000076293945
+        },
+        {
+          "text": "One",
+          "start": 6.340000152587891,
+          "end": 6.480000019073486
+        },
+        {
+          "text": "quick",
+          "start": 6.480000019073486,
+          "end": 6.679999828338623
+        },
+        {
+          "text": "test.",
+          "start": 6.679999828338623,
+          "end": 7.062
+        }
+      ],
+      "completeTake": false
+    },
+    "prompt": {
+      "sourceFile": "public/episodes/astra-one-quick-test/source-alex-take-1.mp3",
+      "sourceStart": 7.36,
+      "sourceEnd": 8.84,
+      "wordTimings": [
+        {
+          "text": "Make",
+          "start": 7.41,
+          "end": 7.579999923706055
+        },
+        {
+          "text": "a",
+          "start": 7.579999923706055,
+          "end": 7.880000114440918
+        },
+        {
+          "text": "cube",
+          "start": 7.880000114440918,
+          "end": 7.980000019073486
+        },
+        {
+          "text": "do",
+          "start": 7.980000019073486,
+          "end": 8.15999984741211
+        },
+        {
+          "text": "a",
+          "start": 8.15999984741211,
+          "end": 8.380000114440918
+        },
+        {
+          "text": "backflip.",
+          "start": 8.380000114440918,
+          "end": 8.69
+        }
+      ],
+      "completeTake": false
+    },
+    "awe": {
+      "sourceFile": "public/episodes/astra-one-quick-test/source-alex-take-1.mp3",
+      "sourceStart": 9.08,
+      "sourceEnd": 10.82,
+      "wordTimings": [
+        {
+          "text": "This",
+          "start": 9.138,
+          "end": 9.520000457763672
+        },
+        {
+          "text": "changes",
+          "start": 9.520000457763672,
+          "end": 9.899999618530273
+        },
+        {
+          "text": "everything.",
+          "start": 9.899999618530273,
+          "end": 10.747
+        }
+      ],
+      "completeTake": false
+    },
+    "fix": {
+      "sourceFile": "public/episodes/astra-one-quick-test/source-alex-take-1.mp3",
+      "sourceStart": 11.16,
+      "sourceEnd": 13.02,
+      "wordTimings": [
+        {
+          "text": "Okay,",
+          "start": 11.212,
+          "end": 11.520000457763672
+        },
+        {
+          "text": "now",
+          "start": 11.5600004196167,
+          "end": 11.899999618530273
+        },
+        {
+          "text": "fix",
+          "start": 11.899999618530273,
+          "end": 12.180000305175781
+        },
+        {
+          "text": "the",
+          "start": 12.180000305175781,
+          "end": 12.420000076293945
+        },
+        {
+          "text": "Pay",
+          "start": 12.420000076293945,
+          "end": 12.619999885559082
+        },
+        {
+          "text": "button.",
+          "start": 12.619999885559082,
+          "end": 12.946
+        }
+      ],
+      "completeTake": false
+    },
+    "rebuilt": {
+      "sourceFile": "public/episodes/astra-one-quick-test/source-astra-take-1.mp3",
+      "sourceStart": 0.065,
+      "sourceEnd": 1.91,
+      "wordTimings": [
+        {
+          "text": "I",
+          "start": 0.126,
+          "end": 0.3199999928474426
+        },
+        {
+          "text": "rebuilt",
+          "start": 0.3199999928474426,
+          "end": 0.6800000071525574
+        },
+        {
+          "text": "the",
+          "start": 0.6800000071525574,
+          "end": 0.8799999952316284
+        },
+        {
+          "text": "whole",
+          "start": 0.8799999952316284,
+          "end": 1.2999999523162842
+        },
+        {
+          "text": "checkout.",
+          "start": 1.2999999523162842,
+          "end": 1.825
+        }
+      ],
+      "completeTake": false
+    },
+    "payment": {
+      "sourceFile": "public/episodes/astra-one-quick-test/source-alex-take-1.mp3",
+      "sourceStart": 13.31,
+      "sourceEnd": 14.45,
+      "wordTimings": [
+        {
+          "text": "Can",
+          "start": 13.365,
+          "end": 13.5
+        },
+        {
+          "text": "it",
+          "start": 13.5,
+          "end": 13.640000343322754
+        },
+        {
+          "text": "take",
+          "start": 13.640000343322754,
+          "end": 13.779999732971191
+        },
+        {
+          "text": "a",
+          "start": 13.779999732971191,
+          "end": 14
+        },
+        {
+          "text": "payment?",
+          "start": 14,
+          "end": 14.355
+        }
+      ],
+      "completeTake": false
+    },
+    "backflip": {
+      "sourceFile": "public/episodes/astra-one-quick-test/source-astra-backflip-v2-take-2.mp3",
+      "sourceStart": 0.045,
+      "sourceEnd": 1.745,
+      "wordTimings": [
+        {
+          "text": "The",
+          "start": 0.11,
+          "end": 0.3400000035762787
+        },
+        {
+          "text": "backflip",
+          "start": 0.3400000035762787,
+          "end": 0.9599999785423279
+        },
+        {
+          "text": "works.",
+          "start": 0.9599999785423279,
+          "end": 1.63
+        }
+      ],
+      "completeTake": true
+    }
+  }
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "line": "chair",
+    "speaker": "interviewer",
+    "source": "public/episodes/alex-astro-the-final-round/source-interviewer-take-1.mp3",
+    "sourceStart": 0.045,
+    "sourceEnd": 2.53,
+    "outputStart": 0,
+    "outputEnd": 2.485,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "demo",
+    "speaker": "alex",
+    "source": "public/episodes/alex-astro-the-final-round/source-alex-take-1.mp3",
+    "sourceStart": 0,
+    "sourceEnd": 2.48,
+    "outputStart": 2.565,
+    "outputEnd": 5.045,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "backend",
+    "speaker": "interviewer",
+    "source": "public/episodes/alex-astro-the-final-round/source-interviewer-take-1.mp3",
+    "sourceStart": 2.78,
+    "sourceEnd": 4.04,
+    "outputStart": 5.785,
+    "outputEnd": 7.045,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "fix",
+    "speaker": "interviewer",
+    "source": "public/episodes/alex-astro-the-final-round/source-interviewer-take-1.mp3",
+    "sourceStart": 4.12,
+    "sourceEnd": 6.17,
+    "outputStart": 7.785,
+    "outputEnd": 9.835,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "now",
+    "speaker": "alex",
+    "source": "public/episodes/alex-astro-the-final-round/source-alex-take-1.mp3",
+    "sourceStart": 2.65,
+    "sourceEnd": 5.83,
+    "outputStart": 10.635,
+    "outputEnd": 13.815,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "salary",
+    "speaker": "interviewer",
+    "source": "public/episodes/alex-astro-the-final-round/source-interviewer-take-1.mp3",
+    "sourceStart": 6.37,
+    "sourceEnd": 8.22,
+    "outputStart": 14.385,
+    "outputEnd": 16.235,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  },
+  {
+    "line": "room",
+    "speaker": "interviewer",
+    "source": "public/episodes/alex-astro-the-final-round/source-interviewer-take-1.mp3",
+    "sourceStart": 8.47,
+    "sourceEnd": 10.34,
+    "outputStart": 17.884999999999998,
+    "outputEnd": 19.755,
+    "speed": 1,
+    "completeTake": false,
+    "skippedLeadingTranscriptTokens": []
+  }
+]

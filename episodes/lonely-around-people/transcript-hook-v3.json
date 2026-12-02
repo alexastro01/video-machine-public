@@ -1,0 +1,43 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 1.9199999570846558,
+  "text": "Why do you feel alone?",
+  "words": [
+    {
+      "word": "Why",
+      "start": 0,
+      "end": 0.4399999976158142
+    },
+    {
+      "word": "do",
+      "start": 0.4399999976158142,
+      "end": 0.5600000023841858
+    },
+    {
+      "word": "you",
+      "start": 0.5600000023841858,
+      "end": 0.7599999904632568
+    },
+    {
+      "word": "feel",
+      "start": 0.7599999904632568,
+      "end": 1.0399999618530273
+    },
+    {
+      "word": "alone",
+      "start": 1.0399999618530273,
+      "end": 1.4600000381469727
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 2
+  },
+  "sourceFile": "public/episodes/lonely-around-people/source-hook-v3-take-1.mp3",
+  "sourceSha256": "a393e3e7dc81b652e5667f8da563950efef5ad4022bbad44008a56b6e0c4edf0",
+  "model": "whisper-1",
+  "requestId": "req_cba453116b664e85a1993b7dc0883a45",
+  "createdAt": "2026-11-15T11:01:01.450Z",
+  "automaticRetries": 0
+}

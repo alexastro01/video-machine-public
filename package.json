@@ -2,11 +2,8 @@
   "name": "video-machine",
   "version": "1.0.0",
   "description": "Reusable character-led what-if video engine",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/alexastro01/video-machine-public.git"
-  },
-  "license": "MIT",
+  "repository": {},
+  "license": "UNLICENSED",
   "engines": {
     "node": "^20.19.0 || ^22.13.0 || >=24"
   },
@@ -42,9 +39,9 @@
     "typescript": "5.9.3"
   },
   "scripts": {
-    "dev": "npm run studio",
-    "studio": "remotion studio src/public-entry.tsx --no-open",
-    "build": "remotion bundle src/public-entry.tsx",
+    "dev": "remotion studio --no-open",
+    "studio": "remotion studio --no-open",
+    "build": "remotion bundle",
     "episode": "tsx scripts/episode.ts",
     "media:prepare": "tsx scripts/prepare.ts",
     "check": "tsx scripts/check.ts",

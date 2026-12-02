@@ -1,0 +1,30 @@
+{
+  "provider": "ElevenLabs MCP",
+  "model": "eleven_music_v2",
+  "flowId": "GHwX8SRq5ZO9AT2xAQNq",
+  "generationId": "A9hXKZUX5khTJLjTkgw7",
+  "duration": 60,
+  "takes": [
+    {
+      "id": "A9hXKZUX5khTJLjTkgw7",
+      "duration": 60,
+      "costUsd": 0.1636
+    },
+    {
+      "id": "kzgiAZWhJ1rO8kKwVHHM",
+      "duration": 60,
+      "costUsd": 0.1636
+    },
+    {
+      "id": "GeRg0Jy1iU3LZUlfB31F",
+      "duration": 60,
+      "costUsd": 0.1636
+    },
+    {
+      "id": "DKmlAnHBBq6GP0ZAYeLD",
+      "duration": 60,
+      "costUsd": 0.1636
+    }
+  ],
+  "costUsd": 0.6544
+}

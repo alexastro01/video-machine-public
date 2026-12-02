@@ -1,0 +1,43 @@
+[
+  {
+    "file": "public/episodes/profile-checks/art/miko-head.png",
+    "copiedFrom": "public/episodes/lonely-around-people/art/miko-head.png",
+    "sourceGuide": "episodes/lonely-around-people/assets/miko.json"
+  },
+  {
+    "file": "public/episodes/profile-checks/art/mia-head.png",
+    "copiedFrom": "public/episodes/lonely-around-people/art/mia-head.png",
+    "sourceGuide": "episodes/lonely-around-people/assets/mia.json"
+  },
+  {
+    "file": "public/episodes/profile-checks/art/miko-honest.png",
+    "copiedFrom": "public/episodes/lonely-around-people/art/miko-honest.png",
+    "sourceGuide": "episodes/lonely-around-people/assets/miko.json"
+  },
+  {
+    "file": "public/episodes/profile-checks/art/miko-sad.png",
+    "copiedFrom": "public/episodes/lonely-around-people/art/miko-sad.png",
+    "sourceGuide": "episodes/lonely-around-people/assets/miko.json"
+  },
+  {
+    "file": "public/episodes/profile-checks/art/miko-relieved.png",
+    "copiedFrom": "public/episodes/lonely-around-people/art/miko-relieved.png",
+    "sourceGuide": "episodes/lonely-around-people/assets/miko.json"
+  },
+  {
+    "file": "public/episodes/profile-checks/art/miko-panic-atlas.png",
+    "copiedFrom": "public/episodes/ok-message-motion/miko-panic-atlas.png",
+    "sourceGuide": "episodes/ok-message-motion/assets/miko-panic.json",
+    "animation": "12 finite native frames; fixed measured pivot"
+  },
+  {
+    "file": "public/episodes/profile-checks/art/miko-proud.png",
+    "copiedFrom": "public/episodes/paid-for-lying/art/miko-proud.png",
+    "use": "DOM-cropped smiling portrait; source pixels unchanged"
+  },
+  {
+    "file": "public/episodes/profile-checks/art/miko-talk-atlas.png",
+    "copiedFrom": "public/episodes/ok-message-motion/miko-talk-atlas.png",
+    "use": "One finite speaking/pointing action on the payoff"
+  }
+]

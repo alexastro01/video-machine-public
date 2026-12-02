@@ -1,0 +1,118 @@
+{
+  "quiet": {
+    "source": "quiet.mp3",
+    "sha256": "848e76aa6ddff69df8fb9dc175445ff08e3ca3e176ef90f502ce6dd92939ec3e",
+    "independentCTC": "NO ONE IS STUDYING COMPUTER SCIENCE ANY MORE",
+    "words": [
+      {
+        "text": "No",
+        "start": 0.2825,
+        "end": 0.3825
+      },
+      {
+        "text": "one",
+        "start": 0.5225,
+        "end": 0.6025
+      },
+      {
+        "text": "is",
+        "start": 0.6825,
+        "end": 0.7225
+      },
+      {
+        "text": "studying",
+        "start": 0.8425,
+        "end": 1.2225
+      },
+      {
+        "text": "computer",
+        "start": 1.2625,
+        "end": 1.6825
+      },
+      {
+        "text": "science",
+        "start": 1.7825,
+        "end": 2.1425
+      },
+      {
+        "text": "anymore.",
+        "start": 2.2425,
+        "end": 2.6425
+      }
+    ]
+  },
+  "ceiling": {
+    "source": "ceiling.mp3",
+    "sha256": "59f405a973ee9ff4fd264c1cf2d8cbd9c4709455793446235496afc5f571fc51",
+    "independentCTC": "BUT WHY",
+    "words": [
+      {
+        "text": "…BUT",
+        "start": 0.1025,
+        "end": 0.2425
+      },
+      {
+        "text": "WHY?!",
+        "start": 0.4625,
+        "end": 1.0425
+      }
+    ]
+  },
+  "flashback": {
+    "source": "flashback.mp3",
+    "sha256": "f87beeeea493d74c3732fd859554117c5db0e3233baa3935180df11b3e24422d",
+    "independentCTC": "THEY TOLD US LEARN TO CODE YOU'RE SET FOR LIFE",
+    "words": [
+      {
+        "text": "They",
+        "start": 0.3425,
+        "end": 0.4625
+      },
+      {
+        "text": "told",
+        "start": 0.5625,
+        "end": 0.7625
+      },
+      {
+        "text": "us:",
+        "start": 0.8625,
+        "end": 0.9225
+      },
+      {
+        "text": "learn",
+        "start": 1.4425,
+        "end": 1.6225
+      },
+      {
+        "text": "to",
+        "start": 1.7025,
+        "end": 1.7425
+      },
+      {
+        "text": "code…",
+        "start": 1.8025,
+        "end": 2.1025
+      },
+      {
+        "text": "you're",
+        "start": 2.4425,
+        "end": 2.6225
+      },
+      {
+        "text": "set",
+        "start": 2.7425,
+        "end": 2.9225
+      },
+      {
+        "text": "for",
+        "start": 2.9825,
+        "end": 3.0825
+      },
+      {
+        "text": "life.",
+        "start": 3.1625,
+        "end": 3.4425
+      }
+    ]
+  }
+}

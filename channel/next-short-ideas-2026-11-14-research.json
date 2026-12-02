@@ -1,0 +1,163 @@
+{
+  "date": "2026-11-14",
+  "purpose": "Source leads for proposed shorts; no trend or performance measurements",
+  "totalCostUsd": 0,
+  "calls": [
+    {
+      "topic": "norbertIdeasSpotlight",
+      "callId": "d03f3e9636ee4037b2822891228cf4e1",
+      "endpoint": "treg.web.search",
+      "servedBy": "tinyfish.web.search",
+      "costUsd": 0,
+      "results": [
+        {
+          "title": "CogBlog – A Cognitive Psychology Blog",
+          "url": "http://web.colby.edu/cogblog/2017/04/12/the-fat-lady-is-singing-but-nobody-is-listening-the-spotlight-effect",
+          "snippet": "The first empirical evidence for the spotlight effect was presented in 2000 by Gilovich, Medvec, and Savitsky. Participants were asked to don a potentially embarrassing T-shirt (it was a Barry Manilow"
+        },
+        {
+          "title": "The Spotlight Effect in Social Judgment: An Egocentric Bias in ...",
+          "url": "https://www.psychologyib.com/uploads/1/1/7/5/11758934/the_spotlight_effect_-_ib_psychology.pdf",
+          "snippet": "by T Gilovich · 2000 · Cited by 977 — In Studies 1 and 2, participants who were asked to don a T-shirt depicting either a flattering or potentially embarrassing image overestimated the number of ..."
+        },
+        {
+          "title": "The Spotlight Effect: Nobody Noticed What You Are Still Thinking About",
+          "url": "https://simplypsychology.com/articles/spotlight-effect-psychology",
+          "snippet": "[Gilovich, Medvec and Savitsky demonstrated the effect in 2000](https://doi.org/10.1037/0022-3514.78.2.211) with a design whose simplicity is the point.\nParticipants were asked to put on a T-shirt"
+        },
+        {
+          "title": "Spotlight Effect: Gilovich's Barry Manilow Study Explained",
+          "url": "https://yukaichou.com/behavioral-analysis/spotlight-effect-gilovich-overestimating-attention",
+          "snippet": "Gilovich and two colleagues proved this with a T-shirt. They had students pull on a shirt printed with Barry Manilow’s face, chosen because it was reliably embarrassing to a room of undergraduates,"
+        },
+        {
+          "title": "The spotlight effect was named at Cornell in 2000",
+          "url": "https://www.instagram.com/p/DbTBNEvj9KY/",
+          "snippet": "The spotlight effect was named at Cornell in 2000: students wore an embarrassing t-shirt into a room and guessed half the people would notice."
+        },
+        {
+          "title": "The spotlight effect in social judgment: an egocentric bias in estimates of the salience of one's own actions and appearance.",
+          "url": "https://semanticscholar.org/paper/The-spotlight-effect-in-social-judgment%3A-an-bias-in-Gilovich-Medvec/1adc74d682c11573e95d53c03da6a1449329ae03",
+          "snippet": "spotlight effect. In Studies 1 and 2, participants who were asked to don a T-shirt depicting either a flattering or potentially embarrassing image overestimated the number of observers who would be"
+        }
+      ]
+    },
+    {
+      "topic": "norbertIdeasVoice",
+      "callId": "6c6954149b5b4c70aeeffc6b80433e9a",
+      "endpoint": "treg.web.search",
+      "servedBy": "tinyfish.web.search",
+      "costUsd": 0,
+      "results": [
+        {
+          "title": "Why do recordings of one’s own voice sound so strange? | The University of Tokyo",
+          "url": "https://u-tokyo.ac.jp/focus/en/features/z1304_00237.html",
+          "snippet": "different routes of transmission: vibrations in the air reaching the eardrum (air-transmitted sound) and vibrations in our bones (bone-transmitted sound). Usually you hear your own voice through a"
+        },
+        {
+          "title": "Auditory traits of \"own voice\"",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6019673",
+          "snippet": "the voice that one hears when they are speaking. This is because the voice that one hears (own-voice) includes both bone conduction and air conduction while the recorded voice only includes air"
+        },
+        {
+          "title": "Bone conduction facilitates self-other voice discrimination",
+          "url": "https://europepmc.org/article/MED/36816848",
+          "snippet": "Both air- and bone-conducting headphones were installed on participants' heads before the beginning of"
+        },
+        {
+          "title": "Neural representations of own-voice in the human auditory cortex",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7804419",
+          "snippet": "includes sounds from both bone conduction and air conduction, while the recorded-voice only includes sounds from air conduction^9,10^. Because of these differences, recorded voices are often"
+        },
+        {
+          "title": "Why Does Your Voice Sound Different on Recordings?",
+          "url": "https://entandallergy.com/blog/2025/june/why-does-your-voice-sound-different-on-recording",
+          "snippet": "the bone conduction component, your voice sounds higher-pitched and less resonant than what you’re used to.\nBone conduction amplifies the lower frequencies of your voice, giving it a richer,"
+        },
+        {
+          "title": "Bone conduction facilitates self-other voice discrimination",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9929504",
+          "snippet": "bone conduction transforms the sound of our voice—specifically, it is assumed to instantiate a low-pass filter [29,30]. Because of the low-frequency emphasis, we hear our voice as lower [29]"
+        }
+      ]
+    },
+    {
+      "topic": "norbertIdeasSunk",
+      "callId": "709f37ae6fa149fe9ae434b00ffc2779",
+      "endpoint": "treg.web.search",
+      "servedBy": "tinyfish.web.search",
+      "costUsd": 0,
+      "results": [
+        {
+          "title": "Arkes, H. and Blumer, C. (1985) The Psychology of Sunk Cost. Organizational Behavior and Human Decision Processes, 35, 124-140. - References",
+          "url": "https://scirp.org/reference/referencespapers?referenceid=2791673",
+          "snippet": "Arkes, H. and Blumer, C. (1985) The Psychology of Sunk Cost. Organizational Behavior and Human Decision Processes, 35, 124-140.\nhttps://www.sciencedirect.com/science/article/pii/0749597885900494"
+        },
+        {
+          "title": "Psychology of Sunk Cost: Insights from Arkes & Blumer's Study",
+          "url": "https://studocu.com/in/document/christ-deemed-to-be-university/organisation-behaviour/arkes-blumer-the-psychology-of-sunk-cost/13670298",
+          "snippet": "**Article** in Organizational Behavior and Human Decision Processes · February 1985 DOI: 10/0749-5978(85)90049-4 · Source: RePEc"
+        },
+        {
+          "title": "Sunk Cost Fallacy: Decide the Plane Problem in the Demo | Psychology.com",
+          "url": "https://psychology.com/biases/sunk-cost-fallacy",
+          "snippet": "1. Arkes, H. R., & Blumer, C. (1985). The psychology of sunk cost. Organizational Behavior and Human Decision Processes, 35(1), 124-140. [doi.org](https://doi.org/10.1016/0749-5978(85)90049-4)"
+        },
+        {
+          "title": "PII: 0749-5978(85)90049-4",
+          "url": "https://cognition.aau.at/bg/BA/Arkes%20%26%20Blumer%201985.pdf",
+          "snippet": "for reprints should be sent to Hal R. Arkes, Department of Psychology, Ohio University,\nAthens, OH 45701."
+        },
+        {
+          "title": "Loss Aversion as a Potential Factor in the Sunk-Cost Fallacy",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7318389",
+          "snippet": "The sunk-cost fallacy (SCF) refers to a greater tendency to continue an endeavor once an investment in time, effort, or money has been made (Arkes & Blumer, 1985). Doing so is considered an error"
+        },
+        {
+          "title": "Neural mechanisms and personality correlates of the sunk cost effect",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5017311",
+          "snippet": "or effort were previously incurred1. A clear example of the sunk cost effect was proposed by Arkes and Blumer (1985): Suppose that “__you have spent $100 on a ticket for a trip to Michigan. Several"
+        }
+      ]
+    },
+    {
+      "topic": "norbertIdeasPhantom",
+      "callId": "84bcb74a405f4036a2c77783a60186f6",
+      "endpoint": "treg.web.search",
+      "servedBy": "tinyfish.web.search",
+      "costUsd": 0,
+      "results": [
+        {
+          "title": "BMJ:",
+          "url": "https://bmj.com/content/341/7786",
+          "snippet": "- [Phantom vibration syndrome among medical staff: a cross sectional survey](/content/341/bmj.c6914)\nBMJ 2010; 341 :c6914 (Published 15 December 2010)"
+        },
+        {
+          "title": "Phantom vibration syndrome among medical staff: a cross sectional survey",
+          "url": "https://wikidata.org/wiki/Q82897258",
+          "snippet": "2010\n## Statements\n- published in: The BMJ\n- title: Phantom vibration syndrome among medical staff: a cross sectional survey\n- author name string: Ashish Arora; Jodie Hermann; Reva Kleppel; Peter St"
+        },
+        {
+          "title": "bmj.com/content/341/bmj.c6914.full.pdf",
+          "url": "https://bmj.com/content/341/bmj.c6914.full.pdf",
+          "snippet": "WHAT THIS STUDY ADDS\nThe prevalence of phantom vibrations in a population of medical staff was nearly 70%\nThe perceptions were most common among students and house staff and were associated\nwith"
+        },
+        {
+          "title": "bmj.com/content/bmj/341/bmj.c6914.full.pdf",
+          "url": "https://bmj.com/content/bmj/341/bmj.c6914.full.pdf",
+          "snippet": "WHAT THIS STUDY ADDS\nThe prevalence of phantom vibrations in a population of medical staff was nearly 70%\nThe perceptions were most common among students and house staff and were associated\nwith"
+        },
+        {
+          "title": "Phantom Vibration Syndrome: borborygmi?",
+          "url": "https://bmj.com/rapid-response/2011/11/03/phantom-vibration-syndrome-borborygmi",
+          "snippet": "among medical staff: a cross sectional survey\nBMJ2010; 341 doi: [https://doi.org/10.1136/bmj.c6914](https://doi.org/10.1136/bmj.c6914)(Published 15 December 2010) Cite this as: BMJ 2010;341:c6914"
+        },
+        {
+          "title": "Phantom vibration syndrome among medical staff: a cross ...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21159761/",
+          "snippet": "by MB Rothberg · 2010 · Cited by 155 — Objective: To describe the prevalence of and risk factors for experiencing \"phantom vibrations,\" the sensory hallucination sometimes ..."
+        }
+      ]
+    }
+  ]
+}

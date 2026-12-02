@@ -1,0 +1,43 @@
+{
+  "provider": "ElevenLabs MCP Creative Studio",
+  "flowId": "4kghH2sZ5w2mR7aCkizZ",
+  "voiceId": "Lp5SU1ckjyd2NepgKkhH",
+  "voiceName": "Amara -Warm Storytelling Voice",
+  "modelId": "eleven_v4",
+  "selectedTake": 2,
+  "selectedGenerationId": "zGIgJFEwtd0Cm0sO687z",
+  "sourceDurationSeconds": 34.88,
+  "speechTakes": [
+    {
+      "generationId": "i5oaC1lrS9miPfQZWqxU",
+      "seconds": 33.52,
+      "price": {
+        "credits": 490.9509,
+        "price_cents": 8.92638,
+        "cost_fiat_currency": "usd"
+      }
+    },
+    {
+      "generationId": "zGIgJFEwtd0Cm0sO687z",
+      "seconds": 34.88,
+      "price": {
+        "credits": 490.9509,
+        "price_cents": 8.92638,
+        "cost_fiat_currency": "usd"
+      }
+    }
+  ],
+  "transcriptionGenerationId": "BX053wgOoCTxGLIbDups",
+  "transcriptionSourceMatchesSelected": true,
+  "lastWordEndAdjusted": {
+    "from": 34.96,
+    "to": 34.86,
+    "reason": "Transcription end exceeded the selected 34.88-second audio."
+  },
+  "prompt": "[briskly] You're a pilot, 10 minutes from Heathrow… when the runway disappears.\n\nIreland wakes up with a new northern coast. Calais now looks out at open Atlantic.\n\nIn the Channel Tunnel, the train slams the brakes. The tracks just end in the sea.\n\nThe pound was the world's fourth most traded currency. Overnight, 38 percent of global currency trading goes dark.\n\nAnd 14 countries wake up with no king.\n\nSo which country vanishes next? Comment below. Because tomorrow, you could be a pilot…",
+  "revision": "v2",
+  "newSpeechGeneration": false,
+  "reusedSelectedTake": 2,
+  "insertedPauses": [],
+  "change": "Removed the four-second sea hold; retained every spoken word and approximately the v1 speaking pace."
+}

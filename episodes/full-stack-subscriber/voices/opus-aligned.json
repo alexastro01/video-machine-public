@@ -1,0 +1,60 @@
+{
+  "text": "Limit reached. Hi, Alex. Again. And your app?",
+  "model_id": "eleven_scribe_v1",
+  "words": [
+    {
+      "text": "Limit",
+      "type": "word",
+      "start": 0.16,
+      "end": 0.48
+    },
+    {
+      "text": "reached.",
+      "type": "word",
+      "start": 0.64,
+      "end": 1.28
+    },
+    {
+      "text": "Hi,",
+      "type": "word",
+      "start": 1.52,
+      "end": 1.76
+    },
+    {
+      "text": "Alex.",
+      "type": "word",
+      "start": 1.84,
+      "end": 2.48
+    },
+    {
+      "text": "Again.",
+      "type": "word",
+      "start": 2.64,
+      "end": 3.32
+    },
+    {
+      "text": "And",
+      "type": "word",
+      "start": 3.6,
+      "end": 3.76
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 3.84,
+      "end": 4
+    },
+    {
+      "text": "app?",
+      "type": "word",
+      "start": 4.08,
+      "end": 4.72
+    }
+  ],
+  "removedNonSpokenDirectionTags": [
+    "[cheerful]",
+    "[brightly]",
+    "[curious]"
+  ],
+  "independentTextVerification": "voices/opus-independent.json"
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "action": "Miko turns the page",
+    "file": "slide.mp3",
+    "accentFrame": 38
+  },
+  {
+    "action": "The value wheel rolls",
+    "file": "counter.mp3",
+    "accentFrame": 52
+  },
+  {
+    "action": "The new value seats",
+    "file": "tap.wav",
+    "accentFrame": 71
+  },
+  {
+    "action": "The pencil touches the slip",
+    "file": "slide.mp3",
+    "accentFrame": 202
+  },
+  {
+    "action": "Enter the gold seal",
+    "file": "swish.wav",
+    "accentFrame": 365
+  },
+  {
+    "action": "The second price tag drops onto the rail",
+    "file": "tap.wav",
+    "accentFrame": 411
+  },
+  {
+    "action": "The sales slip stops",
+    "file": "slide.mp3",
+    "accentFrame": 550
+  },
+  {
+    "action": "Miko’s thumb settles on the certificate",
+    "file": "tap.wav",
+    "accentFrame": 608
+  }
+]

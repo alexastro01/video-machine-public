@@ -19,9 +19,9 @@
     "witch"
   ],
   "audio": {
-    "narration": "public/episodes/deja-vu/narration.wav",
-    "music": "public/episodes/deja-vu/music.wav",
-    "effects": "public/episodes/deja-vu/effects.wav",
+    "narration": "episodes/deja-vu/narration.wav",
+    "music": "episodes/deja-vu/music.wav",
+    "effects": "episodes/deja-vu/effects.wav",
     "narrationOffset": 0,
     "narrationTail": 0.14,
     "narrationTrimStart": 0,

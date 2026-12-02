@@ -1,0 +1,33 @@
+{
+  "source": "public/episodes/make-no-mistakes-story/voices/barely-take1.wav",
+  "sha256": "d22c6e4a79a1de7d3f9ee77828bca653717cd6ef99beeebd0ff60cfc9ce5c000",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "HE'S UNDER HIS LIMIT BARELY",
+  "words": [
+    {
+      "text": "He's",
+      "start": 1.2625,
+      "end": 1.4225
+    },
+    {
+      "text": "under",
+      "start": 1.7025,
+      "end": 1.9025
+    },
+    {
+      "text": "his",
+      "start": 2.0025,
+      "end": 2.1225
+    },
+    {
+      "text": "limit.",
+      "start": 2.2025,
+      "end": 2.4025
+    },
+    {
+      "text": "Barely.",
+      "start": 2.9225,
+      "end": 3.3225
+    }
+  ]
+}

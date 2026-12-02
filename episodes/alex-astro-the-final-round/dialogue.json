@@ -1,0 +1,337 @@
+{
+  "fps": 60,
+  "narrationSpeed": 1,
+  "voices": {},
+  "lineRecordings": {
+    "chair": {
+      "sourceFile": "public/episodes/alex-astro-the-final-round/source-interviewer-take-1.mp3",
+      "wordTimings": [
+        {
+          "text": "You",
+          "start": 0.1425,
+          "end": 0.2625
+        },
+        {
+          "text": "brought",
+          "start": 0.3425,
+          "end": 0.5625
+        },
+        {
+          "text": "your",
+          "start": 0.6025,
+          "end": 0.7225
+        },
+        {
+          "text": "AI",
+          "start": 0.9225,
+          "end": 1.2225
+        },
+        {
+          "text": "to",
+          "start": 1.3625,
+          "end": 1.4425
+        },
+        {
+          "text": "a",
+          "start": 1.5425,
+          "end": 1.5625
+        },
+        {
+          "text": "job",
+          "start": 1.6625,
+          "end": 1.9025
+        },
+        {
+          "text": "interview?",
+          "start": 1.9825,
+          "end": 2.3025
+        }
+      ],
+      "sourceStart": 0.045,
+      "sourceEnd": 2.53,
+      "completeTake": false
+    },
+    "demo": {
+      "sourceFile": "public/episodes/alex-astro-the-final-round/source-alex-take-1.mp3",
+      "wordTimings": [
+        {
+          "text": "She’s",
+          "start": 0.0625,
+          "end": 0.2625
+        },
+        {
+          "text": "running",
+          "start": 0.3225,
+          "end": 0.5025
+        },
+        {
+          "text": "the",
+          "start": 0.5625,
+          "end": 0.6225
+        },
+        {
+          "text": "demo.",
+          "start": 0.6625,
+          "end": 0.9025
+        },
+        {
+          "text": "I’ll",
+          "start": 1.3625,
+          "end": 1.5225
+        },
+        {
+          "text": "take",
+          "start": 1.5625,
+          "end": 1.6825
+        },
+        {
+          "text": "the",
+          "start": 1.7225,
+          "end": 1.7825
+        },
+        {
+          "text": "questions.",
+          "start": 1.8225,
+          "end": 2.2425
+        }
+      ],
+      "sourceStart": 0,
+      "sourceEnd": 2.48,
+      "completeTake": false
+    },
+    "backend": {
+      "sourceFile": "public/episodes/alex-astro-the-final-round/source-interviewer-take-1.mp3",
+      "wordTimings": [
+        {
+          "text": "Who",
+          "start": 2.9025,
+          "end": 3.0025
+        },
+        {
+          "text": "wrote",
+          "start": 3.0425,
+          "end": 3.2025
+        },
+        {
+          "text": "the",
+          "start": 3.2425,
+          "end": 3.3225
+        },
+        {
+          "text": "backend?",
+          "start": 3.3625,
+          "end": 3.8225
+        }
+      ],
+      "sourceStart": 2.78,
+      "sourceEnd": 4.04,
+      "completeTake": false
+    },
+    "fix": {
+      "sourceFile": "public/episodes/alex-astro-the-final-round/source-interviewer-take-1.mp3",
+      "wordTimings": [
+        {
+          "text": "And",
+          "start": 4.2425,
+          "end": 4.3225
+        },
+        {
+          "text": "who",
+          "start": 4.5825,
+          "end": 4.6825
+        },
+        {
+          "text": "fixed",
+          "start": 4.8025,
+          "end": 5.0225
+        },
+        {
+          "text": "that",
+          "start": 5.0625,
+          "end": 5.1825
+        },
+        {
+          "text": "checkout",
+          "start": 5.2825,
+          "end": 5.6625
+        },
+        {
+          "text": "bug?",
+          "start": 5.7225,
+          "end": 5.9225
+        }
+      ],
+      "sourceStart": 4.12,
+      "sourceEnd": 6.17,
+      "completeTake": false
+    },
+    "now": {
+      "sourceFile": "public/episodes/alex-astro-the-final-round/source-alex-take-1.mp3",
+      "wordTimings": [
+        {
+          "text": "It",
+          "start": 2.8425,
+          "end": 2.9025
+        },
+        {
+          "text": "used",
+          "start": 3.0425,
+          "end": 3.2025
+        },
+        {
+          "text": "to",
+          "start": 3.2625,
+          "end": 3.3225
+        },
+        {
+          "text": "say",
+          "start": 3.3825,
+          "end": 3.5225
+        },
+        {
+          "text": "‘Buy.’",
+          "start": 3.7025,
+          "end": 4.0025
+        },
+        {
+          "text": "I",
+          "start": 4.6825,
+          "end": 4.7025
+        },
+        {
+          "text": "added",
+          "start": 4.8625,
+          "end": 5.0625
+        },
+        {
+          "text": "‘now.’",
+          "start": 5.3025,
+          "end": 5.5425
+        }
+      ],
+      "sourceStart": 2.65,
+      "sourceEnd": 5.83,
+      "completeTake": false
+    },
+    "salary": {
+      "sourceFile": "public/episodes/alex-astro-the-final-round/source-interviewer-take-1.mp3",
+      "wordTimings": [
+        {
+          "text": "We’d",
+          "start": 6.4825,
+          "end": 6.6625
+        },
+        {
+          "text": "love",
+          "start": 6.8425,
+          "end": 7.1025
+        },
+        {
+          "text": "to",
+          "start": 7.1825,
+          "end": 7.2425
+        },
+        {
+          "text": "talk",
+          "start": 7.2825,
+          "end": 7.4625
+        },
+        {
+          "text": "salary.",
+          "start": 7.5425,
+          "end": 7.9825
+        }
+      ],
+      "sourceStart": 6.37,
+      "sourceEnd": 8.22,
+      "completeTake": false
+    },
+    "room": {
+      "sourceFile": "public/episodes/alex-astro-the-final-round/source-interviewer-take-1.mp3",
+      "wordTimings": [
+        {
+          "text": "Alex,",
+          "start": 8.6025,
+          "end": 8.8025
+        },
+        {
+          "text": "could",
+          "start": 9.1025,
+          "end": 9.2625
+        },
+        {
+          "text": "you",
+          "start": 9.3025,
+          "end": 9.3825
+        },
+        {
+          "text": "give",
+          "start": 9.4425,
+          "end": 9.5625
+        },
+        {
+          "text": "us",
+          "start": 9.6225,
+          "end": 9.6825
+        },
+        {
+          "text": "the",
+          "start": 9.7425,
+          "end": 9.8225
+        },
+        {
+          "text": "room?",
+          "start": 9.8625,
+          "end": 10.0425
+        }
+      ],
+      "sourceStart": 8.47,
+      "sourceEnd": 10.34,
+      "completeTake": false
+    }
+  },
+  "lines": [
+    {
+      "id": "chair",
+      "speaker": "interviewer",
+      "text": "You brought your AI to a job interview?",
+      "afterPause": 0.08
+    },
+    {
+      "id": "demo",
+      "speaker": "alex",
+      "text": "She’s running the demo. I’ll take the questions.",
+      "afterPause": 0.74
+    },
+    {
+      "id": "backend",
+      "speaker": "interviewer",
+      "text": "Who wrote the backend?",
+      "afterPause": 0.74
+    },
+    {
+      "id": "fix",
+      "speaker": "interviewer",
+      "text": "And who fixed that checkout bug?",
+      "afterPause": 0.8
+    },
+    {
+      "id": "now",
+      "speaker": "alex",
+      "text": "It used to say ‘Buy.’ I added ‘now.’",
+      "afterPause": 0.57
+    },
+    {
+      "id": "salary",
+      "speaker": "interviewer",
+      "text": "We’d love to talk salary.",
+      "afterPause": 1.65
+    },
+    {
+      "id": "room",
+      "speaker": "interviewer",
+      "text": "Alex, could you give us the room?",
+      "afterPause": 0.16
+    }
+  ]
+}

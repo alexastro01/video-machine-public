@@ -1,0 +1,30 @@
+[
+  {
+    "take": "alex-hook",
+    "role": "alex",
+    "first": 0,
+    "last": 8,
+    "file": "public/episodes/alex-astro-instagram-algorithm-rpg/takes/alex.mp3"
+  },
+  {
+    "take": "opus-journey",
+    "role": "opus",
+    "first": 9,
+    "last": 112,
+    "file": "public/episodes/alex-astro-instagram-algorithm-rpg/full/takes/opus-journey.mp3"
+  },
+  {
+    "take": "alex-question",
+    "role": "alex",
+    "first": 113,
+    "last": 119,
+    "file": "public/episodes/alex-astro-instagram-algorithm-rpg/full/takes/alex-question.mp3"
+  },
+  {
+    "take": "opus-friend",
+    "role": "opus",
+    "first": 120,
+    "last": 128,
+    "file": "public/episodes/alex-astro-instagram-algorithm-rpg/full/takes/opus-friend.mp3"
+  }
+]

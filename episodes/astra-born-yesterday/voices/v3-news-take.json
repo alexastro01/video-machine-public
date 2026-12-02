@@ -1,0 +1,37 @@
+{
+  "provider": "OpenAI",
+  "model": "gpt-live-1",
+  "voiceId": "voice_6afdd002b1648191aab32d9aaf7245a4",
+  "voice": "Astra Bright",
+  "sessionId": "live_u0_ElchYp3oMy7UUtxTvYMnuOzGWgNGRQnX",
+  "modelReturned": "gpt-live-1",
+  "returnedVoice": {
+    "id": "voice_6afdd002b1648191aab32d9aaf7245a4"
+  },
+  "input": "GPT-6.2 Astra is the worst model ever released. At least, that's what people are saying on Twitter.",
+  "direction": "Astra is telling a friend the headline she saw about herself. Say the whole thing in a flowing, brisk five-second read, around 220 words per minute. Keep the model name together as G P T six point two Astra. Give just a tiny pause after released. Let the Twitter attribution roll off her tongue, more amused than formal.",
+  "instructions": "You perform one line of dialogue for a recorded short. You are Astra. An American woman in her early twenties talking to a close friend. Her everyday speaking pitch sits just a little higher than average. There is a bright, clear ring to her vowels, with some warmth behind them and an easy, relaxed sound when a sentence settles. She speaks in connected phrases, lets small words run together, and puts the lift on the one word that matters. She has a wry sense of humor. When she feels embarrassed, the smile in her voice gives her away. Close conversational volume, subtle human changes in pace and breath. Speak the supplied script word for word as a spontaneous remark. No introduction, acknowledgments, sound effects or commentary. End the take after this one line. Astra is telling a friend the headline she saw about herself. Say the whole thing in a flowing, brisk five-second read, around 220 words per minute. Keep the model name together as G P T six point two Astra. Give just a tiny pause after released. Let the Twitter attribution roll off her tongue, more amused than formal.",
+  "transcript": "GPT-6.2 Astra is the worst model ever released. At least, that’s what people are saying on Twitter.",
+  "createdAt": "2026-11-18T16:21:46.448Z",
+  "secondsCaptured": 10.5,
+  "usage": {
+    "seconds": 10
+  },
+  "events": {
+    "session.started": 1,
+    "session.output_audio.delta": 105,
+    "session.instructions.appended": 1,
+    "session.output_transcript.delta": 17,
+    "session.closed": 1
+  },
+  "sourceFile": "public/episodes/astra-born-yesterday/voices/v3-news-raw.wav",
+  "sourceSha256": "9beaf21fddb098693a3270e0a7628b6fe4b9385914772005d700e2ad5af54591",
+  "selectedFile": "public/episodes/astra-born-yesterday/voices/v3-news.wav",
+  "selectedSha256": "707d62ad4626bcf65c73bea2dce3662e4007850413693232eb0402fdef962889",
+  "sourceWindowSeconds": [
+    3.28,
+    9.57
+  ],
+  "processing": "Lossless PCM trim of leading and trailing silence.",
+  "disclosure": "Astra Bright is an AI-generated voice."
+}

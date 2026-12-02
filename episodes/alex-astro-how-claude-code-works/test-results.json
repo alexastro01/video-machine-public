@@ -1,0 +1,17 @@
+[
+  {
+    "expected": 5,
+    "actual": -1,
+    "pass": false
+  },
+  {
+    "expected": 5,
+    "actual": "23",
+    "pass": false
+  },
+  {
+    "expected": 5,
+    "actual": 5,
+    "pass": true
+  }
+]

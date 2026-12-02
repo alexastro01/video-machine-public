@@ -1,0 +1,221 @@
+{
+  "mum-firm": {
+    "file": "episodes/billionaire-body-swap-4/art/mum-firm.png",
+    "width": 519,
+    "height": 874,
+    "pivotX": 287.0,
+    "footY": 869,
+    "worldHeight": 1.86,
+    "sourceCell": 0,
+    "sourceCrop": [
+      236,
+      46,
+      755,
+      920
+    ],
+    "source": "output/imagegen/billionaire-swap-4/mum-sheet.png"
+  },
+  "mum-listen": {
+    "file": "episodes/billionaire-body-swap-4/art/mum-listen.png",
+    "width": 446,
+    "height": 867,
+    "pivotX": 221.0,
+    "footY": 862,
+    "worldHeight": 1.86,
+    "sourceCell": 1,
+    "sourceCrop": [
+      248,
+      49,
+      694,
+      916
+    ],
+    "source": "output/imagegen/billionaire-swap-4/mum-sheet.png"
+  },
+  "mum-question": {
+    "file": "episodes/billionaire-body-swap-4/art/mum-question.png",
+    "width": 503,
+    "height": 877,
+    "pivotX": 281.5,
+    "footY": 872,
+    "worldHeight": 1.86,
+    "sourceCell": 2,
+    "sourceCrop": [
+      247,
+      30,
+      750,
+      907
+    ],
+    "source": "output/imagegen/billionaire-swap-4/mum-sheet.png"
+  },
+  "mum-hopeful": {
+    "file": "episodes/billionaire-body-swap-4/art/mum-hopeful.png",
+    "width": 366,
+    "height": 833,
+    "pivotX": 237.0,
+    "footY": 828,
+    "worldHeight": 1.86,
+    "sourceCell": 3,
+    "sourceCrop": [
+      263,
+      49,
+      629,
+      882
+    ],
+    "source": "output/imagegen/billionaire-swap-4/mum-sheet.png"
+  },
+  "teacher-explain": {
+    "file": "episodes/billionaire-body-swap-4/art/teacher-explain.png",
+    "width": 528,
+    "height": 908,
+    "pivotX": 259.5,
+    "footY": 903,
+    "worldHeight": 1.86,
+    "sourceCell": 0,
+    "sourceCrop": [
+      262,
+      29,
+      790,
+      937
+    ],
+    "source": "output/imagegen/billionaire-swap-4/teacher-sheet.png"
+  },
+  "teacher-list": {
+    "file": "episodes/billionaire-body-swap-4/art/teacher-list.png",
+    "width": 524,
+    "height": 907,
+    "pivotX": 258.0,
+    "footY": 902,
+    "worldHeight": 1.86,
+    "sourceCell": 1,
+    "sourceCrop": [
+      246,
+      28,
+      770,
+      935
+    ],
+    "source": "output/imagegen/billionaire-swap-4/teacher-sheet.png"
+  },
+  "teacher-stare": {
+    "file": "episodes/billionaire-body-swap-4/art/teacher-stare.png",
+    "width": 488,
+    "height": 897,
+    "pivotX": 239.5,
+    "footY": 892,
+    "worldHeight": 1.86,
+    "sourceCell": 2,
+    "sourceCrop": [
+      276,
+      38,
+      764,
+      935
+    ],
+    "source": "output/imagegen/billionaire-swap-4/teacher-sheet.png"
+  },
+  "teacher-surprised": {
+    "file": "episodes/billionaire-body-swap-4/art/teacher-surprised.png",
+    "width": 486,
+    "height": 898,
+    "pivotX": 239.0,
+    "footY": 893,
+    "worldHeight": 1.86,
+    "sourceCell": 3,
+    "sourceCrop": [
+      267,
+      38,
+      753,
+      936
+    ],
+    "source": "output/imagegen/billionaire-swap-4/teacher-sheet.png"
+  },
+  "adult-listen": {
+    "file": "episodes/billionaire-body-swap-3/art/adult-listen.png",
+    "width": 573,
+    "height": 904,
+    "pivotX": 252.5,
+    "footY": 899,
+    "worldHeight": 1.86,
+    "sourceCell": 3,
+    "sourceCrop": [
+      177,
+      10,
+      750,
+      914
+    ],
+    "source": "output/imagegen/billionaire-swap-3/adult-four.png"
+  },
+  "adult-ask": {
+    "file": "episodes/billionaire-body-swap-3/art/adult-ask.png",
+    "width": 664,
+    "height": 896,
+    "pivotX": 264.0,
+    "footY": 891,
+    "worldHeight": 1.86,
+    "sourceCell": 0,
+    "sourceCrop": [
+      175,
+      37,
+      839,
+      933
+    ],
+    "source": "output/imagegen/billionaire-swap-3/adult-four.png"
+  },
+  "young-puzzled": {
+    "file": "episodes/billionaire-body-swap-3/art/young-puzzled.png",
+    "width": 449,
+    "height": 880,
+    "pivotX": 214.5,
+    "footY": 875,
+    "worldHeight": 1.78,
+    "sourceCell": 0,
+    "sourceCrop": [
+      320,
+      40,
+      769,
+      920
+    ],
+    "source": "output/imagegen/billionaire-swap-3/young-four.png"
+  },
+  "young-ask": {
+    "file": "episodes/billionaire-body-swap-3/art/young-ask.png",
+    "width": 489,
+    "height": 880,
+    "pivotX": 249.0,
+    "footY": 875,
+    "worldHeight": 1.78,
+    "sourceCell": 1,
+    "sourceCrop": [
+      168,
+      40,
+      657,
+      920
+    ],
+    "source": "output/imagegen/billionaire-swap-3/young-four.png"
+  },
+  "young-caught": {
+    "file": "episodes/billionaire-body-swap-3/art/young-caught.png",
+    "width": 443,
+    "height": 885,
+    "pivotX": 208.0,
+    "footY": 880,
+    "worldHeight": 1.78,
+    "sourceCell": 3,
+    "sourceCrop": [
+      209,
+      14,
+      652,
+      899
+    ],
+    "source": "output/imagegen/billionaire-swap-3/young-four.png"
+  },
+  "young-rest": {
+    "file": "episodes/billionaire-body-swap-4/art/young-rest.png",
+    "width": 300,
+    "height": 499,
+    "pivotX": 180.0,
+    "footY": 495,
+    "worldHeight": 1.78,
+    "source": "output/imagegen/billionaire-swap-4/young-ask/young-ask.gif",
+    "sourceFrame": 15,
+    "processing": "Final native action frame selected without changing RGB or pose."
+  }
+}

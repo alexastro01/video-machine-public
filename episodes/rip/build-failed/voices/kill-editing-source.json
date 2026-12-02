@@ -1,0 +1,27 @@
+{
+  "provider": "OpenAI",
+  "model": "gpt-live-1",
+  "voiceId": "voice_6afdd1643fa881918f7de7ec65518be3",
+  "voice": "Astra Spark",
+  "sessionId": "live_u0_Em2unp3oMICJ15SI2CgFkos44Vsd5Ipd",
+  "modelReturned": "gpt-live-1",
+  "returnedVoice": {
+    "id": "voice_6afdd1643fa881918f7de7ec65518be3"
+  },
+  "input": "Claude killed video editing.",
+  "direction": "Third item in a deadpan list. The same brisk three-beat cadence. Keep video editing connected, finish on editing with a tiny smile. Around 1.4 seconds.",
+  "instructions": "A 21-year-old American woman performing the spirited heroine of an English-language anime dub. A distinctly high, light speaking soprano, clear and sweet. Her everyday dialogue sits around D4 to E4, with effortless little leaps above it when she gets worked up. Her sound is focused forward with a light bell-like ring, little chest weight, clear vowel shapes and feather-light consonants. She talks in fast, connected bursts. An objection tumbles out, then suddenly turns into an embarrassed little question. Even when she grows quiet her voice stays up in that airy head register. Expressive, funny, and close to the listener, like talking to a friend. A real actor's changing rhythm and breaths. Perform one line as Opus in a dry office comedy, word for word in the supplied text. Do not add a preamble, laughter, a sigh or an acknowledgment. Speak once. Third item in a deadpan list. The same brisk three-beat cadence. Keep video editing connected, finish on editing with a tiny smile. Around 1.4 seconds.",
+  "transcript": "Claude killed video editing.",
+  "createdAt": "2026-11-19T20:21:07.483Z",
+  "secondsCaptured": 6.72,
+  "usage": {
+    "seconds": 6
+  },
+  "events": {
+    "session.started": 1,
+    "session.output_audio.delta": 68,
+    "session.output_transcript.delta": 3,
+    "session.instructions.appended": 1,
+    "session.closed": 1
+  }
+}

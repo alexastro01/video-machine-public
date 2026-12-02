@@ -1,0 +1,98 @@
+{
+  "requestedOn": "2026-11-17",
+  "completedAt": "2026-11-17T08:44:11.719606+00:00",
+  "purpose": "Full-stack subscriber character development",
+  "assets": [
+    {
+      "id": "astra-present",
+      "name": "Astra 6",
+      "file": "public/developer/cast/astra-6/present-v1.png",
+      "sourceFile": "output/imagegen/developer-cast/astra-6-present-v1.png",
+      "url": "developer/cast/astra-6/present-v1.png",
+      "width": 2048,
+      "height": 3072,
+      "bounds": [
+        306,
+        59,
+        1771,
+        2847
+      ],
+      "pivotX": 920.5,
+      "footY": 2847,
+      "bodyHeight": 2788,
+      "background": "opaque white, for assistant-window staging",
+      "shirtText": "astra 6",
+      "look": "Long midnight-black hair with purple highlights, gold star clips, violet eyes, charcoal jacket, ivory astra 6 T-shirt, charcoal skirt, black star socks and ivory sneakers.",
+      "provider": "OpenAI API via installed imagegen CLI",
+      "model": "gpt-image-2",
+      "quality": "high",
+      "requestedSize": [
+        2048,
+        3072
+      ],
+      "promptFile": "channel/developer/asset-prompts/astra-6-present-v1.txt",
+      "referenceFiles": [
+        "/Users/robert/Documents/ChatGPT/job -hunting/job-scout/data/browser-runs/2026-11-15-antijobboard/f6188734-5550-41e7-9212-81aabd7b785e.png",
+        "public/episodes/ai-typo/art/opus-present-shirt-v2.png"
+      ],
+      "sha256": "d830e83c01e9b68faf104d8d473183fbc39821a25860e80532ae6179630a6e17",
+      "reportedCost": null,
+      "review": {
+        "completeHeadHairHandsAndShoes": true,
+        "twoArmsAndTwoHands": true,
+        "shirtLetteringChecked": true,
+        "crispPixelArt": true,
+        "result": "pass"
+      },
+      "designApprovedByUser": true,
+      "approvedOn": "2026-11-17",
+      "approvalSource": "Robert replied “perfect” to the generated Astra 6 and Gemini designs."
+    },
+    {
+      "id": "gemini-present",
+      "name": "Gemini",
+      "file": "public/developer/cast/gemini/present-v1.png",
+      "sourceFile": "output/imagegen/developer-cast/gemini-present-v1.png",
+      "url": "developer/cast/gemini/present-v1.png",
+      "width": 2048,
+      "height": 3072,
+      "bounds": [
+        265,
+        105,
+        1709,
+        2882
+      ],
+      "pivotX": 918.0,
+      "footY": 2882,
+      "bodyHeight": 2777,
+      "background": "opaque white, for assistant-window staging",
+      "shirtText": "gemini",
+      "look": "Long periwinkle-blue hair with an indigo underlayer and side braid, sapphire-violet eyes, sparkle clip, cobalt/lavender jacket, ivory gemini T-shirt, navy skirt and ivory sneakers.",
+      "provider": "OpenAI API via installed imagegen CLI",
+      "model": "gpt-image-2",
+      "quality": "high",
+      "requestedSize": [
+        2048,
+        3072
+      ],
+      "promptFile": "channel/developer/asset-prompts/gemini-present-v1.txt",
+      "referenceFiles": [
+        "public/episodes/ai-typo/art/opus-present-shirt-v2.png"
+      ],
+      "sha256": "278bba745e7b187d062795251e1bccc689811eb9dac74b8625e893d835ac4bef",
+      "reportedCost": null,
+      "review": {
+        "completeHeadHairHandsAndShoes": true,
+        "twoArmsAndTwoHands": true,
+        "shirtLetteringChecked": true,
+        "crispPixelArt": true,
+        "result": "pass"
+      },
+      "designApprovedByUser": true,
+      "approvedOn": "2026-11-17",
+      "approvalSource": "Robert replied “perfect” to the generated Astra 6 and Gemini designs."
+    }
+  ],
+  "preview": "output/imagegen/developer-cast/astra-gemini-preview-v1.jpg",
+  "approval": "Robert approved both designs on 17 November 2026. Voices for Astra and Gemini remain unselected."
+}

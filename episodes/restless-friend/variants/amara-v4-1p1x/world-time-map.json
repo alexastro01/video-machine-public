@@ -1,0 +1,86 @@
+{
+  "method": "Monotonic linear mapping between camera/action anchors; no optical flow or invented frames. New narration is a single continuous 1.1x take.",
+  "sourceFrames": "blender/restless-friend/frames-v4",
+  "nodes": [
+    {
+      "name": "start",
+      "source": 0.0,
+      "target": 0.0
+    },
+    {
+      "name": "shot:question",
+      "source": 3,
+      "target": 3.2666666666666666
+    },
+    {
+      "name": "shot:experiment",
+      "source": 3.566666666666667,
+      "target": 3.9
+    },
+    {
+      "name": "event:calories",
+      "source": 6.661080122323132,
+      "target": 7.266632860716143
+    },
+    {
+      "name": "shot:fat-chart",
+      "source": 9.866666666666667,
+      "target": 10.766666666666667
+    },
+    {
+      "name": "shot:reveal",
+      "source": 13.6,
+      "target": 14.833333333333334
+    },
+    {
+      "name": "shot:movement",
+      "source": 17.333333333333332,
+      "target": 18.9
+    },
+    {
+      "name": "event:pace",
+      "source": 17.978934731520496,
+      "target": 19.613383343476904
+    },
+    {
+      "name": "event:stand",
+      "source": 18.702027222595138,
+      "target": 20.40221151555833
+    },
+    {
+      "name": "shot:maximum",
+      "source": 19.3,
+      "target": 21.033333333333335
+    },
+    {
+      "name": "event:qualifier",
+      "source": 23.069846781662537,
+      "target": 25.167105579995493
+    },
+    {
+      "name": "event:notOnlyTap",
+      "source": 25.469234141325163,
+      "target": 27.78461906326381
+    },
+    {
+      "name": "shot:payoff",
+      "source": 26.633333333333333,
+      "target": 29.033333333333335
+    },
+    {
+      "name": "event:feet",
+      "source": 28.595279040864508,
+      "target": 31.194849862761277
+    },
+    {
+      "name": "shot:loop",
+      "source": 29.6,
+      "target": 32.266666666666666
+    },
+    {
+      "name": "end",
+      "source": 31,
+      "target": 33.833333333333336
+    }
+  ]
+}

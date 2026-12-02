@@ -1,0 +1,688 @@
+[
+  {
+    "text": "Are",
+    "startMs": 49,
+    "endMs": 180,
+    "timestampMs": 49,
+    "confidence": null
+  },
+  {
+    "text": " we",
+    "startMs": 180,
+    "endMs": 340,
+    "timestampMs": 180,
+    "confidence": null
+  },
+  {
+    "text": " all",
+    "startMs": 340,
+    "endMs": 480,
+    "timestampMs": 340,
+    "confidence": null
+  },
+  {
+    "text": " just",
+    "startMs": 480,
+    "endMs": 740,
+    "timestampMs": 480,
+    "confidence": null
+  },
+  {
+    "text": " meat",
+    "startMs": 740,
+    "endMs": 1120,
+    "timestampMs": 740,
+    "confidence": null
+  },
+  {
+    "text": " proxies",
+    "startMs": 1120,
+    "endMs": 1540,
+    "timestampMs": 1120,
+    "confidence": null
+  },
+  {
+    "text": " now?",
+    "startMs": 1540,
+    "endMs": 1900,
+    "timestampMs": 1540,
+    "confidence": null
+  },
+  {
+    "text": " Your",
+    "startMs": 2762,
+    "endMs": 2860,
+    "timestampMs": 2762,
+    "confidence": null
+  },
+  {
+    "text": " teammate",
+    "startMs": 2860,
+    "endMs": 3060,
+    "timestampMs": 2860,
+    "confidence": null
+  },
+  {
+    "text": " asks,",
+    "startMs": 3060,
+    "endMs": 3620,
+    "timestampMs": 3060,
+    "confidence": null
+  },
+  {
+    "text": " “Can",
+    "startMs": 4060,
+    "endMs": 4140,
+    "timestampMs": 4060,
+    "confidence": null
+  },
+  {
+    "text": " we",
+    "startMs": 4140,
+    "endMs": 4240,
+    "timestampMs": 4140,
+    "confidence": null
+  },
+  {
+    "text": " ship",
+    "startMs": 4240,
+    "endMs": 4420,
+    "timestampMs": 4240,
+    "confidence": null
+  },
+  {
+    "text": " on",
+    "startMs": 4420,
+    "endMs": 4580,
+    "timestampMs": 4420,
+    "confidence": null
+  },
+  {
+    "text": " Friday?”",
+    "startMs": 4580,
+    "endMs": 4820,
+    "timestampMs": 4580,
+    "confidence": null
+  },
+  {
+    "text": " You",
+    "startMs": 5740,
+    "endMs": 5820,
+    "timestampMs": 5740,
+    "confidence": null
+  },
+  {
+    "text": " paste",
+    "startMs": 5820,
+    "endMs": 5980,
+    "timestampMs": 5820,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 5980,
+    "endMs": 6220,
+    "timestampMs": 5980,
+    "confidence": null
+  },
+  {
+    "text": " question",
+    "startMs": 6220,
+    "endMs": 6500,
+    "timestampMs": 6220,
+    "confidence": null
+  },
+  {
+    "text": " into",
+    "startMs": 6500,
+    "endMs": 6880,
+    "timestampMs": 6500,
+    "confidence": null
+  },
+  {
+    "text": " an",
+    "startMs": 6880,
+    "endMs": 7040,
+    "timestampMs": 6880,
+    "confidence": null
+  },
+  {
+    "text": " AI.",
+    "startMs": 7040,
+    "endMs": 7280,
+    "timestampMs": 7040,
+    "confidence": null
+  },
+  {
+    "text": " It",
+    "startMs": 8040,
+    "endMs": 8080,
+    "timestampMs": 8040,
+    "confidence": null
+  },
+  {
+    "text": " says,",
+    "startMs": 8080,
+    "endMs": 8340,
+    "timestampMs": 8080,
+    "confidence": null
+  },
+  {
+    "text": " “Friday",
+    "startMs": 8740,
+    "endMs": 8920,
+    "timestampMs": 8740,
+    "confidence": null
+  },
+  {
+    "text": " works.”",
+    "startMs": 8920,
+    "endMs": 9280,
+    "timestampMs": 8920,
+    "confidence": null
+  },
+  {
+    "text": " You",
+    "startMs": 9940,
+    "endMs": 10000,
+    "timestampMs": 9940,
+    "confidence": null
+  },
+  {
+    "text": " send",
+    "startMs": 10000,
+    "endMs": 10160,
+    "timestampMs": 10000,
+    "confidence": null
+  },
+  {
+    "text": " that",
+    "startMs": 10160,
+    "endMs": 10380,
+    "timestampMs": 10160,
+    "confidence": null
+  },
+  {
+    "text": " back.",
+    "startMs": 10380,
+    "endMs": 10660,
+    "timestampMs": 10380,
+    "confidence": null
+  },
+  {
+    "text": " Then",
+    "startMs": 11284,
+    "endMs": 11400,
+    "timestampMs": 11284,
+    "confidence": null
+  },
+  {
+    "text": " your",
+    "startMs": 11400,
+    "endMs": 11580,
+    "timestampMs": 11400,
+    "confidence": null
+  },
+  {
+    "text": " teammate",
+    "startMs": 11580,
+    "endMs": 11860,
+    "timestampMs": 11580,
+    "confidence": null
+  },
+  {
+    "text": " opens",
+    "startMs": 11970,
+    "endMs": 12320,
+    "timestampMs": 11970,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 12320,
+    "endMs": 12580,
+    "timestampMs": 12320,
+    "confidence": null
+  },
+  {
+    "text": " release",
+    "startMs": 12580,
+    "endMs": 12760,
+    "timestampMs": 12580,
+    "confidence": null
+  },
+  {
+    "text": " calendar.",
+    "startMs": 12760,
+    "endMs": 13120,
+    "timestampMs": 12760,
+    "confidence": null
+  },
+  {
+    "text": " Friday’s",
+    "startMs": 13900,
+    "endMs": 14320,
+    "timestampMs": 13900,
+    "confidence": null
+  },
+  {
+    "text": " frozen.",
+    "startMs": 14320,
+    "endMs": 14500,
+    "timestampMs": 14320,
+    "confidence": null
+  },
+  {
+    "text": " That’s",
+    "startMs": 15362,
+    "endMs": 15680,
+    "timestampMs": 15362,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 15680,
+    "endMs": 15760,
+    "timestampMs": 15680,
+    "confidence": null
+  },
+  {
+    "text": " meat",
+    "startMs": 15760,
+    "endMs": 15920,
+    "timestampMs": 15760,
+    "confidence": null
+  },
+  {
+    "text": " proxy.",
+    "startMs": 15920,
+    "endMs": 16220,
+    "timestampMs": 15920,
+    "confidence": null
+  },
+  {
+    "text": " The",
+    "startMs": 17020,
+    "endMs": 17060,
+    "timestampMs": 17020,
+    "confidence": null
+  },
+  {
+    "text": " answer",
+    "startMs": 17060,
+    "endMs": 17280,
+    "timestampMs": 17060,
+    "confidence": null
+  },
+  {
+    "text": " went",
+    "startMs": 17280,
+    "endMs": 17580,
+    "timestampMs": 17280,
+    "confidence": null
+  },
+  {
+    "text": " through",
+    "startMs": 17580,
+    "endMs": 17820,
+    "timestampMs": 17580,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 17820,
+    "endMs": 17920,
+    "timestampMs": 17820,
+    "confidence": null
+  },
+  {
+    "text": " person",
+    "startMs": 17920,
+    "endMs": 18300,
+    "timestampMs": 17920,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 18300,
+    "endMs": 18540,
+    "timestampMs": 18300,
+    "confidence": null
+  },
+  {
+    "text": " came",
+    "startMs": 18540,
+    "endMs": 18740,
+    "timestampMs": 18540,
+    "confidence": null
+  },
+  {
+    "text": " out",
+    "startMs": 18740,
+    "endMs": 18960,
+    "timestampMs": 18740,
+    "confidence": null
+  },
+  {
+    "text": " unchanged.",
+    "startMs": 18960,
+    "endMs": 19400,
+    "timestampMs": 18960,
+    "confidence": null
+  },
+  {
+    "text": " Your",
+    "startMs": 20300,
+    "endMs": 20340,
+    "timestampMs": 20300,
+    "confidence": null
+  },
+  {
+    "text": " teammate",
+    "startMs": 20340,
+    "endMs": 20620,
+    "timestampMs": 20340,
+    "confidence": null
+  },
+  {
+    "text": " still",
+    "startMs": 20620,
+    "endMs": 21040,
+    "timestampMs": 20620,
+    "confidence": null
+  },
+  {
+    "text": " had",
+    "startMs": 21040,
+    "endMs": 21280,
+    "timestampMs": 21040,
+    "confidence": null
+  },
+  {
+    "text": " to",
+    "startMs": 21280,
+    "endMs": 21420,
+    "timestampMs": 21280,
+    "confidence": null
+  },
+  {
+    "text": " do",
+    "startMs": 21420,
+    "endMs": 21540,
+    "timestampMs": 21420,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 21540,
+    "endMs": 21640,
+    "timestampMs": 21540,
+    "confidence": null
+  },
+  {
+    "text": " checking.",
+    "startMs": 21640,
+    "endMs": 21920,
+    "timestampMs": 21640,
+    "confidence": null
+  },
+  {
+    "text": " Run",
+    "startMs": 22670,
+    "endMs": 22760,
+    "timestampMs": 22670,
+    "confidence": null
+  },
+  {
+    "text": " it",
+    "startMs": 22760,
+    "endMs": 22920,
+    "timestampMs": 22760,
+    "confidence": null
+  },
+  {
+    "text": " again.",
+    "startMs": 22920,
+    "endMs": 23140,
+    "timestampMs": 22920,
+    "confidence": null
+  },
+  {
+    "text": " Let",
+    "startMs": 23700,
+    "endMs": 23800,
+    "timestampMs": 23700,
+    "confidence": null
+  },
+  {
+    "text": " AI",
+    "startMs": 23800,
+    "endMs": 24080,
+    "timestampMs": 23800,
+    "confidence": null
+  },
+  {
+    "text": " draft",
+    "startMs": 24080,
+    "endMs": 24480,
+    "timestampMs": 24080,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 24480,
+    "endMs": 24780,
+    "timestampMs": 24480,
+    "confidence": null
+  },
+  {
+    "text": " reply.",
+    "startMs": 24780,
+    "endMs": 25000,
+    "timestampMs": 24780,
+    "confidence": null
+  },
+  {
+    "text": " This",
+    "startMs": 25880,
+    "endMs": 25920,
+    "timestampMs": 25880,
+    "confidence": null
+  },
+  {
+    "text": " time,",
+    "startMs": 25920,
+    "endMs": 26160,
+    "timestampMs": 25920,
+    "confidence": null
+  },
+  {
+    "text": " open",
+    "startMs": 26160,
+    "endMs": 26560,
+    "timestampMs": 26160,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 26560,
+    "endMs": 26820,
+    "timestampMs": 26560,
+    "confidence": null
+  },
+  {
+    "text": " calendar.",
+    "startMs": 26820,
+    "endMs": 27020,
+    "timestampMs": 26820,
+    "confidence": null
+  },
+  {
+    "text": " Now",
+    "startMs": 27800,
+    "endMs": 27960,
+    "timestampMs": 27800,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 27960,
+    "endMs": 28140,
+    "timestampMs": 27960,
+    "confidence": null
+  },
+  {
+    "text": " message",
+    "startMs": 28140,
+    "endMs": 28360,
+    "timestampMs": 28140,
+    "confidence": null
+  },
+  {
+    "text": " says,",
+    "startMs": 28360,
+    "endMs": 28720,
+    "timestampMs": 28360,
+    "confidence": null
+  },
+  {
+    "text": " “Friday’s",
+    "startMs": 28720,
+    "endMs": 29600,
+    "timestampMs": 28720,
+    "confidence": null
+  },
+  {
+    "text": " frozen.",
+    "startMs": 29600,
+    "endMs": 29740,
+    "timestampMs": 29600,
+    "confidence": null
+  },
+  {
+    "text": " Monday",
+    "startMs": 30420,
+    "endMs": 30700,
+    "timestampMs": 30420,
+    "confidence": null
+  },
+  {
+    "text": " is",
+    "startMs": 30700,
+    "endMs": 30920,
+    "timestampMs": 30700,
+    "confidence": null
+  },
+  {
+    "text": " clear.”",
+    "startMs": 30920,
+    "endMs": 31140,
+    "timestampMs": 30920,
+    "confidence": null
+  },
+  {
+    "text": " Same",
+    "startMs": 31911,
+    "endMs": 32120,
+    "timestampMs": 31911,
+    "confidence": null
+  },
+  {
+    "text": " question.",
+    "startMs": 32120,
+    "endMs": 32360,
+    "timestampMs": 32120,
+    "confidence": null
+  },
+  {
+    "text": " Same",
+    "startMs": 33020,
+    "endMs": 33120,
+    "timestampMs": 33020,
+    "confidence": null
+  },
+  {
+    "text": " AI.",
+    "startMs": 33120,
+    "endMs": 33420,
+    "timestampMs": 33120,
+    "confidence": null
+  },
+  {
+    "text": " This",
+    "startMs": 34220,
+    "endMs": 34320,
+    "timestampMs": 34220,
+    "confidence": null
+  },
+  {
+    "text": " time,",
+    "startMs": 34320,
+    "endMs": 34580,
+    "timestampMs": 34320,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 34580,
+    "endMs": 34940,
+    "timestampMs": 34580,
+    "confidence": null
+  },
+  {
+    "text": " answer",
+    "startMs": 34940,
+    "endMs": 35100,
+    "timestampMs": 34940,
+    "confidence": null
+  },
+  {
+    "text": " got",
+    "startMs": 35100,
+    "endMs": 35360,
+    "timestampMs": 35100,
+    "confidence": null
+  },
+  {
+    "text": " better",
+    "startMs": 35360,
+    "endMs": 35660,
+    "timestampMs": 35360,
+    "confidence": null
+  },
+  {
+    "text": " on",
+    "startMs": 35660,
+    "endMs": 35900,
+    "timestampMs": 35660,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 35900,
+    "endMs": 36020,
+    "timestampMs": 35900,
+    "confidence": null
+  },
+  {
+    "text": " way",
+    "startMs": 36020,
+    "endMs": 36140,
+    "timestampMs": 36020,
+    "confidence": null
+  },
+  {
+    "text": " through",
+    "startMs": 36140,
+    "endMs": 36400,
+    "timestampMs": 36140,
+    "confidence": null
+  },
+  {
+    "text": " you.",
+    "startMs": 36460,
+    "endMs": 36768,
+    "timestampMs": 36460,
+    "confidence": null
+  }
+]

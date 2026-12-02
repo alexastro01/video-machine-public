@@ -1,0 +1,213 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 17.280000686645508,
+  "text": "Of course, small change. I noticed your components could be cleaner. The previous architecture was holding us back. I also replaced authentication and updated your dependencies. All done! Your app is now future-proof. Here's your improved login screen.",
+  "words": [
+    {
+      "word": "Of",
+      "start": 0,
+      "end": 0.46000000834465027
+    },
+    {
+      "word": "course",
+      "start": 0.46000000834465027,
+      "end": 0.8600000143051147
+    },
+    {
+      "word": "small",
+      "start": 1.2999999523162842,
+      "end": 1.5
+    },
+    {
+      "word": "change",
+      "start": 1.5,
+      "end": 2
+    },
+    {
+      "word": "I",
+      "start": 2.5799999237060547,
+      "end": 2.759999990463257
+    },
+    {
+      "word": "noticed",
+      "start": 2.759999990463257,
+      "end": 3.0399999618530273
+    },
+    {
+      "word": "your",
+      "start": 3.0399999618530273,
+      "end": 3.359999895095825
+    },
+    {
+      "word": "components",
+      "start": 3.359999895095825,
+      "end": 3.819999933242798
+    },
+    {
+      "word": "could",
+      "start": 3.819999933242798,
+      "end": 4.179999828338623
+    },
+    {
+      "word": "be",
+      "start": 4.179999828338623,
+      "end": 4.380000114440918
+    },
+    {
+      "word": "cleaner",
+      "start": 4.380000114440918,
+      "end": 4.71999979019165
+    },
+    {
+      "word": "The",
+      "start": 5.340000152587891,
+      "end": 5.440000057220459
+    },
+    {
+      "word": "previous",
+      "start": 5.440000057220459,
+      "end": 5.860000133514404
+    },
+    {
+      "word": "architecture",
+      "start": 5.860000133514404,
+      "end": 6.420000076293945
+    },
+    {
+      "word": "was",
+      "start": 6.420000076293945,
+      "end": 6.760000228881836
+    },
+    {
+      "word": "holding",
+      "start": 6.760000228881836,
+      "end": 6.960000038146973
+    },
+    {
+      "word": "us",
+      "start": 6.960000038146973,
+      "end": 7.300000190734863
+    },
+    {
+      "word": "back",
+      "start": 7.300000190734863,
+      "end": 7.639999866485596
+    },
+    {
+      "word": "I",
+      "start": 8.15999984741211,
+      "end": 8.300000190734863
+    },
+    {
+      "word": "also",
+      "start": 8.300000190734863,
+      "end": 8.619999885559082
+    },
+    {
+      "word": "replaced",
+      "start": 8.619999885559082,
+      "end": 8.979999542236328
+    },
+    {
+      "word": "authentication",
+      "start": 8.979999542236328,
+      "end": 9.680000305175781
+    },
+    {
+      "word": "and",
+      "start": 9.680000305175781,
+      "end": 10.239999771118164
+    },
+    {
+      "word": "updated",
+      "start": 10.239999771118164,
+      "end": 10.600000381469727
+    },
+    {
+      "word": "your",
+      "start": 10.600000381469727,
+      "end": 10.899999618530273
+    },
+    {
+      "word": "dependencies",
+      "start": 10.899999618530273,
+      "end": 11.380000114440918
+    },
+    {
+      "word": "All",
+      "start": 12.119999885559082,
+      "end": 12.34000015258789
+    },
+    {
+      "word": "done",
+      "start": 12.34000015258789,
+      "end": 12.619999885559082
+    },
+    {
+      "word": "Your",
+      "start": 13,
+      "end": 13.15999984741211
+    },
+    {
+      "word": "app",
+      "start": 13.15999984741211,
+      "end": 13.380000114440918
+    },
+    {
+      "word": "is",
+      "start": 13.380000114440918,
+      "end": 13.65999984741211
+    },
+    {
+      "word": "now",
+      "start": 13.65999984741211,
+      "end": 14.079999923706055
+    },
+    {
+      "word": "future",
+      "start": 14.079999923706055,
+      "end": 14.5600004196167
+    },
+    {
+      "word": "proof",
+      "start": 14.5600004196167,
+      "end": 14.800000190734863
+    },
+    {
+      "word": "Here's",
+      "start": 15.4399995803833,
+      "end": 15.619999885559082
+    },
+    {
+      "word": "your",
+      "start": 15.619999885559082,
+      "end": 15.880000114440918
+    },
+    {
+      "word": "improved",
+      "start": 15.880000114440918,
+      "end": 16.280000686645508
+    },
+    {
+      "word": "login",
+      "start": 16.280000686645508,
+      "end": 16.68000030517578
+    },
+    {
+      "word": "screen",
+      "start": 16.68000030517578,
+      "end": 17.079999923706055
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 18
+  },
+  "sourceFile": "public/episodes/ai-typo/source-ai-take-1.mp3",
+  "sourceSha256": "680c74df661925364707813f104e287a4c9701c82654551ebab947d28bb54db3",
+  "model": "whisper-1",
+  "requestId": "req_7fa4a29e2bef47d8ad1f0a3e66e0d2a2",
+  "createdAt": "2026-11-16T20:52:30.942Z",
+  "automaticRetries": 0
+}

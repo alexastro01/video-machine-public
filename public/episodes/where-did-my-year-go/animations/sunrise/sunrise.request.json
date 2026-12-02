@@ -1,0 +1,19 @@
+{
+  "nativeAnimation": true,
+  "endpoint": "/v1/images/edits",
+  "request": {
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Animate the attached keyframe as ONE finite character action in exactly 12 coherent frames. Keep the camera/background perfectly registered and the exact same Miko identity, anatomy, hair, blue clothing, red scarf and controlled illustrated pixel-art texture. No cuts, text, labels, camera moves, flashes, loops, floating feet, duplicated hands, new objects or outfit changes. Miko remains safely seated with both hands resting on stone. He gently relaxes his shoulders, turns his head a little toward the warm light to the LEFT and settles into a small contented smile. His scarf shifts very slightly in a gentle breeze, staying attached and coherent. No large head tilt, body rocking, hand gestures, added character, magical particles or repeated loop. End calm, eyes open, looking toward the sunrise.\n",
+    "output_format": "gif",
+    "frame_count": 12,
+    "frame_duration_ms": 180,
+    "size": "512x912",
+    "quality": "medium",
+    "n": 1,
+    "background": "opaque"
+  },
+  "reference": "output/imagegen/where-did-my-year-go-v1/roof.png",
+  "referenceSHA256": "5c645e26f960592a18eba8b1adf59147b9da331870a76d55bdbda748854d12ed",
+  "startedAt": "2026-11-12T17:04:41.080Z",
+  "automaticRetries": 0
+}

@@ -1,0 +1,11 @@
+Product managers were the original vibe coders. Hear me out.
+
+Your PM drops a ticket. “Can we get a dashboard?” You build it.
+
+They click around for ten seconds and go, “The chart feels a bit busy.”
+
+You move the filters, send a new link, and wait. They refresh.
+
+“Looks good. Can we get the next one by lunch?” At no point did they ask to see the diff.
+
+Anyway, this morning I opened Claude Code and typed, “Can we get a dashboard?”

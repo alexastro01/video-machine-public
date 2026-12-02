@@ -1,0 +1,118 @@
+{
+  "source": "public/episodes/make-no-mistakes-story/voices/batch-take1.wav",
+  "sha256": "977a06ffc8c06da40f905f6511b6f6c7726830b8f3520406c3b05c688c8d7e59",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "THEN IT WAITS FOR A SPOT IN A BATCH WITH OTHER REQUESTS AND I WRITE THE ANSWER ONE TOKEN AT A TIME",
+  "words": [
+    {
+      "text": "Then",
+      "start": 3.5825,
+      "end": 3.7025
+    },
+    {
+      "text": "it",
+      "start": 3.7825,
+      "end": 3.8225
+    },
+    {
+      "text": "waits",
+      "start": 3.9025,
+      "end": 4.1425
+    },
+    {
+      "text": "for",
+      "start": 4.2025,
+      "end": 4.3225
+    },
+    {
+      "text": "a",
+      "start": 4.3825,
+      "end": 4.4025
+    },
+    {
+      "text": "spot",
+      "start": 4.4625,
+      "end": 4.7225
+    },
+    {
+      "text": "in",
+      "start": 4.8025,
+      "end": 4.8425
+    },
+    {
+      "text": "a",
+      "start": 4.9025,
+      "end": 4.9225
+    },
+    {
+      "text": "batch",
+      "start": 5.0025,
+      "end": 5.2825
+    },
+    {
+      "text": "with",
+      "start": 5.3425,
+      "end": 5.4425
+    },
+    {
+      "text": "other",
+      "start": 5.5425,
+      "end": 5.7025
+    },
+    {
+      "text": "requests,",
+      "start": 5.7625,
+      "end": 6.3025
+    },
+    {
+      "text": "and",
+      "start": 6.7425,
+      "end": 6.8225
+    },
+    {
+      "text": "I",
+      "start": 6.8825,
+      "end": 6.9025
+    },
+    {
+      "text": "write",
+      "start": 6.9825,
+      "end": 7.1625
+    },
+    {
+      "text": "the",
+      "start": 7.1825,
+      "end": 7.2625
+    },
+    {
+      "text": "answer",
+      "start": 7.3825,
+      "end": 7.6625
+    },
+    {
+      "text": "one",
+      "start": 7.8825,
+      "end": 7.9825
+    },
+    {
+      "text": "token",
+      "start": 8.1025,
+      "end": 8.4225
+    },
+    {
+      "text": "at",
+      "start": 8.5825,
+      "end": 8.6225
+    },
+    {
+      "text": "a",
+      "start": 8.6825,
+      "end": 8.7025
+    },
+    {
+      "text": "time.",
+      "start": 8.7625,
+      "end": 9.0425
+    }
+  ]
+}

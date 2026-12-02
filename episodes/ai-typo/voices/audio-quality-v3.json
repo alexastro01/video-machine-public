@@ -1,0 +1,37 @@
+{
+  "file": "renders/ai-typo/ai-typo-v3-clean-audio.mp4",
+  "sha256": "31b74afea5e6bcb023d605adea771722607e6ff6fa3cca7446d513730180f75f",
+  "sameSourceVoiceSha256": "5f761771fcda3287f965135d6caf3a996ae0d22fcf7e32056c612d4b182c4d58",
+  "voiceRegenerated": false,
+  "unchangedTimingFiles": [
+    "edit.json",
+    "captions.json",
+    "dialogue-timeline.json",
+    "transcript-source.json",
+    "audio-events.json"
+  ],
+  "beforeRawNarrationSamplesAtHardClamp": 598,
+  "unclippedAssemblyPeak": 2.013092041015625,
+  "linearHeadroomGain": 0.4868133100886834,
+  "maximumLinearWaveformError": 3.051721325947332e-05,
+  "quantizationTolerance": 3.0617578125e-05,
+  "rawNarrationProcessing": "Uniform attenuation replaces hard clipping; final loudness normalization follows.",
+  "mixGainDb": 0.33999999999999986,
+  "premixLoudnessMeasurement": {
+    "input_i": "-17.34",
+    "input_tp": "-3.96",
+    "input_lra": "3.80",
+    "input_thresh": "-28.19",
+    "output_i": "-17.18",
+    "output_tp": "-3.83",
+    "output_lra": "2.60",
+    "output_thresh": "-27.89",
+    "normalization_type": "dynamic",
+    "target_offset": "0.18"
+  },
+  "videoStreamHashBefore": "SHA256=fc5a78d0e3b2dce4eb7d60084eebdd54cd1c5d50676f42e8404dd54ac5c42294",
+  "videoStreamHashAfter": "SHA256=fc5a78d0e3b2dce4eb7d60084eebdd54cd1c5d50676f42e8404dd54ac5c42294",
+  "pictureUnchanged": true,
+  "codec": "AAC 320 kbps, 48 kHz stereo",
+  "scope": "Repairs measured processing distortion. The voice's underlying synthesized timbre is retained."
+}

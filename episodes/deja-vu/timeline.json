@@ -1,0 +1,79 @@
+{
+  "id": "deja-vu",
+  "fps": 30,
+  "duration": 12.0,
+  "frames": 360,
+  "shots": [
+    {
+      "id": "freeze",
+      "set": "deja-cafe",
+      "action": "stop",
+      "anchor": "Wait",
+      "start": 0.0,
+      "duration": 3.0
+    },
+    {
+      "id": "reveal",
+      "set": "deja-cafe",
+      "action": "reveal",
+      "anchor": "Past life",
+      "start": 3.0,
+      "duration": 0.9333
+    },
+    {
+      "id": "really",
+      "set": "deja-cafe",
+      "action": "puzzle",
+      "anchor": "Really",
+      "start": 3.933333333333333,
+      "duration": 0.5333
+    },
+    {
+      "id": "no",
+      "set": "deja-cafe",
+      "action": "turn",
+      "anchor": "No. Same",
+      "start": 4.466666666666667,
+      "duration": 0.5333
+    },
+    {
+      "id": "layout",
+      "set": "deja-wire",
+      "action": "wave",
+      "anchor": "Same layout",
+      "start": 5.0,
+      "duration": 1.8
+    },
+    {
+      "id": "equation",
+      "set": "deja-ghost",
+      "action": "reveal",
+      "anchor": "Familiar",
+      "start": 6.8,
+      "duration": 3.0333
+    },
+    {
+      "id": "walkin",
+      "set": "deja-cafe",
+      "action": "step",
+      "anchor": "So next time",
+      "start": 9.833333333333334,
+      "duration": 2.1667
+    }
+  ],
+  "events": {
+    "offscreen": 2.0,
+    "smoke": 2.9333,
+    "really": 3.983,
+    "no": 4.5,
+    "cast": 5.0333,
+    "wire": 5.408,
+    "room": 6.008,
+    "familiar": 6.892,
+    "noMemory": 7.708,
+    "equals": 8.4,
+    "dejavu": 9.083,
+    "walk": 10.925,
+    "think": 11.408
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "flow_id": "MfkgRb8QdlW8B1nzwQBC",
+  "session_ids": [
+    "CaHZ0FwlNvcbBvKHwPnz",
+    "LsjNuAk2tLXAPMcdpz4N",
+    "lAMJhH830UMheXzHNICq"
+  ],
+  "results": [
+    {
+      "success": true,
+      "node_id": "OIVH1yMS6AWX9nwtxdbG",
+      "session_id": "CaHZ0FwlNvcbBvKHwPnz",
+      "credit_costs": {
+        "7FiDpdFAxOGiuxKpglGf": 1650
+      }
+    },
+    {
+      "success": true,
+      "node_id": "sREDu6Ulrcjy3zOjHOay",
+      "session_id": "LsjNuAk2tLXAPMcdpz4N",
+      "credit_costs": {
+        "oYFjwgpA1Y26k0KVRK8v": 2699
+      }
+    },
+    {
+      "success": true,
+      "node_id": "RhAE0mcMffMXmJoeaJDP",
+      "session_id": "lAMJhH830UMheXzHNICq",
+      "credit_costs": {
+        "J5bZArzp0I0PhkzEZ2sj": 1500
+      }
+    }
+  ],
+  "summary": {
+    "nodes_run": 3,
+    "generations_started": 3,
+    "failed": 0,
+    "generations_by_node": {
+      "OIVH1yMS6AWX9nwtxdbG": 1,
+      "sREDu6Ulrcjy3zOjHOay": 1,
+      "RhAE0mcMffMXmJoeaJDP": 1
+    }
+  }
+}

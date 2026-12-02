@@ -1,0 +1,31 @@
+{
+  "provider": "OpenAI API",
+  "endpoint": "/v1/audio/speech",
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "coral",
+  "input": "I improved… emotionally.",
+  "instructions": "Astra is a teenage anime heroine with a naturally light, high, melodic speaking voice. Proudly blurt 'I improved', take a short beat, then reveal the loophole on a much brighter, cheeky 'emotionally'. Very quick conversational acting. Speak only the line.",
+  "response_format": "wav",
+  "speed": 1,
+  "createdAt": "2026-11-18T15:55:48.001Z",
+  "requestId": "req_556ddde606aa486baa4e6439536a5c3e",
+  "sourceFile": "public/episodes/astra-born-yesterday/voices/v2-growth-raw.wav",
+  "automaticRetries": 0,
+  "disclosure": "Narration generated with OpenAI's coral AI voice.",
+  "documentation": "https://developers.openai.com/api/docs/guides/text-to-speech",
+  "sourceSha256": "4ae89d74ac0d47747adbc42756d30081ba44b3ed30c0c305a81c9da0b06127ab",
+  "selectedFile": "public/episodes/astra-born-yesterday/voices/v2-growth.wav",
+  "selectedSha256": "6b4f2132b107cbfb4b96adb779a33c9c488249194a906d7aa97aa7864207babf",
+  "processing": {
+    "method": "Praat pitch-synchronous overlap-add",
+    "praatCommand": "Change gender",
+    "pitchFloorHz": 90,
+    "pitchCeilingHz": 640,
+    "formantRatio": 1.1,
+    "targetMedianHz": 278,
+    "rangeFactor": 1.05,
+    "durationFactor": 1,
+    "measuredRawMedianHz": 226.4,
+    "measuredSelectedMedianHz": 270.3
+  }
+}

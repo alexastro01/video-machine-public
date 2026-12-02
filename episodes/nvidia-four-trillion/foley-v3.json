@@ -1,0 +1,308 @@
+{
+  "library": "1000+UR.FASTEDITOR SFX",
+  "sources": {
+    "graphite": {
+      "source": "336 SFX/MIX/Chalk drowing 1.wav",
+      "startSeconds": 0.022,
+      "lengthSeconds": 0.27,
+      "highpassHz": 400,
+      "lowpassHz": 5800,
+      "speed": 0.81
+    },
+    "slide": {
+      "source": "450 cinematic sound effects/mix/freesound_community-object-slide-on-table-65701.mp3",
+      "startSeconds": 1.65,
+      "lengthSeconds": 0.51,
+      "highpassHz": 90,
+      "lowpassHz": 4900,
+      "speed": 1.09
+    },
+    "latch": {
+      "source": "450 cinematic sound effects/mix/lamp-click_on_off-104823.mp3",
+      "startSeconds": 0.395,
+      "lengthSeconds": 0.17,
+      "highpassHz": 85,
+      "lowpassHz": 4600,
+      "speed": 0.75
+    },
+    "receiver": {
+      "source": "450 cinematic sound effects/mix/lamp-click_on_off-104823.mp3",
+      "startSeconds": 2.34,
+      "lengthSeconds": 0.18,
+      "highpassHz": 70,
+      "lowpassHz": 3600,
+      "speed": 0.68
+    },
+    "driver": {
+      "source": "450 cinematic sound effects/mix/wrench-02-101112.mp3",
+      "startSeconds": 0.023,
+      "lengthSeconds": 0.27,
+      "highpassHz": 160,
+      "lowpassHz": 5500,
+      "speed": 1.03
+    },
+    "ratchet": {
+      "source": "450 cinematic sound effects/mix/wrench-01-70483.mp3",
+      "startSeconds": 0.797,
+      "lengthSeconds": 0.21,
+      "highpassHz": 170,
+      "lowpassHz": 5900,
+      "speed": 0.97
+    },
+    "circuit": {
+      "source": "450 cinematic sound effects/Glitch Sound Effects Pack/glitch 04.wav",
+      "startSeconds": 0.135,
+      "lengthSeconds": 0.45,
+      "highpassHz": 130,
+      "lowpassHz": 3800,
+      "speed": 0.91
+    },
+    "case": {
+      "source": "450 cinematic sound effects/Clicks/Click_06.wav",
+      "startSeconds": 0,
+      "lengthSeconds": 0.23,
+      "highpassHz": 45,
+      "lowpassHz": 2900,
+      "speed": 0.59
+    },
+    "switch": {
+      "source": "450 cinematic sound effects/Buttons/Button_08.wav",
+      "startSeconds": 0,
+      "lengthSeconds": 0.25,
+      "highpassHz": 160,
+      "lowpassHz": 5200,
+      "speed": 0.87
+    },
+    "china": {
+      "source": "450 cinematic sound effects/Bells/Bells 02.wav",
+      "startSeconds": 0.132,
+      "lengthSeconds": 0.24,
+      "highpassHz": 650,
+      "lowpassHz": 7400,
+      "speed": 1.29
+    },
+    "ring": {
+      "source": "450 cinematic sound effects/Bells/Bells 02.wav",
+      "startSeconds": 0.128,
+      "lengthSeconds": 1.18,
+      "highpassHz": 210,
+      "lowpassHz": 4600,
+      "speed": 0.78
+    },
+    "wake": {
+      "source": "450 cinematic sound effects/Cinematic Sub Drop/Cinematic Sub Drop - 03.wav",
+      "startSeconds": 0.028,
+      "lengthSeconds": 1.23,
+      "highpassHz": 42,
+      "lowpassHz": 920,
+      "speed": 1.0
+    },
+    "scan": {
+      "source": "450 cinematic sound effects/Digital HUD Interface Sounds/HUD Screen - 01.wav",
+      "startSeconds": 0.06,
+      "lengthSeconds": 0.68,
+      "highpassHz": 330,
+      "lowpassHz": 5300,
+      "speed": 1.12
+    },
+    "node": {
+      "source": "450 cinematic sound effects/Digital HUD Interface Sounds/Select - 02.wav",
+      "startSeconds": 0.032,
+      "lengthSeconds": 0.43,
+      "highpassHz": 400,
+      "lowpassHz": 5300,
+      "speed": 0.93
+    }
+  },
+  "cues": [
+    {
+      "id": "early-chip-short",
+      "source": "circuit",
+      "event": "impact",
+      "offset": 0,
+      "peak": 0.117,
+      "pan": 0.12,
+      "duration": 0.255
+    },
+    {
+      "id": "pencil-first-stroke",
+      "source": "graphite",
+      "event": "diner",
+      "offset": 0.78,
+      "peak": 0.083,
+      "pan": -0.27,
+      "duration": 0.24
+    },
+    {
+      "id": "pencil-return-stroke",
+      "source": "graphite",
+      "event": "diner",
+      "offset": 1.41,
+      "peak": 0.067,
+      "pan": -0.25,
+      "duration": 0.17
+    },
+    {
+      "id": "cup-clears-saucer",
+      "source": "china",
+      "event": "coffee",
+      "offset": 0.018,
+      "peak": 0.082,
+      "pan": -0.18,
+      "duration": 0.165
+    },
+    {
+      "id": "demo-loses-signal",
+      "source": "circuit",
+      "event": "fail",
+      "offset": 0.015,
+      "peak": 0.11,
+      "pan": 0.25,
+      "duration": 0.37
+    },
+    {
+      "id": "drawer-handle-contact",
+      "source": "latch",
+      "event": "drawer",
+      "offset": 0.155,
+      "peak": 0.127,
+      "pan": -0.08,
+      "duration": 0.16
+    },
+    {
+      "id": "drawer-on-runners",
+      "source": "slide",
+      "event": "drawer",
+      "offset": 0.174,
+      "peak": 0.15,
+      "pan": -0.06,
+      "duration": 0.41
+    },
+    {
+      "id": "drawer-stop",
+      "source": "case",
+      "event": "drawer",
+      "offset": 0.591,
+      "peak": 0.144,
+      "pan": -0.04,
+      "duration": 0.18
+    },
+    {
+      "id": "receiver-lifts",
+      "source": "receiver",
+      "event": "sega",
+      "offset": 0.012,
+      "peak": 0.114,
+      "pan": -0.33,
+      "duration": 0.158
+    },
+    {
+      "id": "receiver-returns",
+      "source": "receiver",
+      "event": "redesign",
+      "offset": 0.012,
+      "peak": 0.086,
+      "pan": -0.32,
+      "duration": 0.2
+    },
+    {
+      "id": "driver-first-contact",
+      "source": "ratchet",
+      "event": "redesign",
+      "offset": 0.31,
+      "peak": 0.111,
+      "pan": -0.07,
+      "duration": 0.18
+    },
+    {
+      "id": "driver-turn",
+      "source": "driver",
+      "event": "redesign",
+      "offset": 0.756,
+      "peak": 0.1,
+      "pan": -0.03,
+      "duration": 0.2
+    },
+    {
+      "id": "driver-final-turn",
+      "source": "ratchet",
+      "event": "redesign",
+      "offset": 1.174,
+      "peak": 0.08,
+      "pan": -0.03,
+      "duration": 0.14
+    },
+    {
+      "id": "board-seated",
+      "source": "switch",
+      "event": "boardLock",
+      "offset": 0.03,
+      "peak": 0.105,
+      "pan": 0.14,
+      "duration": 0.16
+    },
+    {
+      "id": "working-riva-signal",
+      "source": "node",
+      "event": "rivaReveal",
+      "offset": 0.045,
+      "peak": 0.065,
+      "pan": 0.22,
+      "duration": 0.29
+    },
+    {
+      "id": "castor-crosses-seam",
+      "source": "case",
+      "event": "shipping",
+      "offset": 0.43,
+      "peak": 0.071,
+      "pan": 0.36,
+      "duration": 0.18
+    },
+    {
+      "id": "cart-stops",
+      "source": "case",
+      "event": "shipping",
+      "offset": 0.76,
+      "peak": 0.087,
+      "pan": 0.48,
+      "duration": 0.13
+    },
+    {
+      "id": "calculation-sweep",
+      "source": "scan",
+      "event": "parallel",
+      "offset": 0.15,
+      "peak": 0.077,
+      "pan": 0.12,
+      "duration": 0.52
+    },
+    {
+      "id": "network-connects",
+      "source": "node",
+      "event": "networkStart",
+      "offset": 0.25,
+      "peak": 0.077,
+      "pan": 0.28,
+      "duration": 0.42
+    },
+    {
+      "id": "server-bank-starts",
+      "source": "wake",
+      "event": "ai",
+      "offset": -0.095,
+      "peak": 0.093,
+      "pan": 0.1,
+      "duration": 1.0
+    },
+    {
+      "id": "valuation-resolves",
+      "source": "ring",
+      "event": "valueStart",
+      "offset": 0.18,
+      "peak": 0.084,
+      "pan": 0.06,
+      "duration": 1.0
+    }
+  ]
+}

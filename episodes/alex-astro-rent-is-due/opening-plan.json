@@ -1,0 +1,13 @@
+{
+  "fps": 60,
+  "lineCount": 5,
+  "cards": [
+    {"line": 0, "label": "Learn to code", "mark": ">_", "accent": "#a3dfbd", "pose": "smirk"},
+    {"line": 1, "label": "Use ChatGPT", "mark": "↳", "accent": "#91dec8", "pose": "scrunch", "after": "use"},
+    {"line": 2, "label": "Use Claude", "mark": "↳", "accent": "#f1ae90", "pose": "watery-eyes", "after": "Use"},
+    {"line": 3, "label": "Back to ChatGPT", "mark": "↳", "accent": "#a6ccff", "pose": "panic", "after": "Use"},
+    {"line": 4, "label": "Use Opus 5.5", "mark": "✦", "accent": "#f7d787", "pose": "panic"}
+  ],
+  "reactionCut": {"line": 4, "word": "everything", "pose": "yell", "frames": 13},
+  "captionSizes": [[3, 2], [2, 2], [1, 3, 2], [4, 3], [3, 3, 3, 2]]
+}

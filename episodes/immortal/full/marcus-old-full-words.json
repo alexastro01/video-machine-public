@@ -1,0 +1,48 @@
+{
+  "generation_id": "zvirAhVhcahVgoNKCGHL",
+  "text": "[tired] You never changed. Not once.",
+  "word_count": 6,
+  "spoken_duration_secs": 2.16,
+  "words": [
+    {
+      "text": "You",
+      "type": "word",
+      "start": 0.18,
+      "end": 0.24
+    },
+    {
+      "text": "never",
+      "type": "word",
+      "start": 0.307,
+      "end": 0.64
+    },
+    {
+      "text": "changed.",
+      "type": "word",
+      "start": 0.71,
+      "end": 1.28
+    },
+    {
+      "text": "Not",
+      "type": "word",
+      "start": 1.38,
+      "end": 1.68
+    },
+    {
+      "text": "once.",
+      "type": "word",
+      "start": 1.76,
+      "end": 2.16
+    }
+  ],
+  "sourceTake": 1,
+  "sourceFile": "public/episodes/immortal/source-marcus-old-full-take-1.mp3",
+  "removedDirectionTags": [
+    {
+      "text": "[tired]",
+      "type": "word",
+      "start": 0,
+      "end": 0.16
+    }
+  ]
+}

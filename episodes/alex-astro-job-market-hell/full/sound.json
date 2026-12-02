@@ -1,0 +1,374 @@
+{
+  "music": false,
+  "sampleRate": 48000,
+  "voiceEdit": [
+    {
+      "id": "castle",
+      "role": "opus",
+      "at": 385,
+      "frames": 331,
+      "keep": [
+        [
+          0.095,
+          2.48
+        ],
+        [
+          2.85,
+          6.62
+        ]
+      ],
+      "pages": [
+        3,
+        3,
+        3,
+        3,
+        2
+      ],
+      "tempo": 1.1157
+    },
+    {
+      "id": "tavern",
+      "role": "opus",
+      "at": 726,
+      "frames": 169,
+      "keep": [
+        [
+          0.035,
+          1.69
+        ],
+        [
+          1.91,
+          3.18
+        ]
+      ],
+      "pages": [
+        3,
+        3
+      ],
+      "tempo": 1.0385
+    },
+    {
+      "id": "dungeon",
+      "role": "alex",
+      "at": 1135,
+      "frames": 155,
+      "keep": [
+        [
+          0.12,
+          1.57
+        ],
+        [
+          1.74,
+          2.845
+        ]
+      ],
+      "pages": [
+        4,
+        3
+      ],
+      "tempo": 0.989
+    },
+    {
+      "id": "ghost",
+      "role": "opus",
+      "at": 1349,
+      "frames": 221,
+      "keep": [
+        [
+          0.025,
+          2.1
+        ],
+        [
+          2.52,
+          4.51
+        ]
+      ],
+      "pages": [
+        3,
+        2,
+        3,
+        2
+      ],
+      "tempo": 1.1036
+    },
+    {
+      "id": "tower",
+      "role": "opus",
+      "at": 1658,
+      "frames": 199,
+      "keep": [
+        [
+          0.012,
+          1.52
+        ],
+        [
+          1.84,
+          3.74
+        ]
+      ],
+      "pages": [
+        3,
+        2,
+        2
+      ],
+      "tempo": 1.0275
+    },
+    {
+      "id": "forge",
+      "role": "opus",
+      "at": 1880,
+      "frames": 285,
+      "keep": [
+        [
+          0.105,
+          1.7
+        ],
+        [
+          2.06,
+          3.26
+        ],
+        [
+          3.55,
+          5.999
+        ]
+      ],
+      "pages": [
+        4,
+        2,
+        3,
+        3
+      ],
+      "tempo": 1.104
+    },
+    {
+      "id": "sword",
+      "role": "alex",
+      "at": 2173,
+      "frames": 224,
+      "keep": [
+        [
+          1.248,
+          6.135
+        ]
+      ],
+      "pages": [
+        4,
+        3,
+        2
+      ],
+      "tempo": 1.309
+    },
+    {
+      "id": "letter",
+      "role": "opus",
+      "at": 2422,
+      "frames": 98,
+      "keep": [
+        [
+          0.13,
+          1.927
+        ]
+      ],
+      "pages": [
+        3,
+        2,
+        2
+      ],
+      "tempo": 1.1002
+    }
+  ],
+  "library": "FASTEDITOR / 450 cinematic sound effects",
+  "sources": [
+    "Clicks/Click_02.wav",
+    "mix/floraphonic-ui-pop-up-5-197889.mp3",
+    "Swishes/Sharp swoosh.wav",
+    "Bells/Bells 01.wav",
+    "Epic Cinematic Trailer Impact - Pack 2/Epic Cinematic Trailer Impact - 01.wav"
+  ],
+  "openingCues": [
+    {
+      "frame": 6,
+      "sound": "stamp",
+      "relativeRmsDb": -11.0
+    },
+    {
+      "frame": 17,
+      "sound": "thunk",
+      "relativeRmsDb": -11.0
+    },
+    {
+      "frame": 77,
+      "sound": "thunk",
+      "relativeRmsDb": -11.0
+    },
+    {
+      "frame": 89,
+      "sound": "thunk",
+      "relativeRmsDb": -11.0
+    },
+    {
+      "frame": 161,
+      "sound": "thunk",
+      "relativeRmsDb": -11.0
+    },
+    {
+      "frame": 245,
+      "sound": "thunk",
+      "relativeRmsDb": -11.0
+    },
+    {
+      "frame": 258,
+      "sound": "thunk",
+      "relativeRmsDb": -11.0
+    },
+    {
+      "frame": 370,
+      "sound": "thunk",
+      "relativeRmsDb": -11.0
+    }
+  ],
+  "cues": [
+    {
+      "scene": "castle",
+      "frame": 384,
+      "effect": "lower",
+      "duration": 1.3,
+      "relativeRmsDb": -11
+    },
+    {
+      "scene": "castle",
+      "frame": 520,
+      "effect": "slam",
+      "duration": 0.54,
+      "relativeRmsDb": -11
+    },
+    {
+      "scene": "tavern",
+      "frame": 723,
+      "effect": "roller",
+      "duration": 0.23,
+      "relativeRmsDb": -11
+    },
+    {
+      "scene": "tavern",
+      "frame": 729,
+      "effect": "scroll",
+      "duration": 0.86,
+      "relativeRmsDb": -11
+    },
+    {
+      "scene": "tavern",
+      "frame": 785,
+      "effect": "roller",
+      "duration": 0.27,
+      "relativeRmsDb": -11
+    },
+    {
+      "scene": "tavern",
+      "frame": 892,
+      "effect": "scroll",
+      "duration": 0.78,
+      "relativeRmsDb": -11
+    },
+    {
+      "scene": "dungeon",
+      "frame": 949,
+      "effect": "door",
+      "duration": 0.86,
+      "relativeRmsDb": -11
+    },
+    {
+      "scene": "dungeon",
+      "frame": 1009,
+      "effect": "door",
+      "duration": 0.86,
+      "relativeRmsDb": -11
+    },
+    {
+      "scene": "dungeon",
+      "frame": 1068,
+      "effect": "door",
+      "duration": 0.86,
+      "relativeRmsDb": -11
+    },
+    {
+      "scene": "dungeon",
+      "frame": 1127,
+      "effect": "door",
+      "duration": 0.86,
+      "relativeRmsDb": -11
+    },
+    {
+      "scene": "ghost",
+      "frame": 1301,
+      "effect": "ghost",
+      "duration": 1.08,
+      "relativeRmsDb": -11
+    },
+    {
+      "scene": "ghost",
+      "frame": 1377,
+      "effect": "ghost",
+      "duration": 0.92,
+      "relativeRmsDb": -11
+    },
+    {
+      "scene": "ghost",
+      "frame": 1479,
+      "effect": "ghost",
+      "duration": 0.86,
+      "relativeRmsDb": -11
+    },
+    {
+      "scene": "ghost",
+      "frame": 1563,
+      "effect": "ghost",
+      "duration": 1.22,
+      "relativeRmsDb": -11
+    },
+    {
+      "scene": "tower",
+      "frame": 1649,
+      "effect": "flock",
+      "duration": 0.68,
+      "relativeRmsDb": -11
+    },
+    {
+      "scene": "tower",
+      "frame": 1745,
+      "effect": "flock",
+      "duration": 1.6,
+      "relativeRmsDb": -11
+    },
+    {
+      "scene": "tower",
+      "frame": 1848,
+      "effect": "flock",
+      "duration": 0.47,
+      "relativeRmsDb": -11
+    },
+    {
+      "scene": "forge",
+      "frame": 1973,
+      "effect": "ingot",
+      "duration": 0.26,
+      "relativeRmsDb": -11
+    },
+    {
+      "scene": "forge",
+      "frame": 2040,
+      "effect": "ingot",
+      "duration": 0.22,
+      "relativeRmsDb": -11
+    },
+    {
+      "scene": "forge",
+      "frame": 2124,
+      "effect": "clang",
+      "duration": 0.63,
+      "relativeRmsDb": -11
+    }
+  ],
+  "aacLufs": -14.0,
+  "aacTruePeakDbtp": -1.3
+}

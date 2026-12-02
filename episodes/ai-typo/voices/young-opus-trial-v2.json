@@ -1,0 +1,51 @@
+{
+  "request": "Try a teenage-girl-style voice for the kawaii Opus character.",
+  "voice": "Ayla - Bubbly, Cute & Expressive",
+  "selectedTake": 1,
+  "approval": "Trial, pending user review.",
+  "unchanged": {
+    "script": true,
+    "alexSourceFile": "public/episodes/ai-typo/source-alex-take-1.mp3",
+    "alexSourceSha256": "e52d12bf5bf6298e4da1b02319691956503e38b8f52b7bb6e866f7b73f9cfa69",
+    "artwork": true,
+    "ui": true
+  },
+  "timing": {
+    "seconds": 34.9,
+    "fps": 60,
+    "frames": 2094,
+    "minimumSpeechGapSeconds": 0.27475000000000005,
+    "closingHoldSeconds": 1.7319789999999955
+  },
+  "alignment": "Downloaded take transcribed by Whisper. One future/proof token pair merged into the scripted future-proof word. All 38 Opus words match. Captions and motion regenerated from the selected source.",
+  "alexIsolatedLines": [
+    {
+      "lineIndex": 0,
+      "unchanged": true
+    },
+    {
+      "lineIndex": 2,
+      "unchanged": true
+    },
+    {
+      "lineIndex": 4,
+      "unchanged": true
+    },
+    {
+      "lineIndex": 6,
+      "unchanged": true
+    },
+    {
+      "lineIndex": 8,
+      "unchanged": true
+    },
+    {
+      "lineIndex": 10,
+      "unchanged": true
+    },
+    {
+      "lineIndex": 12,
+      "unchanged": true
+    }
+  ]
+}

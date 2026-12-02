@@ -225,7 +225,7 @@ test("creative briefs, references and episode listings stay with the chosen proj
   assert.equal(existsSync(path.join(alexFolder, "episode.json")), false);
   assert.equal(existsSync(path.join(folder, "episode.json")), false);
   assert.equal(existsSync(path.join(fixture, "public")), false);
-  const filled = "# The cost of $&\n\nReview the opening preview.\n";
+  const filled = "# The cost of $&\n\nRobert chose the opening preview.\n";
   writeFileSync(brief, filled);
   run("brief", "brief-story", norbert, "--title", "Replacement");
   assert.deepEqual(JSON.parse(run("status", "brief-story", norbert)), {

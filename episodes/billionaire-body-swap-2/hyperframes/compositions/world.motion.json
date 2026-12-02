@@ -1,0 +1,14 @@
+{
+  "duration": 34.2,
+  "assertions": [
+    {
+      "kind": "appearsBy",
+      "selector": "#paid-canvas",
+      "bySec": 0.1
+    },
+    {
+      "kind": "staysInFrame",
+      "selector": "#paid-canvas"
+    }
+  ]
+}

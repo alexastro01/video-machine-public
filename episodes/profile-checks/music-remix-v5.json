@@ -1,0 +1,18 @@
+{
+  "file": "renders/profile-checks/profile-checks-v5-counter-fix.mp4",
+  "sourceVideo": "renders/profile-checks/profile-checks-v5-picture.mp4",
+  "sha256": "1f63e49206ef4e0ad5abb274c790b30f3ce214c816253490b96e52d84de97568",
+  "videoStreamSha256": "e4d27e9d2a54eef34217059ec6402f2bbfd005cc7e71606c06f3a0fea4c8aecb",
+  "videoStreamMatchesSource": true,
+  "videoStreamMatchesV1": false,
+  "preservedStems": {
+    "narration.wav": "4909ddb57eb483aa3582723bf0d196d0de17ab576505735d484cb82f5fc028d6",
+    "effects.wav": "2d57073d100dfd5b8a0d588f7c870df777fb9cff1cd28eaee4587296bf6a965c"
+  },
+  "effectsStereoRouting": "Mono copied at full level to left and right, matching the source Remotion mix.",
+  "music": "public/episodes/profile-checks/music.wav",
+  "musicProvenance": "episodes/profile-checks/assets/music-original-v3.json",
+  "musicGainAutomation": "none",
+  "duration": 24.3,
+  "pictureReencoded": false
+}

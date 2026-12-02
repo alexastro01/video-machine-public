@@ -1,0 +1,140 @@
+[
+  {
+    "id": "opening",
+    "sourceStart": 0,
+    "sourceEnd": 5.7275,
+    "shortenedPauses": [
+      [
+        1.3682999999999998,
+        1.6182999999999998
+      ],
+      [
+        2.9882999999999997,
+        3.1383
+      ],
+      [
+        4.648300000000001,
+        4.8783
+      ]
+    ],
+    "speed": 1.051031,
+    "start": 0,
+    "duration": 4.863375
+  },
+  {
+    "id": "model",
+    "sourceStart": 6.052499999999999,
+    "sourceEnd": 10.8875,
+    "shortenedPauses": [
+      [
+        8.0413,
+        8.2213
+      ],
+      [
+        9.3413,
+        9.5213
+      ]
+    ],
+    "speed": 1.159326,
+    "start": 5,
+    "duration": 3.8669583333333333
+  },
+  {
+    "id": "context",
+    "sourceStart": 11.2925,
+    "sourceEnd": 18.1475,
+    "shortenedPauses": [],
+    "speed": 1.011062,
+    "start": 9,
+    "duration": 6.7799375
+  },
+  {
+    "id": "loop",
+    "sourceStart": 18.4325,
+    "sourceEnd": 25.2475,
+    "shortenedPauses": [],
+    "speed": 0.912316,
+    "start": 16,
+    "duration": 7.451875
+  },
+  {
+    "id": "permissions",
+    "sourceStart": 25.6525,
+    "sourceEnd": 29.5075,
+    "shortenedPauses": [],
+    "speed": 0.9,
+    "start": 24,
+    "duration": 4.267270833333333
+  },
+  {
+    "id": "memory",
+    "sourceStart": 29.9325,
+    "sourceEnd": 34.5075,
+    "shortenedPauses": [],
+    "speed": 0.9,
+    "start": 30,
+    "duration": 5.0674375
+  },
+  {
+    "id": "compact",
+    "sourceStart": 34.8525,
+    "sourceEnd": 38.5475,
+    "shortenedPauses": [],
+    "naturalPrefixSeconds": 0.86,
+    "speed": 0.990617,
+    "start": 36,
+    "duration": 3.722395833333333
+  },
+  {
+    "id": "recap",
+    "sourceStart": 38.8325,
+    "sourceEnd": 44.3075,
+    "shortenedPauses": [
+      [
+        39.1413,
+        39.301300000000005
+      ],
+      [
+        40.021300000000004,
+        40.2413
+      ],
+      [
+        41.5813,
+        41.9013
+      ],
+      [
+        42.3613,
+        42.661300000000004
+      ],
+      [
+        43.021300000000004,
+        43.1813
+      ],
+      [
+        43.6413,
+        43.7813
+      ]
+    ],
+    "speed": 1.090078,
+    "start": 40,
+    "duration": 3.825375
+  },
+  {
+    "id": "payoff",
+    "sourceStart": 44.6325,
+    "sourceEnd": 47.1475,
+    "shortenedPauses": [],
+    "speed": 0.945489,
+    "start": 44,
+    "duration": 2.6496041666666668
+  },
+  {
+    "id": "send",
+    "sourceStart": 47.5525,
+    "sourceEnd": 50.1075,
+    "shortenedPauses": [],
+    "speed": 0.9,
+    "start": 47,
+    "duration": 2.8225625
+  }
+]

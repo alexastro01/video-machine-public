@@ -1,0 +1,89 @@
+{
+  "episode": "happens-for-a-reason",
+  "title": "Does Everything Really Happen for a Reason?",
+  "createdOn": "2026-11-11",
+  "status": "character-assets-ready",
+  "userApproved": false,
+  "generation": {
+    "mode": "OpenAI Image API via bundled imagegen CLI",
+    "model": "gpt-image-2",
+    "endpoint": "/v1/images/edits",
+    "execution": "Two concurrent requests, each with a distinct character prompt and the same two style references.",
+    "size": "2048x2048",
+    "quality": "high",
+    "imagesPerRequest": 1,
+    "posesPerImage": 4,
+    "sourceBackground": "#FF00FF",
+    "finalBackground": "transparent",
+    "references": [
+      "public/episodes/restless-friend/art/miko-standing-complete-v2.png",
+      "public/episodes/restless-friend/art/scientist-four-0.png"
+    ],
+    "referenceRole": "Style, outlines, face readability and proportions; new character identities and clothing.",
+    "usageReportedByCli": false,
+    "actualCostUsd": null
+  },
+  "characters": {
+    "witch": {
+      "castId": "witch",
+      "role": "Mischievous witch with a dry sense of humor",
+      "atlas": "public/pixel/cast/witch-four-v1.png",
+      "metadata": "public/pixel/cast/witch-four-v1.json",
+      "prompt": "episodes/happens-for-a-reason/prompts/witch-four-v1.txt",
+      "rawSource": "output/imagegen/happens-for-a-reason-v1/witch-four-magenta.png",
+      "apiElapsedSeconds": 102.8,
+      "poses": {
+        "idle": 0,
+        "cast": 1,
+        "present": 2,
+        "eye-roll": 3
+      },
+      "animationNotes": "Animate smoke, book and brain as separate story objects. Play casting and reactions as finite actions with a result and settle.",
+      "userApproved": true,
+      "approvedOn": "2026-11-11"
+    },
+    "bus-girl": {
+      "castId": "bus-girl",
+      "role": "Friendly adult passenger in the final bus scene",
+      "atlas": "public/pixel/cast/bus-girl-four-v1.png",
+      "metadata": "public/pixel/cast/bus-girl-four-v1.json",
+      "prompt": "episodes/happens-for-a-reason/prompts/bus-girl-four-v1.txt",
+      "rawSource": "output/imagegen/happens-for-a-reason-v1/bus-girl-four-magenta.png",
+      "apiElapsedSeconds": 125.7,
+      "poses": {
+        "idle": 0,
+        "seated-curious": 1,
+        "seated-smile": 2,
+        "gesture": 3
+      },
+      "animationNotes": "Seated poses retain native head scale; place against separate bus seats. The smile and gaze should respond to Miko."
+    }
+  },
+  "preparation": {
+    "chromaHelper": "/Users/robert/.codex/skills/.system/imagegen/scripts/remove_chroma_key.py",
+    "key": "#FF00FF",
+    "tolerance": 55,
+    "softMatte": true,
+    "transparentThreshold": 28,
+    "opaqueThreshold": 150,
+    "spillCleanup": true,
+    "interiorColorProtection": "Restore original RGB and opaque alpha inside a two-pixel-eroded silhouette mask. Keep soft despill near boundaries.",
+    "repacking": "Complete figures repacked into equal 1024px cells without rescaling. Fixed lower-body x pivot and aligned foot baselines. Source girl row split corrected before extraction.",
+    "repackProvenance": "output/imagegen/happens-for-a-reason-v1/repack-provenance-v1.json",
+    "colorProvenance": "output/imagegen/happens-for-a-reason-v1/color-preservation-v1.json"
+  },
+  "review": {
+    "completeSilhouettes": true,
+    "poseCount": 8,
+    "backgrounds": [
+      "dark navy",
+      "light cream"
+    ],
+    "preview": "output/imagegen/happens-for-a-reason-v1/cast-preview-v1.png",
+    "cutoutReview": "output/imagegen/happens-for-a-reason-v1/cutout-review-v1.png",
+    "nativeFaceReview": "output/imagegen/happens-for-a-reason-v1/native-face-review-v1.png",
+    "qualityMeasurements": "output/imagegen/happens-for-a-reason-v1/quality-check-v1.json"
+  },
+  "videoExportCreated": true,
+  "videoExport": "renders/happens-for-a-reason/happens-for-a-reason-v1.mp4"
+}

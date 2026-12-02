@@ -1,0 +1,492 @@
+{
+  "model": "WAV2VEC2_ASR_BASE_960H",
+  "source": "full/narration.wav",
+  "sha256": "ba1532e200568d2f467933b5ce6df436a08be2afb2a24543427b55bc1661f022",
+  "words": [
+    {
+      "text": "Why",
+      "start": 0.0425,
+      "end": 0.1625
+    },
+    {
+      "text": "is",
+      "start": 0.2225,
+      "end": 0.2825
+    },
+    {
+      "text": "the",
+      "start": 0.3225,
+      "end": 0.4025
+    },
+    {
+      "text": "job",
+      "start": 0.4625,
+      "end": 0.6225
+    },
+    {
+      "text": "market",
+      "start": 0.6625,
+      "end": 0.8825
+    },
+    {
+      "text": "literal",
+      "start": 1.0025,
+      "end": 1.2225
+    },
+    {
+      "text": "hell",
+      "start": 1.3225,
+      "end": 1.5025
+    },
+    {
+      "text": "right",
+      "start": 1.5625,
+      "end": 1.7025
+    },
+    {
+      "text": "now?!",
+      "start": 1.7625,
+      "end": 1.8625
+    },
+    {
+      "text": "Only",
+      "start": 2.1225,
+      "end": 2.3025
+    },
+    {
+      "text": "if",
+      "start": 2.3425,
+      "end": 2.3825
+    },
+    {
+      "text": "you",
+      "start": 2.4225,
+      "end": 2.4825
+    },
+    {
+      "text": "don't",
+      "start": 2.5225,
+      "end": 2.6225
+    },
+    {
+      "text": "have",
+      "start": 2.6425,
+      "end": 2.7225
+    },
+    {
+      "text": "ten",
+      "start": 2.7825,
+      "end": 2.9025
+    },
+    {
+      "text": "years",
+      "start": 2.9425,
+      "end": 3.0825
+    },
+    {
+      "text": "of",
+      "start": 3.1225,
+      "end": 3.1625
+    },
+    {
+      "text": "experience.",
+      "start": 3.2225,
+      "end": 3.6825
+    },
+    {
+      "text": "Otherwise?",
+      "start": 3.8425,
+      "end": 4.1425
+    },
+    {
+      "text": "You're",
+      "start": 4.3425,
+      "end": 4.5025
+    },
+    {
+      "text": "mostly",
+      "start": 4.5225,
+      "end": 4.7225
+    },
+    {
+      "text": "fine.",
+      "start": 4.7625,
+      "end": 4.9225
+    },
+    {
+      "text": "…I",
+      "start": 5.6225,
+      "end": 5.6425
+    },
+    {
+      "text": "have",
+      "start": 5.7225,
+      "end": 5.8825
+    },
+    {
+      "text": "two.",
+      "start": 5.9425,
+      "end": 6.1225
+    },
+    {
+      "text": "Software",
+      "start": 6.5392,
+      "end": 6.9192
+    },
+    {
+      "text": "job",
+      "start": 6.9792,
+      "end": 7.1392
+    },
+    {
+      "text": "postings",
+      "start": 7.2192,
+      "end": 7.6392
+    },
+    {
+      "text": "are",
+      "start": 7.6792,
+      "end": 7.7592
+    },
+    {
+      "text": "coming",
+      "start": 7.7992,
+      "end": 7.9992
+    },
+    {
+      "text": "back…",
+      "start": 8.0592,
+      "end": 8.3192
+    },
+    {
+      "text": "…but",
+      "start": 8.6592,
+      "end": 8.8192
+    },
+    {
+      "text": "71%",
+      "start": 9.0592,
+      "end": 10.0992
+    },
+    {
+      "text": "of",
+      "start": 10.1392,
+      "end": 10.1792
+    },
+    {
+      "text": "the",
+      "start": 10.2192,
+      "end": 10.2792
+    },
+    {
+      "text": "comeback",
+      "start": 10.3392,
+      "end": 10.7192
+    },
+    {
+      "text": "is",
+      "start": 10.9592,
+      "end": 11.0192
+    },
+    {
+      "text": "senior",
+      "start": 11.1192,
+      "end": 11.4592
+    },
+    {
+      "text": "roles.",
+      "start": 11.5192,
+      "end": 11.7992
+    },
+    {
+      "text": "Entry",
+      "start": 12.1825,
+      "end": 12.4625
+    },
+    {
+      "text": "level",
+      "start": 12.5225,
+      "end": 12.7825
+    },
+    {
+      "text": "now",
+      "start": 12.9825,
+      "end": 13.1425
+    },
+    {
+      "text": "means",
+      "start": 13.2625,
+      "end": 13.5825
+    },
+    {
+      "text": "'already",
+      "start": 13.8025,
+      "end": 14.1225
+    },
+    {
+      "text": "senior.'",
+      "start": 14.2625,
+      "end": 14.7625
+    },
+    {
+      "text": "Three",
+      "start": 19.0592,
+      "end": 19.3192
+    },
+    {
+      "text": "days",
+      "start": 19.3792,
+      "end": 19.5992
+    },
+    {
+      "text": "of",
+      "start": 19.6792,
+      "end": 19.7192
+    },
+    {
+      "text": "work…",
+      "start": 19.8992,
+      "end": 20.1592
+    },
+    {
+      "text": "for",
+      "start": 20.4992,
+      "end": 20.6592
+    },
+    {
+      "text": "a",
+      "start": 20.7592,
+      "end": 20.7792
+    },
+    {
+      "text": "MAYBE?",
+      "start": 20.9592,
+      "end": 21.4392
+    },
+    {
+      "text": "And",
+      "start": 22.6058,
+      "end": 22.6858
+    },
+    {
+      "text": "one",
+      "start": 22.8858,
+      "end": 22.9658
+    },
+    {
+      "text": "in",
+      "start": 23.0458,
+      "end": 23.0858
+    },
+    {
+      "text": "five",
+      "start": 23.2858,
+      "end": 23.5258
+    },
+    {
+      "text": "postings?",
+      "start": 23.6458,
+      "end": 24.1658
+    },
+    {
+      "text": "No",
+      "start": 24.5458,
+      "end": 24.6858
+    },
+    {
+      "text": "hiring",
+      "start": 24.7658,
+      "end": 25.0858
+    },
+    {
+      "text": "activity",
+      "start": 25.1458,
+      "end": 25.4858
+    },
+    {
+      "text": "that",
+      "start": 25.5458,
+      "end": 25.6658
+    },
+    {
+      "text": "quarter.",
+      "start": 25.7258,
+      "end": 26.0858
+    },
+    {
+      "text": "Your",
+      "start": 27.6958,
+      "end": 27.8558
+    },
+    {
+      "text": "cold",
+      "start": 27.9958,
+      "end": 28.2958
+    },
+    {
+      "text": "DM?",
+      "start": 28.3958,
+      "end": 28.8158
+    },
+    {
+      "text": "Buried",
+      "start": 29.1758,
+      "end": 29.5358
+    },
+    {
+      "text": "under",
+      "start": 29.6158,
+      "end": 29.7958
+    },
+    {
+      "text": "AI",
+      "start": 29.9758,
+      "end": 30.2358
+    },
+    {
+      "text": "spam.",
+      "start": 30.3758,
+      "end": 30.7958
+    },
+    {
+      "text": "So",
+      "start": 31.4558,
+      "end": 31.5758
+    },
+    {
+      "text": "what",
+      "start": 31.8558,
+      "end": 31.9958
+    },
+    {
+      "text": "still",
+      "start": 32.0558,
+      "end": 32.2558
+    },
+    {
+      "text": "works?",
+      "start": 32.3158,
+      "end": 32.6558
+    },
+    {
+      "text": "Real",
+      "start": 32.8758,
+      "end": 33.0558
+    },
+    {
+      "text": "fundamentals…",
+      "start": 33.1358,
+      "end": 33.7558
+    },
+    {
+      "text": "and",
+      "start": 33.9958,
+      "end": 34.0958
+    },
+    {
+      "text": "being",
+      "start": 34.1758,
+      "end": 34.3958
+    },
+    {
+      "text": "scary",
+      "start": 34.6158,
+      "end": 35.0558
+    },
+    {
+      "text": "good",
+      "start": 35.1358,
+      "end": 35.3158
+    },
+    {
+      "text": "with",
+      "start": 35.3958,
+      "end": 35.4958
+    },
+    {
+      "text": "AI.",
+      "start": 35.6358,
+      "end": 36.0558
+    },
+    {
+      "text": "So",
+      "start": 36.3592,
+      "end": 36.4392
+    },
+    {
+      "text": "I",
+      "start": 36.5592,
+      "end": 36.5792
+    },
+    {
+      "text": "have",
+      "start": 36.6792,
+      "end": 36.7992
+    },
+    {
+      "text": "to",
+      "start": 36.8592,
+      "end": 36.9192
+    },
+    {
+      "text": "beat",
+      "start": 36.9592,
+      "end": 37.1392
+    },
+    {
+      "text": "AI-powered",
+      "start": 37.3592,
+      "end": 37.9592
+    },
+    {
+      "text": "developers…",
+      "start": 37.9992,
+      "end": 38.5592
+    },
+    {
+      "text": "using",
+      "start": 39.0392,
+      "end": 39.2392
+    },
+    {
+      "text": "AI.",
+      "start": 39.4592,
+      "end": 39.8592
+    },
+    {
+      "text": "…Want",
+      "start": 40.5692,
+      "end": 40.7292
+    },
+    {
+      "text": "me",
+      "start": 40.7892,
+      "end": 40.8292
+    },
+    {
+      "text": "to",
+      "start": 40.9092,
+      "end": 40.9492
+    },
+    {
+      "text": "write",
+      "start": 41.0092,
+      "end": 41.1492
+    },
+    {
+      "text": "your",
+      "start": 41.1892,
+      "end": 41.2892
+    },
+    {
+      "text": "cover",
+      "start": 41.3292,
+      "end": 41.5292
+    },
+    {
+      "text": "letter?",
+      "start": 41.6092,
+      "end": 41.8892
+    }
+  ]
+}

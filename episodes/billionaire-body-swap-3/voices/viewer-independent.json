@@ -1,0 +1,68 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 3.5199999809265137,
+  "text": "Can I use a pencil? Help me run your company!",
+  "words": [
+    {
+      "word": "Can",
+      "start": 0,
+      "end": 0.46000000834465027
+    },
+    {
+      "word": "I",
+      "start": 0.46000000834465027,
+      "end": 0.800000011920929
+    },
+    {
+      "word": "use",
+      "start": 0.800000011920929,
+      "end": 1.0199999809265137
+    },
+    {
+      "word": "a",
+      "start": 1.0199999809265137,
+      "end": 1.7799999713897705
+    },
+    {
+      "word": "pencil",
+      "start": 1.7799999713897705,
+      "end": 1.7799999713897705
+    },
+    {
+      "word": "Help",
+      "start": 2.380000114440918,
+      "end": 2.4200000762939453
+    },
+    {
+      "word": "me",
+      "start": 2.4200000762939453,
+      "end": 2.5999999046325684
+    },
+    {
+      "word": "run",
+      "start": 2.5999999046325684,
+      "end": 2.740000009536743
+    },
+    {
+      "word": "your",
+      "start": 2.740000009536743,
+      "end": 2.940000057220459
+    },
+    {
+      "word": "company",
+      "start": 2.940000057220459,
+      "end": 3.259999990463257
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 4
+  },
+  "sourceFile": "public/episodes/billionaire-body-swap-3/source-viewer-take-1.mp3",
+  "sourceSha256": "3f58a1307f0f95b8932d7221524ad314a4cc0abab58bd09e2199fdae3113ef97",
+  "model": "whisper-1",
+  "requestId": "req_e36830a77d814152b9e41b149260050a",
+  "createdAt": "2026-11-15T21:30:26.770Z",
+  "automaticRetries": 0
+}

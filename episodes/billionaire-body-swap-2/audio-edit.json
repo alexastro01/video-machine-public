@@ -1,0 +1,178 @@
+[
+  {
+    "line": "hook",
+    "speaker": "narrator",
+    "source": "public/episodes/billionaire-body-swap-2/source-narrator-take-1.mp3",
+    "sourceStart": 0.0,
+    "sourceEnd": 2.6164285,
+    "outputStart": 0.0,
+    "outputEnd": 2.6164375,
+    "speed": 1,
+    "trimBasis": "Complete performance edges; inter-line cuts inside measured silence."
+  },
+  {
+    "line": "refuse",
+    "speaker": "narrator",
+    "source": "public/episodes/billionaire-body-swap-2/source-narrator-take-1.mp3",
+    "sourceStart": 2.6164285,
+    "sourceEnd": 4.32,
+    "outputStart": 2.7333333333333334,
+    "outputEnd": 4.436895833333334,
+    "speed": 1,
+    "trimBasis": "Complete performance edges; inter-line cuts inside measured silence."
+  },
+  {
+    "line": "finished",
+    "speaker": "mum",
+    "source": "public/episodes/billionaire-body-swap-2/source-mum-take-1.mp3",
+    "sourceStart": 0.0,
+    "sourceEnd": 1.944966,
+    "outputStart": 4.566666666666666,
+    "outputEnd": 6.5116249999999996,
+    "speed": 1,
+    "trimBasis": "Complete performance edges; inter-line cuts inside measured silence."
+  },
+  {
+    "line": "homework",
+    "speaker": "mum",
+    "source": "public/episodes/billionaire-body-swap-2/source-mum-take-1.mp3",
+    "sourceStart": 1.944966,
+    "sourceEnd": 2.7029935,
+    "outputStart": 6.633333333333334,
+    "outputEnd": 7.391375,
+    "speed": 1,
+    "trimBasis": "Complete performance edges; inter-line cuts inside measured silence."
+  },
+  {
+    "line": "dishes",
+    "speaker": "mum",
+    "source": "public/episodes/billionaire-body-swap-2/source-mum-take-1.mp3",
+    "sourceStart": 2.7029935,
+    "sourceEnd": 3.385306,
+    "outputStart": 7.533333333333333,
+    "outputEnd": 8.215645833333333,
+    "speed": 1,
+    "trimBasis": "Complete performance edges; inter-line cuts inside measured silence."
+  },
+  {
+    "line": "bins",
+    "speaker": "mum",
+    "source": "public/episodes/billionaire-body-swap-2/source-mum-take-1.mp3",
+    "sourceStart": 3.385306,
+    "sourceEnd": 4.144218,
+    "outputStart": 8.433333333333334,
+    "outputEnd": 9.192229166666667,
+    "speed": 1,
+    "trimBasis": "Complete performance edges; inter-line cuts inside measured silence."
+  },
+  {
+    "line": "pay",
+    "speaker": "miko",
+    "source": "public/episodes/billionaire-body-swap-2/source-miko-take-1.mp3",
+    "sourceStart": 0.0,
+    "sourceEnd": 1.6134694713897706,
+    "outputStart": 9.333333333333334,
+    "outputEnd": 10.9468125,
+    "speed": 1,
+    "trimBasis": "Complete performance edges; inter-line cuts inside measured silence."
+  },
+  {
+    "line": "house",
+    "speaker": "mum",
+    "source": "public/episodes/billionaire-body-swap-2/source-mum-take-1.mp3",
+    "sourceStart": 4.144218,
+    "sourceEnd": 5.84,
+    "outputStart": 11.066666666666666,
+    "outputEnd": 12.762458333333333,
+    "speed": 1,
+    "trimBasis": "Complete performance edges; inter-line cuts inside measured silence."
+  },
+  {
+    "line": "staff",
+    "speaker": "miko",
+    "source": "public/episodes/billionaire-body-swap-2/source-miko-extension-take-1.mp3",
+    "sourceStart": 0.0,
+    "sourceEnd": 2.589161,
+    "outputStart": 13.033333333333333,
+    "outputEnd": 15.6225,
+    "speed": 1,
+    "trimBasis": "Complete performance edges; inter-line cuts inside measured silence."
+  },
+  {
+    "line": "plates",
+    "speaker": "mum",
+    "source": "public/episodes/billionaire-body-swap-2/source-mum-extension-take-1.mp3",
+    "sourceStart": 0.0,
+    "sourceEnd": 2.26068,
+    "outputStart": 15.9,
+    "outputEnd": 18.1606875,
+    "speed": 1,
+    "trimBasis": "Complete performance edges; inter-line cuts inside measured silence."
+  },
+  {
+    "line": "lawyer",
+    "speaker": "miko",
+    "source": "public/episodes/billionaire-body-swap-2/source-miko-extension-take-1.mp3",
+    "sourceStart": 2.589161,
+    "sourceEnd": 4.1220295,
+    "outputStart": 18.433333333333334,
+    "outputEnd": 19.9661875,
+    "speed": 1,
+    "trimBasis": "Complete performance edges; inter-line cuts inside measured silence."
+  },
+  {
+    "line": "pocket",
+    "speaker": "mum",
+    "source": "public/episodes/billionaire-body-swap-2/source-mum-extension-take-1.mp3",
+    "sourceStart": 2.26068,
+    "sourceEnd": 4.542483,
+    "outputStart": 20.233333333333334,
+    "outputEnd": 22.515125,
+    "speed": 1,
+    "trimBasis": "Complete performance edges; inter-line cuts inside measured silence."
+  },
+  {
+    "line": "coffee",
+    "speaker": "miko",
+    "source": "public/episodes/billionaire-body-swap-2/source-miko-extension-take-1.mp3",
+    "sourceStart": 4.1220295,
+    "sourceEnd": 7.36,
+    "outputStart": 22.8,
+    "outputEnd": 26.037979166666666,
+    "speed": 1,
+    "trimBasis": "Complete performance edges; inter-line cuts inside measured silence."
+  },
+  {
+    "line": "washing",
+    "speaker": "mum",
+    "source": "public/episodes/billionaire-body-swap-2/source-mum-extension-take-1.mp3",
+    "sourceStart": 4.542483,
+    "sourceEnd": 6.16,
+    "outputStart": 26.333333333333332,
+    "outputEnd": 27.950854166666666,
+    "speed": 1,
+    "trimBasis": "Complete performance edges; inter-line cuts inside measured silence."
+  },
+  {
+    "line": "trade",
+    "speaker": "miko",
+    "source": "public/episodes/billionaire-body-swap-2/source-miko-take-1.mp3",
+    "sourceStart": 1.6134694713897706,
+    "sourceEnd": 3.76,
+    "outputStart": 28.233333333333334,
+    "outputEnd": 30.379854166666668,
+    "speed": 1,
+    "trimBasis": "Complete performance edges; inter-line cuts inside measured silence."
+  },
+  {
+    "line": "keep",
+    "speaker": "rich",
+    "source": "public/episodes/billionaire-body-swap-2/source-rich-take-1.mp3",
+    "sourceStart": 0.0,
+    "sourceEnd": 2.4,
+    "outputStart": 30.666666666666668,
+    "outputEnd": 33.06666666666667,
+    "speed": 1,
+    "trimBasis": "Complete performance edges; inter-line cuts inside measured silence."
+  }
+]

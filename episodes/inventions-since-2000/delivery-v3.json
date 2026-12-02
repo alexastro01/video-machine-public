@@ -1,0 +1,46 @@
+{
+  "revision": 3,
+  "source": "renders/inventions-since-2000/inventions-since-2000-v2.mp4",
+  "normalOutput": "renders/inventions-since-2000/inventions-since-2000-v3.mp4",
+  "speedOutput": "renders/inventions-since-2000/inventions-since-2000-v3-1p2x.mp4",
+  "speed": 1.2,
+  "fps": 30,
+  "sourceDuration": 406.4,
+  "sourceFrames": 12192,
+  "duration": 338.6666666666667,
+  "frames": 10160,
+  "audioSource": "public/episodes/inventions-since-2000/delivery-mix.wav",
+  "audioMaster": "public/episodes/inventions-since-2000/delivery-mix-1.2x.wav",
+  "timingFolder": "episodes/inventions-since-2000/delivery-1.2x",
+  "patches": [
+    {
+      "shot": "opening-03",
+      "startFrame": 194,
+      "endFrameExclusive": 298,
+      "file": "renders/inventions-since-2000/wiki-opening-v3-segment.mp4"
+    },
+    {
+      "shot": "iphone-09",
+      "startFrame": 10095,
+      "endFrameExclusive": 10204,
+      "file": "renders/inventions-since-2000/wiki-repeat-v3-segment.mp4"
+    }
+  ],
+  "changes": [
+    "Black Wikipedia mark over the bright bedroom window.",
+    "A 1.2x whole-film trial with pitch-preserved audio and scaled captions."
+  ],
+  "userApproved": false,
+  "assembled": true,
+  "method": "Frame-exact local shot replacement; normal and 1.2x outputs encoded from one shared decoded edit. Normal AAC copied; speed audio comes from the pitch-preserved local master.",
+  "files": {
+    "renders/inventions-since-2000/inventions-since-2000-v3.mp4": {
+      "bytes": 241729923,
+      "sha256": "5508662c5c56d1bf0a7ad2d94c47ea9bec654973680377bb175896e64a5af359"
+    },
+    "renders/inventions-since-2000/inventions-since-2000-v3-1p2x.mp4": {
+      "bytes": 209010156,
+      "sha256": "36971acf7ccb9f83f1802b85aff5a53f72c751555f59e4fd1d418b850fb15e54"
+    }
+  }
+}

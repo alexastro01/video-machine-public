@@ -1,0 +1,23 @@
+{
+  "source": "public/episodes/rip/build-failed/voices/kill-finance.wav",
+  "sha256": "32122b4f1efa73454cbee429f0176a52ee340b4659c373a07b8676a7e49cdd1b",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "CLOD KILLED FINANCE",
+  "words": [
+    {
+      "text": "Claude",
+      "start": 1.3225,
+      "end": 1.5825
+    },
+    {
+      "text": "killed",
+      "start": 1.6825,
+      "end": 1.9225
+    },
+    {
+      "text": "finance.",
+      "start": 2.0425,
+      "end": 2.4825
+    }
+  ]
+}

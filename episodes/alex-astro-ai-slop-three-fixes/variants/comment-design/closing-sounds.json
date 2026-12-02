@@ -1,0 +1,101 @@
+[
+  {
+    "action": "enter",
+    "frame": 2349,
+    "seconds": 39.15,
+    "file": "Swishes/Sharp swoosh.wav",
+    "sourceIn": 0.11,
+    "sourceOut": 0.37,
+    "sourceAccent": 0.18,
+    "gainPeak": 0.052,
+    "sha256": "865fd92fcc97762c6d34d41e4a249a188ce94d373d7f95838b04e55c536aab7f"
+  },
+  {
+    "action": "key",
+    "frame": 2386,
+    "seconds": 39.766667,
+    "file": "mix/soundreality-ui-tuping-391160.mp3",
+    "sourceIn": 0.105,
+    "sourceOut": 0.169,
+    "sourceAccent": 0.121,
+    "gainPeak": 0.0245,
+    "sha256": "13826fcd4deea685a1b43f6305a4bf1af8f4fdabe3d24f3f5d0f3ad0dd2e46d2"
+  },
+  {
+    "action": "key",
+    "frame": 2392,
+    "seconds": 39.866667,
+    "file": "mix/soundreality-ui-tuping-391160.mp3",
+    "sourceIn": 0.105,
+    "sourceOut": 0.169,
+    "sourceAccent": 0.121,
+    "gainPeak": 0.0289,
+    "sha256": "13826fcd4deea685a1b43f6305a4bf1af8f4fdabe3d24f3f5d0f3ad0dd2e46d2"
+  },
+  {
+    "action": "key",
+    "frame": 2397,
+    "seconds": 39.95,
+    "file": "mix/soundreality-ui-tuping-391160.mp3",
+    "sourceIn": 0.105,
+    "sourceOut": 0.169,
+    "sourceAccent": 0.121,
+    "gainPeak": 0.0238,
+    "sha256": "13826fcd4deea685a1b43f6305a4bf1af8f4fdabe3d24f3f5d0f3ad0dd2e46d2"
+  },
+  {
+    "action": "key",
+    "frame": 2402,
+    "seconds": 40.033333,
+    "file": "mix/soundreality-ui-tuping-391160.mp3",
+    "sourceIn": 0.105,
+    "sourceOut": 0.169,
+    "sourceAccent": 0.121,
+    "gainPeak": 0.034,
+    "sha256": "13826fcd4deea685a1b43f6305a4bf1af8f4fdabe3d24f3f5d0f3ad0dd2e46d2"
+  },
+  {
+    "action": "key",
+    "frame": 2407,
+    "seconds": 40.116667,
+    "file": "mix/soundreality-ui-tuping-391160.mp3",
+    "sourceIn": 0.105,
+    "sourceOut": 0.169,
+    "sourceAccent": 0.121,
+    "gainPeak": 0.0265,
+    "sha256": "13826fcd4deea685a1b43f6305a4bf1af8f4fdabe3d24f3f5d0f3ad0dd2e46d2"
+  },
+  {
+    "action": "key",
+    "frame": 2413,
+    "seconds": 40.216667,
+    "file": "mix/soundreality-ui-tuping-391160.mp3",
+    "sourceIn": 0.105,
+    "sourceOut": 0.169,
+    "sourceAccent": 0.121,
+    "gainPeak": 0.0309,
+    "sha256": "13826fcd4deea685a1b43f6305a4bf1af8f4fdabe3d24f3f5d0f3ad0dd2e46d2"
+  },
+  {
+    "action": "post",
+    "frame": 2436,
+    "seconds": 40.6,
+    "file": "Clicks/Click_02.wav",
+    "sourceIn": 0,
+    "sourceOut": 0.12,
+    "sourceAccent": 0.00325,
+    "gainPeak": 0.07,
+    "sha256": "74de383e54b0a830327b8870560efa288e4f0c1133f3c63417e9c4465552ea4f"
+  },
+  {
+    "action": "attachment",
+    "frame": 2472,
+    "seconds": 41.2,
+    "file": "mix/floraphonic-ui-pop-up-5-197889.mp3",
+    "sourceIn": 0.01,
+    "sourceOut": 0.088,
+    "sourceAccent": 0.025,
+    "gainPeak": 0.095,
+    "sha256": "eb83c3604f6501b4f16b9af9dfae04873e6c3ef38ba7e6bf963505f47ef190a3"
+  }
+]

@@ -1,0 +1,165 @@
+{
+  "sampleRate": 48000,
+  "music": false,
+  "masterLufs": -14.0,
+  "aacTruePeakDbtp": -1.4,
+  "sourceOpening": "opening/sound.json",
+  "sources": "full/sfx/sources.json",
+  "cues": [
+    {
+      "cue": "record scratch",
+      "frame": 462,
+      "seconds": 0.356,
+      "relativeRmsDb": -11.5,
+      "line": "aunt"
+    },
+    {
+      "cue": "robot zip 1",
+      "frame": 702,
+      "seconds": 0.338,
+      "relativeRmsDb": -11.5,
+      "line": "robots"
+    },
+    {
+      "cue": "robot zip 2",
+      "frame": 744,
+      "seconds": 0.293,
+      "relativeRmsDb": -11.5,
+      "line": "robots"
+    },
+    {
+      "cue": "robot zip 3",
+      "frame": 779,
+      "seconds": 0.259,
+      "relativeRmsDb": -11.5,
+      "line": "robots"
+    },
+    {
+      "cue": "door slam 1",
+      "frame": 931,
+      "seconds": 0.42,
+      "relativeRmsDb": -11,
+      "line": "left"
+    },
+    {
+      "cue": "door slam 2",
+      "frame": 1000,
+      "seconds": 0.485,
+      "relativeRmsDb": -11,
+      "line": "nurse"
+    },
+    {
+      "cue": "recruiter stampede",
+      "frame": 1305,
+      "seconds": 0.145,
+      "relativeRmsDb": -11.5,
+      "line": "graduates"
+    },
+    {
+      "cue": "recruiter stampede",
+      "frame": 1315,
+      "seconds": 0.127,
+      "relativeRmsDb": -11.5,
+      "line": "graduates"
+    },
+    {
+      "cue": "recruiter stampede",
+      "frame": 1326,
+      "seconds": 0.114,
+      "relativeRmsDb": -11.5,
+      "line": "graduates"
+    },
+    {
+      "cue": "recruiter stampede",
+      "frame": 1335,
+      "seconds": 0.145,
+      "relativeRmsDb": -11.5,
+      "line": "graduates"
+    },
+    {
+      "cue": "recruiter stampede",
+      "frame": 1355,
+      "seconds": 0.127,
+      "relativeRmsDb": -11.5,
+      "line": "graduates"
+    },
+    {
+      "cue": "recruiter stampede",
+      "frame": 1383,
+      "seconds": 0.114,
+      "relativeRmsDb": -11.5,
+      "line": "graduates"
+    },
+    {
+      "cue": "trophy fanfare blip",
+      "frame": 1751,
+      "seconds": 0.329,
+      "relativeRmsDb": -11,
+      "line": "trophy"
+    }
+  ],
+  "globalBodyTempo": 0.9406609,
+  "takes": {
+    "aunt": {
+      "in": 7.65,
+      "out": 9.53165,
+      "activeDb": -18.8
+    },
+    "between": {
+      "in": 9.74665,
+      "out": 11.22433,
+      "activeDb": -20.1
+    },
+    "robots": {
+      "in": 11.36433,
+      "out": 13.38844,
+      "activeDb": -18.8
+    },
+    "allegedly": {
+      "in": 13.57844,
+      "out": 14.68935,
+      "activeDb": -20
+    },
+    "left": {
+      "in": 14.88435,
+      "out": 16.5215,
+      "activeDb": -18.8
+    },
+    "nurse": {
+      "in": 16.5665,
+      "out": 19.42619,
+      "activeDb": -18.8
+    },
+    "rehook": {
+      "in": 19.47619,
+      "out": 21.63425,
+      "activeDb": -19.9
+    },
+    "graduates": {
+      "in": 21.68425,
+      "out": 24.89475,
+      "activeDb": -18.8
+    },
+    "rare": {
+      "in": 24.94475,
+      "out": 26.60954,
+      "activeDb": -18.8
+    },
+    "printer": {
+      "in": 26.64454,
+      "out": 28.81642,
+      "activeDb": -18.8
+    },
+    "trophy": {
+      "in": 28.87142,
+      "out": 30.36504,
+      "activeDb": -17.3
+    },
+    "class": {
+      "in": 30.64504,
+      "out": 31.85165,
+      "activeDb": -19.6
+    }
+  },
+  "timing": "Full conformed narration independently aligned to the words; the two processed reflections are in the opening stem."
+}

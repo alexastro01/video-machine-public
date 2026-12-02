@@ -1,0 +1,41 @@
+{
+  "provider": "ElevenLabs MCP",
+  "flowId": "DCnT3CMdeOgT3POIVku6",
+  "voiceId": "Lp5SU1ckjyd2NepgKkhH",
+  "voiceName": "Amara -Warm Storytelling Voice",
+  "modelId": "eleven_v4",
+  "selectedTake": 4,
+  "selectedGenerationTake": 2,
+  "transcriptionGenerationId": "HvdC8FA0EOLDP6sXCRZF",
+  "transcriptMatchesSelectedGeneration": true,
+  "transcriptAdjustment": "Final word end clamped from 42.4 to 42.3 seconds to stay inside the 42.32-second selected source.",
+  "takes": [
+    {
+      "take": 3,
+      "generationTake": 1,
+      "generationId": "E4BnACNJqmqtYczEKAyD",
+      "duration": 43.76,
+      "price": {
+        "credits": 641.9358,
+        "price_cents": 11.67156,
+        "cost_fiat_currency": "usd"
+      }
+    },
+    {
+      "take": 4,
+      "generationTake": 2,
+      "generationId": "uaKGggMTiUS2M9S5L9k1",
+      "duration": 42.32,
+      "price": {
+        "credits": 641.9358,
+        "price_cents": 11.67156,
+        "cost_fiat_currency": "usd"
+      }
+    }
+  ],
+  "pauses": [],
+  "loop": "Because you wake up in... / England, fifteen hundred.",
+  "revision": "v3",
+  "reuseSelectedTake": 4,
+  "newNarrationGeneratedForV3": false
+}

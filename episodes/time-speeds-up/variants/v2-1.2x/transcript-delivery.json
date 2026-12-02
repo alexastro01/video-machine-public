@@ -1,0 +1,595 @@
+{
+  "words": [
+    {
+      "text": "Time",
+      "start": 0.13333333333333333,
+      "end": 0.23333333333333336,
+      "phrase": "hook"
+    },
+    {
+      "text": "didn't",
+      "start": 0.23333333333333336,
+      "end": 0.5833333333333334,
+      "phrase": "hook"
+    },
+    {
+      "text": "speed",
+      "start": 0.8,
+      "end": 0.8833333333333334,
+      "phrase": "hook"
+    },
+    {
+      "text": "up.",
+      "start": 0.8833333333333334,
+      "end": 1.0833333333333335,
+      "phrase": "hook"
+    },
+    {
+      "text": "My",
+      "start": 1.6333333333333333,
+      "end": 1.7500000000000002,
+      "phrase": "hook"
+    },
+    {
+      "text": "brain",
+      "start": 1.8833333333333333,
+      "end": 2.0166666666666666,
+      "phrase": "hook"
+    },
+    {
+      "text": "just",
+      "start": 2.0166666666666666,
+      "end": 2.2,
+      "phrase": "hook"
+    },
+    {
+      "text": "stopped",
+      "start": 2.2,
+      "end": 2.4166666666666665,
+      "phrase": "hook"
+    },
+    {
+      "text": "saving",
+      "start": 2.4166666666666665,
+      "end": 2.7666666666666666,
+      "phrase": "hook"
+    },
+    {
+      "text": "it.",
+      "start": 2.7666666666666666,
+      "end": 3.116666666666667,
+      "phrase": "hook"
+    },
+    {
+      "text": "Someone",
+      "start": 3.85,
+      "end": 3.983333333333334,
+      "phrase": "question"
+    },
+    {
+      "text": "asked",
+      "start": 3.983333333333334,
+      "end": 4.2,
+      "phrase": "question"
+    },
+    {
+      "text": "me",
+      "start": 4.2,
+      "end": 4.35,
+      "phrase": "question"
+    },
+    {
+      "text": "what",
+      "start": 4.35,
+      "end": 4.45,
+      "phrase": "question"
+    },
+    {
+      "text": "I",
+      "start": 4.45,
+      "end": 4.566666666666667,
+      "phrase": "question"
+    },
+    {
+      "text": "did",
+      "start": 4.566666666666667,
+      "end": 4.766666666666667,
+      "phrase": "question"
+    },
+    {
+      "text": "this",
+      "start": 4.766666666666667,
+      "end": 4.966666666666667,
+      "phrase": "question"
+    },
+    {
+      "text": "year,",
+      "start": 4.966666666666667,
+      "end": 5.216666666666667,
+      "phrase": "question"
+    },
+    {
+      "text": "and",
+      "start": 8.833333333333334,
+      "end": 8.916666666666666,
+      "phrase": "empty-year"
+    },
+    {
+      "text": "I",
+      "start": 8.916666666666666,
+      "end": 9.033333333333333,
+      "phrase": "empty-year"
+    },
+    {
+      "text": "couldn't",
+      "start": 9.083333333333334,
+      "end": 9.266666666666666,
+      "phrase": "empty-year"
+    },
+    {
+      "text": "name",
+      "start": 9.333333333333334,
+      "end": 9.433333333333334,
+      "phrase": "empty-year"
+    },
+    {
+      "text": "one",
+      "start": 9.433333333333334,
+      "end": 9.766666666666667,
+      "phrase": "empty-year"
+    },
+    {
+      "text": "thing.",
+      "start": 9.766666666666667,
+      "end": 10.083333333333334,
+      "phrase": "empty-year"
+    },
+    {
+      "text": "Same",
+      "start": 12.025,
+      "end": 12.108333333333333,
+      "phrase": "laptop"
+    },
+    {
+      "text": "laptop,",
+      "start": 12.108333333333333,
+      "end": 12.291666666666668,
+      "phrase": "laptop"
+    },
+    {
+      "text": "same",
+      "start": 12.983333333333334,
+      "end": 13.216666666666667,
+      "phrase": "same-food"
+    },
+    {
+      "text": "food,",
+      "start": 13.216666666666667,
+      "end": 13.633333333333333,
+      "phrase": "same-food"
+    },
+    {
+      "text": "same",
+      "start": 14.133333333333335,
+      "end": 14.366666666666665,
+      "phrase": "scroll"
+    },
+    {
+      "text": "scroll.",
+      "start": 14.366666666666665,
+      "end": 14.733333333333334,
+      "phrase": "scroll"
+    },
+    {
+      "text": "My",
+      "start": 17.866666666666667,
+      "end": 17.95,
+      "phrase": "one-day"
+    },
+    {
+      "text": "brain",
+      "start": 17.95,
+      "end": 18.233333333333334,
+      "phrase": "one-day"
+    },
+    {
+      "text": "filed",
+      "start": 18.233333333333334,
+      "end": 18.483333333333334,
+      "phrase": "one-day"
+    },
+    {
+      "text": "the",
+      "start": 18.483333333333334,
+      "end": 18.633333333333333,
+      "phrase": "one-day"
+    },
+    {
+      "text": "whole",
+      "start": 18.633333333333333,
+      "end": 18.96666666666667,
+      "phrase": "one-day"
+    },
+    {
+      "text": "year",
+      "start": 18.96666666666667,
+      "end": 19.05,
+      "phrase": "one-day"
+    },
+    {
+      "text": "as",
+      "start": 19.283333333333335,
+      "end": 19.45,
+      "phrase": "one-day"
+    },
+    {
+      "text": "one",
+      "start": 19.633333333333333,
+      "end": 19.75,
+      "phrase": "one-day"
+    },
+    {
+      "text": "day,",
+      "start": 19.75,
+      "end": 20.066666666666666,
+      "phrase": "one-day"
+    },
+    {
+      "text": "and",
+      "start": 21.750000000000004,
+      "end": 22.083333333333336,
+      "phrase": "piece"
+    },
+    {
+      "text": "every",
+      "start": 22.166666666666668,
+      "end": 22.416666666666668,
+      "phrase": "piece"
+    },
+    {
+      "text": "year",
+      "start": 22.416666666666668,
+      "end": 22.7,
+      "phrase": "piece"
+    },
+    {
+      "text": "is",
+      "start": 22.7,
+      "end": 22.933333333333334,
+      "phrase": "piece"
+    },
+    {
+      "text": "a",
+      "start": 22.933333333333334,
+      "end": 23.1,
+      "phrase": "piece"
+    },
+    {
+      "text": "smaller",
+      "start": 23.1,
+      "end": 23.366666666666667,
+      "phrase": "piece"
+    },
+    {
+      "text": "piece",
+      "start": 23.366666666666667,
+      "end": 23.666666666666668,
+      "phrase": "piece"
+    },
+    {
+      "text": "of",
+      "start": 23.666666666666668,
+      "end": 23.85,
+      "phrase": "piece"
+    },
+    {
+      "text": "me.",
+      "start": 23.85,
+      "end": 24.05,
+      "phrase": "piece"
+    },
+    {
+      "text": "So",
+      "start": 25.3,
+      "end": 25.383333333333336,
+      "phrase": "try"
+    },
+    {
+      "text": "I",
+      "start": 25.383333333333336,
+      "end": 25.500000000000004,
+      "phrase": "try"
+    },
+    {
+      "text": "tried",
+      "start": 25.500000000000004,
+      "end": 25.683333333333334,
+      "phrase": "try"
+    },
+    {
+      "text": "something.",
+      "start": 25.683333333333334,
+      "end": 25.916666666666668,
+      "phrase": "try"
+    },
+    {
+      "text": "One",
+      "start": 26.683333333333337,
+      "end": 26.816666666666666,
+      "phrase": "one-new-thing"
+    },
+    {
+      "text": "new",
+      "start": 26.816666666666666,
+      "end": 27.0,
+      "phrase": "one-new-thing"
+    },
+    {
+      "text": "thing",
+      "start": 27.0,
+      "end": 27.233333333333334,
+      "phrase": "one-new-thing"
+    },
+    {
+      "text": "every",
+      "start": 27.233333333333334,
+      "end": 27.650000000000002,
+      "phrase": "one-new-thing"
+    },
+    {
+      "text": "day",
+      "start": 27.650000000000002,
+      "end": 27.916666666666668,
+      "phrase": "one-new-thing"
+    },
+    {
+      "text": "for",
+      "start": 27.916666666666668,
+      "end": 28.183333333333334,
+      "phrase": "one-new-thing"
+    },
+    {
+      "text": "a",
+      "start": 28.183333333333334,
+      "end": 28.333333333333336,
+      "phrase": "one-new-thing"
+    },
+    {
+      "text": "week.",
+      "start": 28.333333333333336,
+      "end": 28.433333333333334,
+      "phrase": "one-new-thing"
+    },
+    {
+      "text": "A",
+      "start": 28.950000000000003,
+      "end": 29.083333333333332,
+      "phrase": "route"
+    },
+    {
+      "text": "new",
+      "start": 29.133333333333336,
+      "end": 29.21666666666667,
+      "phrase": "route"
+    },
+    {
+      "text": "route,",
+      "start": 29.21666666666667,
+      "end": 29.5,
+      "phrase": "route"
+    },
+    {
+      "text": "a",
+      "start": 30.6,
+      "end": 30.683333333333334,
+      "phrase": "food"
+    },
+    {
+      "text": "new",
+      "start": 30.683333333333334,
+      "end": 30.833333333333336,
+      "phrase": "food"
+    },
+    {
+      "text": "food,",
+      "start": 30.833333333333336,
+      "end": 31.150000000000002,
+      "phrase": "food"
+    },
+    {
+      "text": "a",
+      "start": 32.16666666666667,
+      "end": 32.31666666666667,
+      "phrase": "lake"
+    },
+    {
+      "text": "freezing",
+      "start": 32.550000000000004,
+      "end": 32.68333333333334,
+      "phrase": "lake"
+    },
+    {
+      "text": "lake,",
+      "start": 32.68333333333334,
+      "end": 33.03333333333334,
+      "phrase": "lake"
+    },
+    {
+      "text": "a",
+      "start": 34.0,
+      "end": 34.18333333333334,
+      "phrase": "grandma"
+    },
+    {
+      "text": "call",
+      "start": 34.21666666666667,
+      "end": 34.31666666666667,
+      "phrase": "grandma"
+    },
+    {
+      "text": "to",
+      "start": 34.31666666666667,
+      "end": 34.46666666666667,
+      "phrase": "grandma"
+    },
+    {
+      "text": "grandma,",
+      "start": 34.46666666666667,
+      "end": 34.733333333333334,
+      "phrase": "grandma"
+    },
+    {
+      "text": "a",
+      "start": 35.800000000000004,
+      "end": 35.88333333333334,
+      "phrase": "sunrise"
+    },
+    {
+      "text": "sunrise.",
+      "start": 35.88333333333334,
+      "end": 36.13333333333333,
+      "phrase": "sunrise"
+    },
+    {
+      "text": "That",
+      "start": 37.333333333333336,
+      "end": 37.45,
+      "phrase": "longer"
+    },
+    {
+      "text": "one",
+      "start": 37.45,
+      "end": 37.766666666666666,
+      "phrase": "longer"
+    },
+    {
+      "text": "week",
+      "start": 37.81666666666667,
+      "end": 38.03333333333334,
+      "phrase": "longer"
+    },
+    {
+      "text": "felt",
+      "start": 38.2,
+      "end": 38.300000000000004,
+      "phrase": "longer"
+    },
+    {
+      "text": "longer",
+      "start": 38.300000000000004,
+      "end": 38.6,
+      "phrase": "longer"
+    },
+    {
+      "text": "than",
+      "start": 38.6,
+      "end": 38.833333333333336,
+      "phrase": "longer"
+    },
+    {
+      "text": "the",
+      "start": 38.88333333333333,
+      "end": 38.96666666666667,
+      "phrase": "longer"
+    },
+    {
+      "text": "last",
+      "start": 38.96666666666667,
+      "end": 39.15,
+      "phrase": "longer"
+    },
+    {
+      "text": "three",
+      "start": 39.15,
+      "end": 39.483333333333334,
+      "phrase": "longer"
+    },
+    {
+      "text": "months.",
+      "start": 39.483333333333334,
+      "end": 39.81666666666667,
+      "phrase": "longer"
+    },
+    {
+      "text": "Do",
+      "start": 41.425000000000004,
+      "end": 41.54166666666667,
+      "phrase": "today"
+    },
+    {
+      "text": "one",
+      "start": 41.54166666666667,
+      "end": 41.825,
+      "phrase": "today"
+    },
+    {
+      "text": "thing",
+      "start": 41.825,
+      "end": 42.04166666666667,
+      "phrase": "today"
+    },
+    {
+      "text": "today",
+      "start": 42.04166666666667,
+      "end": 42.275,
+      "phrase": "today"
+    },
+    {
+      "text": "you've",
+      "start": 42.275,
+      "end": 42.59166666666667,
+      "phrase": "today"
+    },
+    {
+      "text": "never",
+      "start": 42.59166666666667,
+      "end": 42.84166666666667,
+      "phrase": "today"
+    },
+    {
+      "text": "done.",
+      "start": 42.84166666666667,
+      "end": 43.125,
+      "phrase": "today"
+    },
+    {
+      "text": "Then",
+      "start": 43.641666666666666,
+      "end": 43.75833333333333,
+      "phrase": "tell-me"
+    },
+    {
+      "text": "tell",
+      "start": 43.75833333333333,
+      "end": 43.89166666666667,
+      "phrase": "tell-me"
+    },
+    {
+      "text": "me",
+      "start": 43.89166666666667,
+      "end": 43.99166666666667,
+      "phrase": "tell-me"
+    },
+    {
+      "text": "what",
+      "start": 43.99166666666667,
+      "end": 44.108333333333334,
+      "phrase": "tell-me"
+    },
+    {
+      "text": "it",
+      "start": 44.108333333333334,
+      "end": 44.19166666666667,
+      "phrase": "tell-me"
+    },
+    {
+      "text": "was.",
+      "start": 44.19166666666667,
+      "end": 44.375,
+      "phrase": "tell-me"
+    }
+  ],
+  "sourceTake": 1,
+  "alignment": "Independent local ASR on the exact selected take, mapped through measured silence-only cuts",
+  "deliverySpeed": 1.2
+}

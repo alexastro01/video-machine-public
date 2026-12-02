@@ -1,0 +1,25 @@
+{
+  "shot": "map",
+  "duration": 9,
+  "fps": 30,
+  "frames": 270,
+  "worldResolution": [
+    1920,
+    1080
+  ],
+  "deliveryResolution": [
+    1920,
+    1080
+  ],
+  "samples": 48,
+  "blendFile": "blender/inventions-since-2000/map/v2/map-v2.blend",
+  "framesFolder": "blender/inventions-since-2000/map/v2/frames-v2",
+  "animation": "Baked keyframes sampled from integer frame / 30; upright camera-facing Miko sprites.",
+  "renderedFrameRanges": [
+    [
+      1,
+      108
+    ]
+  ],
+  "renderOnlyVisibleRanges": true
+}

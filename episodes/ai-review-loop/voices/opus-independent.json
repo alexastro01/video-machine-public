@@ -1,0 +1,63 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 5.519999980926514,
+  "text": "Too complicated. I'll simplify it. Let's simplify. Much cleaner.",
+  "words": [
+    {
+      "word": "Too",
+      "start": 0,
+      "end": 0.36000001430511475
+    },
+    {
+      "word": "complicated",
+      "start": 0.36000001430511475,
+      "end": 0.9399999976158142
+    },
+    {
+      "word": "I'll",
+      "start": 1.2200000286102295,
+      "end": 1.6799999475479126
+    },
+    {
+      "word": "simplify",
+      "start": 1.6799999475479126,
+      "end": 2.0199999809265137
+    },
+    {
+      "word": "it",
+      "start": 2.0199999809265137,
+      "end": 2.559999942779541
+    },
+    {
+      "word": "Let's",
+      "start": 2.740000009536743,
+      "end": 3.0999999046325684
+    },
+    {
+      "word": "simplify",
+      "start": 3.0999999046325684,
+      "end": 3.640000104904175
+    },
+    {
+      "word": "Much",
+      "start": 4.159999847412109,
+      "end": 4.599999904632568
+    },
+    {
+      "word": "cleaner",
+      "start": 4.599999904632568,
+      "end": 5
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 6
+  },
+  "sourceFile": "public/episodes/ai-review-loop/source-opus-take-1.mp3",
+  "sourceSha256": "257705cc22ed5ad9b069c5f7ead5b18f5d7639c0d5345bdcff6f7549adec6038",
+  "model": "whisper-1",
+  "requestId": "req_8995fa9a72a146588cb303d33e2db636",
+  "createdAt": "2026-11-17T11:25:54.032Z",
+  "automaticRetries": 0
+}

@@ -1,0 +1,131 @@
+{
+  "source": "public/episodes/profile-checks/source-narrator-take-4.mp3",
+  "silences": [
+    {
+      "start": 0.0,
+      "end": 0.112721
+    },
+    {
+      "start": 0.594467,
+      "end": 0.686122
+    },
+    {
+      "start": 1.147664,
+      "end": 1.195011
+    },
+    {
+      "start": 1.657143,
+      "end": 1.753039
+    },
+    {
+      "start": 2.792676,
+      "end": 3.30737
+    },
+    {
+      "start": 3.639116,
+      "end": 3.712086
+    },
+    {
+      "start": 4.330431,
+      "end": 4.392109
+    },
+    {
+      "start": 4.552925,
+      "end": 4.96517
+    },
+    {
+      "start": 5.986848,
+      "end": 6.048322
+    },
+    {
+      "start": 6.235556,
+      "end": 6.619705
+    },
+    {
+      "start": 7.401701,
+      "end": 7.582086
+    },
+    {
+      "start": 8.69415,
+      "end": 9.094082
+    },
+    {
+      "start": 9.475737,
+      "end": 9.535692
+    },
+    {
+      "start": 9.535714,
+      "end": 9.805737
+    },
+    {
+      "start": 10.745692,
+      "end": 11.028934
+    },
+    {
+      "start": 11.268594,
+      "end": 11.337664
+    },
+    {
+      "start": 11.467528,
+      "end": 11.785918
+    },
+    {
+      "start": 12.268549,
+      "end": 12.323946
+    },
+    {
+      "start": 12.513469,
+      "end": 12.718685
+    },
+    {
+      "start": 12.995193,
+      "end": 13.043605
+    },
+    {
+      "start": 13.188231,
+      "end": 13.54288
+    },
+    {
+      "start": 14.455896,
+      "end": 14.52127
+    },
+    {
+      "start": 14.747029,
+      "end": 15.108277
+    },
+    {
+      "start": 16.809252,
+      "end": 17.050476
+    },
+    {
+      "start": 18.728481,
+      "end": 19.071497
+    },
+    {
+      "start": 19.525782,
+      "end": 19.608662
+    },
+    {
+      "start": 21.399932,
+      "end": 21.677075
+    },
+    {
+      "start": 22.220454,
+      "end": 22.40068
+    },
+    {
+      "start": 22.493991,
+      "end": 22.621156
+    },
+    {
+      "start": 23.241474,
+      "end": 23.29966
+    },
+    {
+      "start": 23.995261,
+      "end": 24.16
+    }
+  ],
+  "lexicalCheck": "Independent whole-take transcription plus the repeated Delete crop.",
+  "boundaryCheck": "Each edit boundary is inside a recorded pause; complete quiet word tails retained."
+}

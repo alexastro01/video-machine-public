@@ -1,0 +1,38 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 2.0799999237060547,
+  "text": "You failed your exams?",
+  "words": [
+    {
+      "word": "You",
+      "start": 0,
+      "end": 0.3400000035762787
+    },
+    {
+      "word": "failed",
+      "start": 0.3400000035762787,
+      "end": 0.8399999737739563
+    },
+    {
+      "word": "your",
+      "start": 0.8399999737739563,
+      "end": 1.1799999475479126
+    },
+    {
+      "word": "exams",
+      "start": 1.1799999475479126,
+      "end": 1.600000023841858
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 3
+  },
+  "sourceFile": "public/episodes/paid-for-lying/source-mum-take-1.mp3",
+  "sourceSha256": "4f115bfc7b300fbccbfef96e35b078f8c4d8574c98506c080d3c724155ef9572",
+  "model": "whisper-1",
+  "requestId": "req_d53473e2b4284fb3bd0dd564628cb9fe",
+  "createdAt": "2026-11-13T11:35:26.610Z",
+  "automaticRetries": 0
+}

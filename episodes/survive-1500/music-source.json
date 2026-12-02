@@ -1,0 +1,45 @@
+{
+  "provider": "ElevenLabs MCP",
+  "flowId": "S79ho0OBoIpDEgvfBfH8",
+  "modelId": "eleven_music_v2",
+  "selectedTake": 1,
+  "prompt": "45-second instrumental score for an original pixel-art short about waking up in England in 1500. Warm plucked lute-like strings and a simple wooden flute motif over a restrained soft frame drum pulse, 96 BPM, with a subtle retro RPG synth texture. Immediate curiosity, a colder tense turn at 28 seconds, then a short playful unresolved ending. Spacious and quiet under continuous narration. No speech, lyrics, singing, vocal chops, voices or loud hits. A small historical adventure rather than epic fantasy.",
+  "generations": [
+    {
+      "generationId": "M9gF4rw8dSyoLKyvQ6rG",
+      "duration": 45,
+      "price": {
+        "credits": 899.8,
+        "price_cents": 16.36,
+        "cost_fiat_currency": "usd"
+      }
+    },
+    {
+      "generationId": "WTcVE9JZThUeT1W3G832",
+      "duration": 45,
+      "price": {
+        "credits": 899.8,
+        "price_cents": 16.36,
+        "cost_fiat_currency": "usd"
+      }
+    },
+    {
+      "generationId": "ZAW8zw21uZmsFx3qh2hw",
+      "duration": 45,
+      "price": {
+        "credits": 899.8,
+        "price_cents": 16.36,
+        "cost_fiat_currency": "usd"
+      }
+    },
+    {
+      "generationId": "hNTxg0KveYaIGIXdFSuM",
+      "duration": 45,
+      "price": {
+        "credits": 899.8,
+        "price_cents": 16.36,
+        "cost_fiat_currency": "usd"
+      }
+    }
+  ]
+}

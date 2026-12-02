@@ -1,0 +1,275 @@
+[
+  {
+    "text": "One word.",
+    "startMs": 0,
+    "endMs": 933,
+    "timestampMs": 0,
+    "confidence": null
+  },
+  {
+    "text": "And suddenly",
+    "startMs": 1367,
+    "endMs": 1983,
+    "timestampMs": 1367,
+    "confidence": null
+  },
+  {
+    "text": "you think",
+    "startMs": 1983,
+    "endMs": 2483,
+    "timestampMs": 1983,
+    "confidence": null
+  },
+  {
+    "text": "the relationship",
+    "startMs": 2483,
+    "endMs": 2983,
+    "timestampMs": 2483,
+    "confidence": null
+  },
+  {
+    "text": "is over.",
+    "startMs": 2983,
+    "endMs": 3683,
+    "timestampMs": 2983,
+    "confidence": null
+  },
+  {
+    "text": "You read,",
+    "startMs": 3978,
+    "endMs": 4563,
+    "timestampMs": 3978,
+    "confidence": null
+  },
+  {
+    "text": "okay. In",
+    "startMs": 5047,
+    "endMs": 5847,
+    "timestampMs": 5047,
+    "confidence": null
+  },
+  {
+    "text": "your head,",
+    "startMs": 5847,
+    "endMs": 6380,
+    "timestampMs": 5847,
+    "confidence": null
+  },
+  {
+    "text": "it sounds",
+    "startMs": 6597,
+    "endMs": 6913,
+    "timestampMs": 6597,
+    "confidence": null
+  },
+  {
+    "text": "like this.",
+    "startMs": 6913,
+    "endMs": 7663,
+    "timestampMs": 6913,
+    "confidence": null
+  },
+  {
+    "text": "Okay.",
+    "startMs": 7722,
+    "endMs": 8606,
+    "timestampMs": 7722,
+    "confidence": null
+  },
+  {
+    "text": "Text gives",
+    "startMs": 9033,
+    "endMs": 9645,
+    "timestampMs": 9033,
+    "confidence": null
+  },
+  {
+    "text": "you words.",
+    "startMs": 9645,
+    "endMs": 10212,
+    "timestampMs": 9645,
+    "confidence": null
+  },
+  {
+    "text": "You add",
+    "startMs": 10588,
+    "endMs": 10912,
+    "timestampMs": 10588,
+    "confidence": null
+  },
+  {
+    "text": "the voice,",
+    "startMs": 10912,
+    "endMs": 11478,
+    "timestampMs": 10912,
+    "confidence": null
+  },
+  {
+    "text": "the face,",
+    "startMs": 11695,
+    "endMs": 12245,
+    "timestampMs": 11695,
+    "confidence": null
+  },
+  {
+    "text": "the entire",
+    "startMs": 12445,
+    "endMs": 13095,
+    "timestampMs": 12445,
+    "confidence": null
+  },
+  {
+    "text": "argument.",
+    "startMs": 13095,
+    "endMs": 13595,
+    "timestampMs": 13095,
+    "confidence": null
+  },
+  {
+    "text": "In an",
+    "startMs": 13936,
+    "endMs": 14365,
+    "timestampMs": 13936,
+    "confidence": null
+  },
+  {
+    "text": "email study,",
+    "startMs": 14365,
+    "endMs": 14848,
+    "timestampMs": 14365,
+    "confidence": null
+  },
+  {
+    "text": "people overestimated",
+    "startMs": 15215,
+    "endMs": 16148,
+    "timestampMs": 15215,
+    "confidence": null
+  },
+  {
+    "text": "how clearly",
+    "startMs": 16148,
+    "endMs": 16932,
+    "timestampMs": 16148,
+    "confidence": null
+  },
+  {
+    "text": "their tone",
+    "startMs": 16932,
+    "endMs": 17432,
+    "timestampMs": 16932,
+    "confidence": null
+  },
+  {
+    "text": "came across.",
+    "startMs": 17432,
+    "endMs": 18065,
+    "timestampMs": 17432,
+    "confidence": null
+  },
+  {
+    "text": "So before",
+    "startMs": 18381,
+    "endMs": 19102,
+    "timestampMs": 18381,
+    "confidence": null
+  },
+  {
+    "text": "you turn",
+    "startMs": 19102,
+    "endMs": 19702,
+    "timestampMs": 19102,
+    "confidence": null
+  },
+  {
+    "text": "okay into",
+    "startMs": 19702,
+    "endMs": 20768,
+    "timestampMs": 19702,
+    "confidence": null
+  },
+  {
+    "text": "I hate",
+    "startMs": 20768,
+    "endMs": 21502,
+    "timestampMs": 20768,
+    "confidence": null
+  },
+  {
+    "text": "you, consider",
+    "startMs": 21502,
+    "endMs": 22452,
+    "timestampMs": 21502,
+    "confidence": null
+  },
+  {
+    "text": "her side.",
+    "startMs": 22452,
+    "endMs": 23085,
+    "timestampMs": 22452,
+    "confidence": null
+  },
+  {
+    "text": "She's eating",
+    "startMs": 23311,
+    "endMs": 23802,
+    "timestampMs": 23311,
+    "confidence": null
+  },
+  {
+    "text": "a sandwich,",
+    "startMs": 23802,
+    "endMs": 24552,
+    "timestampMs": 23802,
+    "confidence": null
+  },
+  {
+    "text": "typing with",
+    "startMs": 24792,
+    "endMs": 25302,
+    "timestampMs": 24792,
+    "confidence": null
+  },
+  {
+    "text": "one greasy",
+    "startMs": 25302,
+    "endMs": 26202,
+    "timestampMs": 25302,
+    "confidence": null
+  },
+  {
+    "text": "finger.",
+    "startMs": 26202,
+    "endMs": 26635,
+    "timestampMs": 26202,
+    "confidence": null
+  },
+  {
+    "text": "You're planning",
+    "startMs": 26936,
+    "endMs": 27442,
+    "timestampMs": 26936,
+    "confidence": null
+  },
+  {
+    "text": "a breakup.",
+    "startMs": 27442,
+    "endMs": 27992,
+    "timestampMs": 27442,
+    "confidence": null
+  },
+  {
+    "text": "She's asking",
+    "startMs": 28392,
+    "endMs": 28842,
+    "timestampMs": 28392,
+    "confidence": null
+  },
+  {
+    "text": "for napkins.",
+    "startMs": 28842,
+    "endMs": 29492,
+    "timestampMs": 28842,
+    "confidence": null
+  }
+]

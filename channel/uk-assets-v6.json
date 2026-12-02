@@ -1,0 +1,68 @@
+{
+  "version": 6,
+  "episode": "uk-disappears",
+  "generationMode": "built-in image_gen",
+  "renderer": "Three.js/Remotion; SVG articulated pixel rig",
+  "duration": 44.4,
+  "aspectRatio": "9:16",
+  "voice": {
+    "provider": "ElevenLabs Creative Studio MCP",
+    "model": "eleven_v4",
+    "voiceId": "Lp5SU1ckjyd2NepgKkhH",
+    "sourceTake": 3,
+    "sourceSeconds": 53.12,
+    "preparedSeconds": 44.38,
+    "playbackRate": 1.1969355565570075,
+    "flowId": "6NgAn4G0SZBjDeTtU18m",
+    "generationId": "GxdoCXiIBICiuPIMMA3P",
+    "transcriptionId": "glos8FsTy2JuhlWRV90y",
+    "notes": "Scribe end boundary 53.2 was capped to 53.115 seconds, within the 53.12-second source. No spoken words changed."
+  },
+  "assets": [
+    {
+      "file": "public/pixel/uk-scenes-v6/fish-shop.png",
+      "kind": "generated background",
+      "prompt": "Use case: stylized-concept. Create ONE portrait 9:16 production background image for a short animated pixel-art film. A beautifully detailed British fish-and-chip shop interior at dusk, rendered like a warm cinematic 3D voxel diorama with crisp deliberate pixel-art textures and dark outlines. Muted teal tiles, warm amber fryer lights, cream paper wrappers, copper extractor hood, shelves, condensation, softly glowing small lamps and cool blue shadows. Frontal gentle three-quarter camera, no steep perspective. A serving counter crosses the picture around 62 percent from the top, with a clear broad empty working surface and readable foreground depth. Leave the central lower-middle area free for an animated compact character and a plate; no people, no fish or chips on the counter (these are added as moving objects). Detailed background, coherent room, no giant empty floor. Warm amber versus deep teal, desaturated everything, no saturated red. No words, no lettering, no captions, no watermark. Deliver one full-bleed environment, not a collage."
+    },
+    {
+      "file": "public/pixel/uk-scenes-v6/pub.png",
+      "kind": "generated background",
+      "prompt": "Use case: stylized-concept. Create ONE portrait 9:16 production background image for a short animated pixel-art film. An inviting British pub on Friday night, cinematic 3D voxel diorama with crisp deliberate pixel textures, dark clean outlines, warm golden lamps against cool teal shadows, polished honey-colored wood, subdued green upholstered booths, frosted leaded windows with dark blue dusk outside, small brass details, soft haze and warm dust. Frontal gentle three-quarter camera, no steep perspective. A broad wooden pub tabletop at about 65 percent down the image extends across foreground; leave space directly above it for two compact animated characters who will raise their own tankards. No people, no beer glasses, no foreground objects to collide with the animation, no empty huge floor. Background bar taps and shelves visible at top, readable cozy depth. Muted amber/teal palette, no vivid red. No words, captions, logos, lettering or watermark. One full-bleed portrait background, not a collage."
+    },
+    {
+      "file": "public/pixel/uk-scenes-v6/fried-fish-clean.png",
+      "kind": "generated and edited transparent story prop",
+      "reference": "public/pixel/uk-scenes-v6/fried-fish.png",
+      "generationPrompt": "Use case: illustration-story. One isolated horizontal whole battered fried fish, head at the left, tail at the right, for a cinematic pixel-art animated comedy. Golden crispy batter, chunky deliberate square pixel clusters, dark navy stepped outline, clean readable silhouette and very simple sad cartoon eyes and a tiny drooping mouth on the fish's head. Warm amber shading and cool brown shadows. Generous transparent padding around the fish. No plate, chips, hands, background, words or other objects. One large asset occupying most of a landscape canvas, high-quality coherent pixel art rather than a blurry low-resolution photo. It will be held by a character in an animated fish-and-chip shop.",
+      "editPrompt": "Edit this exact fish asset into a clean transparent sprite. Preserve the fish's pixel-art drawing, colors, sad face, navy outline, scale and horizontal orientation. Remove absolutely all white/grey background, backdrop, checkerboard pattern, shadow and haze outside the navy outline. The entire area outside the fish silhouette must be fully transparent alpha=0, with a hard clean cutout edge. Do not paint a transparency checkerboard. Return a PNG cutout of only this exact fish on real transparency; no rectangle of residual semi-transparent white pixels.",
+      "transparentBackground": true
+    },
+    {
+      "file": "public/pixel/miko-pilot-four-v1.png",
+      "kind": "retained original head artwork",
+      "consumer": "src/pixel/ArticulatedMiko.tsx",
+      "notes": "Head crops are sampled at render time without editing the source. Torso, arms, hands and scarf are code-native pixel shapes, with linked prop contacts."
+    },
+    {
+      "file": "src/pixel/UkScenery.tsx",
+      "kind": "retained native runway and Ireland geometry"
+    },
+    {
+      "file": "src/pixel/uk-whole-terrain.json",
+      "kind": "source-clipped whole UK map",
+      "generator": "scripts/uk-whole-map.ts",
+      "source": "channel/geography/countries-50m.geojson"
+    },
+    {
+      "file": "src/pixel/UkStoryGeometry.tsx",
+      "kind": "native aircraft, stadium, map and airport traffic"
+    },
+    {
+      "file": "public/episodes/uk-disappears/source-music.mp3",
+      "kind": "retained score"
+    }
+  ],
+  "imageGenerationRequests": 4,
+  "imagePriceReturned": false,
+  "userApproval": "not_recorded"
+}

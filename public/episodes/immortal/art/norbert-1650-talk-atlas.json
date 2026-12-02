@@ -1,0 +1,96 @@
+{
+  "id": "norbert-1650-talk",
+  "width": 3072,
+  "height": 2304,
+  "cellWidth": 768,
+  "cellHeight": 768,
+  "columns": 4,
+  "rows": 3,
+  "frameCount": 12,
+  "frameDurationMs": 200,
+  "crop": {
+    "x": 202,
+    "y": 25,
+    "width": 380,
+    "height": 734
+  },
+  "cells": [
+    {
+      "left": 202,
+      "top": 29,
+      "right": 538,
+      "bottom": 758
+    },
+    {
+      "left": 202,
+      "top": 29,
+      "right": 535,
+      "bottom": 758
+    },
+    {
+      "left": 202,
+      "top": 29,
+      "right": 543,
+      "bottom": 758
+    },
+    {
+      "left": 202,
+      "top": 29,
+      "right": 581,
+      "bottom": 758
+    },
+    {
+      "left": 202,
+      "top": 27,
+      "right": 581,
+      "bottom": 754
+    },
+    {
+      "left": 202,
+      "top": 27,
+      "right": 546,
+      "bottom": 754
+    },
+    {
+      "left": 202,
+      "top": 27,
+      "right": 543,
+      "bottom": 754
+    },
+    {
+      "left": 202,
+      "top": 27,
+      "right": 540,
+      "bottom": 754
+    },
+    {
+      "left": 202,
+      "top": 25,
+      "right": 537,
+      "bottom": 752
+    },
+    {
+      "left": 202,
+      "top": 25,
+      "right": 537,
+      "bottom": 752
+    },
+    {
+      "left": 202,
+      "top": 25,
+      "right": 537,
+      "bottom": 752
+    },
+    {
+      "left": 202,
+      "top": 25,
+      "right": 537,
+      "bottom": 752
+    }
+  ],
+  "background": false,
+  "worldHeight": 2.8153424657534245,
+  "source": "output/imagegen/immortal-film-v2/norbert-1650-talk/norbert-1650-talk.gif",
+  "nativeAnimation": true,
+  "playback": "finite action then hold"
+}

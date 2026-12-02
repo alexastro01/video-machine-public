@@ -1,0 +1,16 @@
+{
+  "provider": "OpenAI API",
+  "endpoint": "/v1/audio/speech",
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "ash",
+  "input": "Tabs.",
+  "instructions": "Young adult American man, natural mid-range speaking voice. Conversational developer at a desk, dry low-key timing. Speak only the exact dialogue. Direct and quick, no preamble, audible breaths or extra words. One crisp word, as if submitting an option.",
+  "response_format": "wav",
+  "speed": 1,
+  "createdAt": "2026-11-19T15:09:04.421Z",
+  "requestId": "req_cca98615591842ad924c411936979256",
+  "sourceFile": "public/episodes/absolutely-right/voices/tabs.wav",
+  "automaticRetries": 0,
+  "disclosure": "Narration generated with OpenAI's ash AI voice.",
+  "documentation": "https://developers.openai.com/api/docs/guides/text-to-speech"
+}

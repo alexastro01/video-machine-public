@@ -1,0 +1,16 @@
+{
+  "provider": "OpenAI API",
+  "endpoint": "/v1/audio/speech",
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "cedar",
+  "input": "Hey, Astra… can you make a cube do a backflip?",
+  "instructions": "Warm low-key young adult male developer. He is trying to cheer up a friend, curious rather than patronizing. A very short pause after 'Hey, Astra', then find a smile on the practical question. Natural forward pace, about 2.7 seconds. Pronounce Astra AS-truh.",
+  "response_format": "wav",
+  "speed": 1,
+  "createdAt": "2026-11-18T15:16:19.763Z",
+  "requestId": "req_98d5987a3df6445fb32aaaa0568445cb",
+  "sourceFile": "public/episodes/astra-born-yesterday/voices/question.wav",
+  "automaticRetries": 0,
+  "disclosure": "Narration generated with OpenAI's cedar AI voice.",
+  "documentation": "https://developers.openai.com/api/docs/guides/text-to-speech"
+}

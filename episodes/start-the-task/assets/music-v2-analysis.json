@@ -1,0 +1,36 @@
+[
+  {
+    "file": "public/episodes/start-the-task/music-v2-takes/take-1.mp3",
+    "normalizedMinimumHalfSecondRms": 0.013207108713686466,
+    "firstHalfSecondRms": 0.02654746174812317,
+    "quietWindowStarts": [],
+    "peakAfterGain": 0.12903852760791779,
+    "speechBandEnergyFraction": 0.07093720883131027
+  },
+  {
+    "file": "public/episodes/start-the-task/music-v2-takes/take-2.mp3",
+    "normalizedMinimumHalfSecondRms": 0.007138172630220652,
+    "firstHalfSecondRms": 0.023613961413502693,
+    "quietWindowStarts": [],
+    "peakAfterGain": 0.16813506186008453,
+    "speechBandEnergyFraction": 0.0899205431342125
+  },
+  {
+    "file": "public/episodes/start-the-task/music-v2-takes/take-3.mp3",
+    "normalizedMinimumHalfSecondRms": 0.004937114659696817,
+    "firstHalfSecondRms": 0.007715039420872927,
+    "quietWindowStarts": [
+      7.0
+    ],
+    "peakAfterGain": 0.19990266859531403,
+    "speechBandEnergyFraction": 0.12695403397083282
+  },
+  {
+    "file": "public/episodes/start-the-task/music-v2-takes/take-4.mp3",
+    "normalizedMinimumHalfSecondRms": 0.010392636060714722,
+    "firstHalfSecondRms": 0.029838794842362404,
+    "quietWindowStarts": [],
+    "peakAfterGain": 0.28767430782318115,
+    "speechBandEnergyFraction": 0.13890905678272247
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "received",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/230 mixed sound effcts/Notifikasi iphone.mp3",
+    "localFile": "public/episodes/ok-message/sfx/received.mp3",
+    "sha256": "fb5511e51ff9b084a089b5d152962f25304185a814ad1a3de86b8b9ae2289e38",
+    "provider": "Robert-provided local library",
+    "licenseDocument": null
+  },
+  {
+    "id": "sent",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/mix/floraphonic-ui-pop-up-5-197889.mp3",
+    "localFile": "public/episodes/ok-message/sfx/sent.mp3",
+    "sha256": "eb83c3604f6501b4f16b9af9dfae04873e6c3ef38ba7e6bf963505f47ef190a3",
+    "provider": "Robert-provided local library",
+    "licenseDocument": null
+  },
+  {
+    "id": "lift",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/mix/Fast whip.wav",
+    "localFile": "public/episodes/ok-message/sfx/lift.wav",
+    "sha256": "0db450b4b4da9cfa51bb8042a3cc2a8be736baeb3225cff83cd0ed69a17977af",
+    "provider": "Robert-provided local library",
+    "licenseDocument": null
+  },
+  {
+    "id": "impact",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/Epic Cinematic Trailer Impact - Pack 2/Epic Cinematic Trailer Impact - 03.wav",
+    "localFile": "public/episodes/ok-message/sfx/impact.wav",
+    "sha256": "fa4990b3c1330abd50a9b3886b75d4ad4b7f654e573428459df526a8be28e4cd",
+    "provider": "Robert-provided local library",
+    "licenseDocument": null
+  },
+  {
+    "id": "bounce",
+    "source": "/Users/robert/Downloads/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/Clicks/Click_02.wav",
+    "localFile": "public/episodes/ok-message/sfx/bounce.wav",
+    "sha256": "74de383e54b0a830327b8870560efa288e4f0c1133f3c63417e9c4465552ea4f",
+    "provider": "Robert-provided local library",
+    "licenseDocument": null
+  }
+]

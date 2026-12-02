@@ -1,0 +1,33 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 1.9199999570846558,
+  "text": "I improved. Emotionally.",
+  "words": [
+    {
+      "word": "I",
+      "start": 0,
+      "end": 0.30000001192092896
+    },
+    {
+      "word": "improved",
+      "start": 0.30000001192092896,
+      "end": 0.6800000071525574
+    },
+    {
+      "word": "Emotionally",
+      "start": 0.9800000190734863,
+      "end": 1.5
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 2
+  },
+  "sourceFile": "public/episodes/astra-born-yesterday/voices/v3-spark-growth.wav",
+  "sourceSha256": "700cddc2162b74d28ecba498ecbbd1acbf03c0fd6f992de8530790a938a26a91",
+  "model": "whisper-1",
+  "requestId": "req_ae14cbb8ee7f4feda2ad857fceacf548",
+  "createdAt": "2026-11-18T16:31:14.301Z",
+  "automaticRetries": 0
+}

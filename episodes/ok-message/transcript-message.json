@@ -1,0 +1,23 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 1.2799999713897705,
+  "text": "Okay...",
+  "words": [
+    {
+      "word": "Okay",
+      "start": 0,
+      "end": 1.059999942779541
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 2
+  },
+  "sourceFile": "public/episodes/ok-message/source-take-5.mp3",
+  "sourceSha256": "8ba836efbbc08b9fff6093624f5e10bc6026f660a54afe89092c05392f8763ab",
+  "model": "whisper-1",
+  "requestId": "req_3ff98b8c46574242ac1aec47210d336e",
+  "createdAt": "2026-11-14T11:17:41.631Z",
+  "automaticRetries": 0
+}

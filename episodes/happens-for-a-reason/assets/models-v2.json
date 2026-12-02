@@ -1,0 +1,42 @@
+{
+  "models": [
+    {
+      "id": "brain",
+      "author": "Poly by Google",
+      "sourcePage": "https://poly.pizza/m/5mPRPZkI3qt",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "public/episodes/happens-for-a-reason/models/brain-source.glb",
+      "sourceSha256": "bc67afd20c46b06535a00cc9dba10676c79ed1087d9e02d4531adb08223d8d9c",
+      "prepared": "public/episodes/happens-for-a-reason/models/brain-v2.glb",
+      "preparedSha256": "596f971e5290a79dc6624c41976764474dde4fe53d50f494ba444dfbb35b781c",
+      "modifications": "Normalized, recolored, welded and smoothed; open fissures closed with an inner volume and voxel remesh, retaining the source cortex folds."
+    },
+    {
+      "id": "book",
+      "author": "Quaternius",
+      "sourcePage": "https://poly.pizza/m/FsCIGEfTEs",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "public/episodes/happens-for-a-reason/models/book-source.glb",
+      "sourceSha256": "5e2341d6a227f5cffd4b9118388a34e2f8f0b875401e3f6dd35b399ff7cafb05",
+      "prepared": "public/episodes/happens-for-a-reason/models/book-v2.glb",
+      "preparedSha256": "520050652ba597f782318b0b26c4f4a1cf2553f6ed9be0a9d897584c01295182",
+      "modifications": "Normalized, turned toward the camera and split into separately hinged halves at the natural gutter."
+    },
+    {
+      "id": "cloud",
+      "author": "Quaternius",
+      "sourcePage": "https://poly.pizza/m/P1cMV8qtN2",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "public/episodes/happens-for-a-reason/models/cloud-source.glb",
+      "sourceSha256": "682902c5c8fe3f922d0b65056234a611842cffc608c27383b73a18741d8a36b7",
+      "prepared": "public/episodes/happens-for-a-reason/models/cloud-v2.glb",
+      "preparedSha256": "03d24b24d6aa9ce96a324cb5f8674409e8568663f651a54b0d2e41677fc84182",
+      "modifications": "Normalized, voxel-unioned, smoothed and subdivided to remove seams. A brief profile interpretation is drawn separately; the model has no eyes or mouth."
+    }
+  ],
+  "preparedWith": "blender/scripts/fate_props.py",
+  "blenderLibrary": "blender/happens-for-a-reason/fate-props-v2.blend"
+}

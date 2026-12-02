@@ -1,0 +1,41 @@
+[
+  {
+    "wordIndex": 7,
+    "text": "Alcohol",
+    "forced": [
+      3.04,
+      3.04
+    ],
+    "used": [
+      2.68,
+      3.04
+    ],
+    "basis": "Zero-duration forced-alignment word; use its Scribe onset and bound its end by the next aligned onset. The preceding caption ends before this word. Independent transcription confirms the word."
+  },
+  {
+    "wordIndex": 35,
+    "text": "Alcohol",
+    "forced": [
+      15.2,
+      15.2
+    ],
+    "used": [
+      14.84,
+      15.2
+    ],
+    "basis": "Zero-duration forced-alignment word; use its Scribe onset and bound its end by the next aligned onset. The preceding caption ends before this word. Independent transcription confirms the word."
+  },
+  {
+    "wordIndex": 77,
+    "text": "The",
+    "forced": [
+      32.1,
+      32.1
+    ],
+    "used": [
+      32,
+      32.08
+    ],
+    "basis": "Zero-duration forced-alignment word; use its Scribe onset and bound its end by the next aligned onset. The preceding caption ends before this word. Independent transcription confirms the word."
+  }
+]

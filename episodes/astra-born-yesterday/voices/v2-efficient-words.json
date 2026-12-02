@@ -1,0 +1,73 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 5.5,
+  "text": "I'm not lazy, I'm efficient. Why are y'all so mean?",
+  "words": [
+    {
+      "word": "I'm",
+      "start": 0,
+      "end": 0.3199999928474426
+    },
+    {
+      "word": "not",
+      "start": 0.3199999928474426,
+      "end": 0.5400000214576721
+    },
+    {
+      "word": "lazy",
+      "start": 0.5400000214576721,
+      "end": 1.0199999809265137
+    },
+    {
+      "word": "I'm",
+      "start": 1.5199999809265137,
+      "end": 1.840000033378601
+    },
+    {
+      "word": "efficient",
+      "start": 1.840000033378601,
+      "end": 2.2200000286102295
+    },
+    {
+      "word": "Why",
+      "start": 3.240000009536743,
+      "end": 3.3399999141693115
+    },
+    {
+      "word": "are",
+      "start": 3.3399999141693115,
+      "end": 3.6600000858306885
+    },
+    {
+      "word": "y",
+      "start": 3.6600000858306885,
+      "end": 3.859999895095825
+    },
+    {
+      "word": "all",
+      "start": 3.859999895095825,
+      "end": 3.859999895095825
+    },
+    {
+      "word": "so",
+      "start": 3.859999895095825,
+      "end": 4.340000152587891
+    },
+    {
+      "word": "mean",
+      "start": 4.340000152587891,
+      "end": 4.699999809265137
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 6
+  },
+  "sourceFile": "public/episodes/astra-born-yesterday/voices/v2-efficient.wav",
+  "sourceSha256": "e5d3527a8c87044997b6fc6272490b4f85876899e501404dea6a3d223dd7e378",
+  "model": "whisper-1",
+  "requestId": "req_c25c3fa0562247bdaa550bbb100bda1d",
+  "createdAt": "2026-11-18T15:56:53.108Z",
+  "automaticRetries": 0
+}

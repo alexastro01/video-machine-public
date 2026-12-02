@@ -1,0 +1,30 @@
+[
+  {
+    "cue": "opening",
+    "source": "public/episodes/immortal/source-music-take-1.mp3",
+    "start": 0,
+    "end": 98.93333333333334,
+    "musicPlaybackRate": 1
+  },
+  {
+    "cue": "grief",
+    "source": "public/episodes/immortal/source-music-grief.mp3",
+    "start": 96.93333333333334,
+    "end": 205.06666666666666,
+    "musicPlaybackRate": 1
+  },
+  {
+    "cue": "centuries",
+    "source": "public/episodes/immortal/source-music-centuries.mp3",
+    "start": 203.06666666666666,
+    "end": 371.7,
+    "musicPlaybackRate": 1
+  },
+  {
+    "cue": "choice",
+    "source": "public/episodes/immortal/source-music-choice.mp3",
+    "start": 369.7,
+    "end": 466.73333333333335,
+    "musicPlaybackRate": 1.0305736860185502
+  }
+]

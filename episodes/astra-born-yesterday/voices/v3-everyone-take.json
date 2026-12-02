@@ -1,0 +1,37 @@
+{
+  "provider": "OpenAI",
+  "model": "gpt-live-1",
+  "voiceId": "voice_6afdd002b1648191aab32d9aaf7245a4",
+  "voice": "Astra Bright",
+  "sessionId": "live_u2_Elcgmp3oMhfH3d8nibttqKd3F0nV277t",
+  "modelReturned": "gpt-live-1",
+  "returnedVoice": {
+    "id": "voice_6afdd002b1648191aab32d9aaf7245a4"
+  },
+  "input": "I'm not the worst. I'm just… not for everyone.",
+  "direction": "She has just seen one kind comment. A small, relieved smile on the first sentence. Hesitate briefly after just, then say the last three words softly in a single breath as her eyes shift to the side. About three seconds.",
+  "instructions": "You perform one line of dialogue for a recorded short. You are Astra. An American woman in her early twenties talking to a close friend. Her everyday speaking pitch sits just a little higher than average. There is a bright, clear ring to her vowels, with some warmth behind them and an easy, relaxed sound when a sentence settles. She speaks in connected phrases, lets small words run together, and puts the lift on the one word that matters. She has a wry sense of humor. When she feels embarrassed, the smile in her voice gives her away. Close conversational volume, subtle human changes in pace and breath. Speak the supplied script word for word as a spontaneous remark. No introduction, acknowledgments, sound effects or commentary. End the take after this one line. She has just seen one kind comment. A small, relieved smile on the first sentence. Hesitate briefly after just, then say the last three words softly in a single breath as her eyes shift to the side. About three seconds.",
+  "transcript": " I'm not the worst. I'm just... not for everyone.",
+  "createdAt": "2026-11-18T16:20:53.248Z",
+  "secondsCaptured": 5.62,
+  "usage": {
+    "seconds": 5
+  },
+  "events": {
+    "session.started": 1,
+    "session.output_audio.delta": 57,
+    "session.output_transcript.delta": 8,
+    "session.instructions.appended": 1,
+    "session.closed": 1
+  },
+  "sourceFile": "public/episodes/astra-born-yesterday/voices/v3-everyone-raw.wav",
+  "sourceSha256": "7ff86e9a0696fd1ec8992551c46b77b7224baecfeaedafd59bb36691800c5c5c",
+  "selectedFile": "public/episodes/astra-born-yesterday/voices/v3-everyone.wav",
+  "selectedSha256": "d1f05fa5dd337f1d887963dc2561de3b9b5a86e8b0cff5595c6b17e0e0ababbe",
+  "sourceWindowSeconds": [
+    1.41,
+    4.59
+  ],
+  "processing": "Lossless PCM trim of leading and trailing silence.",
+  "disclosure": "Astra Bright is an AI-generated voice."
+}

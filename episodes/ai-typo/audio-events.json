@@ -1,0 +1,254 @@
+[
+  {
+    "id": "first-window-contact",
+    "sound": "pop",
+    "start": 0,
+    "duration": 0.22,
+    "peakGain": 0.08
+  },
+  {
+    "id": "request-send",
+    "sound": "tap",
+    "start": 1.071854,
+    "duration": 0.12,
+    "peakGain": 0.065
+  },
+  {
+    "id": "opus-arrival",
+    "sound": "pop",
+    "start": 1.431854,
+    "duration": 0.2,
+    "peakGain": 0.035
+  },
+  {
+    "id": "working-transition",
+    "sound": "swipe",
+    "start": 2.526604166666667,
+    "duration": 0.25,
+    "peakGain": 0.035
+  },
+  {
+    "id": "files-transition",
+    "sound": "swipe",
+    "start": 4.719083333333334,
+    "duration": 0.25,
+    "peakGain": 0.035
+  },
+  {
+    "id": "components-transition",
+    "sound": "swipe",
+    "start": 7.309333333333334,
+    "duration": 0.25,
+    "peakGain": 0.035
+  },
+  {
+    "id": "framework-transition",
+    "sound": "swipe",
+    "start": 9.890375,
+    "duration": 0.25,
+    "peakGain": 0.035
+  },
+  {
+    "id": "architecture-transition",
+    "sound": "swipe",
+    "start": 12.398916666666668,
+    "duration": 0.25,
+    "peakGain": 0.035
+  },
+  {
+    "id": "us-transition",
+    "sound": "swipe",
+    "start": 15.150625000000002,
+    "duration": 0.25,
+    "peakGain": 0.035
+  },
+  {
+    "id": "auth-transition",
+    "sound": "swipe",
+    "start": 17.44185416666667,
+    "duration": 0.25,
+    "peakGain": 0.035
+  },
+  {
+    "id": "letters-transition",
+    "sound": "swipe",
+    "start": 21.111333333333334,
+    "duration": 0.25,
+    "peakGain": 0.035
+  },
+  {
+    "id": "complete-transition",
+    "sound": "swipe",
+    "start": 24.21441666666667,
+    "duration": 0.25,
+    "peakGain": 0.035
+  },
+  {
+    "id": "verify-transition",
+    "sound": "swipe",
+    "start": 27.349270833333335,
+    "duration": 0.25,
+    "peakGain": 0.035
+  },
+  {
+    "id": "reveal-transition",
+    "sound": "swipe",
+    "start": 29.390062500000003,
+    "duration": 0.25,
+    "peakGain": 0.035
+  },
+  {
+    "id": "payoff-transition",
+    "sound": "swipe",
+    "start": 31.436750000000004,
+    "duration": 0.25,
+    "peakGain": 0.035
+  },
+  {
+    "id": "counter1",
+    "sound": "pop",
+    "start": 2.686604166666667,
+    "duration": 0.18,
+    "peakGain": 0.06
+  },
+  {
+    "id": "counter12",
+    "sound": "pop",
+    "start": 4.499083333333334,
+    "duration": 0.18,
+    "peakGain": 0.06
+  },
+  {
+    "id": "counter34",
+    "sound": "pop",
+    "start": 11.429104,
+    "duration": 0.18,
+    "peakGain": 0.06
+  },
+  {
+    "id": "counter87",
+    "sound": "pop",
+    "start": 18.381334,
+    "duration": 0.18,
+    "peakGain": 0.06
+  },
+  {
+    "id": "extra-file-card-0",
+    "sound": "tap",
+    "start": 4.599083333333334,
+    "duration": 0.1,
+    "peakGain": 0.03
+  },
+  {
+    "id": "extra-file-card-1",
+    "sound": "tap",
+    "start": 4.759083333333334,
+    "duration": 0.1,
+    "peakGain": 0.03
+  },
+  {
+    "id": "componentMove-0",
+    "sound": "tap",
+    "start": 8.090021,
+    "duration": 0.1,
+    "peakGain": 0.035
+  },
+  {
+    "id": "componentMove-1",
+    "sound": "tap",
+    "start": 8.250021,
+    "duration": 0.1,
+    "peakGain": 0.035
+  },
+  {
+    "id": "componentMove-2",
+    "sound": "tap",
+    "start": 8.410021,
+    "duration": 0.1,
+    "peakGain": 0.035
+  },
+  {
+    "id": "frameworkMove-0",
+    "sound": "tap",
+    "start": 11.679104,
+    "duration": 0.1,
+    "peakGain": 0.035
+  },
+  {
+    "id": "frameworkMove-1",
+    "sound": "tap",
+    "start": 11.839104,
+    "duration": 0.1,
+    "peakGain": 0.035
+  },
+  {
+    "id": "frameworkMove-2",
+    "sound": "tap",
+    "start": 11.999104,
+    "duration": 0.1,
+    "peakGain": 0.035
+  },
+  {
+    "id": "authMove-0",
+    "sound": "tap",
+    "start": 18.331334,
+    "duration": 0.1,
+    "peakGain": 0.035
+  },
+  {
+    "id": "authMove-1",
+    "sound": "tap",
+    "start": 18.491334,
+    "duration": 0.1,
+    "peakGain": 0.035
+  },
+  {
+    "id": "authMove-2",
+    "sound": "tap",
+    "start": 18.651334,
+    "duration": 0.1,
+    "peakGain": 0.035
+  },
+  {
+    "id": "authMove-3",
+    "sound": "tap",
+    "start": 18.811334,
+    "duration": 0.1,
+    "peakGain": 0.035
+  },
+  {
+    "id": "active-coding",
+    "sound": "typing",
+    "start": 8.190021,
+    "duration": 1.1,
+    "peakGain": 0.022
+  },
+  {
+    "id": "letter-transpose",
+    "sound": "tap",
+    "start": 23.691083,
+    "duration": 0.12,
+    "peakGain": 0.045
+  },
+  {
+    "id": "complete-check",
+    "sound": "pop",
+    "start": 24.48575,
+    "duration": 0.2,
+    "peakGain": 0.06
+  },
+  {
+    "id": "preview-return",
+    "sound": "swipe",
+    "start": 29.510062500000004,
+    "duration": 0.3,
+    "peakGain": 0.05
+  },
+  {
+    "id": "unchanged-typo-reveal",
+    "sound": "tap",
+    "start": 32.108021,
+    "duration": 0.16,
+    "peakGain": 0.07
+  }
+]

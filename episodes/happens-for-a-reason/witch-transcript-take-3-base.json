@@ -1,0 +1,729 @@
+{
+  "text": " because everything happens for a reason. You write the reason yourself afterwards. Your brain sees faces and clouds. It finds patterns even when there aren't any. Even people who don't believe in fate. 8. 8",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 3.4,
+      "text": " because everything happens for a reason.",
+      "tokens": [
+        50363,
+        780,
+        2279,
+        4325,
+        329,
+        257,
+        1738,
+        13,
+        50603
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2581394635714017,
+      "compression_ratio": 1.3862068965517242,
+      "no_speech_prob": 0.017058320343494415,
+      "words": [
+        {
+          "word": " because",
+          "start": 0.0,
+          "end": 0.36,
+          "probability": 0.4555332660675049
+        },
+        {
+          "word": " everything",
+          "start": 0.36,
+          "end": 1.08,
+          "probability": 0.9550601840019226
+        },
+        {
+          "word": " happens",
+          "start": 1.08,
+          "end": 1.84,
+          "probability": 0.9966999888420105
+        },
+        {
+          "word": " for",
+          "start": 1.84,
+          "end": 2.64,
+          "probability": 0.9636079668998718
+        },
+        {
+          "word": " a",
+          "start": 2.64,
+          "end": 2.96,
+          "probability": 0.9982013702392578
+        },
+        {
+          "word": " reason.",
+          "start": 2.96,
+          "end": 3.4,
+          "probability": 0.998219907283783
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 4.68,
+      "end": 7.0,
+      "text": " You write the reason yourself afterwards.",
+      "tokens": [
+        50603,
+        921,
+        3551,
+        262,
+        1738,
+        3511,
+        12979,
+        13,
+        50777
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2581394635714017,
+      "compression_ratio": 1.3862068965517242,
+      "no_speech_prob": 0.017058320343494415,
+      "words": [
+        {
+          "word": " You",
+          "start": 4.68,
+          "end": 4.88,
+          "probability": 0.9757171273231506
+        },
+        {
+          "word": " write",
+          "start": 4.88,
+          "end": 5.08,
+          "probability": 0.9829148054122925
+        },
+        {
+          "word": " the",
+          "start": 5.08,
+          "end": 5.24,
+          "probability": 0.9972406625747681
+        },
+        {
+          "word": " reason",
+          "start": 5.24,
+          "end": 5.5,
+          "probability": 0.9950824975967407
+        },
+        {
+          "word": " yourself",
+          "start": 5.5,
+          "end": 5.9,
+          "probability": 0.992515504360199
+        },
+        {
+          "word": " afterwards.",
+          "start": 5.9,
+          "end": 7.0,
+          "probability": 0.4435524642467499
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 8.24,
+      "end": 9.9,
+      "text": " Your brain sees faces and clouds.",
+      "tokens": [
+        50777,
+        3406,
+        3632,
+        7224,
+        6698,
+        290,
+        15114,
+        13,
+        50897
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2581394635714017,
+      "compression_ratio": 1.3862068965517242,
+      "no_speech_prob": 0.017058320343494415,
+      "words": [
+        {
+          "word": " Your",
+          "start": 8.24,
+          "end": 8.34,
+          "probability": 0.9898687601089478
+        },
+        {
+          "word": " brain",
+          "start": 8.34,
+          "end": 8.62,
+          "probability": 0.9916629791259766
+        },
+        {
+          "word": " sees",
+          "start": 8.62,
+          "end": 8.88,
+          "probability": 0.9832065105438232
+        },
+        {
+          "word": " faces",
+          "start": 8.88,
+          "end": 9.32,
+          "probability": 0.9990776777267456
+        },
+        {
+          "word": " and",
+          "start": 9.32,
+          "end": 9.64,
+          "probability": 0.591854989528656
+        },
+        {
+          "word": " clouds.",
+          "start": 9.64,
+          "end": 9.9,
+          "probability": 0.9983559250831604
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 10.64,
+      "end": 12.76,
+      "text": " It finds patterns even when there aren't any.",
+      "tokens": [
+        50897,
+        632,
+        7228,
+        7572,
+        772,
+        618,
+        612,
+        3588,
+        470,
+        597,
+        13,
+        51055
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2581394635714017,
+      "compression_ratio": 1.3862068965517242,
+      "no_speech_prob": 0.017058320343494415,
+      "words": [
+        {
+          "word": " It",
+          "start": 10.64,
+          "end": 10.72,
+          "probability": 0.9974938631057739
+        },
+        {
+          "word": " finds",
+          "start": 10.72,
+          "end": 10.92,
+          "probability": 0.9973090887069702
+        },
+        {
+          "word": " patterns",
+          "start": 10.92,
+          "end": 11.44,
+          "probability": 0.9982945322990417
+        },
+        {
+          "word": " even",
+          "start": 11.44,
+          "end": 11.86,
+          "probability": 0.9076979756355286
+        },
+        {
+          "word": " when",
+          "start": 11.86,
+          "end": 12.12,
+          "probability": 0.9983032941818237
+        },
+        {
+          "word": " there",
+          "start": 12.12,
+          "end": 12.26,
+          "probability": 0.99642413854599
+        },
+        {
+          "word": " aren't",
+          "start": 12.26,
+          "end": 12.6,
+          "probability": 0.9960506856441498
+        },
+        {
+          "word": " any.",
+          "start": 12.6,
+          "end": 12.76,
+          "probability": 0.996697187423706
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 13.94,
+      "end": 15.32,
+      "text": " Even people who don't believe in fate.",
+      "tokens": [
+        51055,
+        3412,
+        661,
+        508,
+        836,
+        470,
+        1975,
+        287,
+        10030,
+        13,
+        51145
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2581394635714017,
+      "compression_ratio": 1.3862068965517242,
+      "no_speech_prob": 0.017058320343494415,
+      "words": [
+        {
+          "word": " Even",
+          "start": 13.94,
+          "end": 13.94,
+          "probability": 0.9962852001190186
+        },
+        {
+          "word": " people",
+          "start": 13.94,
+          "end": 14.24,
+          "probability": 0.9993485808372498
+        },
+        {
+          "word": " who",
+          "start": 14.24,
+          "end": 14.48,
+          "probability": 0.9951640367507935
+        },
+        {
+          "word": " don't",
+          "start": 14.48,
+          "end": 14.7,
+          "probability": 0.998701423406601
+        },
+        {
+          "word": " believe",
+          "start": 14.7,
+          "end": 14.9,
+          "probability": 0.99872225522995
+        },
+        {
+          "word": " in",
+          "start": 14.9,
+          "end": 15.12,
+          "probability": 0.9937525391578674
+        },
+        {
+          "word": " fate.",
+          "start": 15.12,
+          "end": 15.32,
+          "probability": 0.9854233264923096
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "seek": 1532,
+      "start": 15.32,
+      "end": 15.48,
+      "text": " 8.",
+      "tokens": [
+        50363,
+        807,
+        13,
+        50413
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.23985426161024306,
+      "compression_ratio": 4.142857142857143,
+      "no_speech_prob": 0.28412070870399475,
+      "words": [
+        {
+          "word": " 8.",
+          "start": 15.32,
+          "end": 15.48,
+          "probability": 0.16625253856182098
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "seek": 1532,
+      "start": 15.48,
+      "end": 15.58,
+      "text": " 8",
+      "tokens": [
+        50413,
+        807,
+        50463
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.23985426161024306,
+      "compression_ratio": 4.142857142857143,
+      "no_speech_prob": 0.28412070870399475,
+      "words": [
+        {
+          "word": " 8",
+          "start": 15.48,
+          "end": 15.58,
+          "probability": 0.05887153744697571
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "seek": 1532,
+      "start": 15.58,
+      "end": 15.58,
+      "text": "",
+      "tokens": [],
+      "temperature": 0,
+      "avg_logprob": -0.23985426161024306,
+      "compression_ratio": 4.142857142857143,
+      "no_speech_prob": 0.28412070870399475,
+      "words": []
+    },
+    {
+      "id": 8,
+      "seek": 1532,
+      "start": 15.58,
+      "end": 15.58,
+      "text": "",
+      "tokens": [],
+      "temperature": 0,
+      "avg_logprob": -0.23985426161024306,
+      "compression_ratio": 4.142857142857143,
+      "no_speech_prob": 0.28412070870399475,
+      "words": []
+    },
+    {
+      "id": 9,
+      "seek": 1532,
+      "start": 15.58,
+      "end": 15.58,
+      "text": "",
+      "tokens": [],
+      "temperature": 0,
+      "avg_logprob": -0.23985426161024306,
+      "compression_ratio": 4.142857142857143,
+      "no_speech_prob": 0.28412070870399475,
+      "words": []
+    },
+    {
+      "id": 10,
+      "seek": 1532,
+      "start": 15.58,
+      "end": 15.58,
+      "text": "",
+      "tokens": [],
+      "temperature": 0,
+      "avg_logprob": -0.23985426161024306,
+      "compression_ratio": 4.142857142857143,
+      "no_speech_prob": 0.28412070870399475,
+      "words": []
+    },
+    {
+      "id": 11,
+      "seek": 1532,
+      "start": 15.58,
+      "end": 15.58,
+      "text": "",
+      "tokens": [],
+      "temperature": 0,
+      "avg_logprob": -0.23985426161024306,
+      "compression_ratio": 4.142857142857143,
+      "no_speech_prob": 0.28412070870399475,
+      "words": []
+    },
+    {
+      "id": 12,
+      "seek": 1532,
+      "start": 15.58,
+      "end": 15.58,
+      "text": "",
+      "tokens": [],
+      "temperature": 0,
+      "avg_logprob": -0.23985426161024306,
+      "compression_ratio": 4.142857142857143,
+      "no_speech_prob": 0.28412070870399475,
+      "words": []
+    },
+    {
+      "id": 13,
+      "seek": 1532,
+      "start": 15.58,
+      "end": 15.58,
+      "text": "",
+      "tokens": [],
+      "temperature": 0,
+      "avg_logprob": -0.23985426161024306,
+      "compression_ratio": 4.142857142857143,
+      "no_speech_prob": 0.28412070870399475,
+      "words": []
+    },
+    {
+      "id": 14,
+      "seek": 1532,
+      "start": 15.58,
+      "end": 15.58,
+      "text": "",
+      "tokens": [],
+      "temperature": 0,
+      "avg_logprob": -0.23985426161024306,
+      "compression_ratio": 4.142857142857143,
+      "no_speech_prob": 0.28412070870399475,
+      "words": []
+    },
+    {
+      "id": 15,
+      "seek": 1532,
+      "start": 15.58,
+      "end": 15.58,
+      "text": "",
+      "tokens": [],
+      "temperature": 0,
+      "avg_logprob": -0.23985426161024306,
+      "compression_ratio": 4.142857142857143,
+      "no_speech_prob": 0.28412070870399475,
+      "words": []
+    },
+    {
+      "id": 16,
+      "seek": 1532,
+      "start": 15.58,
+      "end": 15.58,
+      "text": "",
+      "tokens": [],
+      "temperature": 0,
+      "avg_logprob": -0.23985426161024306,
+      "compression_ratio": 4.142857142857143,
+      "no_speech_prob": 0.28412070870399475,
+      "words": []
+    },
+    {
+      "id": 17,
+      "seek": 1532,
+      "start": 15.58,
+      "end": 15.58,
+      "text": "",
+      "tokens": [],
+      "temperature": 0,
+      "avg_logprob": -0.23985426161024306,
+      "compression_ratio": 4.142857142857143,
+      "no_speech_prob": 0.28412070870399475,
+      "words": []
+    },
+    {
+      "id": 18,
+      "seek": 1532,
+      "start": 15.58,
+      "end": 15.58,
+      "text": "",
+      "tokens": [],
+      "temperature": 0,
+      "avg_logprob": -0.23985426161024306,
+      "compression_ratio": 4.142857142857143,
+      "no_speech_prob": 0.28412070870399475,
+      "words": []
+    },
+    {
+      "id": 19,
+      "seek": 1532,
+      "start": 15.58,
+      "end": 15.58,
+      "text": "",
+      "tokens": [],
+      "temperature": 0,
+      "avg_logprob": -0.23985426161024306,
+      "compression_ratio": 4.142857142857143,
+      "no_speech_prob": 0.28412070870399475,
+      "words": []
+    },
+    {
+      "id": 20,
+      "seek": 1532,
+      "start": 15.58,
+      "end": 15.58,
+      "text": "",
+      "tokens": [],
+      "temperature": 0,
+      "avg_logprob": -0.23985426161024306,
+      "compression_ratio": 4.142857142857143,
+      "no_speech_prob": 0.28412070870399475,
+      "words": []
+    },
+    {
+      "id": 21,
+      "seek": 1532,
+      "start": 15.58,
+      "end": 15.58,
+      "text": "",
+      "tokens": [],
+      "temperature": 0,
+      "avg_logprob": -0.23985426161024306,
+      "compression_ratio": 4.142857142857143,
+      "no_speech_prob": 0.28412070870399475,
+      "words": []
+    },
+    {
+      "id": 22,
+      "seek": 1532,
+      "start": 15.58,
+      "end": 15.58,
+      "text": "",
+      "tokens": [],
+      "temperature": 0,
+      "avg_logprob": -0.23985426161024306,
+      "compression_ratio": 4.142857142857143,
+      "no_speech_prob": 0.28412070870399475,
+      "words": []
+    },
+    {
+      "id": 23,
+      "seek": 1532,
+      "start": 15.58,
+      "end": 15.58,
+      "text": "",
+      "tokens": [],
+      "temperature": 0,
+      "avg_logprob": -0.23985426161024306,
+      "compression_ratio": 4.142857142857143,
+      "no_speech_prob": 0.28412070870399475,
+      "words": []
+    },
+    {
+      "id": 24,
+      "seek": 1532,
+      "start": 15.58,
+      "end": 15.58,
+      "text": "",
+      "tokens": [],
+      "temperature": 0,
+      "avg_logprob": -0.23985426161024306,
+      "compression_ratio": 4.142857142857143,
+      "no_speech_prob": 0.28412070870399475,
+      "words": []
+    },
+    {
+      "id": 25,
+      "seek": 1532,
+      "start": 15.58,
+      "end": 15.58,
+      "text": "",
+      "tokens": [],
+      "temperature": 0,
+      "avg_logprob": -0.23985426161024306,
+      "compression_ratio": 4.142857142857143,
+      "no_speech_prob": 0.28412070870399475,
+      "words": []
+    },
+    {
+      "id": 26,
+      "seek": 1532,
+      "start": 15.58,
+      "end": 15.58,
+      "text": "",
+      "tokens": [],
+      "temperature": 0,
+      "avg_logprob": -0.23985426161024306,
+      "compression_ratio": 4.142857142857143,
+      "no_speech_prob": 0.28412070870399475,
+      "words": []
+    },
+    {
+      "id": 27,
+      "seek": 1532,
+      "start": 15.58,
+      "end": 15.58,
+      "text": "",
+      "tokens": [],
+      "temperature": 0,
+      "avg_logprob": -0.23985426161024306,
+      "compression_ratio": 4.142857142857143,
+      "no_speech_prob": 0.28412070870399475,
+      "words": []
+    },
+    {
+      "id": 28,
+      "seek": 1532,
+      "start": 15.58,
+      "end": 15.58,
+      "text": "",
+      "tokens": [],
+      "temperature": 0,
+      "avg_logprob": -0.23985426161024306,
+      "compression_ratio": 4.142857142857143,
+      "no_speech_prob": 0.28412070870399475,
+      "words": []
+    },
+    {
+      "id": 29,
+      "seek": 1532,
+      "start": 15.58,
+      "end": 15.58,
+      "text": "",
+      "tokens": [],
+      "temperature": 0,
+      "avg_logprob": -0.23985426161024306,
+      "compression_ratio": 4.142857142857143,
+      "no_speech_prob": 0.28412070870399475,
+      "words": []
+    },
+    {
+      "id": 30,
+      "seek": 1532,
+      "start": 15.58,
+      "end": 15.58,
+      "text": "",
+      "tokens": [],
+      "temperature": 0,
+      "avg_logprob": -0.23985426161024306,
+      "compression_ratio": 4.142857142857143,
+      "no_speech_prob": 0.28412070870399475,
+      "words": []
+    },
+    {
+      "id": 31,
+      "seek": 1532,
+      "start": 15.58,
+      "end": 15.58,
+      "text": "",
+      "tokens": [],
+      "temperature": 0,
+      "avg_logprob": -0.23985426161024306,
+      "compression_ratio": 4.142857142857143,
+      "no_speech_prob": 0.28412070870399475,
+      "words": []
+    },
+    {
+      "id": 32,
+      "seek": 1532,
+      "start": 15.58,
+      "end": 15.58,
+      "text": "",
+      "tokens": [],
+      "temperature": 0,
+      "avg_logprob": -0.23985426161024306,
+      "compression_ratio": 4.142857142857143,
+      "no_speech_prob": 0.28412070870399475,
+      "words": []
+    },
+    {
+      "id": 33,
+      "seek": 1532,
+      "start": 15.58,
+      "end": 15.58,
+      "text": "",
+      "tokens": [],
+      "temperature": 0,
+      "avg_logprob": -0.23985426161024306,
+      "compression_ratio": 4.142857142857143,
+      "no_speech_prob": 0.28412070870399475,
+      "words": []
+    }
+  ],
+  "language": "en"
+}

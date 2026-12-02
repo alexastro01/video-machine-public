@@ -1,0 +1,71 @@
+{
+  "birthday-blow": {
+    "source": "public/episodes/time-speeds-up/animations/birthday-blow/birthday-blow.gif",
+    "movie": "public/episodes/time-speeds-up/animations/birthday-blow/birthday-blow.mp4",
+    "frames": 12,
+    "sourceFps": 10.0,
+    "duration": 1.2,
+    "recoveredCellWidth": 512,
+    "processing": "recovered original row cells and cropped to portrait",
+    "interpolatedFrames": 0,
+    "finiteAction": true
+  },
+  "phone-scroll": {
+    "source": "public/episodes/time-speeds-up/animations/phone-scroll/phone-scroll.gif",
+    "movie": "public/episodes/time-speeds-up/animations/phone-scroll/phone-scroll.mp4",
+    "frames": 12,
+    "sourceFps": 5.0,
+    "duration": 2.4,
+    "recoveredCellWidth": 512,
+    "processing": "recovered original row cells and cropped to portrait",
+    "interpolatedFrames": 0,
+    "finiteAction": true
+  },
+  "food-taste": {
+    "source": "public/episodes/time-speeds-up/animations/food-taste/food-taste.gif",
+    "movie": "public/episodes/time-speeds-up/animations/food-taste/food-taste.mp4",
+    "frames": 12,
+    "sourceFps": 5.0,
+    "duration": 2.4,
+    "recoveredCellWidth": 512,
+    "processing": "recovered original row cells and cropped to portrait",
+    "interpolatedFrames": 0,
+    "finiteAction": true
+  },
+  "lake-jump": {
+    "source": "public/episodes/time-speeds-up/animations/lake-jump/lake-jump.gif",
+    "movie": "public/episodes/time-speeds-up/animations/lake-jump/lake-jump.mp4",
+    "frames": 12,
+    "sourceFps": 5.0,
+    "duration": 2.4,
+    "recoveredCellWidth": null,
+    "processing": "native frames unchanged",
+    "interpolatedFrames": 0,
+    "finiteAction": true
+  },
+  "roof-child-arrives": {
+    "source": "public/episodes/time-speeds-up/animations/roof-child-arrives/roof-child-arrives.gif",
+    "movie": "public/episodes/time-speeds-up/animations/roof-child-arrives/roof-child-arrives.mp4",
+    "frames": 12,
+    "sourceFps": 5.0,
+    "duration": 2.4,
+    "recoveredCellWidth": null,
+    "processing": "native frames unchanged",
+    "interpolatedFrames": 0,
+    "finiteAction": true,
+    "heldAfterSeconds": 1.0,
+    "heldDecodedFrame": 29,
+    "holdImage": "public/episodes/time-speeds-up/animations/roof-child-arrives/hold.png"
+  },
+  "phone-set-down": {
+    "source": "public/episodes/time-speeds-up/animations/phone-set-down/phone-set-down.gif",
+    "movie": "public/episodes/time-speeds-up/animations/phone-set-down/phone-set-down.mp4",
+    "frames": 12,
+    "sourceFps": 7.142857142857143,
+    "duration": 1.68,
+    "recoveredCellWidth": null,
+    "processing": "native frames unchanged",
+    "interpolatedFrames": 0,
+    "finiteAction": true
+  }
+}

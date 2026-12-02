@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "revision": 2,
+  "fps": 30,
+  "narrationSpeed": 1.0,
+  "openingQuestion": false,
+  "voices": {
+    "miko": {
+      "take": 1,
+      "name": "ElevenLabs Charlie",
+      "words": "miko-words.json"
+    },
+    "nerd": {
+      "take": 2,
+      "name": "ElevenLabs Chris",
+      "words": "nerd-words-take-2.json",
+      "preserveLeadingAudio": true
+    }
+  },
+  "musicFadeSeconds": 2.2,
+  "lines": [
+    {
+      "id": "hook",
+      "speaker": "miko",
+      "text": "Is your girlfriend a Chinese spy? Quick test.",
+      "afterPause": 0.24
+    },
+    {
+      "id": "league",
+      "speaker": "miko",
+      "text": "Is she way out of your league?",
+      "afterPause": 0.38
+    },
+    {
+      "id": "ai",
+      "speaker": "miko",
+      "text": "Do you work in AI?",
+      "afterPause": 0.32
+    },
+    {
+      "id": "gpu",
+      "speaker": "miko",
+      "text": "Does she look at your GPU the way she never looks at you?",
+      "afterPause": 0.35
+    },
+    {
+      "id": "taipei",
+      "speaker": "miko",
+      "text": "Did you meet in a bar in Taipei?",
+      "afterPause": 0.68
+    },
+    {
+      "id": "asset",
+      "speaker": "miko",
+      "text": "Bro... if she's a ten, you're an asset.",
+      "afterPause": 0.42
+    },
+    {
+      "id": "relax",
+      "speaker": "nerd",
+      "text": "Relax. My laptop has integrated graphics.",
+      "afterPause": 1.2
+    },
+    {
+      "id": "complete",
+      "speaker": "miko",
+      "text": "Test complete.",
+      "afterPause": 0.4
+    }
+  ],
+  "captionReplacements": {
+    "ten,": "10,"
+  },
+  "visuals": {
+    "characterHeight": 2.35,
+    "captionTop": 1450,
+    "captionFontSize": 84,
+    "talkingGif": {
+      "asset": "miko-talk",
+      "playback": "once on opening phrase"
+    },
+    "pointingPose": "miko-point",
+    "checks": [
+      "league",
+      "ai",
+      "gpu",
+      "taipei"
+    ],
+    "nativeActions": [
+      "miko-talk",
+      "miko-lower",
+      "miko-complete",
+      "nerd-talk",
+      "girlfriend-love",
+      "girlfriend-exit",
+      "nerd-type"
+    ]
+  },
+  "music": {
+    "file": "episodes/girlfriend-spy-test/source-tiktok-insomniac-v2.mp3",
+    "title": "Insomniac",
+    "artist": "Memo Boy & Chakra Efendi",
+    "sourceStartSeconds": 0,
+    "lufs": -25.5,
+    "provenance": "music-provenance-v2.json"
+  }
+}

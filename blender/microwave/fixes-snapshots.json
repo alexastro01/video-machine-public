@@ -1,0 +1,62 @@
+{
+  "ok": true,
+  "outputDir": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/final-fixes",
+  "frames": [
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/final-fixes/frame-00-at-2.8s.png",
+      "time": 2.8
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/final-fixes/frame-01-at-5.6s.png",
+      "time": 5.6
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/final-fixes/frame-02-at-7.867s.png",
+      "time": 7.867
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/final-fixes/frame-03-at-8.717s.png",
+      "time": 8.717
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/final-fixes/frame-04-at-21.6s.png",
+      "time": 21.6
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/final-fixes/frame-05-at-22s.png",
+      "time": 22
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/final-fixes/frame-06-at-36.2s.png",
+      "time": 36.2
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/final-fixes/frame-07-at-37.2s.png",
+      "time": 37.2
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/final-fixes/frame-08-at-38.8s.png",
+      "time": 38.8
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/final-fixes/frame-09-at-40.3s.png",
+      "time": 40.3
+    },
+    {
+      "path": "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/final-fixes/frame-10-at-42s.png",
+      "time": 42
+    }
+  ],
+  "contactSheets": [
+    "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/final-fixes/contact-sheet-1.jpg",
+    "/Users/robert/Documents/ChatGPT/video-machine/renders/microwave/v1-review/final-fixes/contact-sheet-2.jpg"
+  ],
+  "_meta": {
+    "version": "0.9.23",
+    "latestVersion": "0.9.30",
+    "updateAvailable": true,
+    "checkedAt": "2026-11-10T15:19:58.993Z",
+    "skillsOutdated": 2,
+    "skillsMissing": 0
+  }
+}

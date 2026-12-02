@@ -1,0 +1,10 @@
+{
+  "integratedBeforeGain": "-16.86",
+  "peakBeforeGain": "-4.40",
+  "gainDb": -0.14000000000000057,
+  "sourceMusic": {
+    "source": "public/episodes/profile-checks/music-takes-v3/take-3.mp3",
+    "rms": 0.018
+  },
+  "master": "mix.wav"
+}

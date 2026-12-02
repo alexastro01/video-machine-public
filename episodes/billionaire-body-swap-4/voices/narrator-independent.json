@@ -1,0 +1,63 @@
+{
+  "task": "transcribe",
+  "language": "english",
+  "duration": 3.440000057220459,
+  "text": "You're still a billionaire! He's at your parents' evening!",
+  "words": [
+    {
+      "word": "You're",
+      "start": 0,
+      "end": 0.3400000035762787
+    },
+    {
+      "word": "still",
+      "start": 0.3400000035762787,
+      "end": 0.6800000071525574
+    },
+    {
+      "word": "a",
+      "start": 0.6800000071525574,
+      "end": 0.9200000166893005
+    },
+    {
+      "word": "billionaire",
+      "start": 0.9200000166893005,
+      "end": 1.4800000190734863
+    },
+    {
+      "word": "He's",
+      "start": 1.940000057220459,
+      "end": 2.1600000858306885
+    },
+    {
+      "word": "at",
+      "start": 2.1600000858306885,
+      "end": 2.2799999713897705
+    },
+    {
+      "word": "your",
+      "start": 2.2799999713897705,
+      "end": 2.440000057220459
+    },
+    {
+      "word": "parents",
+      "start": 2.440000057220459,
+      "end": 2.799999952316284
+    },
+    {
+      "word": "evening",
+      "start": 3,
+      "end": 3.119999885559082
+    }
+  ],
+  "usage": {
+    "type": "duration",
+    "seconds": 4
+  },
+  "sourceFile": "public/episodes/billionaire-body-swap-4/source-narrator-take-1.mp3",
+  "sourceSha256": "21059313ba4135476777cbba9bc0b11f3d2e2d7e23453fa1647c0c52c4a189e1",
+  "model": "whisper-1",
+  "requestId": "req_6c4d2404ef104ddbb577c3712c0f30d7",
+  "createdAt": "2026-11-15T22:28:36.938Z",
+  "automaticRetries": 0
+}

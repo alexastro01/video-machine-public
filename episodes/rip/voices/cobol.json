@@ -1,0 +1,43 @@
+{
+  "source": "public/episodes/rip/voices/cobol.wav",
+  "sha256": "00b4df20795e9df78883f673ea6bfeba563dff9fab4d7962e0d8ebac0afb6338",
+  "method": "wav2vec2 base ASR 960h, exact-take full CTC path, 20 ms stride",
+  "independentCtc": "O K THAT ONE WAS KIND OF COOL",
+  "words": [
+    {
+      "text": "Okay.",
+      "start": 0.2025,
+      "end": 0.4625
+    },
+    {
+      "text": "That",
+      "start": 1.0625,
+      "end": 1.2425
+    },
+    {
+      "text": "one",
+      "start": 1.3625,
+      "end": 1.4425
+    },
+    {
+      "text": "was",
+      "start": 1.5025,
+      "end": 1.6225
+    },
+    {
+      "text": "kind",
+      "start": 1.7225,
+      "end": 1.9225
+    },
+    {
+      "text": "of",
+      "start": 1.9825,
+      "end": 2.0225
+    },
+    {
+      "text": "cool.",
+      "start": 2.1025,
+      "end": 2.3425
+    }
+  ]
+}
