@@ -1,20 +1,9 @@
 {
-  "title": "my lovin (mrbluejay) - reprod by baxxtrd",
-  "artist": "baxxtrd",
-  "musicId": "7617418968554489873",
-  "tiktokUrl": "https://www.tiktok.com/music/my-lovin-mrbluejay-reprod-by-baxxtrd-7617418968554489873",
-  "provider": "Public TikTok audio file returned by the TikHub music-chart endpoint through Treg",
-  "discoveryRecord": "episodes/profile-checks/trending-music-research.json",
   "sourceFile": "public/episodes/profile-checks/source-mylovin-tiktok.m4a",
-  "sourceSha256": "c00448fe86624dd3e1fbb5453b7565658760ea7cbef1a07d92bf0959aaf9e624",
   "sourceDuration": 60,
-  "container": "M4A",
-  "codec": "AAC",
   "sourceChannels": 2,
   "sourceSampleRate": 44100,
   "excerptStart": 0,
   "excerptDuration": 24.3,
-  "userSelected": true,
-  "downloadChargeUsd": 0,
-  "licenseDocument": null
+  "scope": "Production cue timing only. The recording is supplied separately."
 }

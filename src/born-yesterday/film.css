@@ -84,7 +84,10 @@
   width: 88px;
   height: 88px;
   border-radius: 50%;
-  object-fit: cover;
+  display: grid;
+  place-items: center;
+  font-size: 40px;
+  font-weight: 650;
   background: #ecedf1;
   border: 1px solid #10172016;
 }
@@ -112,7 +115,9 @@
   line-height: 1.2;
   letter-spacing: -0.65px;
 }
-.by-x {
+.by-sample {
+  font-size: 20px;
+  white-space: nowrap;
   align-self: flex-start;
   margin-top: 7px;
 }

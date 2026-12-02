@@ -2,8 +2,11 @@
   "name": "video-machine",
   "version": "1.0.0",
   "description": "Reusable character-led what-if video engine",
-  "repository": {},
-  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alexastro01/video-machine-public.git"
+  },
+  "license": "MIT",
   "engines": {
     "node": "^20.19.0 || ^22.13.0 || >=24"
   },

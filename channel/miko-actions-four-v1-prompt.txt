@@ -1,6 +1,6 @@
 Use case: illustration-story.
 Asset: transparent pixel-art action sprite sheet for existing original character Miko, quality comparison of FOUR poses instead of eight.
-Input image: the attached eight-pose sheet is an identity, costume, proportions and pixel-style reference. Generate a new sheet with EXACTLY FOUR characters, not eight. Do not copy the eight-cell layout.
+Input image: the attached eight-pose sheet is an identity, costume, proportions and pixel-style reference. Draw four new poses in a two-by-two grid.
 Canvas and layout: square 1:1 image, request 2048 by 2048 native pixels if available, arranged as exactly 2 columns by 2 rows. Each character fills roughly 80 percent of its square cell, with equal margins, full body visible, no cell borders, same head size and foot baseline. Make the characters substantially larger within the source image than the reference figures. Draw them afresh rather than enlarging or softening the old bitmap.
 Identity: same brown skin, expressive large dark pupils, spiky dark navy hair, muted teal jacket, cream shirt, navy trousers, boots and red scarf. Preserve Miko's established compact RPG proportions. The red scarf is the most saturated element.
 Style: the same coherent pixel-art language as the reference, sharp square pixels and tidy connected color clusters, dark navy outlines, flat 3-tone shading, readable hands and facial features. Clean eyebrows, distinct pupils and mouth shapes. No painterly shading, no blur, no anti-aliased illustration and no vector look.

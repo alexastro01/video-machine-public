@@ -134,7 +134,7 @@ def build_shot(s):
     elif sid.startswith('same-'):
         # Dedicated inserts keep the named prop large without cropping a face.
         if sid == 'same-scroll':
-            body.append('<svg viewBox="0 0 1080 1920" width="1080" height="1920" style="position:absolute;inset:0" aria-hidden="true">'
+            body.append('<svg width="1080" height="1920" style="position:absolute;inset:0" aria-hidden="true">'
                         '<defs><clipPath id="screen-mask"><rect x="365" y="503" width="330" height="679" rx="5"/></clipPath></defs>'
                         '<g clip-path="url(#screen-mask)"><g id="feed">')
             for k in range(5):
@@ -155,7 +155,8 @@ def build_shot(s):
         body.append(jar('work',740,710,'WORK',art='routine-desk',width=230))
         js.append('tl.fromTo("#work",{y:-75},{y:0,duration:.35,ease:"power2.out"},.05);')
     elif sid == 'small-piece':
-        body = ['<div style="position:absolute;inset:0;background:#17363f"></div>',
+        body = ['<!-- Video Machine adapted the HyperFrames chart-story arc for this age comparison. Apache-2.0. -->',
+                '<div style="position:absolute;inset:0;background:#17363f"></div>',
                 '<svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;inset:0" role="img" aria-label="One year is 20 percent of life at age 5 and 2 percent at age 50; one theory">'
                 '<text id="age-label" x="540" y="350" text-anchor="middle" fill="#f1e7cc" font-size="74" font-weight="800">AGE 5</text>'
                 '<circle cx="540" cy="720" r="290" fill="#476671" stroke="#91a7a7" stroke-width="4"/>'

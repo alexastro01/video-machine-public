@@ -10,20 +10,19 @@ Video Machine hosts independent video projects on one production engine. Ask “
 
 The [production workflow](.agents/skills/video-machine/SKILL.md) links to each channel’s cast, voice records and reference edits. The guitar, England in 1500 and brain-upload episodes below are worked examples of earlier pipelines. The guitar episode has its own [Blender and HyperFrames workflow](channel/guitar-workflow.md) and [v5 review](episodes/guitar-pickup/review-v5.md).
 
-## Clone with media
-
-Install [Git LFS](https://git-lfs.com/) before cloning so the saved artwork, audio and Blender scenes download with the source:
+## Clone the public source
 
 ```sh
-git lfs install
-git clone https://github.com/alexastro01/video-machine.git
-cd video-machine
+git clone https://github.com/alexastro01/video-machine-public.git
+cd video-machine-public
 npm ci
 ```
 
-Generated source assets in `output/imagegen/` are included because the authoring scripts use them. Final exports in `renders/`, numbered Blender render frames, dependencies and editor caches stay local. Saved scenes and scripts can rebuild the render frames.
+The public checkout includes the engine, authoring scripts, episode compositions and timing data. Production renders and media-dependent tests use artwork, audio, fonts and footage supplied separately at the paths in the episode manifests.
 
-Video files stay local, including reference footage and rendered scene clips. Fresh clones need the referenced video files supplied separately to render episodes that use them. Keep those files at the paths recorded in the episode manifests.
+## License
+
+Video Machine's original source and documentation are available under the [MIT License](LICENSE). The [episode permissions](episodes/LICENSE.md) identify bundled components and their upstream licenses. External npm packages retain their own licenses.
 
 ## Open the editor
 

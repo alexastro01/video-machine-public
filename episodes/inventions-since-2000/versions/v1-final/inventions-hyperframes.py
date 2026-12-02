@@ -1,6 +1,9 @@
 """Author local, editable 16:9 HyperFrames chapters from the episode shot manifest."""
 from pathlib import Path
 import json,shutil,re,math,struct
+
+REGISTRY_NOTICE = '<!-- Video Machine adapted this HeyGen HyperFrames component for local timing, layout and styling. Apache-2.0. -->'
+
 BASE=Path('episodes/inventions-since-2000');PUB=Path('public/episodes/inventions-since-2000');P=BASE/'hyperframes';T=json.loads((BASE/'timeline.json').read_text());CAP=json.loads((BASE/'captions.json').read_text())
 for folder in ['assets/art','assets/archive','assets/heroes','assets/fonts','assets/vendor','compositions']:(P/folder).mkdir(parents=True,exist_ok=True)
 for category in ['art','archive','heroes']:
@@ -121,7 +124,7 @@ def build(s):
  elif kind=='counter':
   if not bg:parts.append(svg(rect(0,0,1920,1080,C['ink'])))
   if s.get('pose'):miko(x=350,height=560)
-  comp=sid+'-count';source=(P/'compositions/components/count-up.html').read_text();source=source.replace('count-up',comp).replace('data-duration="3"',f'data-duration="{dur}"').replace('34cqh','62cqh');source=re.sub(r'<script src="https:[^"]+"></script>','',source);(P/'compositions'/(comp+'.html')).write_text(source)
+  comp=sid+'-count';source=(P/'compositions/components/count-up.html').read_text();source=source.replace('count-up',comp).replace('data-duration="3"',f'data-duration="{dur}"').replace('34cqh','62cqh');source=re.sub(r'<script src="https:[^"]+"></script>','',source);(P/'compositions'/(comp+'.html')).write_text(source.replace('<!doctype html>', '<!doctype html>\n' + REGISTRY_NOTICE, 1))
   values={'start':0,'end':s['number'],'suffix':s.get('suffix',''),'prefix':'','accent':'green','glow':False,'exit':'none'}
   x=610 if s.get('pose') else 370
   parts.append(f'<div id="{comp}" class="clip" data-composition-id="{comp}" data-composition-src="compositions/{comp}.html" data-start="0" data-duration="{dur}" data-width="1160" data-height="270" data-variable-values=\'{js(values)}\' style="position:absolute;left:{x}px;top:295px;width:1160px;height:270px;--brand:#e2c18a;--fg:#f0e7d1;--font-display:DM Sans"></div>')
@@ -269,7 +272,7 @@ def build(s):
   elif kind=='chat-response':
    screen('<div style="padding:35px 50px;font-size:43px;font-weight:800">ChatGPT</div>',270,150,1380,650)
    for i,(typ,text_) in enumerate([('sent','How does a microwave work?'),('recv','Microwaves heat water.')]):
-    comp=sid+'-message-'+str(i);source=(P/'compositions/components/chat-message.html').read_text().replace('chat-message',comp);source=re.sub(r'<script src="https:[^"]+"></script>','',source);source=source.replace('tl.set("#cm-slot", { autoAlpha: 0 }, 0.001);','').replace('id="cm-slot"','id="cm-slot" style="opacity:0;visibility:hidden"');source=source.replace('background: #000;','background: transparent;').replace('background: #0a80f8;','background: #416c6e;').replace('background: #242428;','background: #d9dec9;').replace('color: #fff;','color: #17343d;');source=source.replace('</style>','.cm-bubble{font:700 64px/1.18 "DM Sans";max-width:96%;padding:22px 28px;border-radius:16px}.cm-slot{left:3%;right:3%;bottom:12px}.cm-pop{width:100%}</style>');(P/'compositions'/(comp+'.html')).write_text(source)
+    comp=sid+'-message-'+str(i);source=(P/'compositions/components/chat-message.html').read_text().replace('chat-message',comp);source=re.sub(r'<script src="https:[^"]+"></script>','',source);source=source.replace('tl.set("#cm-slot", { autoAlpha: 0 }, 0.001);','').replace('id="cm-slot"','id="cm-slot" style="opacity:0;visibility:hidden"');source=source.replace('background: #000;','background: transparent;').replace('background: #0a80f8;','background: #416c6e;').replace('background: #242428;','background: #d9dec9;').replace('color: #fff;','color: #17343d;');source=source.replace('</style>','.cm-bubble{font:700 64px/1.18 "DM Sans";max-width:96%;padding:22px 28px;border-radius:16px}.cm-slot{left:3%;right:3%;bottom:12px}.cm-pop{width:100%}</style>');(P/'compositions'/(comp+'.html')).write_text(source.replace('<!doctype html>', '<!doctype html>\n' + REGISTRY_NOTICE, 1))
     vals={'type':typ,'text':text_,'tail':'off','delivered':'off'};start=.1+i*.45;parts.append(f'<div id="{comp}" class="clip" data-composition-id="{comp}" data-composition-src="compositions/{comp}.html" data-start="{start}" data-duration="{max(.1,dur-start)}" data-width="1160" data-height="200" data-variable-values=\'{js(vals)}\' style="position:absolute;left:350px;top:{290+i*210}px;width:1160px;height:200px;"></div>')
   elif kind=='fact-check':
    prop('wrong',svg(txt(960,570,'43',210,C['red'])));prop('correct',svg(txt(960,570,'42',210,C['green'])),'inset:0;opacity:0;');parts.append(svg(txt(960,300,'6 × 7 =',100)));setv('wrong',{'opacity':0},min(1,dur*.45));setv('correct',{'opacity':1},min(1,dur*.45));parts.append(svg(path('M500 640H1420',C['cream'],5)+txt(960,735,'CHECK THE ANSWER',38)))

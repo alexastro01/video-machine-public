@@ -90,7 +90,7 @@ const data = {
   coast,
 };
 if (!coast.some((c) => c.fresh))
-  throw new Error("Source countries do not share a matching border");
+  throw new Error("No matching border found between the source countries");
 writeFileSync("src/pixel/uk-ireland-terrain.json", JSON.stringify(data) + "\n");
 console.log({
   republicPolygons: republic.length,

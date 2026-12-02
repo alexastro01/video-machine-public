@@ -2,6 +2,9 @@
 from pathlib import Path
 import json,shutil,re,math,struct
 from inventions_graphics_v2 import CSS_V2, vector_icon, brand_icon, ride_screen
+
+REGISTRY_NOTICE = '<!-- Video Machine adapted this HeyGen HyperFrames component for local timing, layout and styling. Apache-2.0. -->'
+
 BASE=Path('episodes/inventions-since-2000');PUB=Path('public/episodes/inventions-since-2000');P=BASE/'hyperframes';T=json.loads((BASE/'timeline.json').read_text());CAP=json.loads((BASE/'captions.json').read_text())
 GRAPHICS=json.loads((BASE/'graphics-v2.json').read_text())
 HERO_CLIPS=json.loads((PUB/'heroes/hero-clips-v2.json').read_text()) if (PUB/'heroes/hero-clips-v2.json').exists() else {}
@@ -128,7 +131,7 @@ def build(s):
  elif kind=='counter':
   if not bg:parts.append(svg(rect(0,0,1920,1080,C['ink'])))
   if s.get('pose'):miko(x=350,height=560)
-  comp=sid+'-count';source=(P/'compositions/components/count-up.html').read_text();source=source.replace('count-up',comp).replace('data-duration="3"',f'data-duration="{dur}"').replace('34cqh','62cqh');source=re.sub(r'<script src="https:[^"]+"></script>','',source);(P/'compositions'/(comp+'.html')).write_text(source)
+  comp=sid+'-count';source=(P/'compositions/components/count-up.html').read_text();source=source.replace('count-up',comp).replace('data-duration="3"',f'data-duration="{dur}"').replace('34cqh','62cqh');source=re.sub(r'<script src="https:[^"]+"></script>','',source);(P/'compositions'/(comp+'.html')).write_text(source.replace('<!doctype html>', '<!doctype html>\n' + REGISTRY_NOTICE, 1))
   values={'start':0,'end':s['number'],'suffix':s.get('suffix',''),'prefix':'','accent':'green','glow':False,'exit':'none'}
   x=610 if s.get('pose') else 370
   parts.append(f'<div id="{comp}" class="clip" data-composition-id="{comp}" data-composition-src="compositions/{comp}.html" data-start="0" data-duration="{dur}" data-width="1160" data-height="320" data-variable-values=\'{js(values)}\' style="position:absolute;left:{x}px;top:270px;width:1160px;height:320px;--brand:#f5f5f7;--fg:#f5f5f7;--font-display:Inter"></div>')
@@ -276,8 +279,8 @@ def build(s):
   elif kind=='chat-response':
    screen('<div style="padding:32px 50px;font-size:35px;font-weight:600;display:flex;align-items:center;gap:20px"><img src="assets/logos/chatgpt.svg" style="width:42px;height:42px" alt="">ChatGPT</div>',270,150,1380,650)
    for i,(typ,text_) in enumerate([('sent','How does a microwave work?'),('recv','Microwaves heat water.')]):
-    comp=sid+'-message-'+str(i);source=(P/'compositions/components/chat-message.html').read_text().replace('chat-message',comp);source=re.sub(r'<script src="https:[^"]+"></script>','',source);source=source.replace('tl.set("#cm-slot", { autoAlpha: 0 }, 0.001);','').replace('id="cm-slot"','id="cm-slot" style="opacity:0;visibility:hidden"');source=source.replace('background: #000;','background: transparent;').replace('background: #0a80f8;','background: #416c6e;').replace('background: #242428;','background: #d9dec9;').replace('color: #fff;','color: #17343d;');source=source.replace('</style>','.cm-bubble{font:700 64px/1.18 "DM Sans";max-width:96%;padding:22px 28px;border-radius:16px}.cm-slot{left:3%;right:3%;bottom:12px}.cm-pop{width:100%}</style>');(P/'compositions'/(comp+'.html')).write_text(source)
-    source=source.replace('"DM Sans"','Inter').replace('700 64px','500 64px').replace('background: #416c6e;','background: #e3e3e8;').replace('background: #d9dec9;','background: #ffffff;').replace('color: #17343d;','color: #1d1d1f;');(P/'compositions'/(comp+'.html')).write_text(source)
+    comp=sid+'-message-'+str(i);source=(P/'compositions/components/chat-message.html').read_text().replace('chat-message',comp);source=re.sub(r'<script src="https:[^"]+"></script>','',source);source=source.replace('tl.set("#cm-slot", { autoAlpha: 0 }, 0.001);','').replace('id="cm-slot"','id="cm-slot" style="opacity:0;visibility:hidden"');source=source.replace('background: #000;','background: transparent;').replace('background: #0a80f8;','background: #416c6e;').replace('background: #242428;','background: #d9dec9;').replace('color: #fff;','color: #17343d;');source=source.replace('</style>','.cm-bubble{font:700 64px/1.18 "DM Sans";max-width:96%;padding:22px 28px;border-radius:16px}.cm-slot{left:3%;right:3%;bottom:12px}.cm-pop{width:100%}</style>');(P/'compositions'/(comp+'.html')).write_text(source.replace('<!doctype html>', '<!doctype html>\n' + REGISTRY_NOTICE, 1))
+    source=source.replace('"DM Sans"','Inter').replace('700 64px','500 64px').replace('background: #416c6e;','background: #e3e3e8;').replace('background: #d9dec9;','background: #ffffff;').replace('color: #17343d;','color: #1d1d1f;');(P/'compositions'/(comp+'.html')).write_text(source.replace('<!doctype html>', '<!doctype html>\n' + REGISTRY_NOTICE, 1))
     vals={'type':typ,'text':text_,'tail':'off','delivered':'off'};start=.1+i*.45;parts.append(f'<div id="{comp}" class="clip" data-composition-id="{comp}" data-composition-src="compositions/{comp}.html" data-start="{start}" data-duration="{max(.1,dur-start)}" data-width="1160" data-height="200" data-variable-values=\'{js(vals)}\' style="position:absolute;left:350px;top:{290+i*210}px;width:1160px;height:200px;"></div>')
   elif kind=='fact-check':
    prop('wrong',svg(txt(960,570,GRAPHICS['fact-check']['wrongAnswer'],210,C['red'],600)));parts.append(svg(txt(960,300,GRAPHICS['fact-check']['equation'],100)));prop('wrong-cross',svg(path('M1170 435L1270 535M1270 435L1170 535',C['red'],18)),'inset:0;opacity:0;');move('wrong-cross',{'opacity':0,'scale':.9},{'opacity':1,'scale':1,'duration':.16,'ease':'power2.out'},min(GRAPHICS['fact-check']['crossAt'],dur*.75))

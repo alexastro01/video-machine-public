@@ -72,7 +72,15 @@ const result = {
   automaticRetries: 0,
 };
 await mkdir(path.dirname(output), { recursive: true });
-await writeFile(output, JSON.stringify(result, null, 2) + "\n");
+const json = JSON.stringify(
+  result,
+  (key, value) =>
+    typeof value === "number" && (key === "start" || key === "end")
+      ? Number(value.toFixed(6))
+      : value,
+  2,
+);
+await writeFile(output, json + "\n");
 console.log(
   JSON.stringify({ output, text: result.text, words: result.words?.length }),
 );

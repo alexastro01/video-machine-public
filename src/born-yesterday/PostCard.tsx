@@ -1,27 +1,7 @@
-import { Img, staticFile } from "remotion";
 import posts from "../../episodes/astra-born-yesterday/assets/posts.json";
 
 type Post = (typeof posts)[number];
 export const postById = new Map(posts.map((post) => [post.id, post]));
-
-function Verified() {
-  return (
-    <svg width="35" height="35" viewBox="0 0 24 24" aria-hidden="true">
-      <path
-        fill="#1d9bf0"
-        d="m12 1.1 2.6 1.8 3.2-.1 1.3 2.9 2.6 1.8-.6 3.1.9 3-2.4 2.1-1 3.1-3.1.3-2.5 2-2.8-1.6-3.1.2L5.5 17l-2.8-1.6.4-3.2-1-3L4.4 7l.8-3.1 3.2-.5z"
-      />
-      <path
-        fill="none"
-        stroke="white"
-        strokeWidth="2.1"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        d="m7.6 11.6 3 3 5.7-6"
-      />
-    </svg>
-  );
-}
 
 function PostActions() {
   return (
@@ -68,26 +48,14 @@ export function PostCard({
       }
     >
       <header>
-        <Img className="by-avatar" src={staticFile(post.avatar)} />
+        <span className="by-avatar" aria-hidden="true">
+          {post.name.charAt(0)}
+        </span>
         <div className="by-account">
-          <div className="by-name">
-            {post.name}
-            {post.verified && <Verified />}
-          </div>
+          <div className="by-name">{post.name}</div>
           <div className="by-handle">@{post.handle}</div>
         </div>
-        <svg
-          className="by-x"
-          width="44"
-          height="44"
-          viewBox="0 0 24 24"
-          aria-label="X"
-        >
-          <path
-            fill="currentColor"
-            d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.64 7.584H.47l8.6-9.835L0 1.154h7.594l5.243 6.932 6.064-6.933Zm-1.292 19.49h2.039L6.495 3.24H4.307l13.302 17.403Z"
-          />
-        </svg>
+        <span className="by-sample">Sample post</span>
       </header>
       <div className="by-quote">
         {before}
